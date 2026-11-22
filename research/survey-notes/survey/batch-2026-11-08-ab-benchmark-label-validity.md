@@ -1,0 +1,7 @@
+# Batch AB, 2026-11-08: benchmark label errors and invalid verifiers/traces (T6; depth L0+: abstracts only, author-reported)
+Query: (benchmark|evaluation) + agent* + ("label noise"|mislabel*|"annotation error*"|flawed|invalid) + (audit*|reannotat*|revisit*); 35 unseen, 11 read.
+- **SALUS 2610.05540:** automated auditing of NL-to-SQL benchmarks via weak supervision of multi-agent output; annotation errors silently corrupt metrics. Supports our label-audit step (derived labels, adjudication of unnamed retires); method (weak supervision) is a candidate for scaling the human label check.
+- **Trace Integrity 2608.26036 and Correct Answers, Invalid Traces 2609.38107:** a benchmark-correct answer can come from an invalid trace; trace validity is separate from answer accuracy. Relevant to scoring repairs on verdict only versus on cited evidence (our citation-support check).
+- **Why Static Skill Inconsistencies Do Not Equate to Runtime Risks 2610.18927:** doc/script/config inconsistencies in skill packages often have no runtime effect. Direct caution for the stale-docs lane: a doc-code mismatch is not automatically harmful; our measures should stay on behaviour (outcome) and not on mismatch counts alone. Promote to L1.
+- **VerifierBench 2610.28679, terminal-agent verifier pipeline 2610.02405:** generated executable verifiers can be unfaithful (accept invalid, reject valid); relevant to executable-verifier baselines (e.g. TRACE-FIX style).
+- Off-target: 2610.19566, 2608.03499, 2610.26088, 2609.37871.

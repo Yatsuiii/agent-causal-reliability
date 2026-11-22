@@ -1,0 +1,59 @@
+{
+  "exclusion_rule": "Conservatively exclude all root IDs mentioned in authored experiment/documentation sources, plus prior readback002. Structural audit exposures apply to all150. This does not certify unseen/held-out status.",
+  "pins": {
+    "/run/media/Yatsuiii/Windows-SSD/Users/lenovo/agent-causal-reliability/docs/reading/010-memory-repair-artifact-audit.md": "2c4cac131a5eb882a29e2ca79520d4ed9bda399cca8930e22716ff8cbece01ea",
+    "/run/media/Yatsuiii/Windows-SSD/Users/lenovo/agent-causal-reliability/experiments/010-support-content/RESULTS.md": "381ddaba6e4694d0f36ae2ea82e610d243f039e424bbdb157c259e4afff7cbb9",
+    "/run/media/Yatsuiii/Windows-SSD/Users/lenovo/agent-causal-reliability/experiments/010-support-content/prepare.py": "0f8755c2f207f76e6113409d8337b959c8c93f97c3b749a51b0434782f528a79"
+  },
+  "root_ids_excluded": [
+    "customer_support_task_002",
+    "customer_support_task_056",
+    "shopping_task_001",
+    "shopping_task_011",
+    "shopping_task_032",
+    "shopping_task_042",
+    "shopping_task_044",
+    "shopping_task_054",
+    "travel_task_048",
+    "travel_task_049",
+    "travel_task_050",
+    "travel_task_053",
+    "travel_task_054"
+  ],
+  "source_mentions": {
+    "docs/reading/010-memory-repair-artifact-audit.md": [
+      "customer_support_task_056",
+      "shopping_task_001",
+      "shopping_task_011",
+      "shopping_task_042"
+    ],
+    "experiments/010-support-content/RESULTS.md": [
+      "customer_support_task_056",
+      "shopping_task_001",
+      "shopping_task_011",
+      "shopping_task_032",
+      "shopping_task_042",
+      "shopping_task_044",
+      "shopping_task_054",
+      "travel_task_048",
+      "travel_task_049",
+      "travel_task_050",
+      "travel_task_053",
+      "travel_task_054"
+    ],
+    "experiments/010-support-content/prepare.py": [
+      "customer_support_task_056",
+      "shopping_task_001",
+      "shopping_task_011",
+      "shopping_task_032",
+      "shopping_task_042",
+      "shopping_task_044",
+      "shopping_task_054",
+      "travel_task_048",
+      "travel_task_049",
+      "travel_task_050",
+      "travel_task_053",
+      "travel_task_054"
+    ]
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "colorGroups": [
+    {
+      "query": "tag:#community/C0_survey/t2-authority-provenan_/_Theme_T2",
+      "color": {
+        "a": 1,
+        "rgb": 5142951
+      }
+    },
+    {
+      "query": "tag:#community/C1_survey/t3-rollback-undomd_/_Theme_T3",
+      "color": {
+        "a": 1,
+        "rgb": 15896107
+      }
+    },
+    {
+      "query": "tag:#community/C2_survey/t7-governance-standar_/_Theme_T7",
+      "color": {
+        "a": 1,
+        "rgb": 14767961
+      }
+    },
+    {
+      "query": "tag:#community/C3_survey/t1-memory-poisoningm_/_Theme_T1",
+      "color": {
+        "a": 1,
+        "rgb": 7780274
+      }
+    },
+    {
+      "query": "tag:#community/C4_survey/t6-evaluation-validit_/_Theme_T6",
+      "color": {
+        "a": 1,
+        "rgb": 5873999
+      }
+    },
+    {
+      "query": "tag:#community/C5_survey/ai-safety-sidemd_/_survey/s-aisafetymd",
+      "color": {
+        "a": 1,
+        "rgb": 15583560
+      }
+    },
+    {
+      "query": "tag:#community/C6_survey/t4-attribution-replay_/_Theme_T4",
+      "color": {
+        "a": 1,
+        "rgb": 11565729
+      }
+    },
+    {
+      "query": "tag:#community/C7_survey/t5-oversight-control_/_Theme_T5",
+      "color": {
+        "a": 1,
+        "rgb": 16752039
+      }
+    },
+    {
+      "query": "tag:#community/C8_Depth_L0_/_survey/batch-2026-11-08-u-de",
+      "color": {
+        "a": 1,
+        "rgb": 10253663
+      }
+    },
+    {
+      "query": "tag:#community/C9_survey/batch-2026-11-08-h-st_/_survey/overlap-and-positioni",
+      "color": {
+        "a": 1,
+        "rgb": 12234924
+      }
+    },
+    {
+      "query": "tag:#community/C10_Depth_L0_/_250311951_SagaLLM",
+      "color": {
+        "a": 1,
+        "rgb": 5142951
+      }
+    },
+    {
+      "query": "tag:#community/C11_survey/batch-2026-11-08-n-ov_/_260906966_MOLE",
+      "color": {
+        "a": 1,
+        "rgb": 15896107
+      }
+    },
+    {
+      "query": "tag:#community/C12_survey/governance-sidemd_/_survey/governance-primary-so",
+      "color": {
+        "a": 1,
+        "rgb": 14767961
+      }
+    },
+    {
+      "query": "tag:#community/C13_Depth_L1p-summary_/_survey/batch-2026-11-08-ah-s",
+      "color": {
+        "a": 1,
+        "rgb": 7780274
+      }
+    },
+    {
+      "query": "tag:#community/C14_survey/batch-2026-11-08-q-ev_/_260608629_Sycophancy_perfor",
+      "color": {
+        "a": 1,
+        "rgb": 5873999
+      }
+    },
+    {
+      "query": "tag:#community/C15_survey/batch-2026-11-08-ab-b_/_260826036_Trace_Integrity",
+      "color": {
+        "a": 1,
+        "rgb": 15583560
+      }
+    },
+    {
+      "query": "tag:#community/C16_survey/batch-2026-11-08-ae-m_/_260813921_TANGLE",
+      "color": {
+        "a": 1,
+        "rgb": 11565729
+      }
+    },
+    {
+      "query": "tag:#community/C17_survey/batch-2026-11-08-aj-j_/_260621627_Counsel_meta-eval",
+      "color": {
+        "a": 1,
+        "rgb": 16752039
+      }
+    },
+    {
+      "query": "tag:#community/C18_survey/batch-2026-11-08-al-c_/_260929522_Stale_Does_Not_Me",
+      "color": {
+        "a": 1,
+        "rgb": 10253663
+      }
+    },
+    {
+      "query": "tag:#community/C19_260825553_When_Stale_Constr_/_survey/batch-2026-11-08-k-va",
+      "color": {
+        "a": 1,
+        "rgb": 12234924
+      }
+    },
+    {
+      "query": "tag:#community/C20_survey/batch-2026-11-08-x-me_/_260610062_Deployment-time_m",
+      "color": {
+        "a": 1,
+        "rgb": 5142951
+      }
+    },
+    {
+      "query": "tag:#community/C21_survey/batch-2026-11-08-f-sa_/_260200933_MCP-Atlas",
+      "color": {
+        "a": 1,
+        "rgb": 15896107
+      }
+    },
+    {
+      "query": "tag:#community/C22_260609900_Engram_/_260627472_Supersede",
+      "color": {
+        "a": 1,
+        "rgb": 14767961
+      }
+    },
+    {
+      "query": "tag:#community/C23_261005622_UndoBench_/_261006830_MemPilot",
+      "color": {
+        "a": 1,
+        "rgb": 7780274
+      }
+    },
+    {
+      "query": "tag:#community/C24_C3_Without_supplied_root_id",
+      "color": {
+        "a": 1,
+        "rgb": 5873999
+      }
+    },
+    {
+      "query": "tag:#community/C25_C5_Cross-domain_check_on_Me",
+      "color": {
+        "a": 1,
+        "rgb": 15583560
+      }
+    },
+    {
+      "query": "tag:#community/C26_C6_Independent_check_on_Pur",
+      "color": {
+        "a": 1,
+        "rgb": 11565729
+      }
+    },
+    {
+      "query": "tag:#community/C27_C9_2026-11-08_prompt-leve",
+      "color": {
+        "a": 1,
+        "rgb": 16752039
+      }
+    },
+    {
+      "query": "tag:#community/C28_READMEmd",
+      "color": {
+        "a": 1,
+        "rgb": 10253663
+      }
+    }
+  ]
+}

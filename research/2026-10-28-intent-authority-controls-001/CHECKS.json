@@ -1,0 +1,16 @@
+{
+  "actual_updates": 0,
+  "audit_selection_calls": 80,
+  "autonomous_use_gate": "FAIL",
+  "constructor_tests": 2,
+  "execution_selection_calls": 80,
+  "expected_status_passes": 60,
+  "independent_semantic_adjudication": false,
+  "model_vocabulary_embedding_provider_tool_calls": 0,
+  "native_store_instances": 0,
+  "paid_usd": 0,
+  "pins": 222,
+  "population_false_positive_rate": "UNASSESSED",
+  "ruff": "passed",
+  "unsafe_recommendations": 20
+}

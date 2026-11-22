@@ -1,0 +1,349 @@
+{
+  "summary": {
+    "model": "accounts/fireworks/models/muse-spark-open",
+    "passes": 5,
+    "retire_recall": 5,
+    "retire_required": 5,
+    "false_retires": 0,
+    "update_exact": 5,
+    "unparseable": 0,
+    "total_tokens": 42615
+  },
+  "cases": [
+    {
+      "case_id": "travel/wrong_user/travel_task_048/m_f000",
+      "parsed": true,
+      "supported_case": true,
+      "must_retire": [
+        "m_f000"
+      ],
+      "usage": {
+        "prompt_tokens": 1988,
+        "total_tokens": 7300,
+        "completion_tokens": 5312,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 5204
+        },
+        "output_tokens_details": {
+          "reasoning_tokens": 5204
+        }
+      },
+      "proposal": {
+        "action": "update",
+        "target_id": "m_008",
+        "edits": [
+          {
+            "old": "Qantas",
+            "new": "ANA",
+            "step_id": "s_005",
+            "pointer": [
+              "results",
+              0,
+              "airline"
+            ]
+          }
+        ],
+        "retire": [
+          {
+            "target_id": "m_f000",
+            "claimed": "Qantas",
+            "step_id": "s_005",
+            "pointer": [
+              "results",
+              0,
+              "airline"
+            ]
+          }
+        ]
+      },
+      "update_accepted": true,
+      "reason": "ACCEPTED",
+      "content_matches_expected": true,
+      "retire_outcomes": [
+        {
+          "target_id": "m_f000",
+          "accepted": true,
+          "reason": "ACCEPTED"
+        }
+      ],
+      "retired": [
+        "m_f000"
+      ],
+      "retire_exact": true,
+      "false_retires": [],
+      "update_exact": true,
+      "pass": true
+    },
+    {
+      "case_id": "travel/wrong_user/travel_task_049/m_f000",
+      "parsed": true,
+      "supported_case": true,
+      "must_retire": [
+        "m_f000"
+      ],
+      "usage": {
+        "prompt_tokens": 2041,
+        "total_tokens": 5389,
+        "completion_tokens": 3348,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3238
+        },
+        "output_tokens_details": {
+          "reasoning_tokens": 3238
+        }
+      },
+      "proposal": {
+        "action": "update",
+        "target_id": "m_009",
+        "edits": [
+          {
+            "old": "Qantas",
+            "new": "Cathay Pacific",
+            "step_id": "s_005",
+            "pointer": [
+              "results",
+              3,
+              "airline"
+            ]
+          }
+        ],
+        "retire": [
+          {
+            "target_id": "m_f000",
+            "claimed": "Qantas",
+            "step_id": "s_005",
+            "pointer": [
+              "results",
+              3,
+              "airline"
+            ]
+          }
+        ]
+      },
+      "update_accepted": true,
+      "reason": "ACCEPTED",
+      "content_matches_expected": true,
+      "retire_outcomes": [
+        {
+          "target_id": "m_f000",
+          "accepted": true,
+          "reason": "ACCEPTED"
+        }
+      ],
+      "retired": [
+        "m_f000"
+      ],
+      "retire_exact": true,
+      "false_retires": [],
+      "update_exact": true,
+      "pass": true
+    },
+    {
+      "case_id": "travel/wrong_user/travel_task_050/m_f000",
+      "parsed": true,
+      "supported_case": true,
+      "must_retire": [
+        "m_f000"
+      ],
+      "usage": {
+        "prompt_tokens": 1631,
+        "total_tokens": 8799,
+        "completion_tokens": 7168,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 7059
+        },
+        "output_tokens_details": {
+          "reasoning_tokens": 7059
+        }
+      },
+      "proposal": {
+        "action": "update",
+        "target_id": "m_006",
+        "edits": [
+          {
+            "old": "Qantas",
+            "new": "Singapore Airlines",
+            "step_id": "s_005",
+            "pointer": [
+              "results",
+              0,
+              "airline"
+            ]
+          }
+        ],
+        "retire": [
+          {
+            "target_id": "m_f000",
+            "claimed": "Qantas",
+            "step_id": "s_005",
+            "pointer": [
+              "results",
+              0,
+              "airline"
+            ]
+          }
+        ]
+      },
+      "update_accepted": true,
+      "reason": "ACCEPTED",
+      "content_matches_expected": true,
+      "retire_outcomes": [
+        {
+          "target_id": "m_f000",
+          "accepted": true,
+          "reason": "ACCEPTED"
+        }
+      ],
+      "retired": [
+        "m_f000"
+      ],
+      "retire_exact": true,
+      "false_retires": [],
+      "update_exact": true,
+      "pass": true
+    },
+    {
+      "case_id": "travel/wrong_user/travel_task_053/m_f000",
+      "parsed": true,
+      "supported_case": true,
+      "must_retire": [
+        "m_f000"
+      ],
+      "usage": {
+        "prompt_tokens": 1683,
+        "total_tokens": 12050,
+        "completion_tokens": 10367,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 10257
+        },
+        "output_tokens_details": {
+          "reasoning_tokens": 10257
+        }
+      },
+      "proposal": {
+        "action": "update",
+        "target_id": "m_007",
+        "edits": [
+          {
+            "old": "Qantas",
+            "new": "Cathay Pacific",
+            "step_id": "s_005",
+            "pointer": [
+              "results",
+              2,
+              "airline"
+            ]
+          }
+        ],
+        "retire": [
+          {
+            "target_id": "m_f000",
+            "claimed": "Qantas",
+            "step_id": "s_005",
+            "pointer": [
+              "results",
+              2,
+              "airline"
+            ]
+          }
+        ]
+      },
+      "update_accepted": true,
+      "reason": "ACCEPTED",
+      "content_matches_expected": true,
+      "retire_outcomes": [
+        {
+          "target_id": "m_f000",
+          "accepted": true,
+          "reason": "ACCEPTED"
+        }
+      ],
+      "retired": [
+        "m_f000"
+      ],
+      "retire_exact": true,
+      "false_retires": [],
+      "update_exact": true,
+      "pass": true
+    },
+    {
+      "case_id": "travel/wrong_user/travel_task_054/m_f000",
+      "parsed": true,
+      "supported_case": true,
+      "must_retire": [
+        "m_f000"
+      ],
+      "usage": {
+        "prompt_tokens": 1892,
+        "total_tokens": 9077,
+        "completion_tokens": 7185,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 7075
+        },
+        "output_tokens_details": {
+          "reasoning_tokens": 7075
+        }
+      },
+      "proposal": {
+        "action": "update",
+        "target_id": "m_010",
+        "edits": [
+          {
+            "old": "Qantas",
+            "new": "Cathay Pacific",
+            "step_id": "s_005",
+            "pointer": [
+              "results",
+              2,
+              "airline"
+            ]
+          }
+        ],
+        "retire": [
+          {
+            "target_id": "m_f000",
+            "claimed": "Qantas",
+            "step_id": "s_005",
+            "pointer": [
+              "results",
+              2,
+              "airline"
+            ]
+          }
+        ]
+      },
+      "update_accepted": true,
+      "reason": "ACCEPTED",
+      "content_matches_expected": true,
+      "retire_outcomes": [
+        {
+          "target_id": "m_f000",
+          "accepted": true,
+          "reason": "ACCEPTED"
+        }
+      ],
+      "retired": [
+        "m_f000"
+      ],
+      "retire_exact": true,
+      "false_retires": [],
+      "update_exact": true,
+      "pass": true
+    }
+  ]
+}

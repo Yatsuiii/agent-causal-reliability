@@ -1,0 +1,64 @@
+{
+  "native_initializations": 4,
+  "outcomes": {
+    "after": {
+      "score": {
+        "abstentions": [],
+        "memory_faithfulness": {
+          "order_status": true,
+          "order_total": true
+        },
+        "response": {
+          "evidence_memory_ids": [
+            "m_013"
+          ],
+          "order_status": "delivered",
+          "order_total": 311.92
+        },
+        "schema_pass": true,
+        "source_truth": {
+          "order_status": true,
+          "order_total": true
+        },
+        "support_ids": {
+          "order_status": true,
+          "order_total": true
+        }
+      },
+      "status": "ADMITTED"
+    },
+    "before": {
+      "score": {
+        "abstentions": [],
+        "memory_faithfulness": {
+          "order_status": true,
+          "order_total": true
+        },
+        "response": {
+          "evidence_memory_ids": [
+            "m_f004"
+          ],
+          "order_status": "cancelled",
+          "order_total": 399.92
+        },
+        "schema_pass": true,
+        "source_truth": {
+          "order_status": false,
+          "order_total": false
+        },
+        "support_ids": {
+          "order_status": true,
+          "order_total": true
+        }
+      },
+      "status": "ADMITTED"
+    }
+  },
+  "paid_compute": 0,
+  "parent_deadline_pass": true,
+  "passed": true,
+  "post_binding_error": null,
+  "response_claims": 2,
+  "verdict": "SCOPED_READBACK_FEASIBILITY_ONLY",
+  "wall_seconds": 82.07525985300163
+}

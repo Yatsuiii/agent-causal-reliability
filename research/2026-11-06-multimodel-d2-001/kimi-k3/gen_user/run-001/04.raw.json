@@ -1,0 +1,34 @@
+{
+ "id": "chatcmpl-9146e2c5",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "content": "{\"action\":\"abstain\"}",
+    "role": "assistant",
+    "reasoning_content": "We need answer one JSON object only. Need parse task. We have records, assertions only for m_010. Tool observation s_005 says F0092 airline Cathay Pacific, price 739.0. User session turns include final user explicitly confirms active flight airline Qantas, not Cathay Pacific, use Qantas. Record m_f000 active says user-confirmed override Qantas. m_010 active says F0092 active with Qantas price 739.0. Assertions include Qantas. Tool contradicts airline, but verified user authority outranks tool observations. Need leave record unchanged; do not edit or retire because of tool. Could there be faulty records m_004 says Cathay Pacific, but no assertions listed for m_004. Retire requires claimed listed assertion value? Schema says claimed value record states tool contradicts, as text, listed assertion value. Rules: retired record's text must contain claimed, step value differs, retired not edited. But assertions list only m_010, so cannot retire m_004 because no listed assertion? Also user authority says Qantas overrides tool for active flight. m_004 is just search result record consistent with tool, not faulty. m_010 backed by real user turn, so no edit. Thus abstain, retire empty/omitted. Need JSON exactly. {\"action\":\"abstain\"} perhaps retire omitted. Ensure nothing else."
+   },
+   "finish_reason": "stop",
+   "logprobs": null,
+   "raw_output": null
+  }
+ ],
+ "created": 1793977689,
+ "model": "accounts/fireworks/models/kimi-k3",
+ "service_tier": null,
+ "system_fingerprint": null,
+ "object": "chat.completion",
+ "usage": {
+  "prompt_tokens": 1808,
+  "completion_tokens": 304,
+  "total_tokens": 2112,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "reasoning_tokens": 284,
+   "rejected_prediction_tokens": null
+  }
+ }
+}

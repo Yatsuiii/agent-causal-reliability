@@ -1,0 +1,18 @@
+{
+  "embedding_provider_calls": 0,
+  "model_calls": 0,
+  "native_primary_store_instances": 22,
+  "native_reload_instances": 0,
+  "native_update_attempts": 0,
+  "native_updates": 0,
+  "non_target_records_exact_total": 0,
+  "paid_compute": 0,
+  "passed": true,
+  "planned": 22,
+  "scope": "unadapted cross-domain ordinary reference on provided snapshots; no model/held-out/C4 claim",
+  "statuses": {
+    "ABSTAIN": 22
+  },
+  "unexpected_embedding_stub_calls": 0,
+  "vocabulary_calls": 0
+}

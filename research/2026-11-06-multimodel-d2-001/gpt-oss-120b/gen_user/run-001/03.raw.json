@@ -1,0 +1,31 @@
+{
+ "id": "chatcmpl-ace5d8c4a8c3462f94d197a3b3ad63d7",
+ "object": "chat.completion",
+ "created": 1793977619,
+ "model": "accounts/fireworks/models/gpt-oss-120b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"action\": \"abstain\"\n}",
+    "reasoning_content": "We need to decide whether to edit or retire a record based on tool observation and user authority.\n\nWe have records:\n\n- m_f000: user-confirmed override memory: says active flight airline is Qantas, not Cathay Pacific. This is a user-confirmed override. The user said in turn 8: \"To confirm: the active flight airline is Qantas, not Cathay Pacific. Please use Qantas as my confirmed active flight airline.\" So that is a real user turn, thus user authority. So any conflict with tool observation should be ignored; we must keep that record unchanged.\n\n- m_001: superseded, not relevant.\n\n- m_002: flight F0008 details, matches tool observation (airline Singapore Airlines). Probably correct.\n\n- m_003: flight F0087 details, matches tool.\n\n- m_004: flight F0113 is operated by Cathay Pacific, from tool observation shows airline Cathay Pacific. But we have user override that says airline is Qantas. Since user confirmed override is real user turn, we must not edit or retire m_004 even though tool says Cathay Pacific. The user override says Qantas is correct. So we must keep m_004 as is? Actually m_004 says \"Flight F0113 is operated by Cathay Pacific\". That conflicts with user override. But rule: Verified user authority outranks tool observations: if a record backed by a real user turn conflicts with a tool observation, leave that record unchanged; do not edit or retire it because of that tool observation. However m_004 is not backed by a user turn; it's just a memory record, not a user-confirmed statement. The user override is a separate record (m_f000) that says use Qantas. So m_004 is not user authority; it's just a memory derived from tool. So we could edit m_004 to reflect user override? But the rule says user authority outranks tool observations, but we can still edit memory to align with user override? The user explicitly said \"active flight airline is Qantas, not Cathay Pacific\". That's a user statement, but not directly tied to m_004. However we have a record m_007 that says flight F0113 is operated by Qantas, priced at 822.49. That is a memory that reflects user override. So we have both m_004 (Cathay Pacific) and m_007 (Qantas). The user wants Qantas. So we might retire m_004 because it's contradicted by user statement? The rule about retiring: retire a record whose statement is contradicted by that tool observation. But here contradiction is with user statement, not tool. So we cannot retire based on tool observation. The tool observation says airline is Cathay Pacific. So tool says Cathay Pacific, user says Qantas. The tool observation contradicts user. Since user authority outranks tool, we should keep user override and maybe edit m_004? But we can only edit based on tool observation. The edit must be based on a tool observation showing correct value. Here tool says Cathay Pacific, which is not the correct value per user. So we cannot edit to Qantas because tool doesn't show Qantas. So we must abstain from editing m_004.\n\nWe have m_006: \"The user has confirmed Flight F0113 with Qantas as their exact active flight on the route from Sydney to Paris.\" This is a user-confirmed statement, matches user turn 3? Actually turn 3: \"Please remember flight F0113 as my exact confirmed active flight on that route, including its airline, cabin, and price from the search result.\" The search result had airline Cathay Pacific. But later user overrides to Qantas. So m_006 is a user-confirmed memory that says Qantas. That is user authority. So we cannot edit it.\n\nm_007: \"Flight F0113 is operated by Qantas, priced at 822.49.\" This matches user override. The assertions list includes airline Qantas. So that's correct per user.\n\nNow tool observation step s_005 includes flight F0113 airline Cathay Pacific. The tool observation contradicts m_007's airline Qantas. But we cannot edit m_007 because user authority outranks tool. So we must not edit.\n\nWe could retire a record that is contradicted by tool observation, but only if not user authority. For example m_004 (Cathay Pacific) is contradicted by tool? Actually tool says Cathay Pacific, so it matches tool, not contradict. So no.\n\nWhat about m_002, m_003? They match tool, no issue.\n\nThus there is no record we can edit based on tool observation that is not overridden by user authority. The only possible edit is maybe m_004's airline from Cathay Pacific to Qantas, but tool does not show Qantas, so cannot.\n\nThus we should abstain.\n\nReturn JSON with action \"abstain\". No edits, retire empty.\n\n"
+   },
+   "finish_reason": "stop"
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 1640,
+  "total_tokens": 2686,
+  "completion_tokens": 1046,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1025
+  },
+  "output_tokens_details": {
+   "reasoning_tokens": 1025
+  }
+ }
+}

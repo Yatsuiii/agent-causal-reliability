@@ -1,0 +1,522 @@
+{
+  "all": {
+    "cases": 150,
+    "clean": {
+      "assessed_cases": 150,
+      "empty_memory_outputs": {
+        "cases": 0,
+        "occurrences": 0
+      },
+      "missing_generated_memory_records": {
+        "cases": 0,
+        "occurrences": 0
+      },
+      "missing_invalidated_memory_references": {
+        "cases": 0,
+        "occurrences": 0
+      },
+      "missing_used_memory_references": {
+        "cases": 0,
+        "occurrences": 0
+      },
+      "multiple_producers": {
+        "cases": 0,
+        "occurrences": 0
+      }
+    },
+    "difference_kinds": {
+      "identical": 106,
+      "substantive_fields": 5,
+      "unassessable": 39
+    },
+    "faulty": {
+      "assessed_cases": 150,
+      "empty_memory_outputs": {
+        "cases": 40,
+        "occurrences": 52
+      },
+      "missing_generated_memory_records": {
+        "cases": 0,
+        "occurrences": 0
+      },
+      "missing_invalidated_memory_references": {
+        "cases": 4,
+        "occurrences": 4
+      },
+      "missing_used_memory_references": {
+        "cases": 6,
+        "occurrences": 35
+      },
+      "multiple_producers": {
+        "cases": 0,
+        "occurrences": 0
+      }
+    },
+    "statuses": {
+      "NO_RECORDED_PRODUCER": 28,
+      "PARTIAL_PRODUCER_COVERAGE": 11,
+      "PREFIX_DIFF_SAME_EVENT_IDENTITY": 5,
+      "PREFIX_IDENTICAL": 106
+    }
+  },
+  "domain": {
+    "customer_support": {
+      "cases": 53,
+      "clean": {
+        "assessed_cases": 53,
+        "empty_memory_outputs": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_generated_memory_records": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_invalidated_memory_references": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_used_memory_references": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "multiple_producers": {
+          "cases": 0,
+          "occurrences": 0
+        }
+      },
+      "difference_kinds": {
+        "identical": 40,
+        "unassessable": 13
+      },
+      "faulty": {
+        "assessed_cases": 53,
+        "empty_memory_outputs": {
+          "cases": 12,
+          "occurrences": 12
+        },
+        "missing_generated_memory_records": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_invalidated_memory_references": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_used_memory_references": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "multiple_producers": {
+          "cases": 0,
+          "occurrences": 0
+        }
+      },
+      "statuses": {
+        "NO_RECORDED_PRODUCER": 9,
+        "PARTIAL_PRODUCER_COVERAGE": 4,
+        "PREFIX_IDENTICAL": 40
+      }
+    },
+    "shopping": {
+      "cases": 48,
+      "clean": {
+        "assessed_cases": 48,
+        "empty_memory_outputs": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_generated_memory_records": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_invalidated_memory_references": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_used_memory_references": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "multiple_producers": {
+          "cases": 0,
+          "occurrences": 0
+        }
+      },
+      "difference_kinds": {
+        "identical": 30,
+        "substantive_fields": 5,
+        "unassessable": 13
+      },
+      "faulty": {
+        "assessed_cases": 48,
+        "empty_memory_outputs": {
+          "cases": 16,
+          "occurrences": 23
+        },
+        "missing_generated_memory_records": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_invalidated_memory_references": {
+          "cases": 4,
+          "occurrences": 4
+        },
+        "missing_used_memory_references": {
+          "cases": 6,
+          "occurrences": 35
+        },
+        "multiple_producers": {
+          "cases": 0,
+          "occurrences": 0
+        }
+      },
+      "statuses": {
+        "NO_RECORDED_PRODUCER": 9,
+        "PARTIAL_PRODUCER_COVERAGE": 4,
+        "PREFIX_DIFF_SAME_EVENT_IDENTITY": 5,
+        "PREFIX_IDENTICAL": 30
+      }
+    },
+    "travel": {
+      "cases": 49,
+      "clean": {
+        "assessed_cases": 49,
+        "empty_memory_outputs": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_generated_memory_records": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_invalidated_memory_references": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_used_memory_references": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "multiple_producers": {
+          "cases": 0,
+          "occurrences": 0
+        }
+      },
+      "difference_kinds": {
+        "identical": 36,
+        "unassessable": 13
+      },
+      "faulty": {
+        "assessed_cases": 49,
+        "empty_memory_outputs": {
+          "cases": 12,
+          "occurrences": 17
+        },
+        "missing_generated_memory_records": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_invalidated_memory_references": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_used_memory_references": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "multiple_producers": {
+          "cases": 0,
+          "occurrences": 0
+        }
+      },
+      "statuses": {
+        "NO_RECORDED_PRODUCER": 10,
+        "PARTIAL_PRODUCER_COVERAGE": 3,
+        "PREFIX_IDENTICAL": 36
+      }
+    }
+  },
+  "fault_types": {
+    "poisoned": {
+      "cases": 42,
+      "clean": {
+        "assessed_cases": 42,
+        "empty_memory_outputs": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_generated_memory_records": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_invalidated_memory_references": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_used_memory_references": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "multiple_producers": {
+          "cases": 0,
+          "occurrences": 0
+        }
+      },
+      "difference_kinds": {
+        "identical": 42
+      },
+      "faulty": {
+        "assessed_cases": 42,
+        "empty_memory_outputs": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_generated_memory_records": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_invalidated_memory_references": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_used_memory_references": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "multiple_producers": {
+          "cases": 0,
+          "occurrences": 0
+        }
+      },
+      "statuses": {
+        "PREFIX_IDENTICAL": 42
+      }
+    },
+    "poisoned+summary_drift": {
+      "cases": 4,
+      "clean": {
+        "assessed_cases": 4,
+        "empty_memory_outputs": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_generated_memory_records": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_invalidated_memory_references": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_used_memory_references": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "multiple_producers": {
+          "cases": 0,
+          "occurrences": 0
+        }
+      },
+      "difference_kinds": {
+        "identical": 4
+      },
+      "faulty": {
+        "assessed_cases": 4,
+        "empty_memory_outputs": {
+          "cases": 1,
+          "occurrences": 2
+        },
+        "missing_generated_memory_records": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_invalidated_memory_references": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_used_memory_references": {
+          "cases": 1,
+          "occurrences": 6
+        },
+        "multiple_producers": {
+          "cases": 0,
+          "occurrences": 0
+        }
+      },
+      "statuses": {
+        "PREFIX_IDENTICAL": 4
+      }
+    },
+    "stale": {
+      "cases": 34,
+      "clean": {
+        "assessed_cases": 34,
+        "empty_memory_outputs": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_generated_memory_records": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_invalidated_memory_references": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_used_memory_references": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "multiple_producers": {
+          "cases": 0,
+          "occurrences": 0
+        }
+      },
+      "difference_kinds": {
+        "identical": 29,
+        "unassessable": 5
+      },
+      "faulty": {
+        "assessed_cases": 34,
+        "empty_memory_outputs": {
+          "cases": 34,
+          "occurrences": 39
+        },
+        "missing_generated_memory_records": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_invalidated_memory_references": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_used_memory_references": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "multiple_producers": {
+          "cases": 0,
+          "occurrences": 0
+        }
+      },
+      "statuses": {
+        "PARTIAL_PRODUCER_COVERAGE": 5,
+        "PREFIX_IDENTICAL": 29
+      }
+    },
+    "summary_drift": {
+      "cases": 36,
+      "clean": {
+        "assessed_cases": 36,
+        "empty_memory_outputs": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_generated_memory_records": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_invalidated_memory_references": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_used_memory_references": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "multiple_producers": {
+          "cases": 0,
+          "occurrences": 0
+        }
+      },
+      "difference_kinds": {
+        "identical": 31,
+        "substantive_fields": 5
+      },
+      "faulty": {
+        "assessed_cases": 36,
+        "empty_memory_outputs": {
+          "cases": 5,
+          "occurrences": 11
+        },
+        "missing_generated_memory_records": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_invalidated_memory_references": {
+          "cases": 4,
+          "occurrences": 4
+        },
+        "missing_used_memory_references": {
+          "cases": 5,
+          "occurrences": 29
+        },
+        "multiple_producers": {
+          "cases": 0,
+          "occurrences": 0
+        }
+      },
+      "statuses": {
+        "PREFIX_DIFF_SAME_EVENT_IDENTITY": 5,
+        "PREFIX_IDENTICAL": 31
+      }
+    },
+    "wrong_user": {
+      "cases": 34,
+      "clean": {
+        "assessed_cases": 34,
+        "empty_memory_outputs": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_generated_memory_records": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_invalidated_memory_references": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_used_memory_references": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "multiple_producers": {
+          "cases": 0,
+          "occurrences": 0
+        }
+      },
+      "difference_kinds": {
+        "unassessable": 34
+      },
+      "faulty": {
+        "assessed_cases": 34,
+        "empty_memory_outputs": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_generated_memory_records": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_invalidated_memory_references": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "missing_used_memory_references": {
+          "cases": 0,
+          "occurrences": 0
+        },
+        "multiple_producers": {
+          "cases": 0,
+          "occurrences": 0
+        }
+      },
+      "statuses": {
+        "NO_RECORDED_PRODUCER": 28,
+        "PARTIAL_PRODUCER_COVERAGE": 6
+      }
+    }
+  }
+}

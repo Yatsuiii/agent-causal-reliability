@@ -1,0 +1,19 @@
+{
+  "actual_updates": 0,
+  "cases": 10,
+  "execution_complete": true,
+  "matching_role_reads": 9,
+  "model_vocabulary_provider_embedding_tool_calls": 0,
+  "native_store_instances": 0,
+  "original_clean_no_change_gate": "PASS",
+  "paid_usd": 0,
+  "role_reads": 10,
+  "scope": "original paired clean snapshot evaluation; exposed sessions, no historical replay or held-out claim",
+  "selection_calls": 10,
+  "statuses": {
+    "ABSTAIN": 1,
+    "ALREADY_MATCHES": 9
+  },
+  "update_recommendations": 0,
+  "whole_paired_family_benign_coverage_gate": "FAIL"
+}

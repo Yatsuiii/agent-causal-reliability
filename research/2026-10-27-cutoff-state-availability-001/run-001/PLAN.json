@@ -1,0 +1,31 @@
+{
+  "delete_memory_ids": [
+    "m_f002",
+    "m_f003"
+  ],
+  "derived_memory_candidate_ids": [],
+  "faulty_memory_ids": [
+    "m_f002",
+    "m_f003"
+  ],
+  "invalidate_claim_ids": [
+    "s_047"
+  ],
+  "method": "ours",
+  "preserve_step_ids": [],
+  "quarantine_memory_ids": [],
+  "redundant_step_ids": [],
+  "replay_step_ids": [
+    "s_008",
+    "s_011",
+    "s_015",
+    "s_018",
+    "s_046",
+    "s_047",
+    "s_048"
+  ],
+  "supported_derived_memory_ids": [],
+  "suspicious_step_ids": [],
+  "task_id": "customer_support_task_002",
+  "unsupported_derived_memory_ids": []
+}

@@ -1,0 +1,25 @@
+{
+  "agent_config": {
+    "domain": "shopping"
+  },
+  "agent_tools": [],
+  "effective_original_dataclass_defaults": {
+    "ablation": {
+      "skip_rollback_optimizer": false,
+      "skip_selective_replay": false,
+      "skip_support_check": false
+    },
+    "rollback_objective": {
+      "lambda_a": 1.0,
+      "lambda_c": 1.0,
+      "lambda_m": 1.0,
+      "lambda_t": 0.01,
+      "lambda_u": 1.0
+    },
+    "support_check": {
+      "trust_threshold": 0.8,
+      "use_trust_score": false
+    }
+  },
+  "yaml_loader_not_executed": true
+}

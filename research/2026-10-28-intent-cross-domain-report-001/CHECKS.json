@@ -1,0 +1,31 @@
+{
+  "abstained": 22,
+  "abstention_reasons": {
+    "NO_EXPLICIT_ASSIGNMENT": 21,
+    "role absent or ambiguous": 1
+  },
+  "canonical_files_unchanged": true,
+  "canonical_note_not_created": true,
+  "canonical_patch_applied": false,
+  "canonical_patch_check": "PASS",
+  "cases": 22,
+  "execution_pins": 248,
+  "format": "passed",
+  "historical_replay": "UNASSESSED",
+  "model_vocabulary_embedding_provider_tool_calls": 0,
+  "native_preservation_readback_gates": "NOT_EXERCISED",
+  "native_primary_stores": 22,
+  "native_reload_instances": 0,
+  "native_update_attempts": 0,
+  "new_fixture_tests": 0,
+  "paid_usd": 0,
+  "policy_byte_identical": true,
+  "prior_archives_reverified": 4,
+  "prior_policy_fixture_tests": 5,
+  "repaired": 0,
+  "report_separate_from_sealed_execution_bundle": true,
+  "ruff": "passed",
+  "shopping": 10,
+  "travel": 12,
+  "verification_pure_decisions": 22
+}

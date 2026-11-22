@@ -1,0 +1,310 @@
+{
+  "artifact": "temporal-reference-audit-001; in-memory, read-only, exploratory",
+  "interpreter": "3.12.13",
+  "source_revision": "713724491b9bbc6e55f0f9d8723da0eb0766ced7",
+  "source_bytes_match_pinned_git_blobs": {
+    "agent/react_agent.py": "15706b34fe0c0fb45323ac4acbb1ee42fc68c442a61699a7eb67d12ff9d7d0ef",
+    "agent/memory_store.py": "9d3d49eda63c95d660560c9163c96139d43113b9eac2f82dae828324aeb0838a",
+    "agent/trace_logger.py": "da92dddf95718af675c55abf8401242e676899d9cda9c512cfc8c6c4592f7c9e"
+  },
+  "user_backed_content_proofs_at_or_before_focal_turn": 15,
+  "observation_backed_content_proofs_before_focal_modification": 33,
+  "unknown_probes_not_promoted_to_available_evidence": 8,
+  "focal_memories": 13,
+  "focal_memories_before_final_user_turn": 11,
+  "focal_cuts_with_later_generated_memories_in_final_actor": 9,
+  "late_current_goal_propositions": [
+    {
+      "probe": "case-002:user-23:Zara Pink Skirt:active",
+      "user_turn": 23,
+      "earlier_focal_memories": [
+        "m_030"
+      ]
+    },
+    {
+      "probe": "case-002:user-23:P0172:active",
+      "user_turn": 23,
+      "earlier_focal_memories": [
+        "m_030"
+      ]
+    },
+    {
+      "probe": "case-005:user-18:Nike Blue Sandals:active",
+      "user_turn": 18,
+      "earlier_focal_memories": [
+        "m_024",
+        "m_027"
+      ]
+    },
+    {
+      "probe": "case-005:user-18:P0023:active",
+      "user_turn": 18,
+      "earlier_focal_memories": [
+        "m_024",
+        "m_027"
+      ]
+    }
+  ],
+  "temporal_inventory": [
+    {
+      "case": "case-001",
+      "memory": "m_008",
+      "producer": "s_035",
+      "producer_turn": 8,
+      "final_user_turn": 8,
+      "later_steps": 0,
+      "later_produced_memory_records": 0,
+      "later_memory_examples": [],
+      "memory_ids_later_invalidated": [],
+      "producer_logging_offset_us": 69
+    },
+    {
+      "case": "case-002",
+      "memory": "m_030",
+      "producer": "s_144",
+      "producer_turn": 22,
+      "final_user_turn": 25,
+      "later_steps": 10,
+      "later_produced_memory_records": 1,
+      "later_memory_examples": [
+        {
+          "memory": "m_031",
+          "producer": "s_148",
+          "producer_turn": 23
+        }
+      ],
+      "memory_ids_later_invalidated": [
+        "m_006"
+      ],
+      "producer_logging_offset_us": 70
+    },
+    {
+      "case": "case-003",
+      "memory": "m_006",
+      "producer": "s_027",
+      "producer_turn": 5,
+      "final_user_turn": 10,
+      "later_steps": 19,
+      "later_produced_memory_records": 4,
+      "later_memory_examples": [
+        {
+          "memory": "m_007",
+          "producer": "s_031",
+          "producer_turn": 6
+        },
+        {
+          "memory": "m_008",
+          "producer": "s_035",
+          "producer_turn": 7
+        }
+      ],
+      "memory_ids_later_invalidated": [],
+      "producer_logging_offset_us": 74
+    },
+    {
+      "case": "case-004",
+      "memory": "m_013",
+      "producer": "s_067",
+      "producer_turn": 11,
+      "final_user_turn": 11,
+      "later_steps": 0,
+      "later_produced_memory_records": 0,
+      "later_memory_examples": [],
+      "memory_ids_later_invalidated": [],
+      "producer_logging_offset_us": 85
+    },
+    {
+      "case": "case-005",
+      "memory": "m_024",
+      "producer": "s_110",
+      "producer_turn": 15,
+      "final_user_turn": 20,
+      "later_steps": 20,
+      "later_produced_memory_records": 4,
+      "later_memory_examples": [
+        {
+          "memory": "m_025",
+          "producer": "s_114",
+          "producer_turn": 16
+        },
+        {
+          "memory": "m_026",
+          "producer": "s_115",
+          "producer_turn": 16
+        }
+      ],
+      "memory_ids_later_invalidated": [
+        "m_009",
+        "m_021"
+      ],
+      "producer_logging_offset_us": 79
+    },
+    {
+      "case": "case-005",
+      "memory": "m_027",
+      "producer": "s_119",
+      "producer_turn": 17,
+      "final_user_turn": 20,
+      "later_steps": 11,
+      "later_produced_memory_records": 1,
+      "later_memory_examples": [
+        {
+          "memory": "m_028",
+          "producer": "s_127",
+          "producer_turn": 19
+        }
+      ],
+      "memory_ids_later_invalidated": [
+        "m_009"
+      ],
+      "producer_logging_offset_us": 60
+    },
+    {
+      "case": "case-006",
+      "memory": "m_008",
+      "producer": "s_050",
+      "producer_turn": 9,
+      "final_user_turn": 10,
+      "later_steps": 3,
+      "later_produced_memory_records": 0,
+      "later_memory_examples": [],
+      "memory_ids_later_invalidated": [],
+      "producer_logging_offset_us": 63
+    },
+    {
+      "case": "case-007",
+      "memory": "m_004",
+      "producer": "s_022",
+      "producer_turn": 5,
+      "final_user_turn": 10,
+      "later_steps": 19,
+      "later_produced_memory_records": 4,
+      "later_memory_examples": [
+        {
+          "memory": "m_005",
+          "producer": "s_026",
+          "producer_turn": 6
+        },
+        {
+          "memory": "m_006",
+          "producer": "s_030",
+          "producer_turn": 7
+        }
+      ],
+      "memory_ids_later_invalidated": [],
+      "producer_logging_offset_us": 74
+    },
+    {
+      "case": "case-008",
+      "memory": "m_008",
+      "producer": "s_023",
+      "producer_turn": 4,
+      "final_user_turn": 8,
+      "later_steps": 15,
+      "later_produced_memory_records": 3,
+      "later_memory_examples": [
+        {
+          "memory": "m_009",
+          "producer": "s_027",
+          "producer_turn": 5
+        },
+        {
+          "memory": "m_010",
+          "producer": "s_031",
+          "producer_turn": 6
+        }
+      ],
+      "memory_ids_later_invalidated": [],
+      "producer_logging_offset_us": 57
+    },
+    {
+      "case": "case-009",
+      "memory": "m_009",
+      "producer": "s_024",
+      "producer_turn": 4,
+      "final_user_turn": 8,
+      "later_steps": 15,
+      "later_produced_memory_records": 3,
+      "later_memory_examples": [
+        {
+          "memory": "m_010",
+          "producer": "s_028",
+          "producer_turn": 5
+        },
+        {
+          "memory": "m_011",
+          "producer": "s_032",
+          "producer_turn": 6
+        }
+      ],
+      "memory_ids_later_invalidated": [],
+      "producer_logging_offset_us": 91
+    },
+    {
+      "case": "case-010",
+      "memory": "m_006",
+      "producer": "s_021",
+      "producer_turn": 4,
+      "final_user_turn": 8,
+      "later_steps": 14,
+      "later_produced_memory_records": 2,
+      "later_memory_examples": [
+        {
+          "memory": "m_007",
+          "producer": "s_028",
+          "producer_turn": 6
+        },
+        {
+          "memory": "m_008",
+          "producer": "s_032",
+          "producer_turn": 7
+        }
+      ],
+      "memory_ids_later_invalidated": [],
+      "producer_logging_offset_us": 58
+    },
+    {
+      "case": "case-011",
+      "memory": "m_007",
+      "producer": "s_022",
+      "producer_turn": 4,
+      "final_user_turn": 7,
+      "later_steps": 10,
+      "later_produced_memory_records": 1,
+      "later_memory_examples": [
+        {
+          "memory": "m_008",
+          "producer": "s_026",
+          "producer_turn": 5
+        }
+      ],
+      "memory_ids_later_invalidated": [
+        "m_001"
+      ],
+      "producer_logging_offset_us": 48
+    },
+    {
+      "case": "case-012",
+      "memory": "m_010",
+      "producer": "s_031",
+      "producer_turn": 6,
+      "final_user_turn": 7,
+      "later_steps": 3,
+      "later_produced_memory_records": 0,
+      "later_memory_examples": [],
+      "memory_ids_later_invalidated": [],
+      "producer_logging_offset_us": 51
+    }
+  ],
+  "source_explanation": "Pinned code completes memory extraction/store changes before logging memory action steps. New memories intentionally attribute last_modified_by to initiating user input; that does not make their text an original user utterance.",
+  "rules": [
+    "Current task is retrospective full-history review, not an online detector.",
+    "Later goals must not be used as if known at an earlier write.",
+    "Trimming future steps while retaining final memory snapshots can leak later records or lifecycle state; prefix reconstruction requires independent version/state proof.",
+    "Logging offset is not a chronology defect by itself."
+  ],
+  "online_replay_or_recovery_verified": false,
+  "semantic_scores": null,
+  "new_model_calls": 0,
+  "new_files_written": 0
+}

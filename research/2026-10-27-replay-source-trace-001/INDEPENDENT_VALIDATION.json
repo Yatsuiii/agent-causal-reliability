@@ -1,0 +1,24 @@
+{
+  "case_memory_identities": 13,
+  "clean_context_active_occurrences": 35,
+  "clean_present_occurrences": 35,
+  "consumer_cuts_checked": 21,
+  "contract_controls_checked": 2,
+  "diagnostic_plan_dispositions": {
+    "pass_through": 16,
+    "replay": 4,
+    "suspicious": 1
+  },
+  "diagnostic_support_verdicts_if_checked": {
+    "False": 3,
+    "True": 18
+  },
+  "faulty_context_active_occurrences": 0,
+  "faulty_present_occurrences": 0,
+  "graph_warning_count": 13,
+  "missing_use_occurrences": 35,
+  "passed": true,
+  "pinned_files_checked_against_git_show": 97,
+  "reproduced": true,
+  "source_cases_checked": 6
+}

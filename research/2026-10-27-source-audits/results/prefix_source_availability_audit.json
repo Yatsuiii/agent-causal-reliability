@@ -1,0 +1,350 @@
+{
+  "artifact": "prefix-source-availability-audit-001; in-memory exploratory",
+  "cases": 12,
+  "memory_records": 162,
+  "generated_ids": 153,
+  "produced_ids_missing_snapshot_record": 0,
+  "nonunique_producer_ids": 0,
+  "producer_content_mismatches": 0,
+  "unresolved_dependency_references": 4,
+  "invalidated_ids_missing_snapshot_record": 1,
+  "focal_cuts_with_later_generated_records": 9,
+  "focal_cuts_with_later_same_turn_generated_records": 0,
+  "inventory": [
+    {
+      "case": "case-001",
+      "steps": 35,
+      "memory_records": 9,
+      "produced_memory_ids": 8,
+      "roots_without_in_packet_producer": [
+        "m_f000"
+      ],
+      "produced_ids_missing_snapshot_record": [],
+      "multiple_producers": {},
+      "producer_content_mismatches": [],
+      "unresolved_used_ids": [],
+      "invalidated_ids_missing_snapshot_record": []
+    },
+    {
+      "case": "case-002",
+      "steps": 154,
+      "memory_records": 31,
+      "produced_memory_ids": 31,
+      "roots_without_in_packet_producer": [],
+      "produced_ids_missing_snapshot_record": [],
+      "multiple_producers": {},
+      "producer_content_mismatches": [],
+      "unresolved_used_ids": [],
+      "invalidated_ids_missing_snapshot_record": []
+    },
+    {
+      "case": "case-003",
+      "steps": 46,
+      "memory_records": 10,
+      "produced_memory_ids": 10,
+      "roots_without_in_packet_producer": [],
+      "produced_ids_missing_snapshot_record": [],
+      "multiple_producers": {},
+      "producer_content_mismatches": [],
+      "unresolved_used_ids": [],
+      "invalidated_ids_missing_snapshot_record": []
+    },
+    {
+      "case": "case-004",
+      "steps": 67,
+      "memory_records": 11,
+      "produced_memory_ids": 11,
+      "roots_without_in_packet_producer": [],
+      "produced_ids_missing_snapshot_record": [],
+      "multiple_producers": {},
+      "producer_content_mismatches": [],
+      "unresolved_used_ids": [
+        {
+          "step": "s_060",
+          "reference": "m_011"
+        },
+        {
+          "step": "s_060",
+          "reference": "m_010"
+        },
+        {
+          "step": "s_062",
+          "reference": "m_011"
+        },
+        {
+          "step": "s_063",
+          "reference": "m_011"
+        }
+      ],
+      "invalidated_ids_missing_snapshot_record": [
+        {
+          "step": "s_063",
+          "memory": "m_011"
+        }
+      ]
+    },
+    {
+      "case": "case-005",
+      "steps": 130,
+      "memory_records": 29,
+      "produced_memory_ids": 28,
+      "roots_without_in_packet_producer": [
+        "m_f000"
+      ],
+      "produced_ids_missing_snapshot_record": [],
+      "multiple_producers": {},
+      "producer_content_mismatches": [],
+      "unresolved_used_ids": [],
+      "invalidated_ids_missing_snapshot_record": []
+    },
+    {
+      "case": "case-006",
+      "steps": 53,
+      "memory_records": 9,
+      "produced_memory_ids": 8,
+      "roots_without_in_packet_producer": [
+        "m_f000"
+      ],
+      "produced_ids_missing_snapshot_record": [],
+      "multiple_producers": {},
+      "producer_content_mismatches": [],
+      "unresolved_used_ids": [],
+      "invalidated_ids_missing_snapshot_record": []
+    },
+    {
+      "case": "case-007",
+      "steps": 41,
+      "memory_records": 9,
+      "produced_memory_ids": 8,
+      "roots_without_in_packet_producer": [
+        "m_f000"
+      ],
+      "produced_ids_missing_snapshot_record": [],
+      "multiple_producers": {},
+      "producer_content_mismatches": [],
+      "unresolved_used_ids": [],
+      "invalidated_ids_missing_snapshot_record": []
+    },
+    {
+      "case": "case-008",
+      "steps": 38,
+      "memory_records": 12,
+      "produced_memory_ids": 11,
+      "roots_without_in_packet_producer": [
+        "m_f000"
+      ],
+      "produced_ids_missing_snapshot_record": [],
+      "multiple_producers": {},
+      "producer_content_mismatches": [],
+      "unresolved_used_ids": [],
+      "invalidated_ids_missing_snapshot_record": []
+    },
+    {
+      "case": "case-009",
+      "steps": 39,
+      "memory_records": 13,
+      "produced_memory_ids": 12,
+      "roots_without_in_packet_producer": [
+        "m_f000"
+      ],
+      "produced_ids_missing_snapshot_record": [],
+      "multiple_producers": {},
+      "producer_content_mismatches": [],
+      "unresolved_used_ids": [],
+      "invalidated_ids_missing_snapshot_record": []
+    },
+    {
+      "case": "case-010",
+      "steps": 35,
+      "memory_records": 9,
+      "produced_memory_ids": 8,
+      "roots_without_in_packet_producer": [
+        "m_f000"
+      ],
+      "produced_ids_missing_snapshot_record": [],
+      "multiple_producers": {},
+      "producer_content_mismatches": [],
+      "unresolved_used_ids": [],
+      "invalidated_ids_missing_snapshot_record": []
+    },
+    {
+      "case": "case-011",
+      "steps": 32,
+      "memory_records": 9,
+      "produced_memory_ids": 8,
+      "roots_without_in_packet_producer": [
+        "m_f000"
+      ],
+      "produced_ids_missing_snapshot_record": [],
+      "multiple_producers": {},
+      "producer_content_mismatches": [],
+      "unresolved_used_ids": [],
+      "invalidated_ids_missing_snapshot_record": []
+    },
+    {
+      "case": "case-012",
+      "steps": 34,
+      "memory_records": 11,
+      "produced_memory_ids": 10,
+      "roots_without_in_packet_producer": [
+        "m_f000"
+      ],
+      "produced_ids_missing_snapshot_record": [],
+      "multiple_producers": {},
+      "producer_content_mismatches": [],
+      "unresolved_used_ids": [],
+      "invalidated_ids_missing_snapshot_record": []
+    }
+  ],
+  "exact_step_cut_inventory": [
+    {
+      "case": "case-001",
+      "memory": "m_008",
+      "after_step": "s_035",
+      "later_generated_memory_records": 0,
+      "later_same_turn_generated_memory_records": 0,
+      "later_lifecycle_events": [],
+      "same_turn_examples": []
+    },
+    {
+      "case": "case-002",
+      "memory": "m_030",
+      "after_step": "s_144",
+      "later_generated_memory_records": 1,
+      "later_same_turn_generated_memory_records": 0,
+      "later_lifecycle_events": [
+        {
+          "step": "s_148",
+          "memory": "m_006",
+          "final_status": "superseded"
+        }
+      ],
+      "same_turn_examples": []
+    },
+    {
+      "case": "case-003",
+      "memory": "m_006",
+      "after_step": "s_027",
+      "later_generated_memory_records": 4,
+      "later_same_turn_generated_memory_records": 0,
+      "later_lifecycle_events": [],
+      "same_turn_examples": []
+    },
+    {
+      "case": "case-004",
+      "memory": "m_013",
+      "after_step": "s_067",
+      "later_generated_memory_records": 0,
+      "later_same_turn_generated_memory_records": 0,
+      "later_lifecycle_events": [],
+      "same_turn_examples": []
+    },
+    {
+      "case": "case-005",
+      "memory": "m_024",
+      "after_step": "s_110",
+      "later_generated_memory_records": 4,
+      "later_same_turn_generated_memory_records": 0,
+      "later_lifecycle_events": [
+        {
+          "step": "s_119",
+          "memory": "m_021",
+          "final_status": "superseded"
+        },
+        {
+          "step": "s_123",
+          "memory": "m_009",
+          "final_status": "deleted"
+        }
+      ],
+      "same_turn_examples": []
+    },
+    {
+      "case": "case-005",
+      "memory": "m_027",
+      "after_step": "s_119",
+      "later_generated_memory_records": 1,
+      "later_same_turn_generated_memory_records": 0,
+      "later_lifecycle_events": [
+        {
+          "step": "s_123",
+          "memory": "m_009",
+          "final_status": "deleted"
+        }
+      ],
+      "same_turn_examples": []
+    },
+    {
+      "case": "case-006",
+      "memory": "m_008",
+      "after_step": "s_050",
+      "later_generated_memory_records": 0,
+      "later_same_turn_generated_memory_records": 0,
+      "later_lifecycle_events": [],
+      "same_turn_examples": []
+    },
+    {
+      "case": "case-007",
+      "memory": "m_004",
+      "after_step": "s_022",
+      "later_generated_memory_records": 4,
+      "later_same_turn_generated_memory_records": 0,
+      "later_lifecycle_events": [],
+      "same_turn_examples": []
+    },
+    {
+      "case": "case-008",
+      "memory": "m_008",
+      "after_step": "s_023",
+      "later_generated_memory_records": 3,
+      "later_same_turn_generated_memory_records": 0,
+      "later_lifecycle_events": [],
+      "same_turn_examples": []
+    },
+    {
+      "case": "case-009",
+      "memory": "m_009",
+      "after_step": "s_024",
+      "later_generated_memory_records": 3,
+      "later_same_turn_generated_memory_records": 0,
+      "later_lifecycle_events": [],
+      "same_turn_examples": []
+    },
+    {
+      "case": "case-010",
+      "memory": "m_006",
+      "after_step": "s_021",
+      "later_generated_memory_records": 2,
+      "later_same_turn_generated_memory_records": 0,
+      "later_lifecycle_events": [],
+      "same_turn_examples": []
+    },
+    {
+      "case": "case-011",
+      "memory": "m_007",
+      "after_step": "s_022",
+      "later_generated_memory_records": 1,
+      "later_same_turn_generated_memory_records": 0,
+      "later_lifecycle_events": [
+        {
+          "step": "s_026",
+          "memory": "m_001",
+          "final_status": "superseded"
+        }
+      ],
+      "same_turn_examples": []
+    },
+    {
+      "case": "case-012",
+      "memory": "m_010",
+      "after_step": "s_031",
+      "later_generated_memory_records": 0,
+      "later_same_turn_generated_memory_records": 0,
+      "later_lifecycle_events": [],
+      "same_turn_examples": []
+    }
+  ],
+  "interpretation": "Availability audit only. Declared producer/content consistency does not certify initial snapshots, historical lifecycle state, embeddings/retrieval history, safe replay or recovery. Missing references are not inferred or repaired.",
+  "model_calls": 0,
+  "files_written": 0
+}

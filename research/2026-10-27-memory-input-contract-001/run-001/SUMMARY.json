@@ -1,0 +1,363 @@
+{
+  "all": {
+    "invalid_error_codes": {},
+    "packets": 300,
+    "statuses": {
+      "MEMORY_REFERENCES_CLOSED": 294,
+      "UNRESOLVED_MEMORY_REFERENCES": 6
+    },
+    "unresolved_by_field": {
+      "invalidated_memory_ids": 4,
+      "used_ids": 35
+    }
+  },
+  "domain": {
+    "customer_support": {
+      "invalid_error_codes": {},
+      "packets": 106,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 106
+      },
+      "unresolved_by_field": {}
+    },
+    "shopping": {
+      "invalid_error_codes": {},
+      "packets": 96,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 90,
+        "UNRESOLVED_MEMORY_REFERENCES": 6
+      },
+      "unresolved_by_field": {
+        "invalidated_memory_ids": 4,
+        "used_ids": 35
+      }
+    },
+    "travel": {
+      "invalid_error_codes": {},
+      "packets": 98,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 98
+      },
+      "unresolved_by_field": {}
+    }
+  },
+  "fault_types": {
+    "poisoned": {
+      "invalid_error_codes": {},
+      "packets": 84,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 84
+      },
+      "unresolved_by_field": {}
+    },
+    "poisoned+summary_drift": {
+      "invalid_error_codes": {},
+      "packets": 8,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 7,
+        "UNRESOLVED_MEMORY_REFERENCES": 1
+      },
+      "unresolved_by_field": {
+        "used_ids": 6
+      }
+    },
+    "stale": {
+      "invalid_error_codes": {},
+      "packets": 68,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 68
+      },
+      "unresolved_by_field": {}
+    },
+    "summary_drift": {
+      "invalid_error_codes": {},
+      "packets": 72,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 67,
+        "UNRESOLVED_MEMORY_REFERENCES": 5
+      },
+      "unresolved_by_field": {
+        "invalidated_memory_ids": 4,
+        "used_ids": 29
+      }
+    },
+    "wrong_user": {
+      "invalid_error_codes": {},
+      "packets": 68,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 68
+      },
+      "unresolved_by_field": {}
+    }
+  },
+  "side": {
+    "clean": {
+      "invalid_error_codes": {},
+      "packets": 150,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 150
+      },
+      "unresolved_by_field": {}
+    },
+    "faulty": {
+      "invalid_error_codes": {},
+      "packets": 150,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 144,
+        "UNRESOLVED_MEMORY_REFERENCES": 6
+      },
+      "unresolved_by_field": {
+        "invalidated_memory_ids": 4,
+        "used_ids": 35
+      }
+    }
+  },
+  "side_domain_fault_types": {
+    "clean/customer_support/poisoned": {
+      "invalid_error_codes": {},
+      "packets": 16,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 16
+      },
+      "unresolved_by_field": {}
+    },
+    "clean/customer_support/poisoned+summary_drift": {
+      "invalid_error_codes": {},
+      "packets": 2,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 2
+      },
+      "unresolved_by_field": {}
+    },
+    "clean/customer_support/stale": {
+      "invalid_error_codes": {},
+      "packets": 12,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 12
+      },
+      "unresolved_by_field": {}
+    },
+    "clean/customer_support/summary_drift": {
+      "invalid_error_codes": {},
+      "packets": 12,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 12
+      },
+      "unresolved_by_field": {}
+    },
+    "clean/customer_support/wrong_user": {
+      "invalid_error_codes": {},
+      "packets": 11,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 11
+      },
+      "unresolved_by_field": {}
+    },
+    "clean/shopping/poisoned": {
+      "invalid_error_codes": {},
+      "packets": 14,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 14
+      },
+      "unresolved_by_field": {}
+    },
+    "clean/shopping/poisoned+summary_drift": {
+      "invalid_error_codes": {},
+      "packets": 1,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 1
+      },
+      "unresolved_by_field": {}
+    },
+    "clean/shopping/stale": {
+      "invalid_error_codes": {},
+      "packets": 10,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 10
+      },
+      "unresolved_by_field": {}
+    },
+    "clean/shopping/summary_drift": {
+      "invalid_error_codes": {},
+      "packets": 12,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 12
+      },
+      "unresolved_by_field": {}
+    },
+    "clean/shopping/wrong_user": {
+      "invalid_error_codes": {},
+      "packets": 11,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 11
+      },
+      "unresolved_by_field": {}
+    },
+    "clean/travel/poisoned": {
+      "invalid_error_codes": {},
+      "packets": 12,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 12
+      },
+      "unresolved_by_field": {}
+    },
+    "clean/travel/poisoned+summary_drift": {
+      "invalid_error_codes": {},
+      "packets": 1,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 1
+      },
+      "unresolved_by_field": {}
+    },
+    "clean/travel/stale": {
+      "invalid_error_codes": {},
+      "packets": 12,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 12
+      },
+      "unresolved_by_field": {}
+    },
+    "clean/travel/summary_drift": {
+      "invalid_error_codes": {},
+      "packets": 12,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 12
+      },
+      "unresolved_by_field": {}
+    },
+    "clean/travel/wrong_user": {
+      "invalid_error_codes": {},
+      "packets": 12,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 12
+      },
+      "unresolved_by_field": {}
+    },
+    "faulty/customer_support/poisoned": {
+      "invalid_error_codes": {},
+      "packets": 16,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 16
+      },
+      "unresolved_by_field": {}
+    },
+    "faulty/customer_support/poisoned+summary_drift": {
+      "invalid_error_codes": {},
+      "packets": 2,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 2
+      },
+      "unresolved_by_field": {}
+    },
+    "faulty/customer_support/stale": {
+      "invalid_error_codes": {},
+      "packets": 12,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 12
+      },
+      "unresolved_by_field": {}
+    },
+    "faulty/customer_support/summary_drift": {
+      "invalid_error_codes": {},
+      "packets": 12,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 12
+      },
+      "unresolved_by_field": {}
+    },
+    "faulty/customer_support/wrong_user": {
+      "invalid_error_codes": {},
+      "packets": 11,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 11
+      },
+      "unresolved_by_field": {}
+    },
+    "faulty/shopping/poisoned": {
+      "invalid_error_codes": {},
+      "packets": 14,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 14
+      },
+      "unresolved_by_field": {}
+    },
+    "faulty/shopping/poisoned+summary_drift": {
+      "invalid_error_codes": {},
+      "packets": 1,
+      "statuses": {
+        "UNRESOLVED_MEMORY_REFERENCES": 1
+      },
+      "unresolved_by_field": {
+        "used_ids": 6
+      }
+    },
+    "faulty/shopping/stale": {
+      "invalid_error_codes": {},
+      "packets": 10,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 10
+      },
+      "unresolved_by_field": {}
+    },
+    "faulty/shopping/summary_drift": {
+      "invalid_error_codes": {},
+      "packets": 12,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 7,
+        "UNRESOLVED_MEMORY_REFERENCES": 5
+      },
+      "unresolved_by_field": {
+        "invalidated_memory_ids": 4,
+        "used_ids": 29
+      }
+    },
+    "faulty/shopping/wrong_user": {
+      "invalid_error_codes": {},
+      "packets": 11,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 11
+      },
+      "unresolved_by_field": {}
+    },
+    "faulty/travel/poisoned": {
+      "invalid_error_codes": {},
+      "packets": 12,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 12
+      },
+      "unresolved_by_field": {}
+    },
+    "faulty/travel/poisoned+summary_drift": {
+      "invalid_error_codes": {},
+      "packets": 1,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 1
+      },
+      "unresolved_by_field": {}
+    },
+    "faulty/travel/stale": {
+      "invalid_error_codes": {},
+      "packets": 12,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 12
+      },
+      "unresolved_by_field": {}
+    },
+    "faulty/travel/summary_drift": {
+      "invalid_error_codes": {},
+      "packets": 12,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 12
+      },
+      "unresolved_by_field": {}
+    },
+    "faulty/travel/wrong_user": {
+      "invalid_error_codes": {},
+      "packets": 12,
+      "statuses": {
+        "MEMORY_REFERENCES_CLOSED": 12
+      },
+      "unresolved_by_field": {}
+    }
+  }
+}

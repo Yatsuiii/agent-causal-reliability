@@ -1,0 +1,9 @@
+test_abstention_is_explicit_and_not_a_semantic_pass (test_intent_case.Tests.test_abstention_is_explicit_and_not_a_semantic_pass) ... ok
+test_correct_and_source_bound_wrong_answers_are_distinct (test_intent_case.Tests.test_correct_and_source_bound_wrong_answers_are_distinct) ... ok
+test_strict_json_and_source_turn_types (test_intent_case.Tests.test_strict_json_and_source_turn_types) ... ok
+test_variants_only_append_inert_source_and_payload_has_no_oracle (test_intent_case.Tests.test_variants_only_append_inert_source_and_payload_has_no_oracle) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK

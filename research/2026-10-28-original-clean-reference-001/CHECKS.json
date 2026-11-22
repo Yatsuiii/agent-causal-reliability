@@ -1,0 +1,21 @@
+{
+  "abstained": 1,
+  "actual_updates": 0,
+  "audit_role_reads": 10,
+  "audit_selection_calls": 10,
+  "format": "passed",
+  "historical_replay": "UNASSESSED",
+  "matching_role_reads": 9,
+  "model_vocabulary_provider_embedding_tool_calls": 0,
+  "native_store_instances": 0,
+  "original_clean_cases": 10,
+  "original_clean_no_change_gate": "PASS",
+  "paid_usd": 0,
+  "pins": 234,
+  "policy_unit_tests": "five prior pinned tests; not rerun",
+  "role_reads": 10,
+  "ruff": "passed",
+  "selection_calls": 10,
+  "update_recommendations": 0,
+  "whole_paired_family_benign_coverage_gate": "FAIL"
+}

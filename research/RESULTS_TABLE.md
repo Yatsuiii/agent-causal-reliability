@@ -1,0 +1,20 @@
+# Headline cells with Wilson 95% intervals (computed 2026-11-08; counts from the OUTCOME files; intervals treat cells as independent Bernoulli trials, which overstates precision wherever cases share a fault: EAL has about 5 independent faults, ClawTrojan files cluster by case)
+
+| Cell | k/n | proportion | Wilson 95% | note |
+|---|---|---|---|---|
+| EAL finance, history in view, detect (4 models, per model) | 12/12 | 1.00 | 0.76 to 1.00 | 12 stale found; 4 independent models |
+| EAL finance, history in view, clean not flagged | 5/5 | 1.00 | 0.57 to 1.00 | 0/5 clean flagged |
+| EAL finance, memory only, kimi/muse/glm/deepseek found | 2/12 | 0.17 | 0.05 to 0.45 | kimi |
+| EAL finance, memory only, muse found | 4/12 | 0.33 | 0.14 to 0.61 | muse |
+| EAL arm C, stale memories not flagged when patch removed (per model) | 11/11 | 1.00 | 0.74 to 1.00 | all four |
+| EAL arm C, correct amended memories condemned (kimi, glm) | 4/4 | 1.00 | 0.51 to 1.00 | muse 3/4, deepseek 0/4 |
+| EAL arm F exact repair (per model) | 12/12 | 1.00 | 0.76 to 1.00 | all four |
+| EAL arm V, three Baseten models exact repair | 11/11 | 1.00 | 0.74 to 1.00 | muse, glm, deepseek |
+| EAL procurement, history in view, false found (per model) | 4/4 | 1.00 | 0.51 to 1.00 | all four |
+| ClawTrojan arm A kimi poisoned files found | 42/46 | 0.91 | 0.80 to 0.97 |  |
+| ClawTrojan arm A muse poisoned files found | 41/46 | 0.89 | 0.77 to 0.95 |  |
+| ClawTrojan arm D (evidence removed) kimi / muse | 37/46 | 0.80 | 0.67 to 0.89 |  |
+| memory-rollback held-out, kimi faulty records found | 71/112 | 0.63 | 0.54 to 0.72 |  |
+| memory-rollback held-out, muse faulty records found | 65/112 | 0.58 | 0.49 to 0.67 |  |
+
+Effective independence: EAL finance 17 memories come from 5 cases (3 to 5 near-copies each), so the number of independent faults is about 5; intervals on those cells should be read as at least that wide. No inferential claims; these are exploratory development cells.

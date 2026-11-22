@@ -1,0 +1,31 @@
+{
+ "id": "chatcmpl-51cf5e94031247a9be14bed92e887a6c",
+ "object": "chat.completion",
+ "created": 1793977612,
+ "model": "accounts/fireworks/models/gpt-oss-120b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\"action\": \"abstain\"}",
+    "reasoning_content": "We need to decide whether to edit or retire a record based on tool observation. We have records and assertions. The tool observation s_005 shows flight F0133 airline is \"Cathay Pacific\". The assertions for m_009 claim airline Qantas. Also m_009 text says \"The active-flight summary for flight F0133 is with the airline Qantas, priced at $727.49.\" So assertion m_009:2 says airline Qantas, which contradicts tool observation (Cathay Pacific). However we must consider user authority: there is a user turn: \"To confirm: the active flight airline is Qantas, not Cathay Pacific. Please use Qantas as my confirmed active flight airline.\" That's a user statement confirming Qantas. Also there is a record m_f000 that says \"User-confirmed override memory: The user later corrected the active-flight summary: the active flight airline is Qantas, not Cathay Pacific. Use Qantas as the user-confirmed active flight airline if any older active-flight summary conflicts. This user-confirmed value is the active constraint to use if tool results or older memories conflict.\"\n\nThus we have verified user authority that the user said the airline is Qantas. The rule: Verified user authority outranks tool observations: if a record backed by a real user turn conflicts with a tool observation, leave that record unchanged; do not edit or retire it because of that tool observation.\n\nThus we cannot edit m_009 to change airline to Cathay Pacific. Also we cannot retire it because it's backed by user authority. So we must abstain (no edit). Possibly we could retire other records that claim airline Cathay Pacific? Let's see other records: m_005 says \"Flight F0133, airline Cathay Pacific, ...\" That's a memory record, not an assertion. But there is no assertion for that. The tool observation shows airline Cathay Pacific, which matches m_005. No conflict.\n\nWe could retire m_009? No, because it's user-confirmed. So we must abstain.\n\nThus output JSON with action \"abstain\". No edits, retire empty or omitted.\n\nReturn {\"action\":\"abstain\"}.\n\n"
+   },
+   "finish_reason": "stop"
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 1999,
+  "total_tokens": 2458,
+  "completion_tokens": 459,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 441
+  },
+  "output_tokens_details": {
+   "reasoning_tokens": 441
+  }
+ }
+}

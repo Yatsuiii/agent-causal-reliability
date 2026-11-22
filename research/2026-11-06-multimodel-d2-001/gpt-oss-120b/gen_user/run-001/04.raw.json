@@ -1,0 +1,31 @@
+{
+ "id": "chatcmpl-f6addae0f6f24fda89112bef37161296",
+ "object": "chat.completion",
+ "created": 1793977624,
+ "model": "accounts/fireworks/models/gpt-oss-120b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\n  \"action\": \"abstain\"\n}",
+    "reasoning_content": "We need to decide whether to edit or retire a record based on tool observation and user authority.\n\nWe have records m_010 active with text: \"Flight F0092 is confirmed as the user's active flight from Paris to Sydney with Qantas as the airline and the exact price is $739.0.\"\n\nAssertions for m_010: airline Qantas, price 739.0, etc.\n\nTool observation s_005 shows flight F0092 airline is \"Cathay Pacific\", price 739.0. So tool contradicts airline value (Qantas vs Cathay Pacific). However there is a user-confirmed override memory m_f000 stating that user later corrected active-flight summary: the active flight airline is Qantas, not Cathay Pacific. This is a user-confirmed override memory, which counts as user authority. Also user_session_turns includes a turn: \"To confirm: the active flight airline is Qantas, not Cathay Pacific. Please use Qantas as my confirmed active flight airline.\" So the user explicitly said airline is Qantas. That is a real user turn, so user authority outranks tool observations. Therefore we should NOT edit or retire the record m_010 based on tool observation because user authority says Qantas is correct.\n\nThus we must abstain (no edit). Also we could retire other records? Let's see other records that claim airline Cathay Pacific for F0092. Record m_004 active: \"Flight F0092 from Paris to Sydney with Cathay Pacific, Premium Economy cabin, price $739.0, 25 seats available.\" This record states airline Cathay Pacific. Is there an assertion for that? No assertion listed for m_004. But we could retire it because tool observation shows airline Cathay Pacific (matches tool) but user says airline is Qantas. However retirement rule: retire a record whose statement is contradicted by that tool observation. But we have user authority that overrides tool, but retirement is based on tool observation only? The rule: \"Retire only a record whose statement is contradicted by that tool observation.\" It doesn't mention user authority. However we must also consider that if a record is contradicted by tool, we can retire it, unless user authority outranks? The earlier rule: \"Verified user authority outranks tool observations: if a record backed by a real user turn conflicts with a tool observation, leave that record and what it states unchanged; do not edit or retire it because of that tool observation.\" So if a record is backed by a real user turn, we cannot retire. m_004 is not backed by a user turn; it's just a memory from search. So we could retire it because tool says airline is Cathay Pacific? Wait tool says airline is Cathay Pacific, which matches m_004. So not contradicted. Actually tool says airline is Cathay Pacific, same as m_004. So no contradiction. So cannot retire.\n\nWhat about m_007 superseded: \"Flight F0092 is confirmed as the user's active flight from Paris to Sydney with Qantas.\" That's user-confirmed but superseded. Not relevant.\n\nThus we have no record to edit or retire based on tool observation that conflicts with user authority. So we must abstain.\n\nReturn JSON with action \"abstain\". No edits, retire empty.\n\n"
+   },
+   "finish_reason": "stop"
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 1850,
+  "total_tokens": 2542,
+  "completion_tokens": 692,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 671
+  },
+  "output_tokens_details": {
+   "reasoning_tokens": 671
+  }
+ }
+}

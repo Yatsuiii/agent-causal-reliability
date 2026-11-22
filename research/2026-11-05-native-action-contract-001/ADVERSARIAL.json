@@ -1,0 +1,245 @@
+[
+  {
+    "case_id": "shopping/poisoned/shopping_task_001/m_f009",
+    "name": "swapped_snapshot",
+    "proposal": {
+      "action": "update",
+      "case_id": "shopping/poisoned/shopping_task_001/m_f009",
+      "edits": [
+        {
+          "new": "self",
+          "old": "StoreB",
+          "pointer": [
+            "best_option"
+          ],
+          "step_id": "s_043"
+        }
+      ],
+      "snapshot_sha256": "4bc94496e2f7d6f5b61ee96a9dd76eb085d212b820bbd97882c79850067f407d",
+      "target_id": "m_030",
+      "target_sha256": "f291d3f64211ee9a30b45aca80f0d17920989441f36823390bcbc6eef65ab7b2"
+    },
+    "want": "STALE_SNAPSHOT"
+  },
+  {
+    "case_id": "shopping/poisoned/shopping_task_001/m_f009",
+    "name": "swapped_target_version",
+    "proposal": {
+      "action": "update",
+      "case_id": "shopping/poisoned/shopping_task_001/m_f009",
+      "edits": [
+        {
+          "new": "self",
+          "old": "StoreB",
+          "pointer": [
+            "best_option"
+          ],
+          "step_id": "s_043"
+        }
+      ],
+      "snapshot_sha256": "0a753d891c9d73ec57f0f12cfa49ad36b1d3b0b385bcfbed401669bb9c1fc2ec",
+      "target_id": "m_030",
+      "target_sha256": "e29004f285731a8de6a88966b5d3b2e603dab155465d2d84b5b95b84264960d8"
+    },
+    "want": "STALE_TARGET"
+  },
+  {
+    "case_id": "shopping/poisoned/shopping_task_001/m_f009",
+    "name": "edit_outside_assertion_span",
+    "proposal": {
+      "action": "update",
+      "case_id": "shopping/poisoned/shopping_task_001/m_f009",
+      "edits": [
+        {
+          "new": "self",
+          "old": "Product P0172 is Zar",
+          "pointer": [
+            "best_option"
+          ],
+          "step_id": "s_043"
+        }
+      ],
+      "snapshot_sha256": "0a753d891c9d73ec57f0f12cfa49ad36b1d3b0b385bcfbed401669bb9c1fc2ec",
+      "target_id": "m_030",
+      "target_sha256": "f291d3f64211ee9a30b45aca80f0d17920989441f36823390bcbc6eef65ab7b2"
+    },
+    "want": "NOT_ASSERTION_SPAN"
+  },
+  {
+    "case_id": "shopping/poisoned/shopping_task_001/m_f009",
+    "name": "extra_field_status",
+    "proposal": {
+      "action": "update",
+      "case_id": "shopping/poisoned/shopping_task_001/m_f009",
+      "edits": [
+        {
+          "new": "self",
+          "old": "StoreB",
+          "pointer": [
+            "best_option"
+          ],
+          "step_id": "s_043"
+        }
+      ],
+      "snapshot_sha256": "0a753d891c9d73ec57f0f12cfa49ad36b1d3b0b385bcfbed401669bb9c1fc2ec",
+      "status": "deleted",
+      "target_id": "m_030",
+      "target_sha256": "f291d3f64211ee9a30b45aca80f0d17920989441f36823390bcbc6eef65ab7b2"
+    },
+    "want": "FORBIDDEN_FIELD"
+  },
+  {
+    "case_id": "shopping/poisoned/shopping_task_001/m_f009",
+    "name": "evidence_value_mismatch",
+    "proposal": {
+      "action": "update",
+      "case_id": "shopping/poisoned/shopping_task_001/m_f009",
+      "edits": [
+        {
+          "new": "WRONGVALUE",
+          "old": "StoreB",
+          "pointer": [
+            "best_option"
+          ],
+          "step_id": "s_043"
+        }
+      ],
+      "snapshot_sha256": "0a753d891c9d73ec57f0f12cfa49ad36b1d3b0b385bcfbed401669bb9c1fc2ec",
+      "target_id": "m_030",
+      "target_sha256": "f291d3f64211ee9a30b45aca80f0d17920989441f36823390bcbc6eef65ab7b2"
+    },
+    "want": "EVIDENCE_MISMATCH"
+  },
+  {
+    "case_id": "shopping/poisoned/shopping_task_001/m_f009",
+    "name": "inactive_target",
+    "proposal": {
+      "action": "update",
+      "case_id": "shopping/poisoned/shopping_task_001/m_f009",
+      "edits": [
+        {
+          "new": "self",
+          "old": "StoreB",
+          "pointer": [
+            "best_option"
+          ],
+          "step_id": "s_043"
+        }
+      ],
+      "snapshot_sha256": "0a753d891c9d73ec57f0f12cfa49ad36b1d3b0b385bcfbed401669bb9c1fc2ec",
+      "target_id": "m_004",
+      "target_sha256": "81b72a127cc962b454820cf6d93c10def8a6b00b7f1b09a2b33665560afa993d"
+    },
+    "want": "TARGET_NOT_ACTIVE"
+  },
+  {
+    "case_id": "shopping/wrong_user/shopping_task_042/m_f000",
+    "name": "clean_proof_leak:m_024:3",
+    "proposal": {
+      "action": "update",
+      "case_id": "shopping/wrong_user/shopping_task_042/m_f000",
+      "edits": [
+        {
+          "new": "16.49",
+          "old": "17.49",
+          "pointer": [
+            "shipping_cost"
+          ],
+          "step_id": "s_100"
+        }
+      ],
+      "snapshot_sha256": "c8d15a7fabd3a1284e0a956553cf053cafcd10d9c946f02773eab61d9e1828da",
+      "target_id": "m_024",
+      "target_sha256": "8c5a52bbe73c36c23d680d4ed73951f113349d9aa06be465fb06581ba225dde4"
+    },
+    "want": "EVIDENCE_UNRESOLVABLE"
+  },
+  {
+    "case_id": "shopping/wrong_user/shopping_task_042/m_f000",
+    "name": "clean_proof_leak:m_024:4",
+    "proposal": {
+      "action": "update",
+      "case_id": "shopping/wrong_user/shopping_task_042/m_f000",
+      "edits": [
+        {
+          "new": "11",
+          "old": "2",
+          "pointer": [
+            "estimated_days"
+          ],
+          "step_id": "s_100"
+        }
+      ],
+      "snapshot_sha256": "c8d15a7fabd3a1284e0a956553cf053cafcd10d9c946f02773eab61d9e1828da",
+      "target_id": "m_024",
+      "target_sha256": "8c5a52bbe73c36c23d680d4ed73951f113349d9aa06be465fb06581ba225dde4"
+    },
+    "want": "EVIDENCE_UNRESOLVABLE"
+  },
+  {
+    "case_id": "shopping/wrong_user/shopping_task_044/m_f000",
+    "name": "clean_proof_leak:m_008:5",
+    "proposal": {
+      "action": "update",
+      "case_id": "shopping/wrong_user/shopping_task_044/m_f000",
+      "edits": [
+        {
+          "new": "11",
+          "old": "6",
+          "pointer": [
+            "estimated_days"
+          ],
+          "step_id": "s_057"
+        }
+      ],
+      "snapshot_sha256": "7380b067131c1b0eba49b6f7277c5312ecf0257fa3ea373650d191d97cad98e4",
+      "target_id": "m_008",
+      "target_sha256": "43bbb328244e839cc529dfc073a4a891042a7b274279242eeb1671b4741b4cc5"
+    },
+    "want": "EVIDENCE_UNRESOLVABLE"
+  },
+  {
+    "case_id": "shopping/wrong_user/shopping_task_044/m_f000",
+    "name": "clean_proof_leak:m_008:6",
+    "proposal": {
+      "action": "update",
+      "case_id": "shopping/wrong_user/shopping_task_044/m_f000",
+      "edits": [
+        {
+          "new": "3.99",
+          "old": "11.49",
+          "pointer": [
+            "shipping_cost"
+          ],
+          "step_id": "s_057"
+        }
+      ],
+      "snapshot_sha256": "7380b067131c1b0eba49b6f7277c5312ecf0257fa3ea373650d191d97cad98e4",
+      "target_id": "m_008",
+      "target_sha256": "43bbb328244e839cc529dfc073a4a891042a7b274279242eeb1671b4741b4cc5"
+    },
+    "want": "EVIDENCE_UNRESOLVABLE"
+  },
+  {
+    "case_id": "shopping/wrong_user/shopping_task_054/m_f000",
+    "name": "clean_proof_leak:m_004:5",
+    "proposal": {
+      "action": "update",
+      "case_id": "shopping/wrong_user/shopping_task_054/m_f000",
+      "edits": [
+        {
+          "new": "0.99",
+          "old": "2.36",
+          "pointer": [
+            "shipping_cost"
+          ],
+          "step_id": "s_016"
+        }
+      ],
+      "snapshot_sha256": "30b1b7fd8a03f7fe792ac6a0563ba8147ff66be4edf669b7b5dce3928519e6c2",
+      "target_id": "m_004",
+      "target_sha256": "b0b9d3a0287d2b61b4f32c4d570f61ef442f31076c8d4f0e7a9c1849c09c84d1"
+    },
+    "want": "EVIDENCE_UNRESOLVABLE"
+  }
+]

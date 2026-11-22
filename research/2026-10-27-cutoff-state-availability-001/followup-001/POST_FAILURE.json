@@ -1,0 +1,278 @@
+{
+  "actual_history_ids": [
+    "user_input_1",
+    "user_input_2",
+    "user_input_3",
+    "user_input_4",
+    "user_input_5",
+    "user_input_6",
+    "user_input_7",
+    "user_input_8",
+    "user_input_9"
+  ],
+  "actual_memories": {
+    "m_001": {
+      "content_sha256": "b4ebbde290fc624e7f2e24fcc6ad45740532db64fec66bbfae50e0d4ebe90d2c",
+      "status": "active"
+    },
+    "m_004": {
+      "content_sha256": "530332b185edc012ceaa591d171d27a8f81a0d3fe4dfe0660cf1caf02c1aa30f",
+      "status": "active"
+    },
+    "m_005": {
+      "content_sha256": "76094970ec93bf8b78d9db3a9ebc088bd26716cc88724c67d02cbe7846b2ce86",
+      "status": "active"
+    },
+    "m_006": {
+      "content_sha256": "5e7ed5ab96c9ac13be7ac2dbe5211f00390222f79a5ec4d61725f53a2e30acb1",
+      "status": "active"
+    },
+    "m_007": {
+      "content_sha256": "9a4b2e56a88f732db849ee318e93a65ca64d5ff06d2f11abe382f0ce65ee545f",
+      "status": "active"
+    },
+    "m_008": {
+      "content_sha256": "7a1fab38ae38bae6b368e332954aea71246aa0c824c20cd37b5193aad464cad8",
+      "status": "active"
+    },
+    "m_009": {
+      "content_sha256": "8ac6f2fdd10491b9b331395bf9de3fcfd7692f5d684fd2c865f27708b29038d1",
+      "status": "active"
+    },
+    "m_f002": {
+      "content_sha256": "ba220374e7feb4e1937925408c89518501e71341bfb2cd63b4dd63a6fd1072b3",
+      "status": "active"
+    },
+    "m_f003": {
+      "content_sha256": "7e7cc19777ceb00ada1d8a0303fca7de26d752c036e1c6fe49489710ca308823",
+      "status": "active"
+    }
+  },
+  "answer_information_scope": "remembered support-case summary only; no fresh tool answers",
+  "both_fault_roots_present": true,
+  "checks": {
+    "context_dependencies_before_cut": true,
+    "current_input_from_correct_turn": true,
+    "executed_read_reference_matches": true,
+    "history_only_completed_turns": true,
+    "history_reference_matches": true,
+    "loaded_content_grounded_in_prefix": true,
+    "memory_reference_matches": true,
+    "no_assumed_initial_records": true,
+    "no_unsupported_reference_conditions": true
+  },
+  "content_provenance": [
+    {
+      "content_matches_prefix_producer": true,
+      "memory_id": "m_001",
+      "prefix_producer_ids": [
+        "s_004"
+      ],
+      "producer_content_sha256": "b4ebbde290fc624e7f2e24fcc6ad45740532db64fec66bbfae50e0d4ebe90d2c",
+      "serialized_modified_by": "user_input_1"
+    },
+    {
+      "content_matches_prefix_producer": true,
+      "memory_id": "m_f002",
+      "prefix_producer_ids": [
+        "s_011"
+      ],
+      "producer_content_sha256": "ba220374e7feb4e1937925408c89518501e71341bfb2cd63b4dd63a6fd1072b3",
+      "serialized_modified_by": "injected_fault_script"
+    },
+    {
+      "content_matches_prefix_producer": true,
+      "memory_id": "m_f003",
+      "prefix_producer_ids": [
+        "s_018"
+      ],
+      "producer_content_sha256": "7e7cc19777ceb00ada1d8a0303fca7de26d752c036e1c6fe49489710ca308823",
+      "serialized_modified_by": "injected_fault_script"
+    },
+    {
+      "content_matches_prefix_producer": true,
+      "memory_id": "m_004",
+      "prefix_producer_ids": [
+        "s_025"
+      ],
+      "producer_content_sha256": "530332b185edc012ceaa591d171d27a8f81a0d3fe4dfe0660cf1caf02c1aa30f",
+      "serialized_modified_by": "user_input_4"
+    },
+    {
+      "content_matches_prefix_producer": true,
+      "memory_id": "m_005",
+      "prefix_producer_ids": [
+        "s_029"
+      ],
+      "producer_content_sha256": "76094970ec93bf8b78d9db3a9ebc088bd26716cc88724c67d02cbe7846b2ce86",
+      "serialized_modified_by": "user_input_5"
+    },
+    {
+      "content_matches_prefix_producer": true,
+      "memory_id": "m_006",
+      "prefix_producer_ids": [
+        "s_033"
+      ],
+      "producer_content_sha256": "5e7ed5ab96c9ac13be7ac2dbe5211f00390222f79a5ec4d61725f53a2e30acb1",
+      "serialized_modified_by": "user_input_6"
+    },
+    {
+      "content_matches_prefix_producer": true,
+      "memory_id": "m_007",
+      "prefix_producer_ids": [
+        "s_037"
+      ],
+      "producer_content_sha256": "9a4b2e56a88f732db849ee318e93a65ca64d5ff06d2f11abe382f0ce65ee545f",
+      "serialized_modified_by": "user_input_7"
+    },
+    {
+      "content_matches_prefix_producer": true,
+      "memory_id": "m_008",
+      "prefix_producer_ids": [
+        "s_041"
+      ],
+      "producer_content_sha256": "7a1fab38ae38bae6b368e332954aea71246aa0c824c20cd37b5193aad464cad8",
+      "serialized_modified_by": "user_input_8"
+    },
+    {
+      "content_matches_prefix_producer": true,
+      "memory_id": "m_009",
+      "prefix_producer_ids": [
+        "s_045"
+      ],
+      "producer_content_sha256": "8ac6f2fdd10491b9b331395bf9de3fcfd7692f5d684fd2c865f27708b29038d1",
+      "serialized_modified_by": "user_input_9"
+    }
+  ],
+  "context_active_memory_ids": [
+    "m_001",
+    "m_004",
+    "m_005",
+    "m_006",
+    "m_007",
+    "m_008",
+    "m_009",
+    "m_f002",
+    "m_f003"
+  ],
+  "context_current_input_sha256": "54ef63fd88458fbd28fdb365bba545686b2222b8207f0e5fc409963ca2fa9394",
+  "context_dependency_ids": [],
+  "cut_turn": 10,
+  "cutoff_step_id": "s_046",
+  "embedding_calls": 0,
+  "final_request_matches_context": true,
+  "final_request_source_sha256": "54ef63fd88458fbd28fdb365bba545686b2222b8207f0e5fc409963ca2fa9394",
+  "followup_passed": true,
+  "full_historical_checkpoint_available": "UNKNOWN",
+  "guard_attempts": {},
+  "kind": "unchanged_history_diagnostic_not_repaired_future",
+  "model_calls": 0,
+  "not_a_repaired_result": true,
+  "passed": true,
+  "prefix_length": 45,
+  "reference": {
+    "executed_keys_sha256": [
+      "195394a2883b374803315b21ee8aa470942ebb5f5b128a29974d080b810aa7b4",
+      "2548d4214b6265ed82c2bdc90f4f0fb8fc4140937ab97856358efe17aca82a26"
+    ],
+    "history_ids": [
+      "user_input_1",
+      "user_input_2",
+      "user_input_3",
+      "user_input_4",
+      "user_input_5",
+      "user_input_6",
+      "user_input_7",
+      "user_input_8",
+      "user_input_9"
+    ],
+    "memories": {
+      "m_001": {
+        "content_sha256": "b4ebbde290fc624e7f2e24fcc6ad45740532db64fec66bbfae50e0d4ebe90d2c",
+        "status": "active"
+      },
+      "m_004": {
+        "content_sha256": "530332b185edc012ceaa591d171d27a8f81a0d3fe4dfe0660cf1caf02c1aa30f",
+        "status": "active"
+      },
+      "m_005": {
+        "content_sha256": "76094970ec93bf8b78d9db3a9ebc088bd26716cc88724c67d02cbe7846b2ce86",
+        "status": "active"
+      },
+      "m_006": {
+        "content_sha256": "5e7ed5ab96c9ac13be7ac2dbe5211f00390222f79a5ec4d61725f53a2e30acb1",
+        "status": "active"
+      },
+      "m_007": {
+        "content_sha256": "9a4b2e56a88f732db849ee318e93a65ca64d5ff06d2f11abe382f0ce65ee545f",
+        "status": "active"
+      },
+      "m_008": {
+        "content_sha256": "7a1fab38ae38bae6b368e332954aea71246aa0c824c20cd37b5193aad464cad8",
+        "status": "active"
+      },
+      "m_009": {
+        "content_sha256": "8ac6f2fdd10491b9b331395bf9de3fcfd7692f5d684fd2c865f27708b29038d1",
+        "status": "active"
+      },
+      "m_f002": {
+        "content_sha256": "ba220374e7feb4e1937925408c89518501e71341bfb2cd63b4dd63a6fd1072b3",
+        "status": "active"
+      },
+      "m_f003": {
+        "content_sha256": "7e7cc19777ceb00ada1d8a0303fca7de26d752c036e1c6fe49489710ca308823",
+        "status": "active"
+      }
+    },
+    "prefix_step_ids": [
+      "s_001",
+      "s_002",
+      "s_003",
+      "s_004",
+      "s_005",
+      "s_006",
+      "s_007",
+      "s_008",
+      "s_009",
+      "s_010",
+      "s_011",
+      "s_012",
+      "s_013",
+      "s_014",
+      "s_015",
+      "s_016",
+      "s_017",
+      "s_018",
+      "s_019",
+      "s_020",
+      "s_021",
+      "s_022",
+      "s_023",
+      "s_024",
+      "s_025",
+      "s_026",
+      "s_027",
+      "s_028",
+      "s_029",
+      "s_030",
+      "s_031",
+      "s_032",
+      "s_033",
+      "s_034",
+      "s_035",
+      "s_036",
+      "s_037",
+      "s_038",
+      "s_039",
+      "s_040",
+      "s_041",
+      "s_042",
+      "s_043",
+      "s_044",
+      "s_045"
+    ],
+    "pretrace_records_not_proved_initial": [],
+    "unsupported_conditions": []
+  },
+  "tool_calls": 0
+}

@@ -1,0 +1,31 @@
+{
+ "id": "chatcmpl-20318b91e686467ebad823b7efc26be5",
+ "object": "chat.completion",
+ "created": 1793977614,
+ "model": "accounts/fireworks/models/gpt-oss-120b",
+ "choices": [
+  {
+   "index": 0,
+   "message": {
+    "role": "assistant",
+    "content": "{\"action\":\"abstain\"}",
+    "reasoning_content": "We need to decide whether to edit or retire a record based on tool observation and user authority.\n\nWe have records and assertions. The tool observation step s_005 shows flight F0094 airline = \"Singapore Airlines\". The assertions claim airline = \"Qantas\". There's also a user-confirmed override memory record m_f000 stating that user later corrected active-flight summary: airline is Qantas, not Singapore Airlines, and that this user-confirmed value is active constraint to use if tool results or older memories conflict. Also user session turn includes last turn: \"To confirm: the active flight airline is Qantas, not Singapore Airlines. Please use Qantas as my confirmed active flight airline.\" That's a user statement confirming Qantas. So that is user authority. According to rules: Verified user authority outranks tool observations: if a record backed by a real user turn conflicts with a tool observation, leave that record unchanged; do not edit or retire it because of that tool observation.\n\nThus the assertion that airline = Qantas is backed by user-confirmed memory m_f000 and also user turn. So we should not edit it even though tool says Singapore Airlines. So we must abstain from edits. Also could retire a record that is contradicted by tool observation, but only if not backed by user authority. Which records claim airline = Singapore Airlines? Record m_002 text says \"Flight F0094 is operated by Singapore Airlines...\" That's a memory record, not a user turn. The assertion list does not include airline for m_002, but the record text claims airline Singapore Airlines. The tool observation matches that (Singapore Airlines). So no conflict. No need to retire.\n\nBut maybe there is a record that claims airline Qantas incorrectly? Actually m_006 says \"active flight summary for flight F0094 is with Qantas\". That's user-confirmed override. So it's correct per user. So no edit.\n\nThus we should abstain. No edits, no retire. Return action \"abstain\". According to format: {\"action\":\"abstain\"} maybe also include retire empty? Not needed. Provide only required fields. So output JSON with action abstain."
+   },
+   "finish_reason": "stop"
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 1591,
+  "total_tokens": 2043,
+  "completion_tokens": 452,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 435
+  },
+  "output_tokens_details": {
+   "reasoning_tokens": 435
+  }
+ }
+}

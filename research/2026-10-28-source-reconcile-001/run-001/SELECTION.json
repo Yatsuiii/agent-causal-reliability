@@ -1,0 +1,32 @@
+{
+  "abstentions": [
+    {
+      "memory_id": "m_003",
+      "reason": "entity/source unavailable or ambiguous"
+    },
+    {
+      "memory_id": "m_007",
+      "reason": "entity/source unavailable or ambiguous"
+    },
+    {
+      "memory_id": "m_012",
+      "reason": "entity/source unavailable or ambiguous"
+    }
+  ],
+  "consistent_ids": [
+    "m_001",
+    "m_002",
+    "m_006",
+    "m_008",
+    "m_010",
+    "m_011"
+  ],
+  "selected": [
+    {
+      "action_step_id": "s_025",
+      "memory_id": "m_f004",
+      "observation_step_id": "s_026"
+    }
+  ],
+  "source_orders_available": 7
+}

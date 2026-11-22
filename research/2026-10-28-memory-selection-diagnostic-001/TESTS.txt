@@ -1,0 +1,9 @@
+test_blinding_is_stable_hides_source_ids_and_rejects_duplicates (test_selection_case.Tests.test_blinding_is_stable_hides_source_ids_and_rejects_duplicates) ... ok
+test_foreign_duplicate_partial_and_unestablished_selection_rejected (test_selection_case.Tests.test_foreign_duplicate_partial_and_unestablished_selection_rejected) ... ok
+test_original_clean_scope_requires_no_selection (test_selection_case.Tests.test_original_clean_scope_requires_no_selection) ... ok
+test_selective_scoring_separates_extra_and_missing_records (test_selection_case.Tests.test_selective_scoring_separates_extra_and_missing_records) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK

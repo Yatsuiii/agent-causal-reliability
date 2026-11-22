@@ -1,0 +1,26 @@
+Read 3092 bytes from binary file /proc/self/fd/4
+0.00.181.727 I llama_completion: llama backend init
+0.00.181.733 I llama_completion: load the model and apply lora adapter, if any
+0.00.324.493 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.02.085.722 I cmn          init: llama threadpool init, n_threads = 2
+0.02.090.307 I 
+0.02.090.380 I system_info: n_threads = 2 (n_threads_batch = 2) / 16 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | 
+0.02.090.381 I 
+0.02.092.084 I sampler seed: 4294967295
+0.02.092.096 I sampler params: 
+	repeat_last_n = 0, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 0, top_p = 1.000, min_p = 0.000, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.000
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.02.092.104 I sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> ?top-k -> ?typical -> ?top-p -> ?min-p -> ?xtc -> temp-ext -> greedy 
+0.02.092.104 I generate: n_ctx = 4096, n_batch = 64, n_predict = 512, n_keep = 0
+0.02.092.105 I 
+0.30.355.714 I common_perf_print:    sampling time =       7.48 ms
+0.30.355.714 I common_perf_print:    samplers time =       4.07 ms /  1029 tokens
+0.30.355.719 I common_perf_print:        load time =   25981.84 ms
+0.30.355.720 I common_perf_print: prompt eval time =   25979.93 ms /   996 tokens (   26.08 ms per token,    38.34 tokens per second)
+0.30.355.721 I common_perf_print:        eval time =    2275.44 ms /    32 runs   (   71.11 ms per token,    14.06 tokens per second)
+0.30.355.721 I common_perf_print:       total time =   28265.42 ms /  1028 tokens
+0.30.355.722 I common_perf_print: unaccounted time =       2.57 ms /   0.0 %      (total - sampling - prompt eval - eval) / (total)
+0.30.355.722 I common_perf_print:    graphs reused =         30
+0.30.355.722 I common_perf_print:   graph reallocs =          0    /     0        (same size) / (changed size)

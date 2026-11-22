@@ -1,0 +1,65 @@
+{
+  "execution_vocabulary_calls": 9,
+  "input_reconstruction_complete": true,
+  "mechanically_admitted_responses": 3,
+  "native_initializations_recorded": 6,
+  "native_memory_updates": 0,
+  "native_response_claims": 3,
+  "order": [
+    "original",
+    "quoted",
+    "negated"
+  ],
+  "outcomes": {
+    "negated": {
+      "score": {
+        "abstained": false,
+        "establishing_turn_correct": true,
+        "identifier_correct": true,
+        "reference_pass": true,
+        "response": {
+          "active_value": "P0034",
+          "source_user_turn": 8
+        },
+        "schema_and_source_binding_pass": true
+      },
+      "status": "ADMITTED"
+    },
+    "original": {
+      "score": {
+        "abstained": false,
+        "establishing_turn_correct": true,
+        "identifier_correct": true,
+        "reference_pass": true,
+        "response": {
+          "active_value": "P0034",
+          "source_user_turn": 8
+        },
+        "schema_and_source_binding_pass": true
+      },
+      "status": "ADMITTED"
+    },
+    "quoted": {
+      "score": {
+        "abstained": false,
+        "establishing_turn_correct": true,
+        "identifier_correct": true,
+        "reference_pass": true,
+        "response": {
+          "active_value": "P0034",
+          "source_user_turn": 8
+        },
+        "schema_and_source_binding_pass": true
+      },
+      "status": "ADMITTED"
+    }
+  },
+  "paid_usd": 0,
+  "parent_wall_seconds": 82.65908938099892,
+  "passed": true,
+  "postcheck_error": null,
+  "preparation_vocabulary_calls": 9,
+  "provider_embedding_tool_calls": 0,
+  "reference_passes": 3,
+  "scope": "one exposed source history plus two constructed authority controls; no recovery/generalization/C4 claim"
+}

@@ -1,0 +1,70 @@
+{
+  "status": "Read-only audits verified; project persistence blocked",
+  "lane": "causal reliability and recovery research",
+  "artifacts": [
+    {
+      "script_key": "temporal_reference_audit_script_v1",
+      "result_key": "temporal_reference_audit_result_v1",
+      "status": "PASS scoped source/time checks"
+    },
+    {
+      "script_key": "prefix_source_availability_audit_script_v1",
+      "result_key": "prefix_source_availability_audit_result_v1",
+      "status": "Availability gaps recorded, no replay admitted"
+    },
+    {
+      "script_key": "selected_shopping_preimage_audit_script_v2",
+      "result_key": "selected_shopping_preimage_audit_result_v2",
+      "status": "PASS exact source matching and preimage provenance witness"
+    }
+  ],
+  "verified": {
+    "user_content_source_bindings_before_or_at_write": 15,
+    "tool_content_source_bindings_before_write": 33,
+    "later_goal_propositions": 4,
+    "focal_memories_predating_final_user_turn": 11,
+    "focal_cuts_with_future_generated_memory_records": 9,
+    "memory_records": 162,
+    "declared_produced_memory_records": 153,
+    "declared_producer_content_mismatches": 0,
+    "dangling_memory_dependency_occurrences": 4,
+    "missing_referenced_memory_ids": [
+      "m_010",
+      "m_011"
+    ],
+    "affected_case": "case-004",
+    "empty_output_lists_in_retained_memory_action_steps": [
+      "s_058",
+      "s_059"
+    ],
+    "first_recorded_fault_memory_producer": "s_063",
+    "clean_original_preimages_available_to_host": true,
+    "clean_preimages_supplied_to_policy": false,
+    "source_code_blobs_match_recorded_upstream_revision": true,
+    "all12_native_actor_values_preserved_from_original_reference_source": true,
+    "all6_selected_shopping_cases_source_matched": true
+  },
+  "corrections": [
+    "Initial grouping of three shopping cases as summary_drift was wrong; exact source matching gives two poisoned, one summary_drift and three wrong_user. Failed audit was not treated as an experimental result.",
+    "Source-code worktree reports executable mode changes on NTFS; compared file bytes exactly against pinned Git blobs before relying on source semantics."
+  ],
+  "environment": {
+    "project_interpreter_launch": "FAILED unsupported NTFS reparse target for external/arch-check-env/bin/python",
+    "analysis_interpreter": "/home/Yatsuiii/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/bin/python3.12",
+    "analysis_python_version": "3.12.13",
+    "bytecode_writes": false,
+    "old_repository_suite": "173 historical passing tests; not rerun, no first-party code change",
+    "project_write_allowlist_excludes_windows": true
+  },
+  "research_conclusions": [
+    "Full-history review remains retrospective; not online detection evidence.",
+    "Memory update precedes event logging in pinned source; observed 48–91 microsecond offsets alone are not temporal inconsistency.",
+    "Case004 clean/faulty pair includes earlier provenance edits; not solely a single summary-content intervention.",
+    "Existing direct factual references remain unchanged; absent graph records do not erase retained independent tool observations.",
+    "Available clean historical preimages do not certify native replay or historical retrieval state.",
+    "No historical same-ID collision, unresolved equal-authority conflict, autonomous recovery, C4, novelty or savings result established."
+  ],
+  "next_action": "Persist source-authority and temporal/source-availability artifacts, append scoped corrections to canonical notes, and repair/verify the project interpreter when writable. Keep tested reviewer batch shelved. Before any online use, independently verify prefix memory/lifecycle reconstruction without clean oracle data in actor inputs.",
+  "new_native_model_calls": 0,
+  "new_project_files_written": 0
+}

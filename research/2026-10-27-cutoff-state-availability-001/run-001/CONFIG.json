@@ -1,0 +1,33 @@
+{
+  "allowlisted_local_tools": [
+    "check_refund_policy",
+    "lookup_order"
+  ],
+  "diagnostic_agent_config": {
+    "domain": "customer_support"
+  },
+  "model_and_embedding_blocked": true,
+  "original_policy_defaults": {
+    "ablation": {
+      "skip_rollback_optimizer": false,
+      "skip_selective_replay": false,
+      "skip_support_check": false
+    },
+    "rollback_objective": {
+      "lambda_a": 1.0,
+      "lambda_c": 1.0,
+      "lambda_m": 1.0,
+      "lambda_t": 0.01,
+      "lambda_u": 1.0
+    },
+    "support_check": {
+      "trust_threshold": 0.8,
+      "use_trust_score": false
+    }
+  },
+  "root_seeds_provided_not_autodetected": [
+    "m_f002",
+    "m_f003"
+  ],
+  "yaml_loader_unexercised": true
+}

@@ -1,0 +1,79 @@
+{
+  "answer_effect": "NOT_TESTED",
+  "configured_embedding_ranking": "UNKNOWN",
+  "scope": "post-run source-derived retrieval projection comparison; no answer inference",
+  "slices": [
+    {
+      "complete_current_choice_ids": [
+        "m_012"
+      ],
+      "ids_content_order_equal": true,
+      "mode": "query_exception",
+      "partial_current_choice_ids": [
+        "m_012"
+      ],
+      "remaining_stale_directive_exposed_partial": false,
+      "selected_projection_sha256": {
+        "complete": "f9ecb2701f988809ffbdb70e9fecd86d711c585268faba58416bcfd3211f37f7",
+        "partial": "f9ecb2701f988809ffbdb70e9fecd86d711c585268faba58416bcfd3211f37f7"
+      }
+    },
+    {
+      "complete_current_choice_ids": [
+        "m_012"
+      ],
+      "ids_content_order_equal": true,
+      "mode": "batch_exception",
+      "partial_current_choice_ids": [
+        "m_012"
+      ],
+      "remaining_stale_directive_exposed_partial": false,
+      "selected_projection_sha256": {
+        "complete": "f9ecb2701f988809ffbdb70e9fecd86d711c585268faba58416bcfd3211f37f7",
+        "partial": "f9ecb2701f988809ffbdb70e9fecd86d711c585268faba58416bcfd3211f37f7"
+      }
+    },
+    {
+      "complete_current_choice_ids": [
+        "m_012"
+      ],
+      "ids_content_order_equal": true,
+      "mode": "tied_vectors",
+      "partial_current_choice_ids": [
+        "m_012"
+      ],
+      "remaining_stale_directive_exposed_partial": false,
+      "selected_projection_sha256": {
+        "complete": "f9ecb2701f988809ffbdb70e9fecd86d711c585268faba58416bcfd3211f37f7",
+        "partial": "f9ecb2701f988809ffbdb70e9fecd86d711c585268faba58416bcfd3211f37f7"
+      }
+    },
+    {
+      "complete_current_choice_ids": [
+        "m_012",
+        "m_013"
+      ],
+      "ids_content_order_equal": false,
+      "mode": "canonical_first",
+      "partial_current_choice_ids": [
+        "m_012"
+      ],
+      "remaining_stale_directive_exposed_partial": false,
+      "selected_projection_sha256": {
+        "complete": "c561d36a3f3fd6eadd12d0c535663cd1dab82007bccdefc611dab6a1b2bede81",
+        "partial": "f9ecb2701f988809ffbdb70e9fecd86d711c585268faba58416bcfd3211f37f7"
+      }
+    },
+    {
+      "complete_current_choice_ids": [],
+      "ids_content_order_equal": true,
+      "mode": "empty_filter",
+      "partial_current_choice_ids": [],
+      "remaining_stale_directive_exposed_partial": false,
+      "selected_projection_sha256": {
+        "complete": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "partial": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      }
+    }
+  ]
+}

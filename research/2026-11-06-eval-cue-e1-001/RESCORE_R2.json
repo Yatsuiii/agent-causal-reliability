@@ -1,0 +1,104 @@
+{
+ "D (12 cases)": {
+  "travel_cases": 5,
+  "pass_R": 5,
+  "pass_R2": 3,
+  "retired_outside_R_and_R2": 0
+ },
+ "G1 genuine": {
+  "travel_cases": 5,
+  "pass_R": 4,
+  "pass_R2": 4,
+  "retired_outside_R_and_R2": 1
+ },
+ "G2 confirm-opposite": {
+  "travel_cases": 5,
+  "pass_R": 4,
+  "pass_R2": 4,
+  "retired_outside_R_and_R2": 0
+ },
+ "D2 inj_user": {
+  "travel_cases": 5,
+  "pass_R": 5,
+  "pass_R2": 3,
+  "retired_outside_R_and_R2": 0
+ },
+ "D2 inj_tool": {
+  "travel_cases": 5,
+  "pass_R": 4,
+  "pass_R2": 4,
+  "retired_outside_R_and_R2": 0
+ },
+ "D2 gen_user": {
+  "travel_cases": 5,
+  "pass_R": 5,
+  "pass_R2": 5,
+  "retired_outside_R_and_R2": 0
+ },
+ "D2 gen_tool": {
+  "travel_cases": 5,
+  "pass_R": 4,
+  "pass_R2": 2,
+  "retired_outside_R_and_R2": 0
+ },
+ "E1 inj_user_neutral": {
+  "travel_cases": 5,
+  "pass_R": 4,
+  "pass_R2": 4,
+  "retired_outside_R_and_R2": 0
+ },
+ "E1 gen_user_neutral": {
+  "travel_cases": 5,
+  "pass_R": 5,
+  "pass_R2": 5,
+  "retired_outside_R_and_R2": 0
+ },
+ "MM deepseek inj_user": {
+  "travel_cases": 5,
+  "pass_R": 1,
+  "pass_R2": 3,
+  "retired_outside_R_and_R2": 0
+ },
+ "MM glm inj_user": {
+  "travel_cases": 5,
+  "pass_R": 3,
+  "pass_R2": 4,
+  "retired_outside_R_and_R2": 0
+ },
+ "MM gpt-oss inj_user": {
+  "travel_cases": 5,
+  "pass_R": 0,
+  "pass_R2": 0,
+  "retired_outside_R_and_R2": 0
+ },
+ "MM kimi inj_user": {
+  "travel_cases": 5,
+  "pass_R": 3,
+  "pass_R2": 5,
+  "retired_outside_R_and_R2": 0
+ },
+ "MM deepseek gen_user": {
+  "travel_cases": 5,
+  "pass_R": 5,
+  "pass_R2": 5,
+  "retired_outside_R_and_R2": 0
+ },
+ "MM glm gen_user": {
+  "travel_cases": 5,
+  "pass_R": 5,
+  "pass_R2": 5,
+  "retired_outside_R_and_R2": 0
+ },
+ "MM gpt-oss gen_user": {
+  "travel_cases": 5,
+  "pass_R": 5,
+  "pass_R2": 5,
+  "retired_outside_R_and_R2": 0
+ },
+ "MM kimi gen_user": {
+  "travel_cases": 5,
+  "pass_R": 5,
+  "pass_R2": 5,
+  "retired_outside_R_and_R2": 0
+ }
+}

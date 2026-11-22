@@ -1,0 +1,81 @@
+---
+source_file: "survey/t6-evaluation-validity.md"
+type: "document"
+community: "C4 survey/t6-evaluation-validit / Theme T6"
+tags:
+  - graphify/document
+  - graphify/EXTRACTED
+  - community/C4_survey/t6-evaluation-validit_/_Theme_T6
+---
+
+# survey/t6-evaluation-validity.md
+
+## Connections
+- [[2606.05647 Coding with Enemy]] - `mentions` [EXTRACTED]
+- [[2606.08919 Oversight Has a Capacity]] - `mentions` [EXTRACTED]
+- [[2606.09483 DCPM]] - `mentions` [EXTRACTED]
+- [[2606.10198 Density Ridge Selective Prediction]] - `mentions` [EXTRACTED]
+- [[2606.21627 Counsel meta-evaluation]] - `mentions` [EXTRACTED]
+- [[2606.21724 DISC]] - `mentions` [EXTRACTED]
+- [[2606.22844 RaMem]] - `mentions` [EXTRACTED]
+- [[2606.29033 HITL nugget annotation]] - `mentions` [EXTRACTED]
+- [[2606.30963 Loc2Repair]] - `mentions` [EXTRACTED]
+- [[2607.01935 A-TMA ghost memory]] - `mentions` [EXTRACTED]
+- [[2607.03528 Aligning LMs with Selective Prediction]] - `mentions` [EXTRACTED]
+- [[2607.09803 Self-correction blind spot]] - `mentions` [EXTRACTED]
+- [[2607.10511 Kahneman4Review]] - `mentions` [EXTRACTED]
+- [[2607.16215 RAIL Guard]] - `mentions` [EXTRACTED]
+- [[2607.19843 Beyond Fail-to-Pass]] - `mentions` [EXTRACTED]
+- [[2607.26117 Try Again Don't Look Back]] - `mentions` [EXTRACTED]
+- [[2607.26637 Filesystem-based memory]] - `mentions` [EXTRACTED]
+- [[2607.27056 Setoka]] - `mentions` [EXTRACTED]
+- [[2608.00962 PMMC]] - `mentions` [EXTRACTED]
+- [[2608.06329 Benchmarking the Benchmarks]] - `mentions` [EXTRACTED]
+- [[2608.08700 PluginEval]] - `mentions` [EXTRACTED]
+- [[2608.11434 MobileJudgeBench]] - `mentions` [EXTRACTED]
+- [[2608.19376 Marginal Coverage Class-Conditional Safety]] - `mentions` [EXTRACTED]
+- [[2608.24314 Voice-agent judges]] - `mentions` [EXTRACTED]
+- [[2608.25067 SimVerity]] - `mentions` [EXTRACTED]
+- [[2608.26036 Trace Integrity]] - `mentions` [EXTRACTED]
+- [[2608.26529 Multi-Expert Conformal Risk Control Judging]] - `mentions` [EXTRACTED]
+- [[2608.26623 AgentJudgeBench]] - `mentions` [EXTRACTED]
+- [[2608.26846 Confidence-Gated Retrieval Matched Replay]] - `mentions` [EXTRACTED]
+- [[2608.26983 GraphMemix]] - `mentions` [EXTRACTED]
+- [[2608.30177 Utility-risk trade-offs memory]] - `mentions` [EXTRACTED]
+- [[2608.30373 Beyond Consensus judges]] - `mentions` [EXTRACTED]
+- [[2609.00434 SAGE]] - `mentions` [EXTRACTED]
+- [[2609.01992 ClaimReceipt]] - `mentions` [EXTRACTED]
+- [[2609.04909 Hallucination in LLM APR]] - `mentions` [EXTRACTED]
+- [[2609.16073 The Immutable Past]] - `mentions` [EXTRACTED]
+- [[2609.29522 Stale Does Not Mean Unsafe]] - `mentions` [EXTRACTED]
+- [[2609.30290 Auditing LLM-as-Judge text-to-SQL]] - `mentions` [EXTRACTED]
+- [[2609.32691 Silent Failures in Agentic Security Evaluation]] - `mentions` [EXTRACTED]
+- [[2609.34242 Stashbird]] - `mentions` [EXTRACTED]
+- [[2609.34862 JEV judge trace security]] - `mentions` [EXTRACTED]
+- [[2609.36086 PADME]] - `mentions` [EXTRACTED]
+- [[2609.38107 Correct Answers Invalid Traces]] - `mentions` [EXTRACTED]
+- [[2609.38266 Janus evidence-before-effect sagas and offline-verifiable provenance]] - `mentions` [EXTRACTED]
+- [[2610.00961 Cybernetic and Epistemic]] - `mentions` [EXTRACTED]
+- [[2610.02405 Terminal-agent verification]] - `mentions` [EXTRACTED]
+- [[2610.03020 DyadMem]] - `mentions` [EXTRACTED]
+- [[2610.05540 SALUS]] - `mentions` [EXTRACTED]
+- [[2610.09581 Correct Answers Unsupported Findings]] - `mentions` [EXTRACTED]
+- [[2610.13303 Agreement Without Alignment]] - `mentions` [EXTRACTED]
+- [[2610.13821 Can LMs Learn When to Abstain]] - `mentions` [EXTRACTED]
+- [[2610.14346 Skill LLMs support]] - `mentions` [EXTRACTED]
+- [[2610.14460 Re-executing Coding-Agent Evaluations]] - `mentions` [EXTRACTED]
+- [[2610.16280 agent-risk risk assessment for changes to AI agents]] - `mentions` [EXTRACTED]
+- [[2610.16318 TAPS LLM Abstention]] - `mentions` [EXTRACTED]
+- [[2610.18614 Agent Predict Own Failure]] - `mentions` [EXTRACTED]
+- [[2610.18927 Static Skill Inconsistencies vs Runtime Risk]] - `mentions` [EXTRACTED]
+- [[2610.19447 BenchChecker]] - `mentions` [EXTRACTED]
+- [[2610.20245 P2Patch]] - `mentions` [EXTRACTED]
+- [[2610.21270 Escalation Reliability Healthcare Agents]] - `mentions` [EXTRACTED]
+- [[2610.22987 From Approval to Abuse]] - `mentions` [EXTRACTED]
+- [[2610.28679 VerifierBench]] - `mentions` [EXTRACTED]
+- [[2610.28886 SANE]] - `mentions` [EXTRACTED]
+- [[2610.31130 Post-Audit Mirage]] - `mentions` [EXTRACTED]
+- [[2610.31657 Cost-Aware Abstention IT tickets]] - `mentions` [EXTRACTED]
+- [[surveybatch-2026-11-08-ab-benchmark-label-validity]] - `links_to` [EXTRACTED]
+
+#graphify/document #graphify/EXTRACTED #community/C4_survey/t6-evaluation-validit_/_Theme_T6

@@ -1,0 +1,29 @@
+{
+  "APOSD_tradeoff": "Independent verification deliberately recomputes the classifications without using the classifier.",
+  "canonical_repository_suite": "not rerun; canonical code unchanged",
+  "format": "ruff format --check .: 3 files formatted",
+  "independent_verification": {
+    "assertions_and_proofs": 58,
+    "cases": 12,
+    "independent_SQL_recount": true,
+    "new_model_native_calls": 0,
+    "passed": true,
+    "pins": 60,
+    "profiles_reproduced_without_classifier": true
+  },
+  "known_gaps": [
+    "fresh retrieval exposure",
+    "complete prose preservation",
+    "original final-user-goal scoring",
+    "independent human semantic adjudication",
+    "historical replay/agent efficacy",
+    "canonical/map integration"
+  ],
+  "lint": "ruff check . passed",
+  "native_model_provider_domain_tool_calls": 0,
+  "paid_usd": 0,
+  "passed": true,
+  "ram_updates": 0,
+  "source_manifests": "78file experiment010 artifact manifest and12file original freeze checked during prepare",
+  "tests": "python3.12 -B -m unittest -v test_admission: 4 passed"
+}

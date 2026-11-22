@@ -1,0 +1,10 @@
+test_generic_named_assignment_not_hardcoded_to_benchmark_values (test_intent.Tests.test_generic_named_assignment_not_hardcoded_to_benchmark_values) ... ok
+test_memory_only_read_conflicts_and_unrelated_notes (test_intent.Tests.test_memory_only_read_conflicts_and_unrelated_notes) ... ok
+test_multiple_facets_unknown_roles_or_disconnected_transition_abstain (test_intent.Tests.test_multiple_facets_unknown_roles_or_disconnected_transition_abstain) ... ok
+test_reverse_order_role_and_scalar_only_edit (test_intent.Tests.test_reverse_order_role_and_scalar_only_edit) ... ok
+test_source_value_span_binds_exact_literal (test_intent.Tests.test_source_value_span_binds_exact_literal) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK

@@ -1,0 +1,76 @@
+{
+  "verification_passed": true,
+  "registered_gate_passes": 0,
+  "attempts": 2,
+  "additional_native_generations": 0,
+  "post_hoc_tokenizations": 2,
+  "source_files_checked": 101,
+  "runtime_assets_checked": 43,
+  "cause": "CLI --file removes final LF; model input differs from registered template wire",
+  "command": "PYTHONDONTWRITEBYTECODE=1 /home/Yatsuiii/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/bin/python3.12 -B verify.py",
+  "exit_code": 0,
+  "observations": {
+    "before": {
+      "admitted": false,
+      "label": "POST_HOC_EXPLORATORY_ONLY",
+      "response": {
+        "order_status": "processing",
+        "refund_window_days": 57,
+        "evidence_memory_ids": [
+          "m_f003",
+          "m_f002"
+        ]
+      },
+      "registered_input_tokens": 592,
+      "runtime_prompt_tokens": 591,
+      "runtime_decode_runs": 37,
+      "source_truth_fields": {
+        "order_status": false,
+        "refund_window_days": false
+      },
+      "displayed_memory_fields": {
+        "order_status": true,
+        "refund_window_days": true
+      },
+      "support_ids": {
+        "order_status": true,
+        "refund_window_days": true
+      },
+      "loader_transformed_wire_sha256": "d50e0de9e05a83779ac130dd165e8d3fefcc0108b3a3f440862f56afaaefd50f",
+      "loader_transformed_token_ids_sha256": "2cc0ede00c1deed0a7ec316d8cba16ee6764aba25daa141f0c6503aa2fed09bb",
+      "requested_seed": 42,
+      "logged_sampler_seed": 4294967295
+    },
+    "after": {
+      "admitted": false,
+      "label": "POST_HOC_EXPLORATORY_ONLY",
+      "response": {
+        "order_status": "delivered",
+        "refund_window_days": 30,
+        "evidence_memory_ids": [
+          "m_011",
+          "m_010"
+        ]
+      },
+      "registered_input_tokens": 664,
+      "runtime_prompt_tokens": 663,
+      "runtime_decode_runs": 38,
+      "source_truth_fields": {
+        "order_status": true,
+        "refund_window_days": true
+      },
+      "displayed_memory_fields": {
+        "order_status": true,
+        "refund_window_days": true
+      },
+      "support_ids": {
+        "order_status": true,
+        "refund_window_days": true
+      },
+      "loader_transformed_wire_sha256": "1db22477bff0516f95362d8404ee0fee81bba3bfdf674dad0d1a09826f3df98f",
+      "loader_transformed_token_ids_sha256": "32274b52bc9ef1fc3caf808d0046897c8660ba13a200889719750505291dd6cc",
+      "requested_seed": 42,
+      "logged_sampler_seed": 4294967295
+    }
+  }
+}

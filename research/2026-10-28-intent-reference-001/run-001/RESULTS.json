@@ -1,0 +1,19 @@
+{
+  "embedding_provider_calls": 0,
+  "model_calls": 0,
+  "native_primary_store_instances": 10,
+  "native_reload_instances": 1,
+  "native_update_attempts": 1,
+  "native_updates": 1,
+  "non_target_records_exact_total": 4,
+  "paid_compute": 0,
+  "passed": true,
+  "planned": 10,
+  "scope": "explicit user-transition/template reference on provided snapshots; no model/held-out/C4 claim",
+  "statuses": {
+    "ABSTAIN": 9,
+    "REPAIRED": 1
+  },
+  "unexpected_embedding_stub_calls": 0,
+  "vocabulary_calls": 0
+}

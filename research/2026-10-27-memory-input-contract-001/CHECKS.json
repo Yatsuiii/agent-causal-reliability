@@ -1,0 +1,38 @@
+{
+  "preflight_lint": {
+    "chunk_id": "29fd1a",
+    "wall_time_seconds": 0.000013035,
+    "exit_code": 0,
+    "original_token_count": 5,
+    "output": "All checks passed!\n"
+  },
+  "preflight_format": {
+    "chunk_id": "124966",
+    "wall_time_seconds": 0.000008306,
+    "exit_code": 0,
+    "original_token_count": 7,
+    "output": "3 files already formatted\n"
+  },
+  "run": {
+    "chunk_id": "c71232",
+    "wall_time_seconds": 0.179907368,
+    "exit_code": 0,
+    "original_token_count": 132,
+    "output": "{\n  \"output\": \"run-001\",\n  \"passed\": true,\n  \"side\": {\n    \"clean\": {\n      \"packets\": 150,\n      \"statuses\": {\n        \"MEMORY_REFERENCES_CLOSED\": 150\n      },\n      \"unresolved_by_field\": {},\n      \"invalid_error_codes\": {}\n    },\n    \"faulty\": {\n      \"packets\": 150,\n      \"statuses\": {\n        \"MEMORY_REFERENCES_CLOSED\": 144,\n        \"UNRESOLVED_MEMORY_REFERENCES\": 6\n      },\n      \"unresolved_by_field\": {\n        \"used_ids\": 35,\n        \"invalidated_memory_ids\": 4\n      },\n      \"invalid_error_codes\": {}\n    }\n  }\n}\n"
+  },
+  "final_lint": {
+    "chunk_id": "de11e9",
+    "wall_time_seconds": 0.00001088,
+    "exit_code": 0,
+    "original_token_count": 5,
+    "output": "All checks passed!\n"
+  },
+  "final_format": {
+    "chunk_id": "024f5c",
+    "wall_time_seconds": 0.000013666,
+    "exit_code": 0,
+    "original_token_count": 7,
+    "output": "4 files already formatted\n"
+  },
+  "software_tests": "17 pass; exact reproduction-run unittest output is retained in INDEPENDENT_VALIDATION.json."
+}

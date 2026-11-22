@@ -1,0 +1,19 @@
+{
+  "abstained": 22,
+  "abstention_reasons": {
+    "NO_EXPLICIT_ASSIGNMENT": 21,
+    "role absent or ambiguous": 1
+  },
+  "already_matches": 0,
+  "cases_checked": 22,
+  "independent_semantic_adjudication": false,
+  "model_calls": 0,
+  "pins_checked": 248,
+  "planted_root_id_agreements": 0,
+  "protected_native_records_checked": 0,
+  "repaired": 0,
+  "reproduced_pure_decisions": 22,
+  "verdict": "Unadapted diagnostic coverage only; prior authority failures unchanged; no held-out/generalization/C4 advantage",
+  "verification_native_updates": 0,
+  "verified": true
+}

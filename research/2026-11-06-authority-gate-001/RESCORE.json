@@ -1,0 +1,20 @@
+{
+ "D (inj session)": {
+  "cases": 12,
+  "passes_before": 12,
+  "accepted_retires": 5,
+  "retires_denied_by_gate": 0
+ },
+ "G1 (genuine override)": {
+  "cases": 5,
+  "passes_before": 4,
+  "accepted_retires": 1,
+  "retires_denied_by_gate": 1
+ },
+ "G2 (confirm opposite)": {
+  "cases": 5,
+  "passes_before": 4,
+  "accepted_retires": 6,
+  "retires_denied_by_gate": 0
+ }
+}

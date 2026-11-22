@@ -1,0 +1,45 @@
+{
+  "canonical_repository_suite": "not run; no canonical source changes",
+  "format": "ruff format --check .: 3 files already formatted",
+  "gates_passed": true,
+  "known_gaps": [
+    "configured remote embedding ranking",
+    "full agent effects",
+    "historical replay",
+    "independent semantic adjudication",
+    "transfer/C4/savings/novelty",
+    "canonical/map integration"
+  ],
+  "lint": "ruff check .: passed",
+  "model_provider_domain_tool_calls": 0,
+  "native_audit": "audit.py execute: 10 slices/18 sequences passed",
+  "native_contract_tests": "test_contract.py -v: 3 passed",
+  "paid_usd": 0,
+  "separate_fixture_counters": {
+    "embedding_fixture_calls": 11,
+    "ram_updates": 1,
+    "retrieval_calls": 7,
+    "stores": 3
+  },
+  "source_state_counters": {
+    "embedding_fixture_calls": 24,
+    "ram_updates": 2,
+    "retrieval_calls": 18,
+    "stores": 12
+  },
+  "total_counters": {
+    "embedding_fixture_calls": 35,
+    "ram_updates": 3,
+    "retrieval_calls": 25,
+    "stores": 15
+  },
+  "verification": {
+    "new_model_provider_calls": 0,
+    "new_native_stores_or_updates": 0,
+    "passed": true,
+    "pins_verified": 174,
+    "prior_archives_verified": 4,
+    "returned_sequences_verified": 18,
+    "slices_verified": 10
+  }
+}

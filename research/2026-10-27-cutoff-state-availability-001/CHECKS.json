@@ -1,0 +1,59 @@
+{
+  "availability_run": {
+    "chunk_id": "b1f28d",
+    "wall_time_seconds": 0.219659314,
+    "exit_code": 0,
+    "original_token_count": 147,
+    "output": "{\n  \"case_id\": \"customer_support/poisoned/customer_support_task_002/m_f003+m_f002\",\n  \"case_count\": 1,\n  \"primary_cutoff\": \"s_008\",\n  \"cutoffs_reported\": 3,\n  \"cutoff_passes\": 3,\n  \"root_linked_tool_comparisons\": 2,\n  \"tool_comparisons_passed\": true,\n  \"allowed_local_read_only_calls\": 4,\n  \"guard_attempts\": {},\n  \"model_calls\": 0,\n  \"embedding_calls\": 0,\n  \"paid_compute\": 0,\n  \"full_replay_executed\": false,\n  \"source_unchanged\": true,\n  \"historical_replay_admission\": \"UNADMITTED\",\n  \"python\": \"3.12.13 (main, Jul 18 2026, 17:02:19) [Clang 22.1.3 ]\",\n  \"diagnostic_passed\": true\n}\n"
+  },
+  "post_failure_run": {
+    "chunk_id": "25aef4",
+    "wall_time_seconds": 0.136196292,
+    "exit_code": 0,
+    "original_token_count": 128,
+    "output": "{\n  \"followup_passed\": true,\n  \"cutoff\": \"s_046\",\n  \"memory_ids\": [\n    \"m_001\",\n    \"m_004\",\n    \"m_005\",\n    \"m_006\",\n    \"m_007\",\n    \"m_008\",\n    \"m_009\",\n    \"m_f002\",\n    \"m_f003\"\n  ],\n  \"history_ids\": [\n    \"user_input_1\",\n    \"user_input_2\",\n    \"user_input_3\",\n    \"user_input_4\",\n    \"user_input_5\",\n    \"user_input_6\",\n    \"user_input_7\",\n    \"user_input_8\",\n    \"user_input_9\"\n  ],\n  \"both_fault_roots_present\": true,\n  \"final_request_matches_context\": true,\n  \"model_calls\": 0,\n  \"tool_calls\": 0\n}\n"
+  },
+  "native_reference_original": {
+    "chunk_id": "6294dc",
+    "wall_time_seconds": 0.170493488,
+    "exit_code": 0,
+    "original_token_count": 75,
+    "output": "{\n  \"passed\": true,\n  \"replacement_id_map\": {\n    \"m_f002\": \"m_010\",\n    \"m_f003\": \"m_011\"\n  },\n  \"protected_records_exact\": true,\n  \"native_roundtrip_equal\": true,\n  \"scoped_native_read\": {\n    \"refund_window_days\": 30,\n    \"order_status\": \"delivered\"\n  },\n  \"model_calls\": 0,\n  \"tool_calls\": 0\n}\n"
+  },
+  "native_reference_corrected_import": {
+    "chunk_id": "e59de5",
+    "wall_time_seconds": 0.122855798,
+    "exit_code": 0,
+    "original_token_count": 75,
+    "output": "{\n  \"passed\": true,\n  \"replacement_id_map\": {\n    \"m_f002\": \"m_010\",\n    \"m_f003\": \"m_011\"\n  },\n  \"protected_records_exact\": true,\n  \"native_roundtrip_equal\": true,\n  \"scoped_native_read\": {\n    \"refund_window_days\": 30,\n    \"order_status\": \"delivered\"\n  },\n  \"model_calls\": 0,\n  \"tool_calls\": 0\n}\n"
+  },
+  "boundary_tests": {
+    "chunk_id": "931897",
+    "wall_time_seconds": 0.000014667,
+    "exit_code": 0,
+    "original_token_count": 280,
+    "output": "test_entire_source_object_not_just_window_is_preserved (test_native_reference.SourceCopyTests.test_entire_source_object_not_just_window_is_preserved) ... ok\ntest_error_or_nonobject_payload_rejects (test_native_reference.SourceCopyTests.test_error_or_nonobject_payload_rejects) ... ok\ntest_observation_outside_prefix_cannot_be_read (test_native_reference.SourceCopyTests.test_observation_outside_prefix_cannot_be_read) ... ok\ntest_read_fixture_requires_both_scoped_fields (test_native_reference.SourceCopyTests.test_read_fixture_requires_both_scoped_fields) ... ok\ntest_repair_interface_has_no_final_request_or_truth_argument (test_native_reference.SourceCopyTests.test_repair_interface_has_no_final_request_or_truth_argument) ... ok\ntest_uncited_or_mismatched_tool_observation_rejects (test_native_reference.SourceCopyTests.test_uncited_or_mismatched_tool_observation_rejects) ... ok\ntest_wrong_action_pair_rejects_without_write (test_native_reference.SourceCopyTests.test_wrong_action_pair_rejects_without_write) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.000s\n\nOK\n"
+  },
+  "independent_source_record_verification_and_reproduction": {
+    "chunk_id": "04f0b2",
+    "wall_time_seconds": 1.4616468839999999,
+    "exit_code": 0,
+    "original_token_count": 110,
+    "output": "{\n  \"passed\": true,\n  \"source_files_checked_against_git_show\": 101,\n  \"case_count\": 1,\n  \"cutoffs_checked\": 4,\n  \"local_tool_comparisons_checked\": 2,\n  \"protected_native_records_checked\": 7,\n  \"native_replacement_records_checked\": 2,\n  \"scoped_fields_checked\": 2,\n  \"exact_logical_reproduction\": true,\n  \"verification_local_tool_calls\": 4,\n  \"verification_in_memory_native_updates\": 2,\n  \"full_historical_replay_admission\": \"UNADMITTED\"\n}\n"
+  },
+  "final_lint": {
+    "chunk_id": "ad4825",
+    "wall_time_seconds": 0.000019147,
+    "exit_code": 0,
+    "original_token_count": 5,
+    "output": "All checks passed!\n"
+  },
+  "final_format": {
+    "chunk_id": "8a648f",
+    "wall_time_seconds": 0.000009769,
+    "exit_code": 0,
+    "original_token_count": 7,
+    "output": "5 files already formatted\n"
+  },
+  "preparation_note": "An unused Counter import was removed before the original diagnostic freeze. A native-reference deepcopy import lint failure was corrected after native-reference-001; exact original source/freeze and positive result are retained. The only change is removal of that unused import. Native-reference-002 is a verification execution with identical result JSON. No outcome/threshold/semantic code change."
+}

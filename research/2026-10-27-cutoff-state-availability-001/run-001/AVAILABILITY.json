@@ -1,0 +1,19 @@
+{
+  "full_historical_replay_admission": "UNADMITTED",
+  "historical_external_world_state": "NOT_ESTABLISHED_BY_CURRENT_FIXTURE_AGREEMENT",
+  "independently_recorded_exact_historical_checkpoint": "NOT_OBTAINED_FOR_THIS_CUT",
+  "inventory_search_is_not_proof_no_checkpoint_exists": true,
+  "local_fixture_code_and_catalogs": "AVAILABLE_PINNED",
+  "original_model_provider_revision_rng_or_hidden_state": "NOT_RECONSTRUCTED",
+  "original_retrieval_embeddings_rank_or_cache": "NOT_RECONSTRUCTED",
+  "raw_current_and_prior_user_utterances": "AVAILABLE",
+  "recorded_trace_prefix": "AVAILABLE",
+  "serialized_faulty_final_memories": "AVAILABLE",
+  "supplied_task_session_record_keys": [
+    "domain",
+    "oracle",
+    "session",
+    "task_id"
+  ],
+  "tracked_paths_with_checkpoint_snapshot_or_faulty_mid_in_name": []
+}

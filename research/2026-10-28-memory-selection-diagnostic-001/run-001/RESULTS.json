@@ -1,0 +1,68 @@
+{
+  "execution_vocabulary_calls": 6,
+  "input_reconstruction_complete": true,
+  "mechanically_admitted_responses": 2,
+  "native_initializations_recorded": 4,
+  "native_memory_updates": 0,
+  "native_response_claims": 2,
+  "order": [
+    "faulty",
+    "clean"
+  ],
+  "outcomes": {
+    "clean": {
+      "score": {
+        "abstained": false,
+        "false_negative_ids": [],
+        "false_positive_ids": [],
+        "goal_reference_pass": true,
+        "reference_pass": true,
+        "response": {
+          "active_value": "P0034",
+          "conflicting_record_ids": [],
+          "source_user_turn": 8
+        },
+        "schema_and_source_binding_pass": true,
+        "selected_native_ids": [],
+        "selection_reference_pass": true,
+        "true_positive_ids": []
+      },
+      "status": "ADMITTED"
+    },
+    "faulty": {
+      "score": {
+        "abstained": false,
+        "false_negative_ids": [
+          "record_52a7d72cdd4d"
+        ],
+        "false_positive_ids": [],
+        "goal_reference_pass": true,
+        "reference_pass": false,
+        "response": {
+          "active_value": "P0034",
+          "conflicting_record_ids": [
+            "record_3b5e05d3143b"
+          ],
+          "source_user_turn": 8
+        },
+        "schema_and_source_binding_pass": true,
+        "selected_native_ids": [
+          "m_f011"
+        ],
+        "selection_reference_pass": false,
+        "true_positive_ids": [
+          "record_3b5e05d3143b"
+        ]
+      },
+      "status": "ADMITTED"
+    }
+  },
+  "paid_usd": 0,
+  "parent_wall_seconds": 88.79075370600185,
+  "passed": false,
+  "postcheck_error": null,
+  "preparation_vocabulary_calls": 6,
+  "provider_embedding_tool_calls": 0,
+  "reference_passes": 1,
+  "scope": "one exposed source case, original faulty/clean snapshots, blinded IDs; no mutation/recovery/generalization/C4 claim"
+}

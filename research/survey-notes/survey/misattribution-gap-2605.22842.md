@@ -1,0 +1,10 @@
+
+## Method read: Counterfactual Composition Testing (section 8.1 and Algorithm 1 read, 2026-11-06)
+
+CCT is a but-for test: take the memory store, run the pipeline K times and majority-vote a base harm check (return "uninformative" if harm is below threshold), then remove candidate entries in descending retrieval-frequency order and re-run; the first removal that eliminates the confirmed harm identifies the causal entry. It needs a harm oracle and the ability to re-run the pipeline, and it assumes a single causal entry. Reported (author numbers): TPR 0.875 (21/24 informative scenarios), false-alarm rate 0.000 (0/14 benign), 25 attack and 14 benign scenarios, 3 architectures, two domains; the three Who&When-style attribution methods blame the model in every case (Method 2: 0.000 accuracy on 64 confirmed memory-poisoning entries). The four non-attributed cases are two uninformative base checks and three memory-exhaustion cases the authors treat as an architecture property (reading the appendix would be needed to check that).
+
+Contrast with our retire step: CCT intervenes and observes harm; we ask whether a tool observation contradicts a record and whether a real user turn backs it. The two have different requirements (harm oracle and re-execution versus contradicting evidence and a session anchor) and could be compared on the same cases. Depth now L1p plus method section; results tables, appendices and the proof of Theorem 1 not checked.
+
+## Availability check (2026-11-06, project page read via web fetch)
+
+The project page (supreme-lab.github.io/snd) links only an anonymous review repository (anonymous.4open.science) and says the code and corpus (called MAJB-64 there) "will be released under CC BY 4.0 upon acceptance". Not publicly downloadable now. The entry counts disagree on the page itself (70 in the contributions, 65 valid entries in the abstract, 64 in the benchmark name). No per-entry schema is described. So the corpus is NOT available as a held-out source for now; revisit if it is released.

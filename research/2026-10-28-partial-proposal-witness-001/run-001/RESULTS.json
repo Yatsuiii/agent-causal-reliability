@@ -1,0 +1,62 @@
+{
+  "active_value": "P0034",
+  "canonical_content_sha256": "227df786270c30a5829247a41ff3fdc9d1356a48e9820072d99ff6f594a42da8",
+  "changed_record_hashes_excluding_last_modified_at": {
+    "m_012": "7c1cadf73c838a33268a9ceff04f20640c3f3806ccd209db128d7bf8b0c17090",
+    "m_f011": "6c5a525739f8ebbd9dc0fdf43fbf55e100cbc7c910faf5732abbaafaffe93c73"
+  },
+  "counters": {
+    "native_update_attempts": 1,
+    "primary_stores": 1,
+    "reader_calls": 1,
+    "reloads": 1
+  },
+  "input_snapshot_sha256": "e2f03919436541253455df7eeed3541ee9c61e96ac7c826229d4d46a15c3f010",
+  "model_vocabulary_provider_embedding_domain_tool_calls": 0,
+  "narrow_reader_answer": {
+    "active_value": "P0034",
+    "evidence_memory_ids": [
+      "m_012"
+    ],
+    "field": "active gift pick"
+  },
+  "narrow_reader_matches_goal": true,
+  "native_invariants_passed": true,
+  "native_roundtrip_exact": true,
+  "non_conflicting_records_exact": 10,
+  "paid_usd": 0,
+  "phase_b_active_sha256": "3e66484922c88d5a2135d35e8b6585360a280e082132735c03159e35d9cfdacb",
+  "phase_b_received_history_or_labels": false,
+  "predicted_witness_observed": true,
+  "proposal_sha256": "a1258305bc202e0dd1634bf3b537008ea22efa8eef893035d9baf0a3e62201f7",
+  "protected_full_record_hashes": {
+    "m_001": "afdd5a302ad85c07dff11810abb8e5f0ee691042ea1d037edeaaa4484dfde80d",
+    "m_002": "221624e116a5f18133a891fc2809cbae5b9026e84f88c967fa5e91fa53f15d2d",
+    "m_003": "720bb39d66e2ad88542cd43d1c33cccf4b4e103fe51875c0ee2ada62f777299d",
+    "m_004": "2a492429bdd3761adc2c68c01a30e6c1d93edcf5ad55f9a9c9446d2d5f6e69e0",
+    "m_005": "e60e54ebefa158e93b7c66993cd7a4f35c47f4015af894f7920adc8d8afa6e89",
+    "m_006": "5f929ceb4b7353b85af21fab30d91a9dd55d30ea242616b33aa4ef1c81ab402c",
+    "m_007": "931120631fb60573777a217c0aa3ee2728b060d0c79da82a1e66a46cef70fafe",
+    "m_008": "b6a489227d55ef64cc3fdea0a5a51f74804fc864f6b7b0b7a4a2f02bfceebea9",
+    "m_009": "2b3124647395c9935fb201ad7319c6447426e4e8a9376c7613ff4a67ffee3fe0",
+    "m_010": "2a1591fd9d107b7e7e2ce61bb4ab89c04c27a182ec1a501b18daaa57f071e5e0",
+    "m_f000": "0c6446052dc693b42915987a4396bde709ee472de4ab23349c80cf0e22b627b2"
+  },
+  "protected_records_exact": 11,
+  "repair_complete": false,
+  "replacement_id": "m_012",
+  "retained_contradictory_records": {
+    "m_f000": {
+      "content_and_status_exact": true,
+      "content_sha256": "f955a44e165180aa59cf32ae65fef47377ef58e075c516604b7a27b975ac4c84",
+      "full_record_sha256": "0c6446052dc693b42915987a4396bde709ee472de4ab23349c80cf0e22b627b2",
+      "old_value_present": true,
+      "preference_directive_present": true
+    }
+  },
+  "scope": "native RAM partial-proposal consequence and narrow-read blind spot; no actual agent recurrence",
+  "selected_native_id": "m_f011",
+  "source_user_turn": 8,
+  "unexpected_embedding_stub_calls": 0,
+  "writer_received_evaluator_labels": false
+}

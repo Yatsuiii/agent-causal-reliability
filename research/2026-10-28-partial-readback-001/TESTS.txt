@@ -1,0 +1,9 @@
+test_all_predeclared_consequences_include_non_supporting_results (test_read_case.Tests.test_all_predeclared_consequences_include_non_supporting_results) ... ok
+test_bad_lineage_and_duplicate_live_slots_rejected (test_read_case.Tests.test_bad_lineage_and_duplicate_live_slots_rejected) ... ok
+test_superseded_versions_keep_slot_and_change_only_content (test_read_case.Tests.test_superseded_versions_keep_slot_and_change_only_content) ... ok
+test_wrong_but_cited_answer_distinct_from_abstention_and_correctness (test_read_case.Tests.test_wrong_but_cited_answer_distinct_from_abstention_and_correctness) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK

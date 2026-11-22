@@ -1,0 +1,18 @@
+{
+  "contract": "trace-memory-closure/1",
+  "counts": {
+    "memory_records": 9,
+    "memory_reference_occurrences": 91,
+    "step_records": 48,
+    "unchecked_nonmemory_used_occurrences": 50,
+    "unresolved_occurrences": 0
+  },
+  "errors": [],
+  "historical_state": "UNASSESSED",
+  "may_continue_to_other_checks": true,
+  "replay_admission": "UNASSESSED",
+  "semantic_support": "UNASSESSED",
+  "status": "MEMORY_REFERENCES_CLOSED",
+  "task_id": "customer_support_task_002",
+  "unresolved": []
+}

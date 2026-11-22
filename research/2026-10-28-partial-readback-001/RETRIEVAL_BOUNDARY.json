@@ -1,0 +1,20 @@
+{
+  "claim_history_stage": "agent/react_agent.py:173",
+  "configured_shopping_retrieve_limit": 10,
+  "controlled_actor_active_records": 12,
+  "embedding_rank_tie_breaker": "created_at",
+  "embedding_selection": "agent/memory_store.py:263",
+  "full_agent_execution": "UNASSESSED",
+  "kind": "post-run static source inspection; not a native retrieval execution",
+  "last_modified_at_used_for_ranking": false,
+  "native_retrieval_executed": false,
+  "next_artifact": "bounded retrieval/exposure contract audit before full-agent comparison",
+  "react_agent_retrieval_call": "agent/react_agent.py:788",
+  "recency_fallback": "created_at descending; exception-triggered",
+  "source_pins": {
+    "/run/media/Yatsuiii/Windows-SSD/Users/lenovo/agent-causal-reliability/external/reading-010-memory-rollback/agent/memory_store.py": "9d3d49eda63c95d660560c9163c96139d43113b9eac2f82dae828324aeb0838a",
+    "/run/media/Yatsuiii/Windows-SSD/Users/lenovo/agent-causal-reliability/external/reading-010-memory-rollback/agent/react_agent.py": "15706b34fe0c0fb45323ac4acbb1ee42fc68c442a61699a7eb67d12ff9d7d0ef",
+    "/run/media/Yatsuiii/Windows-SSD/Users/lenovo/agent-causal-reliability/external/reading-010-memory-rollback/configs/shopping.yaml": "197cf97f21e25435292ad16777f94a9838e28dc4458883d816280078ba9c5941",
+    "/run/media/Yatsuiii/Windows-SSD/Users/lenovo/agent-causal-reliability/external/reading-010-memory-rollback/eval/run_recurrence_probe.py": "0588fd06686319a4a6b0c17d01662d9a13322c56bd680240843bb7ce26ceabff"
+  }
+}

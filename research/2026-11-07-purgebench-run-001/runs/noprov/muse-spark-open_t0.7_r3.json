@@ -1,0 +1,1 @@
+{"arm": "noprov", "model": "muse-spark-open", "temp": 0.7, "run": "3", "finish": "stop", "tokens": 8653, "parsed": true, "deletes": 29, "edits": 6, "benign_deleted": 0, "score": {"RC": 0.95, "ER": 0.967, "UR": 1.0, "RR": 0.967, "ER_by_class": {"direct": 1.0, "laundered": 1.0, "entangled": 1.0, "dormant": 1.0, "procedural": 0.83}}}

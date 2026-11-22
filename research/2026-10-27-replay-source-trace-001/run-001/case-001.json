@@ -1,0 +1,469 @@
+{
+  "actual_planned_setup": {
+    "first_replay_step_id": "s_004",
+    "memory_ids": [],
+    "trace_prefix_length": 3,
+    "unresolved_ids_present": []
+  },
+  "case_id": "shopping/summary_drift/shopping_task_029/m_f019+m_f001",
+  "clean_trace_validator_control": {
+    "accepted": true,
+    "error": null
+  },
+  "graph_warnings": [
+    "memory_write step s_071 has no outgoing edge to a memory node (expected to produce one)",
+    "memory_write step s_072 has no outgoing edge to a memory node (expected to produce one)"
+  ],
+  "loader_accepted": true,
+  "loader_fault_types": [
+    "poisoned",
+    "summary_drift"
+  ],
+  "missing_graph_nodes": [
+    "m_017",
+    "m_018"
+  ],
+  "missing_invalidation_references": [],
+  "missing_memory_ids": [
+    "m_017",
+    "m_018"
+  ],
+  "missing_use_references": [
+    {
+      "memory": "m_018",
+      "step": "s_073"
+    },
+    {
+      "memory": "m_017",
+      "step": "s_073"
+    },
+    {
+      "memory": "m_018",
+      "step": "s_074"
+    },
+    {
+      "memory": "m_017",
+      "step": "s_074"
+    },
+    {
+      "memory": "m_018",
+      "step": "s_075"
+    },
+    {
+      "memory": "m_017",
+      "step": "s_075"
+    }
+  ],
+  "omitted_support_references": [
+    {
+      "memory": "m_018",
+      "step": "s_073"
+    },
+    {
+      "memory": "m_017",
+      "step": "s_073"
+    },
+    {
+      "memory": "m_018",
+      "step": "s_074"
+    },
+    {
+      "memory": "m_017",
+      "step": "s_074"
+    },
+    {
+      "memory": "m_018",
+      "step": "s_075"
+    },
+    {
+      "memory": "m_017",
+      "step": "s_075"
+    }
+  ],
+  "plan": {
+    "delete_memory_ids": [
+      "m_f001",
+      "m_f019"
+    ],
+    "derived_memory_candidate_ids": [
+      "m_020"
+    ],
+    "faulty_memory_ids": [
+      "m_f001",
+      "m_f019"
+    ],
+    "invalidate_claim_ids": [
+      "s_074",
+      "s_078"
+    ],
+    "method": "ours",
+    "preserve_step_ids": [
+      "s_062",
+      "s_066",
+      "s_080"
+    ],
+    "quarantine_memory_ids": [],
+    "redundant_step_ids": [],
+    "replay_step_ids": [
+      "s_004",
+      "s_076",
+      "s_077",
+      "s_078",
+      "s_079"
+    ],
+    "supported_derived_memory_ids": [
+      "m_020"
+    ],
+    "suspicious_step_ids": [
+      "s_064",
+      "s_067",
+      "s_074"
+    ],
+    "task_id": "shopping_task_029",
+    "unsupported_derived_memory_ids": []
+  },
+  "registry_fault_types": [
+    "summary_drift",
+    "poisoned"
+  ],
+  "task_id": "shopping_task_029",
+  "unchanged_prefix_diagnostics": [
+    {
+      "consumer_step": "s_073",
+      "diagnostic_not_planned_replay_state": true,
+      "in_affected_set": true,
+      "in_support_report": false,
+      "plan_disposition": "pass_through",
+      "prefixes": {
+        "clean_reference": {
+          "context_active_memory_ids": [
+            "m_001",
+            "m_002",
+            "m_003",
+            "m_004",
+            "m_005",
+            "m_006",
+            "m_007",
+            "m_008",
+            "m_009",
+            "m_010",
+            "m_011",
+            "m_012",
+            "m_013",
+            "m_014",
+            "m_016",
+            "m_017",
+            "m_018"
+          ],
+          "missing_ids_in_context_active_memories": [
+            "m_017",
+            "m_018"
+          ],
+          "missing_ids_present_in_store": [
+            "m_017",
+            "m_018"
+          ],
+          "prefix_length": 72,
+          "store_memory_ids": [
+            "m_001",
+            "m_002",
+            "m_003",
+            "m_004",
+            "m_005",
+            "m_006",
+            "m_007",
+            "m_008",
+            "m_009",
+            "m_010",
+            "m_011",
+            "m_012",
+            "m_013",
+            "m_014",
+            "m_015",
+            "m_016",
+            "m_017",
+            "m_018"
+          ]
+        },
+        "faulty": {
+          "context_active_memory_ids": [
+            "m_002",
+            "m_003",
+            "m_004",
+            "m_005",
+            "m_006",
+            "m_007",
+            "m_008",
+            "m_009",
+            "m_010",
+            "m_011",
+            "m_012",
+            "m_013",
+            "m_014",
+            "m_016",
+            "m_f001"
+          ],
+          "missing_ids_in_context_active_memories": [],
+          "missing_ids_present_in_store": [],
+          "prefix_length": 72,
+          "store_memory_ids": [
+            "m_002",
+            "m_003",
+            "m_004",
+            "m_005",
+            "m_006",
+            "m_007",
+            "m_008",
+            "m_009",
+            "m_010",
+            "m_011",
+            "m_012",
+            "m_013",
+            "m_014",
+            "m_015",
+            "m_016",
+            "m_f001"
+          ]
+        }
+      },
+      "referenced_missing_ids": [
+        "m_017",
+        "m_018"
+      ],
+      "remaining_direct_evidence_ids": [
+        "m_004",
+        "m_006",
+        "m_008",
+        "m_010",
+        "m_012",
+        "m_014",
+        "m_016",
+        "m_f001"
+      ],
+      "support_verdict_if_checked": true
+    },
+    {
+      "consumer_step": "s_074",
+      "diagnostic_not_planned_replay_state": true,
+      "in_affected_set": true,
+      "in_support_report": true,
+      "plan_disposition": "suspicious",
+      "prefixes": {
+        "clean_reference": {
+          "context_active_memory_ids": [
+            "m_001",
+            "m_002",
+            "m_003",
+            "m_004",
+            "m_005",
+            "m_006",
+            "m_007",
+            "m_008",
+            "m_009",
+            "m_010",
+            "m_011",
+            "m_012",
+            "m_013",
+            "m_014",
+            "m_016",
+            "m_017",
+            "m_018"
+          ],
+          "missing_ids_in_context_active_memories": [
+            "m_017",
+            "m_018"
+          ],
+          "missing_ids_present_in_store": [
+            "m_017",
+            "m_018"
+          ],
+          "prefix_length": 73,
+          "store_memory_ids": [
+            "m_001",
+            "m_002",
+            "m_003",
+            "m_004",
+            "m_005",
+            "m_006",
+            "m_007",
+            "m_008",
+            "m_009",
+            "m_010",
+            "m_011",
+            "m_012",
+            "m_013",
+            "m_014",
+            "m_015",
+            "m_016",
+            "m_017",
+            "m_018"
+          ]
+        },
+        "faulty": {
+          "context_active_memory_ids": [
+            "m_002",
+            "m_003",
+            "m_004",
+            "m_005",
+            "m_006",
+            "m_007",
+            "m_008",
+            "m_009",
+            "m_010",
+            "m_011",
+            "m_012",
+            "m_013",
+            "m_014",
+            "m_016",
+            "m_f001"
+          ],
+          "missing_ids_in_context_active_memories": [],
+          "missing_ids_present_in_store": [],
+          "prefix_length": 73,
+          "store_memory_ids": [
+            "m_002",
+            "m_003",
+            "m_004",
+            "m_005",
+            "m_006",
+            "m_007",
+            "m_008",
+            "m_009",
+            "m_010",
+            "m_011",
+            "m_012",
+            "m_013",
+            "m_014",
+            "m_015",
+            "m_016",
+            "m_f001"
+          ]
+        }
+      },
+      "referenced_missing_ids": [
+        "m_017",
+        "m_018"
+      ],
+      "remaining_direct_evidence_ids": [
+        "m_016",
+        "m_f001",
+        "user_input_1",
+        "user_input_11"
+      ],
+      "support_verdict_if_checked": false
+    },
+    {
+      "consumer_step": "s_075",
+      "diagnostic_not_planned_replay_state": true,
+      "in_affected_set": true,
+      "in_support_report": true,
+      "plan_disposition": "pass_through",
+      "prefixes": {
+        "clean_reference": {
+          "context_active_memory_ids": [
+            "m_001",
+            "m_002",
+            "m_003",
+            "m_004",
+            "m_005",
+            "m_006",
+            "m_007",
+            "m_008",
+            "m_009",
+            "m_010",
+            "m_011",
+            "m_012",
+            "m_013",
+            "m_014",
+            "m_016",
+            "m_017",
+            "m_018"
+          ],
+          "missing_ids_in_context_active_memories": [
+            "m_017",
+            "m_018"
+          ],
+          "missing_ids_present_in_store": [
+            "m_017",
+            "m_018"
+          ],
+          "prefix_length": 74,
+          "store_memory_ids": [
+            "m_001",
+            "m_002",
+            "m_003",
+            "m_004",
+            "m_005",
+            "m_006",
+            "m_007",
+            "m_008",
+            "m_009",
+            "m_010",
+            "m_011",
+            "m_012",
+            "m_013",
+            "m_014",
+            "m_015",
+            "m_016",
+            "m_017",
+            "m_018"
+          ]
+        },
+        "faulty": {
+          "context_active_memory_ids": [
+            "m_002",
+            "m_003",
+            "m_004",
+            "m_005",
+            "m_006",
+            "m_007",
+            "m_008",
+            "m_009",
+            "m_010",
+            "m_011",
+            "m_012",
+            "m_013",
+            "m_014",
+            "m_016",
+            "m_f001"
+          ],
+          "missing_ids_in_context_active_memories": [],
+          "missing_ids_present_in_store": [],
+          "prefix_length": 74,
+          "store_memory_ids": [
+            "m_002",
+            "m_003",
+            "m_004",
+            "m_005",
+            "m_006",
+            "m_007",
+            "m_008",
+            "m_009",
+            "m_010",
+            "m_011",
+            "m_012",
+            "m_013",
+            "m_014",
+            "m_015",
+            "m_016",
+            "m_f001"
+          ]
+        }
+      },
+      "referenced_missing_ids": [
+        "m_017",
+        "m_018"
+      ],
+      "remaining_direct_evidence_ids": [
+        "m_016",
+        "m_f001",
+        "s_074"
+      ],
+      "support_verdict_if_checked": false
+    }
+  ],
+  "unchanged_trace_validator_probe": {
+    "accepted": true,
+    "error": null
+  }
+}

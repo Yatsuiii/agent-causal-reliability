@@ -1,0 +1,13 @@
+test_deadline_forces_only_owned_child_and_leaves_other_child_alive (test_readback.OwnedProcessTests.test_deadline_forces_only_owned_child_and_leaves_other_child_alive) ... ok
+test_resource_failure_stops_owned_child (test_readback.OwnedProcessTests.test_resource_failure_stops_owned_child) ... ok
+test_complete_transport_and_scoped_fields (test_readback.ScoringTests.test_complete_transport_and_scoped_fields) ... ok
+test_duplicate_keys_cannot_be_collapsed_into_a_pass (test_readback.ScoringTests.test_duplicate_keys_cannot_be_collapsed_into_a_pass) ... ok
+test_exit_zero_without_eog_is_not_completed (test_readback.ScoringTests.test_exit_zero_without_eog_is_not_completed) ... ok
+test_extra_keys_or_boolean_window_or_invisible_citation_reject (test_readback.ScoringTests.test_extra_keys_or_boolean_window_or_invisible_citation_reject) ... ok
+test_usage_mismatch_or_missing_resource_evidence_fails_transport (test_readback.ScoringTests.test_usage_mismatch_or_missing_resource_evidence_fails_transport) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.608s
+
+OK
+

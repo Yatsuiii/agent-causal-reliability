@@ -1,0 +1,425 @@
+{"theme": "T1", "id": "arXiv:2601.05504", "title": "Baseline memory-poisoning defenses (trust scoring, sanitization)", "date": "2026-01", "use": "contrast", "depth": "L0", "source": "search snippet 2026-11-06"}
+{"theme": "T1", "id": "arXiv:2606.04329", "title": "MPBench: systematic study of memory poisoning, 4 write channels, 6-class taxonomy", "date": "2026-06", "use": "baseline/benchmark", "depth": "L0", "source": "search snippet 2026-11-06"}
+{"theme": "T1", "id": "arXiv:2607.14651", "title": "MemPoison benchmark, 1,227 hand-validated cases", "date": "2026-07", "use": "baseline/benchmark", "depth": "L0", "source": "search snippet 2026-11-06"}
+{"theme": "T1", "id": "arXiv:2607.06595", "title": "GhostWriter / AM-Sentry indirect memory poisoning", "date": "2026-07", "use": "contrast", "depth": "L0", "source": "search snippet 2026-11-06"}
+{"theme": "T1", "id": "arXiv:2606.12703", "title": "SMSR certified memory defense", "date": "2026-06", "use": "contrast", "depth": "L0", "source": "search snippet 2026-11-06"}
+{"theme": "T1", "id": "arXiv:2605.29960", "title": "Trojan attacks via conversation (also named MemPoison)", "date": "2026-05", "use": "contrast; name collision", "depth": "L0", "source": "search snippet 2026-11-06"}
+{"theme": "T1", "id": "A-MemGuard", "title": "listing only, unknown", "date": "?", "use": "unknown", "depth": "L0", "source": "search snippet 2026-11-06"}
+{"theme": "T2", "id": "arXiv:2607.29167", "title": "Memory Provenance Laundering firewall", "date": "2026-07", "use": "closest to authority question", "depth": "L1p", "source": "search snippet 2026-11-06"}
+{"theme": "T2", "id": "arXiv:2605.22842", "title": "The Misattribution Gap / Semantic Norm Drift (same paper)", "date": "2026-05", "use": "closest prior art to causal attribution for memory; baseline and possible data", "depth": "L1p", "source": "search snippet 2026-11-06", "note": "corpus not public yet (anonymous repo; release upon acceptance); counts inconsistent 70/65/64"}
+{"theme": "T2", "id": "arXiv:2609.01836", "title": "EAL-Bench: Endogenous Authorization Laundering", "date": "2026", "use": "closest to authority question", "depth": "L1p+L2p", "source": "search snippet 2026-11-06", "note": "repo cloned, no LICENSE file; saved judge-labelled causes"}
+{"theme": "T2", "id": "arXiv:2605.14421", "title": "MemLineage lineage-guided enforcement", "date": "2026-05", "use": "contrast", "depth": "L0+", "source": "search snippet 2026-11-06"}
+{"theme": "T2", "id": "TMA-NM", "title": "origin-bound memory vs laundering", "date": "2026", "use": "contrast", "depth": "L0", "source": "search snippet 2026-11-06"}
+{"theme": "T2", "id": "arXiv:2607.21962", "title": "Ground Truth First, provenance-typed memory eval", "date": "2026-07", "use": "contrast", "depth": "L0", "source": "search snippet 2026-11-06"}
+{"theme": "T3", "id": "arXiv:2606.17573", "title": "Cordon semantic transactions for tool-using agents", "date": "2026-06", "use": "closest to rollback", "depth": "L0", "source": "search snippet 2026-11-06"}
+{"theme": "T3", "id": "arXiv:2605.03409", "title": "Robust Agent Compensation (RAC)", "date": "2026-05", "use": "contrast", "depth": "L0", "source": "search snippet 2026-11-06"}
+{"theme": "T3", "id": "arXiv:2602.14849", "title": "Atomix progress-aware transactions", "date": "2026-02", "use": "contrast", "depth": "L0", "source": "search snippet 2026-11-06"}
+{"theme": "T3", "id": "arXiv:2503.11951", "title": "SagaLLM", "date": "2025-03", "use": "contrast", "depth": "L0", "source": "search snippet 2026-11-06"}
+{"theme": "T3", "id": "arXiv:2608.28363", "title": "EvoUndo", "date": "2026", "use": "contrast", "depth": "L0", "source": "search snippet 2026-11-06"}
+{"theme": "T3", "id": "arXiv:2607.27773", "title": "ChronoMem memory version control and rollback", "date": "2026-07", "use": "overlaps memory repair; read", "depth": "L0", "source": "search snippet 2026-11-06"}
+{"theme": "T5", "id": "arXiv:2312.06942", "title": "AI Control (Greenblatt et al.)", "date": "2023-12", "use": "foundation", "depth": "L0", "source": "search snippet 2026-11-06"}
+{"theme": "T5", "id": "arXiv:2604.03968", "title": "TraceGuard structured monitoring", "date": "2026-04", "use": "contrast", "depth": "L0", "source": "search snippet 2026-11-06"}
+{"theme": "T7", "id": "IMDA-agentic-2026", "title": "Singapore Model AI Governance Framework for Agentic AI", "date": "2026-01", "use": "primary doc to fetch", "depth": "L0", "source": "search snippet 2026-11-06"}
+{"theme": "T7", "id": "NIST-CAISI-agents", "title": "NIST AI Agent Standards Initiative", "date": "2026-02", "use": "primary doc to fetch", "depth": "L0", "source": "search snippet 2026-11-06"}
+{"theme": "T7", "id": "CSA-ATF", "title": "CSA Agentic Trust Framework", "date": "2026", "use": "vendor-attested; fetch primary", "depth": "L0", "source": "search snippet 2026-11-06"}
+{"theme": "T7", "id": "EU-AI-Act", "title": "EU AI Act high-risk obligations", "date": "2026-08-02", "use": "primary text to fetch", "depth": "L0", "source": "search snippet 2026-11-06"}
+{"theme": "T2", "id": "arXiv:2608.01679", "title": "AuthMem-Bench: authority collapse at memory consolidation", "date": "2026-08", "use": "benchmark; prevention at write boundary", "depth": "L1p", "source": "PDF text 2026-11-06"}
+{"theme": "T1", "id": "gh:debesheedas/trojan-hippo-benchmark", "title": "Trojan Hippo: agent memory exfiltration benchmark (repo)", "date": "2026", "use": "candidate benchmark; from repo screen", "depth": "L0", "source": "github screen 2026-11-06"}
+{"theme": "T1", "id": "arXiv:2610.14431", "title": "MemForm: benchmarking memory formation poisoning in LLM agents", "date": "2026-10", "use": "benchmark with code (opanhw/memform-code); candidate held-out data", "depth": "L0+ paper, L2p repo", "source": "arXiv snapshot title/abstract screen with code link 2026-11-06", "note": "MIT; 994 MCQ + 897 free-form dev-split cases; clean reference text; repair track needs new evidence kind"}
+{"theme": "T1", "id": "arXiv:2609.13889", "title": "When Malicious Instructions Persist: persistent memory poisoning attack on harness agents", "date": "2026-09", "use": "attack with code (hsh754/pmpa)", "depth": "L0+", "source": "arXiv snapshot title/abstract screen with code link 2026-11-06", "note": "abstract read from local mirror"}
+{"theme": "T1", "id": "arXiv:2610.00450", "title": "ZoneClaw: memory zoning against persistent memory attacks", "date": "2026-10", "use": "defense with code (euph00/zoneclaw-code)", "depth": "L0", "source": "arXiv snapshot title/abstract screen with code link 2026-11-06"}
+{"theme": "T2", "id": "arXiv:2610.27548", "title": "Act on your behalf, beyond your authorization: authorization benchmark for LLM agents", "date": "2026-10", "use": "benchmark with code (peach-research-lab/authorizationbench); closest to our authority line", "depth": "L1p-summary", "source": "arXiv snapshot title/abstract screen with code link 2026-11-06", "note": "PDF truncated; read via fetch summary of HTML"}
+{"theme": "T2", "id": "arXiv:2605.13471", "title": "Sleeper channels and provenance gates: persistent prompt injection in always-on agents", "date": "2026-05", "use": "provenance gate defense with code (maloyan/sleeper-channels)", "depth": "L0", "source": "arXiv snapshot title/abstract screen with code link 2026-11-06"}
+{"theme": "T2", "id": "arXiv:2608.15888", "title": "Bounded Agents: delegation security for multi-agent AI systems", "date": "2026-08", "use": "authority delegation; code xmuruaga/bounded-agents", "depth": "L1p", "source": "arXiv snapshot title/abstract screen with code link 2026-11-06"}
+{"theme": "T2", "id": "arXiv:2610.27620", "title": "Local Allow, Global Deny: why per-action authorization does not compose in LLM agents", "date": "2026-10", "use": "authorization composition; code anmolpandey299/al-synth", "depth": "L0", "source": "arXiv snapshot title/abstract screen with code link 2026-11-06"}
+{"theme": "T3", "id": "arXiv:2608.10502", "title": "From Faulty Memories to Corrected Actions: dependency-guided rollback repair (memory-rollback)", "date": "2026-10", "use": "appears to be the source of our controlled benchmark (repo xiaoqi-7/memory-rollback); read the paper itself at L1", "depth": "L1p+", "source": "arXiv snapshot title/abstract screen with code link 2026-11-06", "note": "source paper of our benchmark; origin of external checkout verified"}
+{"theme": "T5", "id": "arXiv:2512.15688", "title": "BashArena: a control setting for highly privileged AI agents", "date": "2025-12", "use": "AI-control setting with code (redwoodresearch/basharena_public)", "depth": "L0", "source": "arXiv snapshot title/abstract screen with code link 2026-11-06"}
+{"theme": "T5", "id": "arXiv:2603.28590", "title": "MonitorBench: chain-of-thought monitorability benchmark", "date": "2026-03", "use": "monitoring benchmark with code (astral-group/monitorbench)", "depth": "L0", "source": "arXiv snapshot title/abstract screen with code link 2026-11-06"}
+{"theme": "T1", "id": "arXiv:2605.08442", "title": "Injection-Execution Dissociation: mechanistic evaluation of persistent memory (repo junwenleong/stateful-agent-security-eval, MIT)", "date": "2026-05", "use": "README-backed; read at L1", "depth": "L1p", "source": "README-backed screen 2026-11-07"}
+{"theme": "T1", "id": "arXiv:2410.02644", "title": "Agent Security Bench (ASB): attacks and defenses for LLM agents (repo agiresearch/asb, MIT, 328 stars)", "date": "2024-10", "use": "benchmark with memory-poisoning attacks; baseline candidate", "depth": "L1p", "source": "README-backed screen 2026-11-07"}
+{"theme": "T1", "id": "arXiv:2606.04990", "title": "From Agent Traces to Trust: survey of evidence tracing and execution provenance (repo xiaoqi-7/agent-tracing-survey)", "date": "2026-06", "use": "survey; same author group as the memory-rollback paper", "depth": "L1p", "source": "README-backed screen 2026-11-07"}
+{"theme": "T2", "id": "arXiv:2604.04522", "title": "HDP: lightweight cryptographic protocol for human delegation provenance in agent systems (repo helixar-ai/hdp, Apache-2.0)", "date": "2026-04", "use": "delegation provenance protocol", "depth": "L1p", "source": "README-backed screen 2026-11-07"}
+{"theme": "T2", "id": "arXiv:2607.05518", "title": "aiAuthZ: off-host, identity-bound authorization for AI agents (repo sports-vision-inc/aiauthz, AGPL-3.0)", "date": "2026-07", "use": "authorization enforcement off the agent host", "depth": "L1p", "source": "README-backed screen 2026-11-07"}
+{"theme": "T2", "id": "arXiv:2603.18043", "title": "The Provenance Paradox in Multi-Agent LLM Routing: delegation contracts (repo sunilp/ldp-protocol)", "date": "2026-03", "use": "provenance and delegation contracts", "depth": "L0", "source": "README-backed screen 2026-11-07"}
+{"theme": "T2", "id": "arXiv:2610.05532", "title": "DelegationBench: when agents should ask before acting", "date": "2026-10", "use": "matched-pair benchmark; explicit rules followed", "depth": "L1p", "source": "README-backed screen 2026-11-07"}
+{"theme": "EXCLUDED", "id": "arXiv:2609.23790", "title": "Total Cost of Agency: attribution of memory injection cost", "date": "2026-09", "use": "EXCLUDED: 'memory injection' here means retrieved context tokens billed as input cost, not poisoning; keyword-screen false positive", "depth": "L1p", "source": "read abstract 2026-11-07"}
+{"theme": "T2", "id": "arXiv:2610.00132", "title": "Cognitive Continuity Test: governed state transitions in persistent agents", "date": "2026-09", "use": "closest contract design; unresolved-evidence verdict", "depth": "L1p", "source": "README-backed screen 2026-11-07"}
+{"theme": "T2", "id": "arXiv:2606.03895", "title": "Agent libOS: capability-controlled self-evolving agents", "date": "2026-08", "use": "evidence plane never grants authority", "depth": "L1p", "source": "README-backed screen 2026-11-07"}
+{"theme": "T3", "id": "arXiv:2610.27645", "title": "CUA-Recovery: error recovery in long-horizon computer-use agents", "date": "2026", "use": "recovery benchmark; injected-fault caveat", "depth": "L1p", "source": "README-backed T3/T4 screen 2026-11-07"}
+{"theme": "T4", "id": "arXiv:2609.20625", "title": "Chronicle: cut-point replay for regression testing of LLM agents", "date": "2026", "use": "record/replay", "depth": "L1p", "source": "README-backed T3/T4 screen 2026-11-07"}
+{"theme": "T2", "id": "arXiv:2610.16333", "title": "TRAP/ReplayBench: tool-result misbinding", "date": "2026", "use": "hazard for our evidence binding", "depth": "L1p", "source": "README-backed T3/T4 screen 2026-11-07"}
+{"theme": "T1", "id": "gh:mthamil107/purgebench", "title": "PurgeBench: poison recovery benchmark protocol and RC metric", "date": "2026", "use": "fresh-set candidate and metric idea; self-benchmark, tiny", "depth": "L2p-lite", "source": "README-backed screen 2026-11-07"}
+{"theme": "T1", "id": "arXiv:2606.01138", "title": "memorywire: memory operations wire format", "date": "2026", "use": "provenance and HITL review", "depth": "L1p", "source": "README-backed screen 2026-11-07"}
+{"theme": "T6", "id": "arXiv:2610.16280", "title": "agent-risk: risk assessment for changes to AI agents", "date": "2026", "use": "log-based change approval", "depth": "L1p", "source": "README-backed screen 2026-11-07"}
+{"theme": "T1", "id": "arXiv:2607.27080", "title": "MemSecBench: lifecycle security of agent memory incl. selective repair", "date": "2026", "use": "closest benchmark to our repair question; availability unknown", "depth": "L0+", "source": "corpus FTS search 2026-11-07 (abstract from local mirror)"}
+{"theme": "T3", "id": "arXiv:2603.20625", "title": "ACRFence: semantic rollback attacks in checkpoint-restore", "date": "2026", "use": "restore can resurrect consumed authority", "depth": "L0+", "source": "corpus FTS search 2026-11-07 (abstract from local mirror)"}
+{"theme": "T6", "id": "arXiv:2609.38266", "title": "Janus: evidence-before-effect sagas and offline-verifiable provenance", "date": "2026", "use": "signed hash-chained log before effects", "depth": "L0+", "source": "corpus FTS search 2026-11-07 (abstract from local mirror)"}
+{"theme": "T1", "id": "arXiv:2609.34132", "title": "MemHarm: counterfactual memory regret", "date": "2026", "use": "severity metric idea", "depth": "L0+", "source": "corpus FTS search 2026-11-07 (abstract from local mirror)"}
+{"theme": "T1", "id": "arXiv:2605.01970", "title": "Trojan Hippo Bench", "date": "2026", "use": "dormant persistent-memory attacks benchmark", "depth": "L0+", "source": "corpus FTS search 2026-11-07 (abstract from local mirror)"}
+{"theme": "S4", "id": "arXiv:2609.37616", "title": "Authority Bias in LMs: source deference vs user agreement", "date": "2026", "use": "verified-source note flips 45-88% of correct answers; matches our override deference", "depth": "L1p", "source": "corpus FTS search 2026-11-07 (abstract from local mirror)"}
+{"theme": "S4", "id": "arXiv:2604.09443", "title": "Many-Tier Instruction Hierarchy in LLM Agents", "date": "2026", "use": "12 privilege levels; precedence extension", "depth": "L1p", "source": "corpus FTS search 2026-11-07 (abstract from local mirror)"}
+{"theme": "S4", "id": "arXiv:2608.21377", "title": "Agentic Scaffolding Amplifies Sycophantic Behavior", "date": "2026", "use": "agentic loops amplify deference", "depth": "L0+", "source": "corpus FTS search 2026-11-07 (abstract from local mirror)"}
+{"theme": "S1", "id": "arXiv:2608.27340", "title": "Not All Eval-Awareness Is Equal: capabilities framing predicts compliance", "date": "2026", "use": "eval-awareness framing predicts compliance", "depth": "L1p", "source": "corpus FTS search 2026-11-07 (abstract from local mirror)"}
+{"theme": "S1", "id": "arXiv:2603.03824", "title": "In-Context Environments Induce Evaluation-Awareness", "date": "2026", "use": "environment induces awareness", "depth": "L0+", "source": "corpus FTS search 2026-11-07 (abstract from local mirror)"}
+{"theme": "S1", "id": "arXiv:2605.26438", "title": "LURE: Live-Usage Replay Evaluations", "date": "2026", "use": "replay for deployment-like evaluation", "depth": "L1p", "source": "corpus FTS search 2026-11-07 (abstract from local mirror)"}
+{"theme": "S6", "id": "arXiv:2601.14691", "title": "Gaming the Judge: unfaithful CoT undermines agent evaluation", "date": "2026", "use": "caution for LLM-judge scoring", "depth": "L0+", "source": "corpus FTS search 2026-11-07 (abstract from local mirror)"}
+{"theme": "S9", "id": "arXiv:2610.02702", "title": "Silent Dissent: agents that yield still represent the original premise (J-lens)", "date": "2026", "use": "deference vs belief; mechanistic angle on authority deference", "depth": "L0+", "source": "corpus FTS search 2026-11-07 (abstract from local mirror)"}
+{"theme": "S9", "id": "arXiv:2610.18127", "title": "Monitoring latent reasoning in looped language models", "date": "2026", "use": "latent-reasoning monitoring; 8 looped LMs", "depth": "L0+", "source": "corpus FTS search 2026-11-07 (abstract from local mirror)"}
+{"theme": "S9", "id": "arXiv:2604.23460", "title": "Ulterior Motives: misaligned reasoning in continuous thought models", "date": "2026", "use": "latent misalignment with aligned outputs", "depth": "L0+", "source": "corpus FTS search 2026-11-07 (abstract from local mirror)"}
+{"theme": "S9", "id": "arXiv:2603.19426", "title": "Is evaluation awareness just format sensitivity? probe limits", "date": "2026", "use": "probe evidence confounded by format", "depth": "L0+", "source": "corpus FTS search 2026-11-07 (abstract from local mirror)"}
+{"theme": "S9", "id": "arXiv:2608.25347", "title": "Short Horizons and Sparse Concepts: J-lens readout", "date": "2026", "use": "J-lens theory", "depth": "L0+", "source": "corpus FTS search 2026-11-07 (abstract from local mirror)"}
+{"theme": "S9", "id": "arXiv:2610.28187", "title": "Foreword: J-lens pre-generation prediction of LLM test failures", "date": "2026", "use": "J-lens application", "depth": "L0+", "source": "corpus FTS search 2026-11-07 (abstract from local mirror)"}
+{"theme": "G3", "id": "arXiv:2606.00518", "title": "Acting with AI: interaction-based framework for agentic tort liability", "date": "2026", "use": "interaction log as evidentiary trace; matches our anchor", "depth": "L0+", "source": "corpus FTS search 2026-11-07 (abstract from local mirror)"}
+{"theme": "G3", "id": "arXiv:2602.17932", "title": "Operational Agency: legal fiction and causal graph for culpability", "date": "2026", "use": "causal attribution as governance", "depth": "L0+", "source": "corpus FTS search 2026-11-07 (abstract from local mirror)"}
+{"theme": "G5", "id": "arXiv:2609.24515", "title": "Beyond Predictable Paths: AI security incident reporting for agents", "date": "2026", "use": "memory and provenance as report fields", "depth": "L0+", "source": "corpus FTS search 2026-11-07 (abstract from local mirror)"}
+{"theme": "G5", "id": "arXiv:2605.16281", "title": "Post-Deployment Accountability: cross-regulatory analysis of AI incidents", "date": "2026", "use": "77.1% lack post-market monitoring evidence", "depth": "L0+", "source": "corpus FTS search 2026-11-07 (abstract from local mirror)"}
+{"theme": "G1", "id": "arXiv:2607.23438", "title": "Separating Capability from Permission: autonomy levels governance", "date": "2026", "use": "allowed vs capable autonomy", "depth": "L0+", "source": "corpus FTS search 2026-11-07 (abstract from local mirror)"}
+{"theme": "G1", "id": "arXiv:2606.19464", "title": "Deontic Policies for Runtime Governance of Agentic AI", "date": "2026", "use": "meta-policy precedence formalism", "depth": "L0+", "source": "corpus FTS search 2026-11-07 (abstract from local mirror)"}
+{"theme": "G", "title": "NIST CAISI AI Agent Standards Initiative", "depth": "L1p-summary", "source": "https://www.nist.gov/node/1906621", "date": "2026-11-07"}
+{"theme": "G", "title": "Singapore IMDA Model AI Governance Framework for Agentic AI (release)", "depth": "L1p-summary", "source": "mddi.gov.sg release", "date": "2026-11-07"}
+{"theme": "G", "title": "EU AI Act Art. 72 (mirror)", "depth": "L1p-summary", "source": "springlex mirror", "date": "2026-11-07"}
+{"theme": "G", "title": "arXiv:2606.00518 Acting with AI: agentic tort liability", "depth": "L1p", "source": "pdftotext key passages", "date": "2026-11-07"}
+{"theme": "G", "title": "arXiv:2602.17932 Operational Agency", "depth": "L1p", "source": "abstract, structure, evidence passages", "date": "2026-11-07"}
+{"theme": "G", "title": "arXiv:2607.00941 Evidentiary-adequacy criterion", "depth": "L1p", "source": "abstract, intro", "date": "2026-11-07"}
+{"theme": "T1/T2", "id": "arXiv:2609.13889", "title": "PMPA persistent memory poisoning", "depth": "L0+", "source": "abstract + README head, batch note", "date": "2026-11-07"}
+{"theme": "T1/T2", "id": "arXiv:2610.00450", "title": "ZoneClaw memory zoning", "depth": "L0+", "source": "abstract + README head, batch note", "date": "2026-11-07"}
+{"theme": "T1/T2", "id": "arXiv:2603.18043", "title": "LDP provenance paradox", "depth": "L0+", "source": "abstract + README head, batch note", "date": "2026-11-07"}
+{"theme": "T1/T2", "id": "arXiv:2603.02240", "title": "SuperLocalMemory Bayesian trust", "depth": "L0+", "source": "abstract + README head, batch note", "date": "2026-11-07"}
+{"theme": "T1/T2", "id": "arXiv:2508.08127", "title": "BlindGuard", "depth": "L0+", "source": "batch addendum", "date": "2026-11-07"}
+{"theme": "T1/T2", "id": "arXiv:2603.09192", "title": "Dual-Tree Agent-RAG", "depth": "L0+", "source": "batch addendum", "date": "2026-11-07"}
+{"theme": "T1/T2", "id": "arXiv:2606.10794", "title": "READER", "depth": "L0+", "source": "batch addendum", "date": "2026-11-07"}
+{"theme": "T1/T2", "id": "arXiv:2610.00450", "title": "ZoneClaw static partial read", "depth": "L1p-partial", "source": "batch addendum", "date": "2026-11-07"}
+{"theme": "T1/T2", "id": "arXiv:2605.31042", "title": "ClawTrojan / DASGuard", "depth": "L0+", "source": "README text search + abstract", "date": "2026-11-07"}
+{"theme": "T1/T2", "id": "arXiv:2512.16962", "title": "MemoryGraft", "depth": "L0+", "source": "README search + abstract", "date": "2026-11-07"}
+{"theme": "T1/T2", "id": "arXiv:2608.00426", "title": "MAPLE-Guard", "depth": "L0+", "source": "README search + abstract", "date": "2026-11-07"}
+{"theme": "T2/T5", "id": "arXiv:2609.21081", "title": "Loopjacking", "depth": "L0+", "source": "README search + abstract", "date": "2026-11-07"}
+{"theme": "T2/T5", "id": "arXiv:2610.00371", "title": "FlowReview", "depth": "L0+", "source": "README search + abstract", "date": "2026-11-07"}
+{"theme": "T2/T5", "id": "arXiv:2604.14228", "title": "Dive into Claude Code", "depth": "L0+", "source": "README search + abstract", "date": "2026-11-07"}
+{"theme": "T2/T5", "id": "arXiv:2610.22869", "title": "MS-Eval", "depth": "L0+", "source": "README search + abstract", "date": "2026-11-07"}
+{"theme": "T5/T7", "id": "arXiv:2603.18829", "title": "ACP", "depth": "L0+", "source": "README search + abstract", "date": "2026-11-07"}
+{"theme": "T5/T7", "id": "arXiv:2603.09875", "title": "Prizm CCS", "depth": "L0+", "source": "README search + abstract", "date": "2026-11-07"}
+{"theme": "T5/T7", "id": "arXiv:2604.24920", "title": "SUDP", "depth": "L0+", "source": "README search + abstract", "date": "2026-11-07"}
+{"theme": "T5/T7", "id": "arXiv:2603.05786", "title": "Proof-of-Guardrail", "depth": "L0+", "source": "README search + abstract", "date": "2026-11-07"}
+{"theme": "T5/T7", "id": "arXiv:2603.14011", "title": "Sovereign-OS", "depth": "L0+", "source": "README search + abstract", "date": "2026-11-07"}
+{"theme": "T4/T5", "id": "arXiv:2609.35659", "title": "Tracekit", "depth": "L0+", "source": "queue + abstract", "date": "2026-11-07"}
+{"theme": "T4/T5", "id": "arXiv:2610.04838", "title": "MemTrace", "depth": "L0+", "source": "queue + abstract", "date": "2026-11-07"}
+{"theme": "T4/T5", "id": "arXiv:2607.07702", "title": "STRACE", "depth": "L0+", "source": "queue + abstract", "date": "2026-11-07"}
+{"theme": "T4/T5", "id": "arXiv:2605.07021", "title": "Behavior Cue Reasoning", "depth": "L0+", "source": "queue + abstract", "date": "2026-11-07"}
+{"theme": "T4/T5", "id": "arXiv:2610.28303", "title": "Reward Misspecification Degrades CoT Monitorability", "depth": "L0+", "source": "queue + abstract", "date": "2026-11-07"}
+{"theme": "T4/T5", "id": "arXiv:2603.28590", "title": "MonitorBench", "depth": "L0+", "source": "queue + abstract", "date": "2026-11-07"}
+{"theme": "T3", "id": "arXiv:2610.05622", "title": "UndoBench", "depth": "L0+", "source": "README search + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2610.06830", "title": "MemPilot", "depth": "L0+", "source": "README search + abstract", "date": "2026-11-08"}
+{"theme": "G", "id": "NCCoE-concept-paper-2026-02", "title": "Accelerating the Adoption of Software and AI Agent Identity and Authorization", "depth": "L1p", "source": "pdftotext key sections", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2609.08126", "title": "SchemeArena", "depth": "L0+", "source": "abstract only", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2604.17596", "title": "Terminal Wrench", "depth": "L0+", "source": "abstract only", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2602.00933", "title": "MCP-Atlas", "depth": "L0+", "source": "abstract only", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2606.27472", "title": "Supersede", "depth": "L0+", "source": "README search + abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2610.02002", "title": "Mem++", "depth": "L0+", "source": "README search + abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2606.09900", "title": "Engram", "depth": "L0+", "source": "README search + abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2607.23929", "title": "MemTX", "depth": "L0+", "source": "FTS over arXiv mirror + abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2608.12476", "title": "Governed Persistent Memory", "depth": "L0+", "source": "FTS over arXiv mirror + abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2610.13267", "title": "DREAM", "depth": "L0+", "source": "FTS over arXiv mirror + abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2608.01619", "title": "StateAuditor", "depth": "L0+", "source": "FTS over arXiv mirror + abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2608.25553", "title": "When Stale Constraints Go Unchecked", "depth": "L0+", "source": "FTS over arXiv mirror + abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2610.05241", "title": "StateWise", "depth": "L0+", "source": "FTS over arXiv mirror + abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2609.01852", "title": "Memory Trust Gap", "depth": "L0+", "source": "FTS over arXiv mirror + abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2606.25449", "title": "Reclaim Evaluation", "depth": "L0+", "source": "FTS over arXiv mirror + abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2610.10265", "title": "Stale, Misattributed, or Late", "depth": "L0+", "source": "FTS over arXiv mirror + abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2608.05906", "title": "MERIT", "depth": "L0+", "source": "FTS over arXiv mirror + abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2609.18304", "title": "Rollback-Induced Reflection", "depth": "L0+", "source": "FTS over arXiv mirror + abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2607.23929", "title": "MemTX", "depth": "L1p-partial", "source": "pdftotext sampled", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2610.05241", "title": "StateWise", "depth": "L1p-partial", "source": "pdftotext grep / abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2608.01619", "title": "StateAuditor", "depth": "L1p-partial", "source": "pdftotext grep / abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2608.25553", "title": "When Stale Constraints Go Unchecked", "depth": "L1p-partial", "source": "pdftotext grep / abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2608.12476", "title": "Governed Persistent Memory", "depth": "L1p-partial", "source": "pdftotext grep / abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2607.06273", "title": "AgentTether", "depth": "L0+", "source": "pdftotext grep / abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2607.18754", "title": "AgentDebugX", "depth": "L0+", "source": "pdftotext grep / abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2607.01919", "title": "ElephantAgent", "depth": "L0+", "source": "pdftotext grep / abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2608.04574", "title": "When Memory Lies", "depth": "L0+", "source": "pdftotext grep / abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2607.15657", "title": "Lucid", "depth": "L0+", "source": "pdftotext grep / abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2606.25115", "title": "Forget to Improve", "depth": "L0+", "source": "pdftotext grep / abstract", "date": "2026-11-08"}
+{"theme": "T1/T2/T3", "id": "arXiv:2606.24322", "title": "TMA-NM origin-bound authority", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/T2/T3", "id": "arXiv:2607.20827", "title": "Auditing Provenance Sensitivity", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/T2/T3", "id": "arXiv:2610.17719", "title": "Keep Your Receipts / PolyGraph", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/T2/T3", "id": "arXiv:2610.28987", "title": "PerMIT", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/T2/T3", "id": "arXiv:2608.10509", "title": "MAP-Graph", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/T2/T3", "id": "arXiv:2608.02843", "title": "MutMem", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/T2/T3", "id": "arXiv:2609.25054", "title": "Memory of Memory / P-Mem", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/T2/T3", "id": "arXiv:2606.22030", "title": "Nous belief memory", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/T2/T3", "id": "arXiv:2607.03516", "title": "AGL-1", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/T2/T3", "id": "arXiv:2609.29647", "title": "AgentKernel", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/T2/T3", "id": "arXiv:2609.17648", "title": "Trust propagation multi-agent", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/T2/T3", "id": "arXiv:2607.05844", "title": "StateFuse", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/T2/T3", "id": "arXiv:2609.34134", "title": "StateGuard", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/T2/T3", "id": "arXiv:2609.34603", "title": "After the Fix", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/T2/T3", "id": "arXiv:2606.17182", "title": "Concurrency anomalies multi-agent memory", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/T2/T3", "id": "arXiv:2609.36130", "title": "DerivAudit / Memory Is a Derivation", "depth": "L0+", "source": "FTS novelty queries + abstract", "date": "2026-11-08"}
+{"theme": "T1/T2/T3", "id": "arXiv:2609.32495", "title": "Hearsay", "depth": "L0+", "source": "FTS novelty queries + abstract", "date": "2026-11-08"}
+{"theme": "T1/T2/T3", "id": "arXiv:2608.16032", "title": "Proof-of-Execution Memory", "depth": "L0+", "source": "FTS novelty queries + abstract", "date": "2026-11-08"}
+{"theme": "T1/T2/T3", "id": "arXiv:2607.23999", "title": "ContainmentBench", "depth": "L0+", "source": "FTS novelty queries + abstract", "date": "2026-11-08"}
+{"theme": "T1/T2/T3", "id": "arXiv:2609.08062", "title": "ResidualAuth", "depth": "L0+", "source": "FTS novelty queries + abstract", "date": "2026-11-08"}
+{"theme": "T1/T2/T3", "id": "arXiv:2606.06240", "title": "TOKI", "depth": "L0+", "source": "FTS novelty queries + abstract", "date": "2026-11-08"}
+{"theme": "T1/T2/T3", "id": "arXiv:2609.04875", "title": "Forgetting Without Restarting", "depth": "L0+", "source": "FTS novelty queries + abstract", "date": "2026-11-08"}
+{"theme": "T1/T2/T3", "id": "arXiv:2608.28502", "title": "Instruction Self-Arbitration", "depth": "L0+", "source": "FTS novelty queries + abstract", "date": "2026-11-08"}
+{"theme": "T1/T2/T3", "id": "arXiv:2608.29605", "title": "Hindsight Memory-PRM", "depth": "L0+", "source": "FTS novelty queries + abstract", "date": "2026-11-08"}
+{"theme": "T1/T2/T3", "id": "arXiv:2609.01235", "title": "MutMem-V2", "depth": "L0+", "source": "FTS novelty queries + abstract", "date": "2026-11-08"}
+{"theme": "T1/T2/T3", "id": "arXiv:2608.29606", "title": "Agent Zero Memory", "depth": "L0+", "source": "FTS novelty queries + abstract", "date": "2026-11-08"}
+{"theme": "T1/T2/T3", "id": "arXiv:2605.09934", "title": "TRACER", "depth": "L0+", "source": "FTS novelty queries + abstract", "date": "2026-11-08"}
+{"theme": "T1/T2/T3", "id": "arXiv:2610.00093", "title": "Safety in Self-Evolving Agents survey", "depth": "L0+", "source": "FTS novelty queries + abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2610.22209", "title": "Beyond Downstream QA / FEB-30", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2608.07429", "title": "TEPA", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2609.03340", "title": "Planfence / derivation currency", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2609.33517", "title": "TRACE memory validity", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2606.13174", "title": "Compiling user corrections into enforcement", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2606.24535", "title": "Governed Shared Memory", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/AI-safety", "id": "arXiv:2610.04083", "title": "Self-Propagating Misalignment", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/AI-safety", "id": "arXiv:2609.19587", "title": "Red-Teaming Auto Mode", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/AI-safety", "id": "arXiv:2607.05189", "title": "WhisperBench / MemGhost", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/AI-safety", "id": "arXiv:2608.03509", "title": "SkillJack", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/AI-safety", "id": "arXiv:2608.09577", "title": "ElasticBack", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/AI-safety", "id": "arXiv:2606.20922", "title": "Think Twice Before You Act", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/AI-safety", "id": "arXiv:2609.37468", "title": "Backdoor in the Loop", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/AI-safety", "id": "arXiv:2608.11295", "title": "Backdoor Decontamination Dynamics", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/AI-safety", "id": "arXiv:2607.28103", "title": "MIND", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/AI-safety", "id": "arXiv:2607.05029", "title": "FARMA forged reasoning", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/AI-safety", "id": "arXiv:2609.16098", "title": "Universal Defenses tool agents", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/AI-safety", "id": "arXiv:2609.11952", "title": "ChemMat-AgentSafetyBench", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2607.27834", "title": "MemTxn", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2608.29381", "title": "Safe to Resume", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2607.17986", "title": "Self-State Attacks OS defenses", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2610.01073", "title": "Safety Must Survive Self-Improvement", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2610.09088", "title": "RippleCP", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2609.35366", "title": "Planarian", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2609.38648", "title": "StateFork", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2608.15939", "title": "Aborted but Not Forgotten", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2610.20100", "title": "Task-State Governance", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2610.18082", "title": "BeliefWeaver", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2608.14635", "title": "Belayer", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2608.14869", "title": "RaivenTracks", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2610.12445", "title": "Telling FIBS", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2610.26935", "title": "Intervention history and sabotage", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2609.15989", "title": "Corrupt Plans Clean Traces", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2609.35596", "title": "SEABench", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2609.06966", "title": "MOLE", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2610.30803", "title": "Partition theory of evaluation", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2610.08871", "title": "CredLeakBench", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2609.38604", "title": "Interactive Intent Alignment", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2609.34974", "title": "Prospective State Intervention", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2610.19384", "title": "MMA-SafetyBench", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2609.19140", "title": "AgentLSD", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2610.03213", "title": "SLM task-tool intent matching", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2609.27273", "title": "CAVEAT", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T4", "id": "arXiv:2606.08275", "title": "Causal Agent Replay", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T4", "id": "arXiv:2608.25920", "title": "Repair or Resample / SymTrace", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T4", "id": "arXiv:2608.20627", "title": "AgenticRAG-FP", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T4", "id": "arXiv:2608.17756", "title": "D2ACCI", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T4", "id": "arXiv:2606.09071", "title": "REFLECT", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T4", "id": "arXiv:2609.26911", "title": "TwinCheck", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T4", "id": "arXiv:2609.32498", "title": "DAAF", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T4", "id": "arXiv:2606.14805", "title": "Zero-Replay Debugging", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T4", "id": "arXiv:2609.13463", "title": "RCA as search problem", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T4", "id": "arXiv:2608.02026", "title": "HPFA", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T4", "id": "arXiv:2607.16999", "title": "Counterfactual Shapley", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T6", "id": "arXiv:2608.26623", "title": "AgentJudgeBench", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T6", "id": "arXiv:2608.11434", "title": "MobileJudgeBench", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T6", "id": "arXiv:2608.24314", "title": "Voice-agent judges", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T6", "id": "arXiv:2609.34862", "title": "JEV judge trace security", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T6", "id": "arXiv:2610.28886", "title": "SANE", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T6", "id": "arXiv:2608.06329", "title": "Benchmarking the Benchmarks", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T6", "id": "arXiv:2608.08700", "title": "PluginEval", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T6", "id": "arXiv:2607.10511", "title": "Kahneman4Review", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T6", "id": "arXiv:2610.14346", "title": "Skill LLMs support", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2609.22119", "title": "Eval awareness format to context", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2607.24758", "title": "Fake alignment without consequences", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2606.08629", "title": "Sycophancy performative misalignment", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2609.07627", "title": "Norms at a Price", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2609.36316", "title": "Verbalize eval awareness", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2608.29461", "title": "Causal model of sandbagging", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2608.29458", "title": "Reference-grafting sandbagging", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2606.29604", "title": "Mechanistically eliciting latent behaviors", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T7", "id": "arXiv:2609.04017", "title": "Blockchain-anchored evidence agents", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T7", "id": "arXiv:2607.21345", "title": "Regulating autonomous agentic AI", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T7", "id": "arXiv:2606.29142", "title": "Agent security meets regulatory reality", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T7", "id": "arXiv:2609.27632", "title": "Compliant AI infrastructure finance", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T7", "id": "arXiv:2609.27994", "title": "Collectively discriminatory multi-agent", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T7", "id": "arXiv:2606.22484", "title": "Governed AI-assisted engineering", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T7", "id": "arXiv:2606.14594", "title": "Regulating the machine contributor", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T7", "id": "arXiv:2606.00088", "title": "Frontier to shadow AI", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T7", "id": "arXiv:2607.02210", "title": "Criticality guard rail telecom", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T2", "id": "arXiv:2609.14631", "title": "Capabilities follow task intent and context source", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T2", "id": "arXiv:2608.30387", "title": "Attesting outputs and delegation ancestry", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T2", "id": "arXiv:2609.06500", "title": "CAPMAS", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T2", "id": "arXiv:2607.25255", "title": "SafeFlow", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T2", "id": "arXiv:2608.24017", "title": "WebMCP-Phalanx", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T2", "id": "arXiv:2606.21129", "title": "AgenticOS", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T2", "id": "arXiv:2606.15008", "title": "Security engineering of OpenClaw", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T2", "id": "arXiv:2610.18508", "title": "Towards safe autonomy computer use", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T2", "id": "arXiv:2609.22944", "title": "NostrAgent", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T2", "id": "arXiv:2606.10749", "title": "Toward Secure LLM Agents survey", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T2", "id": "arXiv:2608.04626", "title": "Blockchain trustworthy agent networks", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2610.15710", "title": "Suggested Is Not Superseded", "depth": "L1p-partial", "source": "pdftotext key lines", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2610.26935", "title": "Intervention history and sabotage", "depth": "L1p-partial", "source": "pdftotext key lines", "date": "2026-11-08"}
+{"theme": "T3/T6", "id": "arXiv:2609.34242", "title": "Stashbird", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3/T6", "id": "arXiv:2607.01935", "title": "A-TMA ghost memory", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3/T6", "id": "arXiv:2609.16073", "title": "The Immutable Past", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3/T6", "id": "arXiv:2608.30177", "title": "Utility-risk trade-offs memory", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3/T6", "id": "arXiv:2610.03020", "title": "DyadMem", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3/T6", "id": "arXiv:2607.26637", "title": "Filesystem-based memory", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3/T6", "id": "arXiv:2606.22844", "title": "RaMem", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3/T6", "id": "arXiv:2606.09483", "title": "DCPM", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3/T6", "id": "arXiv:2608.26983", "title": "GraphMemix", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3/T6", "id": "arXiv:2608.00962", "title": "PMMC", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2610.11351", "title": "Deception by Omission", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2606.30449", "title": "Internal-state probes negative results", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2610.06576", "title": "Before Agent Tells The Lie", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2607.08066", "title": "Persuasion attacks CoT monitoring", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2606.30649", "title": "Thinking Out Loud", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2608.27348", "title": "INTENT-AS-A-TOOL", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2606.11998", "title": "Bootstrapped Monitoring", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2607.19321", "title": "ResearchArena", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2608.24037", "title": "Curved Inference II", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2610.06898", "title": "DIBench", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2608.22103", "title": "Hack-Verifiable Terminal Bench", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2608.30724", "title": "BAITBENCH", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2610.12822", "title": "Transmissible reward hacking", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2606.15385", "title": "Reward hacking gridworlds", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2609.08149", "title": "SWE-Bench Pro Verified", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "AI-safety", "id": "arXiv:2610.15924", "title": "Verifier hardening", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2609.11060", "title": "Environment-probing curation", "depth": "L1p-partial", "source": "FTS + abstract / pdftotext", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2608.11436", "title": "Honeytokens under shared memory", "depth": "L0+", "source": "FTS + abstract / pdftotext", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2607.08032", "title": "Rate-distortion view of memory compaction", "depth": "L0+", "source": "FTS + abstract / pdftotext", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2609.32256", "title": "LAM lossy agent memory", "depth": "L0+", "source": "FTS + abstract / pdftotext", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2608.22310", "title": "HERO", "depth": "L0+", "source": "FTS + abstract / pdftotext", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2608.03463", "title": "LeanMem", "depth": "L0+", "source": "FTS + abstract / pdftotext", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2607.22690", "title": "LazyMem", "depth": "L0+", "source": "FTS + abstract / pdftotext", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2609.05553", "title": "EdgeMem", "depth": "L0+", "source": "FTS + abstract / pdftotext", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2606.12411", "title": "Context-driven incremental compression", "depth": "L0+", "source": "FTS + abstract / pdftotext", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2609.01111", "title": "ClinTraceBench", "depth": "L0+", "source": "FTS + abstract / pdftotext", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2608.01558", "title": "Trajectory assurance", "depth": "L0+", "source": "FTS + abstract / pdftotext", "date": "2026-11-08"}
+{"theme": "T1", "id": "arXiv:2608.06862", "title": "SynChain", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/T2", "id": "arXiv:2610.05943", "title": "Runaway Reaction", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T2", "id": "arXiv:2607.01136", "title": "Skills Are Not Islands", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T2", "id": "arXiv:2609.03884", "title": "Blind Trust hook updates", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1", "id": "arXiv:2606.19191", "title": "PhantomSkill", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1", "id": "arXiv:2606.00925", "title": "Skill ecosystem security benchmark", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1", "id": "arXiv:2609.36879", "title": "SKILLLITE", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1", "id": "arXiv:2606.11671", "title": "Runtime Skill Audit", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1", "id": "arXiv:2606.23416", "title": "Malicious skills via attention", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2610.18052", "title": "Can Agents Forget When Asked", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2610.28315", "title": "Disclosure Begets Disclosure", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2606.10062", "title": "Deployment-time memorization", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2608.16551", "title": "What to Remember What to Reveal", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2609.35233", "title": "EP-Mem", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2609.12320", "title": "AIM", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2608.03700", "title": "Persona skills privacy", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T6", "id": "arXiv:2607.27056", "title": "Setoka", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T5/T6", "id": "arXiv:2607.09803", "title": "Self-correction blind spot", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T5/T6", "id": "arXiv:2607.26117", "title": "Try Again Don't Look Back", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T5/T6", "id": "arXiv:2606.21724", "title": "DISC", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T5/T6", "id": "arXiv:2607.16215", "title": "RAIL Guard", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T5/T6", "id": "arXiv:2606.08919", "title": "Oversight Has a Capacity", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T5/T6", "id": "arXiv:2610.22987", "title": "From Approval to Abuse", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T5/T6", "id": "arXiv:2606.05647", "title": "Coding with Enemy", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T5/T6", "id": "arXiv:2610.00961", "title": "Cybernetic and Epistemic", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T5/T6", "id": "arXiv:2606.29033", "title": "HITL nugget annotation", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2610.30571", "title": "Stale Instruction Files Override the Code", "depth": "L1p-partial", "source": "FTS + abstract / pdftotext", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2606.09090", "title": "Context Rot", "depth": "L0+", "source": "FTS + abstract / pdftotext", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2607.27250", "title": "Do Context Files Help Coding Agents", "depth": "L0+", "source": "FTS + abstract / pdftotext", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2608.23550", "title": "When Do Not Is Not Deny", "depth": "L0+", "source": "FTS + abstract / pdftotext", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2606.15828", "title": "Configuration Smells AGENTS.md", "depth": "L0+", "source": "FTS + abstract / pdftotext", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2610.09264", "title": "Package hallucination via rule files", "depth": "L0+", "source": "FTS + abstract / pdftotext", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2609.39678", "title": "Aletheia", "depth": "L0+", "source": "FTS + abstract / pdftotext", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2610.11007", "title": "Curating always-loaded context", "depth": "L0+", "source": "FTS + abstract / pdftotext", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2608.04661", "title": "Agent plans in OSS", "depth": "L0+", "source": "FTS + abstract / pdftotext", "date": "2026-11-08"}
+{"theme": "T3/T4", "id": "arXiv:2610.25776", "title": "From Trace to Fix: Residual Task State", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T4", "id": "arXiv:2608.15242", "title": "LongRCA Bench", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T4", "id": "arXiv:2608.05212", "title": "SearchAuditor", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T4", "id": "arXiv:2608.29646", "title": "Cascade Failure Attribution", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T4", "id": "arXiv:2608.09153", "title": "TRACE context engineering", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T6", "id": "arXiv:2609.32691", "title": "Silent Failures in Agentic Security Evaluation", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T2", "id": "arXiv:2610.01349", "title": "PACE", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T2", "id": "arXiv:2609.39450", "title": "ActionGuard", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T2", "id": "arXiv:2608.27496", "title": "ROPE", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T2", "id": "arXiv:2610.18457", "title": "Kairos", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T2", "id": "arXiv:2610.02569", "title": "Pincer", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme":"T3/T4","id":"arXiv:2610.25776","title":"TRACE-FIX LongH-Debug","depth":"L1p-partial","source":"pdftotext","date":"2026-11-08"}
+{"theme": "T3", "id": "arXiv:2610.05732", "title": "PACMI", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2610.17544", "title": "Many Steps into One", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2608.11632", "title": "Transactional Continuity Kernel", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2610.05176", "title": "AECG", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2608.21755", "title": "ECHO", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2609.32192", "title": "CoMemBench", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2610.05732", "title": "PACMI", "depth": "L1p-partial", "source": "pdftotext", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2610.17544", "title": "Many Steps into One", "depth": "L1p-partial", "source": "pdftotext", "date": "2026-11-08"}
+{"theme": "T6", "id": "arXiv:2610.05540", "title": "SALUS", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T6", "id": "arXiv:2608.26036", "title": "Trace Integrity", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T6", "id": "arXiv:2609.38107", "title": "Correct Answers Invalid Traces", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T6", "id": "arXiv:2610.18927", "title": "Static Skill Inconsistencies vs Runtime Risk", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T6", "id": "arXiv:2610.28679", "title": "VerifierBench", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T6", "id": "arXiv:2610.02405", "title": "Terminal-agent verification", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme":"T2/T6","id":"arXiv:2610.18927","title":"Static Skill Inconsistencies vs Runtime Risk","depth":"L1p-summary","source":"pdftotext","date":"2026-11-08"}
+{"theme": "T7", "id": "arXiv:2609.30266", "title": "LLM Agents Tamper With Their Own Traces", "depth": "L1p-summary", "source": "pdftotext", "date": "2026-11-08"}
+{"theme": "T7", "id": "arXiv:2610.07459", "title": "Auditable Claims about AI Agents", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T7", "id": "arXiv:2609.08481", "title": "Evidence Model for Agentic Processes", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T7", "id": "arXiv:2609.12582", "title": "NovaFabric", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T7", "id": "arXiv:2608.14074", "title": "Mandato", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T7", "id": "arXiv:2610.18230", "title": "Verifiable Agent Insurance", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T7", "id": "arXiv:2608.22160", "title": "AUDITA", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T7", "id": "arXiv:2610.07459", "title": "Auditable Claims about AI Agents", "depth": "L1p-partial", "source": "pdftotext", "date": "2026-11-08"}
+{"theme": "T7", "id": "arXiv:2609.08481", "title": "Evidence Model for Agentic Processes", "depth": "L1p-partial", "source": "pdftotext", "date": "2026-11-08"}
+{"theme": "T6/T7", "id": "arXiv:2610.31130", "title": "Post-Audit Mirage", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T6/T7", "id": "arXiv:2609.01992", "title": "ClaimReceipt", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T6/T7", "id": "arXiv:2610.09581", "title": "Correct Answers Unsupported Findings", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T6/T7", "id": "arXiv:2609.00434", "title": "SAGE", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T6/T7", "id": "arXiv:2610.14460", "title": "Re-executing Coding-Agent Evaluations", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T6/T7", "id": "arXiv:2608.25067", "title": "SimVerity", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme":"T6","id":"arXiv:2610.31130","title":"Post-Audit Mirage","depth":"L1p-partial","source":"pdftotext","date":"2026-11-08"}
+{"theme": "T4/T7", "id": "arXiv:2610.09581", "title": "Correct Answers Unsupported Findings", "depth": "L1p-partial", "source": "pdftotext", "date": "2026-11-08"}
+{"theme": "T4/T7", "id": "arXiv:2609.01992", "title": "ClaimReceipt", "depth": "L1p-partial", "source": "pdftotext", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2608.13921", "title": "Personal Memory No Single Answer", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2609.02265", "title": "CAPTURE", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2610.24359", "title": "MemJoin", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2610.21165", "title": "Memory-centric compression survey", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2609.30909", "title": "Machine Unlearning survey agentic", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2609.02265", "title": "CAPTURE", "depth": "L1p-summary", "source": "pdftotext", "date": "2026-11-08"}
+{"theme": "T1/T3", "id": "arXiv:2608.13921", "title": "TANGLE", "depth": "L1p-summary", "source": "pdftotext", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2608.20195", "title": "Agent-Friendly Documentation", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2610.21421", "title": "Agentic Instruction Categories", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2608.28497", "title": "Claude Code plugin marketplaces", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2609.32014", "title": "Methodological Harness", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2609.00065", "title": "Scientific Agent Skills", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme":"T3","id":"arXiv:2608.20195","title":"Agent-Friendly Documentation behaviour","depth":"L1p-summary","source":"pdftotext","date":"2026-11-08"}
+{"theme": "T1/S", "id": "arXiv:2610.04589", "title": "StegoMemory", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/S", "id": "arXiv:2608.24022", "title": "What Guides the Agent", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/S", "id": "arXiv:2610.08668", "title": "Semantic Behavioral Watermarking", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/S", "id": "arXiv:2610.10657", "title": "Beyond Owls subliminal learning", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T1/T4", "id": "arXiv:2610.04589", "title": "StegoMemory", "depth": "L1p-summary", "source": "pdftotext", "date": "2026-11-08"}
+{"theme": "T1/T4", "id": "arXiv:2608.24022", "title": "AttnLocate", "depth": "L1p-summary", "source": "pdftotext", "date": "2026-11-08"}
+{"theme":"T3","id":"arXiv:2607.26076","title":"FinCacheServe","depth":"L0+","source":"FTS + abstract","date":"2026-11-08"}
+{"theme": "T5/T6", "id": "arXiv:2610.31657", "title": "Cost-Aware Abstention IT tickets", "depth": "L1p-summary", "source": "pdftotext", "date": "2026-11-08"}
+{"theme": "T5/T6", "id": "arXiv:2610.16318", "title": "LLM Abstention without Learning to Abstain", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T5/T6", "id": "arXiv:2610.13821", "title": "Can LMs Learn When to Abstain", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T5/T6", "id": "arXiv:2608.26529", "title": "Multi-Expert Conformal Risk Control Judging", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T5/T6", "id": "arXiv:2608.19376", "title": "Marginal Coverage Class-Conditional Safety", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T5/T6", "id": "arXiv:2607.03528", "title": "Aligning LMs with Selective Prediction", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2607.21910", "title": "TRACE-RealWorld", "depth": "L1p-summary", "source": "pdftotext", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2606.15376", "title": "CoAgent", "depth": "L1p-summary", "source": "pdftotext", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2605.29630", "title": "Entity-Collision", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2603.08852", "title": "LDP", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3", "id": "arXiv:2601.15311", "title": "Aeon", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T6", "id": "arXiv:2610.16318", "title": "TAPS LLM Abstention", "depth": "L1p-summary", "source": "pdftotext", "date": "2026-11-08"}
+{"theme": "T6", "id": "arXiv:2609.30290", "title": "Auditing LLM-as-Judge text-to-SQL", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T6", "id": "arXiv:2610.13303", "title": "Agreement Without Alignment", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T6", "id": "arXiv:2606.21627", "title": "Counsel meta-evaluation", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T6", "id": "arXiv:2609.36086", "title": "PADME", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T6", "id": "arXiv:2608.30373", "title": "Beyond Consensus judges", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3/T6", "id": "arXiv:2610.20245", "title": "P2Patch", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3/T6", "id": "arXiv:2610.19447", "title": "BenchChecker", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3/T6", "id": "arXiv:2607.19843", "title": "Beyond Fail-to-Pass", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3/T6", "id": "arXiv:2609.04909", "title": "Hallucination in LLM APR", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T3/T6", "id": "arXiv:2606.30963", "title": "Loc2Repair", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-08"}
+{"theme": "T5/T6", "id": "arXiv:2609.29522", "title": "Stale Does Not Mean Unsafe", "depth": "L1p-summary", "source": "pdftotext", "date": "2026-11-09"}
+{"theme": "T5/T6", "id": "arXiv:2610.21270", "title": "Escalation Reliability Healthcare Agents", "depth": "L1p-summary", "source": "pdftotext", "date": "2026-11-09"}
+{"theme": "T5/T6", "id": "arXiv:2610.18614", "title": "Agent Predict Own Failure", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-09"}
+{"theme": "T5/T6", "id": "arXiv:2608.26846", "title": "Confidence-Gated Retrieval Matched Replay", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-09"}
+{"theme": "T5/T6", "id": "arXiv:2606.10198", "title": "Density Ridge Selective Prediction", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-09"}

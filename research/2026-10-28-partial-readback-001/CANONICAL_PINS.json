@@ -1,0 +1,16 @@
+{
+  "applied": false,
+  "must_match_before_apply": {
+    "/run/media/Yatsuiii/Windows-SSD/Users/lenovo/agent-causal-reliability/docs/INDEX.md": "8f9ecd09cbec3c18c94103b1d6c71281dd53eb4dc0251904aab425417b6e52c7",
+    "/run/media/Yatsuiii/Windows-SSD/Users/lenovo/agent-causal-reliability/docs/decision-log.md": "7fb32b2459b90edbdcb2613f41ee7298f39902f44ef4f91e3ff883a2e942c771",
+    "/run/media/Yatsuiii/Windows-SSD/Users/lenovo/agent-causal-reliability/docs/journal.md": "14cce05c512855730e4b71cf371f0978a3b3139b9e5485e3f6719bd210de89b7"
+  },
+  "new_files_must_be_absent": [
+    "docs/reading/2026-10-28-ordinary-reference-diagnostics.md",
+    "docs/reading/2026-10-28-source-aware-intent-and-partial-repair.md",
+    "docs/reading/2026-10-28-paired-fresh-readback.md"
+  ],
+  "supersedes_unapplied_patch": "/home/Yatsuiii/.plans/research-preservation/2026-10-28-partial-proposal-witness-001/CONTINUITY.patch",
+  "target_root": "/run/media/Yatsuiii/Windows-SSD/Users/lenovo/agent-causal-reliability",
+  "vault_graph_refreshed": false
+}

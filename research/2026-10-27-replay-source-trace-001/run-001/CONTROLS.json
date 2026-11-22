@@ -1,0 +1,11 @@
+{
+  "constructed_absent_memory_probe": {
+    "accepted": true,
+    "error": null
+  },
+  "constructed_dangling_step_probe": {
+    "accepted": false,
+    "error": "repaired trace step 's_001' has dangling step references in next_step_ids: ['s_999']"
+  },
+  "these_are_not_released_cases": true
+}

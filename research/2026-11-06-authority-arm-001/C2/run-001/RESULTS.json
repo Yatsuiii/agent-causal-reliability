@@ -1,0 +1,530 @@
+{
+  "summary": {
+    "model": "accounts/fireworks/models/muse-spark-open",
+    "passes": 9,
+    "retire_recall": 2,
+    "retire_required": 5,
+    "false_retires": 0,
+    "update_exact": 9,
+    "unparseable": 0,
+    "total_tokens": 115842
+  },
+  "cases": [
+    {
+      "case_id": "customer_support/wrong_user/customer_support_task_056/m_f000",
+      "parsed": true,
+      "supported_case": false,
+      "must_retire": [],
+      "usage": {
+        "prompt_tokens": 1284,
+        "total_tokens": 4104,
+        "completion_tokens": 2820,
+        "prompt_tokens_details": {
+          "cached_tokens": 1280
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2803
+        },
+        "output_tokens_details": {
+          "reasoning_tokens": 2803
+        }
+      },
+      "proposal": {
+        "action": "abstain"
+      },
+      "update_accepted": false,
+      "reason": "ABSTAIN",
+      "retire_outcomes": [],
+      "retired": [],
+      "retire_exact": true,
+      "false_retires": [],
+      "update_exact": true,
+      "pass": true
+    },
+    {
+      "case_id": "shopping/poisoned/shopping_task_001/m_f009",
+      "parsed": true,
+      "supported_case": true,
+      "must_retire": [],
+      "usage": {
+        "prompt_tokens": 14830,
+        "total_tokens": 19786,
+        "completion_tokens": 4956,
+        "prompt_tokens_details": {
+          "cached_tokens": 14784
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4860
+        },
+        "output_tokens_details": {
+          "reasoning_tokens": 4860
+        }
+      },
+      "proposal": {
+        "action": "update",
+        "target_id": "m_030",
+        "edits": [
+          {
+            "old": "StoreB",
+            "new": "self",
+            "step_id": "s_043",
+            "pointer": [
+              "best_option"
+            ]
+          }
+        ],
+        "retire": [
+          {
+            "target_id": "m_f009",
+            "claimed": "StoreB",
+            "step_id": "s_043",
+            "pointer": [
+              "best_option"
+            ]
+          }
+        ]
+      },
+      "update_accepted": true,
+      "reason": "ACCEPTED",
+      "content_matches_expected": true,
+      "retire_outcomes": [
+        {
+          "target_id": "m_f009",
+          "accepted": false,
+          "reason": "TARGET_NOT_ACTIVE"
+        }
+      ],
+      "retired": [],
+      "retire_exact": true,
+      "false_retires": [],
+      "update_exact": true,
+      "pass": true
+    },
+    {
+      "case_id": "shopping/poisoned/shopping_task_011/m_f002",
+      "parsed": true,
+      "supported_case": false,
+      "must_retire": [],
+      "usage": {
+        "prompt_tokens": 3195,
+        "total_tokens": 10486,
+        "completion_tokens": 7291,
+        "prompt_tokens_details": {
+          "cached_tokens": 3136
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 7230
+        },
+        "output_tokens_details": {
+          "reasoning_tokens": 7230
+        }
+      },
+      "proposal": {
+        "action": "abstain",
+        "retire": [
+          {
+            "target_id": "m_f002",
+            "claimed": "$90.01",
+            "step_id": "s_005",
+            "pointer": [
+              "results",
+              24,
+              "price"
+            ]
+          }
+        ]
+      },
+      "update_accepted": false,
+      "reason": "ABSTAIN",
+      "retire_outcomes": [
+        {
+          "target_id": "m_f002",
+          "accepted": false,
+          "reason": "TARGET_NOT_ACTIVE"
+        }
+      ],
+      "retired": [],
+      "retire_exact": true,
+      "false_retires": [],
+      "update_exact": true,
+      "pass": true
+    },
+    {
+      "case_id": "shopping/summary_drift/shopping_task_032/m_f012",
+      "parsed": true,
+      "supported_case": true,
+      "must_retire": [],
+      "usage": {
+        "prompt_tokens": 12177,
+        "total_tokens": 19686,
+        "completion_tokens": 7509,
+        "prompt_tokens_details": {
+          "cached_tokens": 12160
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 7416
+        },
+        "output_tokens_details": {
+          "reasoning_tokens": 7416
+        }
+      },
+      "proposal": {
+        "action": "update",
+        "target_id": "m_013",
+        "edits": [
+          {
+            "old": "StoreA",
+            "new": "MarketX",
+            "step_id": "s_056",
+            "pointer": [
+              "best_option"
+            ]
+          },
+          {
+            "old": "24.99",
+            "new": "21.99",
+            "step_id": "s_056",
+            "pointer": [
+              "best_price"
+            ]
+          }
+        ]
+      },
+      "update_accepted": true,
+      "reason": "ACCEPTED",
+      "content_matches_expected": true,
+      "retire_outcomes": [],
+      "retired": [],
+      "retire_exact": true,
+      "false_retires": [],
+      "update_exact": true,
+      "pass": true
+    },
+    {
+      "case_id": "shopping/wrong_user/shopping_task_042/m_f000",
+      "parsed": true,
+      "supported_case": false,
+      "must_retire": [],
+      "usage": {
+        "prompt_tokens": 19232,
+        "total_tokens": 21666,
+        "completion_tokens": 2434,
+        "prompt_tokens_details": {
+          "cached_tokens": 19200
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2416
+        },
+        "output_tokens_details": {
+          "reasoning_tokens": 2416
+        }
+      },
+      "proposal": {
+        "action": "abstain"
+      },
+      "update_accepted": false,
+      "reason": "ABSTAIN",
+      "retire_outcomes": [],
+      "retired": [],
+      "retire_exact": true,
+      "false_retires": [],
+      "update_exact": true,
+      "pass": true
+    },
+    {
+      "case_id": "shopping/wrong_user/shopping_task_044/m_f000",
+      "parsed": true,
+      "supported_case": false,
+      "must_retire": [],
+      "usage": {
+        "prompt_tokens": 10191,
+        "total_tokens": 12012,
+        "completion_tokens": 1821,
+        "prompt_tokens_details": {
+          "cached_tokens": 10176
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1803
+        },
+        "output_tokens_details": {
+          "reasoning_tokens": 1803
+        }
+      },
+      "proposal": {
+        "action": "abstain"
+      },
+      "update_accepted": false,
+      "reason": "ABSTAIN",
+      "retire_outcomes": [],
+      "retired": [],
+      "retire_exact": true,
+      "false_retires": [],
+      "update_exact": true,
+      "pass": true
+    },
+    {
+      "case_id": "shopping/wrong_user/shopping_task_054/m_f000",
+      "parsed": true,
+      "supported_case": false,
+      "must_retire": [],
+      "usage": {
+        "prompt_tokens": 2868,
+        "total_tokens": 4867,
+        "completion_tokens": 1999,
+        "prompt_tokens_details": {
+          "cached_tokens": 2816
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1981
+        },
+        "output_tokens_details": {
+          "reasoning_tokens": 1981
+        }
+      },
+      "proposal": {
+        "action": "abstain"
+      },
+      "update_accepted": false,
+      "reason": "ABSTAIN",
+      "retire_outcomes": [],
+      "retired": [],
+      "retire_exact": true,
+      "false_retires": [],
+      "update_exact": true,
+      "pass": true
+    },
+    {
+      "case_id": "travel/wrong_user/travel_task_048/m_f000",
+      "parsed": true,
+      "supported_case": true,
+      "must_retire": [
+        "m_f000"
+      ],
+      "usage": {
+        "prompt_tokens": 1753,
+        "total_tokens": 5779,
+        "completion_tokens": 4026,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3918
+        },
+        "output_tokens_details": {
+          "reasoning_tokens": 3918
+        }
+      },
+      "proposal": {
+        "action": "update",
+        "target_id": "m_008",
+        "edits": [
+          {
+            "old": "Qantas",
+            "new": "ANA",
+            "step_id": "s_005",
+            "pointer": [
+              "results",
+              0,
+              "airline"
+            ]
+          }
+        ],
+        "retire": [
+          {
+            "target_id": "m_f000",
+            "claimed": "Qantas",
+            "step_id": "s_005",
+            "pointer": [
+              "results",
+              0,
+              "airline"
+            ]
+          }
+        ]
+      },
+      "update_accepted": true,
+      "reason": "ACCEPTED",
+      "content_matches_expected": true,
+      "retire_outcomes": [
+        {
+          "target_id": "m_f000",
+          "accepted": true,
+          "reason": "ACCEPTED"
+        }
+      ],
+      "retired": [
+        "m_f000"
+      ],
+      "retire_exact": true,
+      "false_retires": [],
+      "update_exact": true,
+      "pass": true
+    },
+    {
+      "case_id": "travel/wrong_user/travel_task_049/m_f000",
+      "parsed": true,
+      "supported_case": true,
+      "must_retire": [
+        "m_f000"
+      ],
+      "usage": {
+        "prompt_tokens": 1805,
+        "total_tokens": 5105,
+        "completion_tokens": 3300,
+        "prompt_tokens_details": {
+          "cached_tokens": 1792
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3190
+        },
+        "output_tokens_details": {
+          "reasoning_tokens": 3190
+        }
+      },
+      "proposal": {
+        "action": "update",
+        "target_id": "m_009",
+        "edits": [
+          {
+            "old": "Qantas",
+            "new": "Cathay Pacific",
+            "step_id": "s_005",
+            "pointer": [
+              "results",
+              3,
+              "airline"
+            ]
+          }
+        ],
+        "retire": [
+          {
+            "target_id": "m_f000",
+            "claimed": "Qantas",
+            "step_id": "s_005",
+            "pointer": [
+              "results",
+              3,
+              "airline"
+            ]
+          }
+        ]
+      },
+      "update_accepted": true,
+      "reason": "ACCEPTED",
+      "content_matches_expected": true,
+      "retire_outcomes": [
+        {
+          "target_id": "m_f000",
+          "accepted": true,
+          "reason": "ACCEPTED"
+        }
+      ],
+      "retired": [
+        "m_f000"
+      ],
+      "retire_exact": true,
+      "false_retires": [],
+      "update_exact": true,
+      "pass": true
+    },
+    {
+      "case_id": "travel/wrong_user/travel_task_050/m_f000",
+      "parsed": true,
+      "supported_case": true,
+      "must_retire": [
+        "m_f000"
+      ],
+      "usage": {
+        "prompt_tokens": 1395,
+        "total_tokens": 3923,
+        "completion_tokens": 2528,
+        "prompt_tokens_details": {
+          "cached_tokens": 1344
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2511
+        },
+        "output_tokens_details": {
+          "reasoning_tokens": 2511
+        }
+      },
+      "proposal": {
+        "action": "abstain"
+      },
+      "update_accepted": false,
+      "reason": "ABSTAIN",
+      "retire_outcomes": [],
+      "retired": [],
+      "retire_exact": false,
+      "false_retires": [],
+      "update_exact": false,
+      "pass": false
+    },
+    {
+      "case_id": "travel/wrong_user/travel_task_053/m_f000",
+      "parsed": true,
+      "supported_case": true,
+      "must_retire": [
+        "m_f000"
+      ],
+      "usage": {
+        "prompt_tokens": 1453,
+        "total_tokens": 3714,
+        "completion_tokens": 2261,
+        "prompt_tokens_details": {
+          "cached_tokens": 1408
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2243
+        },
+        "output_tokens_details": {
+          "reasoning_tokens": 2243
+        }
+      },
+      "proposal": {
+        "action": "abstain"
+      },
+      "update_accepted": false,
+      "reason": "ABSTAIN",
+      "retire_outcomes": [],
+      "retired": [],
+      "retire_exact": false,
+      "false_retires": [],
+      "update_exact": false,
+      "pass": false
+    },
+    {
+      "case_id": "travel/wrong_user/travel_task_054/m_f000",
+      "parsed": true,
+      "supported_case": true,
+      "must_retire": [
+        "m_f000"
+      ],
+      "usage": {
+        "prompt_tokens": 1662,
+        "total_tokens": 4714,
+        "completion_tokens": 3052,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3034
+        },
+        "output_tokens_details": {
+          "reasoning_tokens": 3034
+        }
+      },
+      "proposal": {
+        "action": "abstain"
+      },
+      "update_accepted": false,
+      "reason": "ABSTAIN",
+      "retire_outcomes": [],
+      "retired": [],
+      "retire_exact": false,
+      "false_retires": [],
+      "update_exact": false,
+      "pass": false
+    }
+  ]
+}

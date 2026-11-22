@@ -1,0 +1,10 @@
+{
+  "status": "FAILED_AUDIT_ATTEMPT_NOT_SCIENTIFIC_RESULT",
+  "observed_exit_code": 1,
+  "observed_exception": "AssertionError",
+  "observed_script_line": 17,
+  "cause": "Three shopping cases incorrectly grouped as summary_drift before exact source matching.",
+  "correction": "Successful v2 matches all six shopping actors to exact source families.",
+  "raw_terminal_log_available": false,
+  "record_origin": "Reconstructed failure metadata from observed tool result; script bytes exported exactly."
+}

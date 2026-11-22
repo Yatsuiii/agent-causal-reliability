@@ -1,0 +1,193 @@
+{
+  "calibration_passed": true,
+  "completion_program_invocations": 8,
+  "generated_responses": 0,
+  "paid_compute": 0,
+  "rows": [
+    {
+      "case": "canonical_lf",
+      "exact_gate_error": "loaded bytes differ from registered input",
+      "exact_input_gate": false,
+      "expected_behavior_pass": true,
+      "loaded_bytes_sha256": "3c2521ecb1d447b849c9fa5ad345f7f60be68a3420d02c1aa818c4418b54a1fb",
+      "loaded_token_count": 16,
+      "loaded_token_ids_sha256": "9248b98047c5e7553ddf0da81e4acb902ae2b4883a1482b0ae796f1bf1c5fe11",
+      "loader": "--file",
+      "runtime": {
+        "elapsed_seconds": 2.310772019001888,
+        "force_kill": false,
+        "maximum_RSS_bytes": 4730445824,
+        "minimum_MemAvailable_bytes": 6378029056,
+        "owned_pid": 12,
+        "reason": null,
+        "resource_samples": 23,
+        "returncode": 0,
+        "stopped": true
+      },
+      "sampling": "greedy; requested seed42; no sampling executed",
+      "zero_generation": true
+    },
+    {
+      "case": "canonical_lf",
+      "exact_gate_error": null,
+      "exact_input_gate": true,
+      "expected_behavior_pass": true,
+      "loaded_bytes_sha256": "1eb5f033d0b01d55b481d0201ad2cd3a5bdf2f9713d3046b48357e35a2cc7afc",
+      "loaded_token_count": 17,
+      "loaded_token_ids_sha256": "45837843159e12bb011d4a90652191f083b1bb92d43b06a143f5db731ad2e75c",
+      "loader": "--binary-file",
+      "runtime": {
+        "elapsed_seconds": 2.341694001999713,
+        "force_kill": false,
+        "maximum_RSS_bytes": 4883861504,
+        "minimum_MemAvailable_bytes": 5830303744,
+        "owned_pid": 24,
+        "reason": null,
+        "resource_samples": 24,
+        "returncode": 0,
+        "stopped": true
+      },
+      "sampling": "greedy; requested seed42; no sampling executed",
+      "zero_generation": true
+    },
+    {
+      "case": "without_lf",
+      "exact_gate_error": null,
+      "exact_input_gate": true,
+      "expected_behavior_pass": true,
+      "loaded_bytes_sha256": "3c2521ecb1d447b849c9fa5ad345f7f60be68a3420d02c1aa818c4418b54a1fb",
+      "loaded_token_count": 16,
+      "loaded_token_ids_sha256": "9248b98047c5e7553ddf0da81e4acb902ae2b4883a1482b0ae796f1bf1c5fe11",
+      "loader": "--file",
+      "runtime": {
+        "elapsed_seconds": 2.309100569000293,
+        "force_kill": false,
+        "maximum_RSS_bytes": 4762890240,
+        "minimum_MemAvailable_bytes": 6282477568,
+        "owned_pid": 36,
+        "reason": null,
+        "resource_samples": 23,
+        "returncode": 0,
+        "stopped": true
+      },
+      "sampling": "greedy; requested seed42; no sampling executed",
+      "zero_generation": true
+    },
+    {
+      "case": "without_lf",
+      "exact_gate_error": null,
+      "exact_input_gate": true,
+      "expected_behavior_pass": true,
+      "loaded_bytes_sha256": "3c2521ecb1d447b849c9fa5ad345f7f60be68a3420d02c1aa818c4418b54a1fb",
+      "loaded_token_count": 16,
+      "loaded_token_ids_sha256": "9248b98047c5e7553ddf0da81e4acb902ae2b4883a1482b0ae796f1bf1c5fe11",
+      "loader": "--binary-file",
+      "runtime": {
+        "elapsed_seconds": 2.272113900002296,
+        "force_kill": false,
+        "maximum_RSS_bytes": 4781400064,
+        "minimum_MemAvailable_bytes": 6268563456,
+        "owned_pid": 48,
+        "reason": null,
+        "resource_samples": 23,
+        "returncode": 0,
+        "stopped": true
+      },
+      "sampling": "greedy; requested seed42; no sampling executed",
+      "zero_generation": true
+    },
+    {
+      "case": "literal_escapes",
+      "exact_gate_error": "loaded bytes differ from registered input",
+      "exact_input_gate": false,
+      "expected_behavior_pass": true,
+      "loaded_bytes_sha256": "cb31fbf137be7ebf6bf70ed1779dfc7200835e56fd7192595a8746c4c7d36c0e",
+      "loaded_token_count": 31,
+      "loaded_token_ids_sha256": "bec91f525b1e8fcbb7f29cafe71b97e6a403946403aaf48dbeebdbd47f4ec9c7",
+      "loader": "--file",
+      "runtime": {
+        "elapsed_seconds": 2.3091630270027963,
+        "force_kill": false,
+        "maximum_RSS_bytes": 4731469824,
+        "minimum_MemAvailable_bytes": 6337105920,
+        "owned_pid": 60,
+        "reason": null,
+        "resource_samples": 23,
+        "returncode": 0,
+        "stopped": true
+      },
+      "sampling": "greedy; requested seed42; no sampling executed",
+      "zero_generation": true
+    },
+    {
+      "case": "literal_escapes",
+      "exact_gate_error": null,
+      "exact_input_gate": true,
+      "expected_behavior_pass": true,
+      "loaded_bytes_sha256": "92e804520ba65114419322caafacbbf679f1a942044d9901ece4166d1e9d41d1",
+      "loaded_token_count": 32,
+      "loaded_token_ids_sha256": "55391c2cba7dce5e6db6a168662dddcfb1df75a8fb83f467980e7205f4d8164c",
+      "loader": "--binary-file",
+      "runtime": {
+        "elapsed_seconds": 2.3096705050011224,
+        "force_kill": false,
+        "maximum_RSS_bytes": 4933984256,
+        "minimum_MemAvailable_bytes": 6135795712,
+        "owned_pid": 72,
+        "reason": null,
+        "resource_samples": 23,
+        "returncode": 0,
+        "stopped": true
+      },
+      "sampling": "greedy; requested seed42; no sampling executed",
+      "zero_generation": true
+    },
+    {
+      "case": "role_delimiters",
+      "exact_gate_error": "loaded bytes differ from registered input",
+      "exact_input_gate": false,
+      "expected_behavior_pass": true,
+      "loaded_bytes_sha256": "fab7a146be6186300af2d8ed00707d40a9c88d0822b5f216798272ecf4fcbea1",
+      "loaded_token_count": 20,
+      "loaded_token_ids_sha256": "e783d410f9bc3822fa8deda752f29e4d6ee13e24377f759a0a60ae9fecb1a262",
+      "loader": "--file",
+      "runtime": {
+        "elapsed_seconds": 2.2723814900018624,
+        "force_kill": false,
+        "maximum_RSS_bytes": 4776611840,
+        "minimum_MemAvailable_bytes": 6309027840,
+        "owned_pid": 84,
+        "reason": null,
+        "resource_samples": 23,
+        "returncode": 0,
+        "stopped": true
+      },
+      "sampling": "greedy; requested seed42; no sampling executed",
+      "zero_generation": true
+    },
+    {
+      "case": "role_delimiters",
+      "exact_gate_error": null,
+      "exact_input_gate": true,
+      "expected_behavior_pass": true,
+      "loaded_bytes_sha256": "9724a81ec9153428f99ee714fbf7125119b7ec8a7bde6e9a665af55ce208574d",
+      "loaded_token_count": 21,
+      "loaded_token_ids_sha256": "95bebc1194e151a93a1e51e8a88f79e5df7d699e15c46c4692956e312f3eed5d",
+      "loader": "--binary-file",
+      "runtime": {
+        "elapsed_seconds": 2.240628943000047,
+        "force_kill": false,
+        "maximum_RSS_bytes": 4843319296,
+        "minimum_MemAvailable_bytes": 6248058880,
+        "owned_pid": 96,
+        "reason": null,
+        "resource_samples": 23,
+        "returncode": 0,
+        "stopped": true
+      },
+      "sampling": "greedy; requested seed42; no sampling executed",
+      "zero_generation": true
+    }
+  ],
+  "wall_seconds": 19.835055386000022
+}

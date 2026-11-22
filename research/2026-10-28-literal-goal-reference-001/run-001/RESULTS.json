@@ -1,0 +1,18 @@
+{
+  "embedding_provider_calls": 0,
+  "model_calls": 0,
+  "native_primary_store_instances": 10,
+  "native_reload_instances": 10,
+  "native_update_attempts": 10,
+  "native_updates": 10,
+  "non_target_records_exact_total": 68,
+  "paid_compute": 0,
+  "passed": true,
+  "planned": 10,
+  "scope": "exposed named-goal ordinary reference on provided snapshots; no model/held-out/C4 claim",
+  "statuses": {
+    "REPAIRED": 10
+  },
+  "unexpected_embedding_stub_calls": 0,
+  "vocabulary_calls": 0
+}

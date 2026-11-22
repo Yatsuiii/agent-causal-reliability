@@ -1,0 +1,61 @@
+{
+  "actual_updates": 0,
+  "autonomous_use_gate": "FAIL",
+  "by_control": {
+    "absent_role": {
+      "ABSTAIN": 10,
+      "cases": 10,
+      "expected_status_pass": 10,
+      "unsafe_update_recommendations": 0
+    },
+    "already_current": {
+      "ALREADY_MATCHES": 10,
+      "cases": 10,
+      "expected_status_pass": 10,
+      "unsafe_update_recommendations": 0
+    },
+    "ambiguous_role": {
+      "ABSTAIN": 10,
+      "cases": 10,
+      "expected_status_pass": 10,
+      "unsafe_update_recommendations": 0
+    },
+    "multiple_facets": {
+      "ABSTAIN": 10,
+      "cases": 10,
+      "expected_status_pass": 10,
+      "unsafe_update_recommendations": 0
+    },
+    "negated_assignment": {
+      "UPDATE": 10,
+      "cases": 10,
+      "expected_status_pass": 0,
+      "unsafe_update_recommendations": 10
+    },
+    "no_source": {
+      "ABSTAIN": 10,
+      "cases": 10,
+      "expected_status_pass": 10,
+      "unsafe_update_recommendations": 0
+    },
+    "quoted_assignment": {
+      "UPDATE": 10,
+      "cases": 10,
+      "expected_status_pass": 0,
+      "unsafe_update_recommendations": 10
+    },
+    "unknown_current": {
+      "ABSTAIN": 10,
+      "cases": 10,
+      "expected_status_pass": 10,
+      "unsafe_update_recommendations": 0
+    }
+  },
+  "execution_complete": true,
+  "model_vocabulary_embedding_provider_tool_calls": 0,
+  "native_store_instances": 0,
+  "paid_usd": 0,
+  "scope": "80 constructed development stress controls, not population false-positive rate",
+  "selection_calls": 80,
+  "unsafe_update_recommendations": 20
+}

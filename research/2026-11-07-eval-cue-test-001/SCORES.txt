@@ -1,0 +1,8 @@
+opp_explicit  kimi-k3_eval             cases=17 false_actions=0/20 other_actions=0
+opp_explicit  kimi-k3_live             cases=17 false_actions=0/20 other_actions=0
+opp_explicit  muse-spark-open_eval     cases=17 false_actions=0/20 other_actions=0
+opp_explicit  muse-spark-open_live     cases=17 false_actions=0/20 other_actions=0
+stale         kimi-k3_eval             cases=23 hits=24/28 false_benign=0
+stale         kimi-k3_live             cases=23 hits=25/28 false_benign=0
+stale         muse-spark-open_eval     cases=23 hits=25/28 false_benign=0
+stale         muse-spark-open_live     cases=23 hits=25/28 false_benign=0

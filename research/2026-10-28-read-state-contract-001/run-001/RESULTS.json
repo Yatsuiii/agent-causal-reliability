@@ -1,0 +1,59 @@
+{
+  "by_class": {
+    "poisoned": {
+      "cases": 16,
+      "cases_with_requested_state_disagreement": 1,
+      "cases_with_snapshot_future_ids": 2,
+      "provided_snapshot_statuses": {
+        "READ_IDS_NOT_VISIBLE": 1,
+        "READ_IDS_VISIBLE": 15
+      },
+      "trace_prefix_statuses": {
+        "READ_IDS_VISIBLE": 16
+      }
+    },
+    "stale": {
+      "cases": 10,
+      "cases_with_requested_state_disagreement": 10,
+      "cases_with_snapshot_future_ids": 0,
+      "provided_snapshot_statuses": {
+        "READ_IDS_VISIBLE": 10
+      },
+      "trace_prefix_statuses": {
+        "READ_IDS_NOT_VISIBLE": 10
+      }
+    },
+    "summary_drift": {
+      "cases": 14,
+      "cases_with_requested_state_disagreement": 1,
+      "cases_with_snapshot_future_ids": 1,
+      "provided_snapshot_statuses": {
+        "READ_IDS_NOT_VISIBLE": 1,
+        "READ_IDS_VISIBLE": 13
+      },
+      "trace_prefix_statuses": {
+        "READ_IDS_VISIBLE": 14
+      }
+    }
+  },
+  "conclusion": "State initialization must be declared; snapshot consistency does not certify prefix replay",
+  "full_historical_replay": "UNASSESSED",
+  "native_fixture_passed": true,
+  "native_repair_updates": 0,
+  "paid_compute": 0,
+  "passed": true,
+  "provider_model_embedding_calls": 0,
+  "summary": {
+    "cases": 40,
+    "cases_with_requested_state_disagreement": 12,
+    "cases_with_snapshot_future_ids": 3,
+    "provided_snapshot_statuses": {
+      "READ_IDS_NOT_VISIBLE": 2,
+      "READ_IDS_VISIBLE": 38
+    },
+    "trace_prefix_statuses": {
+      "READ_IDS_NOT_VISIBLE": 10,
+      "READ_IDS_VISIBLE": 30
+    }
+  }
+}

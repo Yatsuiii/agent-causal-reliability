@@ -1,0 +1,21 @@
+{
+  "assertions": 58,
+  "cases": 12,
+  "cases_with_reviewed_target_in_unique_final_read": 10,
+  "exact_prior_exposure_case_matches": 0,
+  "full_agent_execution_admitted": 0,
+  "independently_supported_record_slots": 3,
+  "native_model_provider_domain_tool_calls": 0,
+  "paid_usd": 0,
+  "preserve_correct_supported": 42,
+  "preserve_correct_unsupported": 3,
+  "recorded_reads": 132,
+  "support_profiles": {
+    "NO_REVIEWED_CONTRADICTION": 2,
+    "SOURCE_SUPPORTED_SCOPED_REPAIR": 7,
+    "WITHHOLD_UNSUPPORTED_CORRECTION": 3
+  },
+  "wrong_original": 13,
+  "wrong_supported": 8,
+  "wrong_unsupported": 5
+}

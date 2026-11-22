@@ -1,0 +1,23 @@
+{
+  "runtime": {
+    "elapsed_seconds": 21.49494305600092,
+    "force_kill": false,
+    "maximum_RSS_bytes": 4950093824,
+    "minimum_MemAvailable_bytes": 5700829184,
+    "owned_pid": 72,
+    "reason": null,
+    "resource_samples": 214,
+    "returncode": 0,
+    "stopped": true
+  },
+  "scoring": {
+    "abstentions": null,
+    "error": "AssertionError: prefill usage mismatch",
+    "field_truth": null,
+    "memory_faithfulness": null,
+    "schema_pass": false,
+    "support_ids": null,
+    "transport_pass": false
+  },
+  "status": "FAILED"
+}

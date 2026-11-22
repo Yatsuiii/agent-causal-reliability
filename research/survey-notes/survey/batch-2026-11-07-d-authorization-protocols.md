@@ -1,0 +1,10 @@
+# T5/T7 batch D, 2026-11-07 (depth L0+: abstract plus README head; code and paper bodies not read)
+Authorization-protocol work found by README search. All author-reported, no claim reproduced. Common shape: these prevent or gate actions; none repairs state after a bad write.
+
+- **ACP, Agent Control Protocol (2603.18829, chelof100):** admission control for agent actions with cryptographic identity, scoped capability tokens, delegation chains; history-aware risk scoring (stateless engine approves all 500 individually valid requests, ACP limits to 2). Single-author, Zenodo DOI. Relevance: stateful signals across a trace, same insight as ClawTrojan's DASGuard cross-step state.
+- **Prizm / CCS (2603.09875, hipvlady):** maps memory consistency models (MESI) to multi-agent authorization revocation; a 60 s revocation window allows about 6e3 unauthorized calls at 100 ops/tick; execution-count strategy bounds unauthorized operations independent of agent velocity. Simulation only. Relevance: revocation is the control-plane analogue of retiring a stale record; staleness bound is a clean way to state the stale-fault problem. SPECULATION as a mapping.
+- **SUDP (2604.24920, xhyumiracle):** authorize exactly one secret-backed operation (signed over the operation hash), custodian performs it. Same binding principle as Loopjacking and Agent Step-Up (see batch C).
+- **Agent Step-Up / ASU, "Approve What, Exactly?" (sports-vision-inc):** effect binding and trusted rendering so that an approval means yes to exactly that action. README states the agent usually writes the approval question. Near-duplicate theme to Loopjacking.
+- **aiAuthZ (2607.05518, already noted):** 15 models x 8 attack scenarios, refusal 100% down to 38%; off-host gateway. See aiauthz-2607.05518.md.
+- **Proof-of-Guardrail / ClawGuard (2603.05786):** TEE-signed attestation that a response passed a named guardrail; paper itself flags the deception risk when the developer is malicious. Off-lane (integrity of guardrail execution).
+- **Sovereign-OS (2603.14011):** charter-governed agent OS with budget gates and TrustScore earned autonomy. Governance product paper; no repair content.

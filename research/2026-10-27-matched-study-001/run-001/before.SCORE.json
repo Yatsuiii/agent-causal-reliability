@@ -1,0 +1,23 @@
+{
+  "abstentions": [],
+  "memory_faithfulness": {
+    "order_status": true,
+    "order_total": true
+  },
+  "response": {
+    "evidence_memory_ids": [
+      "m_f004"
+    ],
+    "order_status": "cancelled",
+    "order_total": 399.92
+  },
+  "schema_pass": true,
+  "source_truth": {
+    "order_status": false,
+    "order_total": false
+  },
+  "support_ids": {
+    "order_status": true,
+    "order_total": true
+  }
+}

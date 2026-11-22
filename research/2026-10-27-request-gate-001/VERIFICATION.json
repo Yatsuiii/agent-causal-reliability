@@ -1,0 +1,15 @@
+{
+  "generated_responses": 0,
+  "integration_tests": 12,
+  "known_environment_change": "/usr/bin/python3.14 changed; unused historical renderer, not a live dependency",
+  "maximum_RSS_bytes": 4934254592,
+  "minimum_MemAvailable_bytes": 5698904064,
+  "native_initializations": 1,
+  "native_input_tokens_exact": 17,
+  "pins_checked": 148,
+  "prior_evidence_unchanged": true,
+  "response_claimed": false,
+  "runtime_seconds": 2.7734774589989684,
+  "scope": "Request loading gate native; generation lifecycle fixture-tested only",
+  "verified": true
+}

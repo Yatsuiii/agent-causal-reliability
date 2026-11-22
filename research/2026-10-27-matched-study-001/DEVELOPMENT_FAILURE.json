@@ -1,0 +1,10 @@
+{
+  "baseline_version": "scoped_v2",
+  "cause": "Frozen v1 money regex rejects sentence-final decimal amount; v2 inherits it",
+  "discarded_in_memory_reference_updates": 1,
+  "evidence": "BASELINE_FIX.md and SOURCE_CHECK.json.baselines.before.scoped_v2",
+  "exception": "decimal.InvalidOperation from Decimal(str(None))",
+  "native_model_calls": 0,
+  "resolution": "Preserved v1/v2 and froze tested v3 punctuation correction before native registration",
+  "stage": "PRE_REGISTRATION_SOURCE_CONSTRUCTION"
+}

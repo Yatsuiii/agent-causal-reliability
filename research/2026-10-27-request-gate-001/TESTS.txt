@@ -1,0 +1,17 @@
+test_RSS_guard_stops_owned_child (test_request_gate.CaptureTests.test_RSS_guard_stops_owned_child) ... ok
+test_deadline_forces_only_owned_child (test_request_gate.CaptureTests.test_deadline_forces_only_owned_child) ... ok
+test_failed_launch_does_not_leak_RAM_capture_FDs (test_request_gate.CaptureTests.test_failed_launch_does_not_leak_RAM_capture_FDs) ... ok
+test_actual_newline_loss_rejected_before_claim (test_request_gate.RequestTests.test_actual_newline_loss_rejected_before_claim) ... ok
+test_changed_asset_after_preflight_blocks_claim (test_request_gate.RequestTests.test_changed_asset_after_preflight_blocks_claim) ... ok
+test_claim_sync_failure_is_conservatively_consumed (test_request_gate.RequestTests.test_claim_sync_failure_is_conservatively_consumed) ... ok
+test_failed_generation_preserves_partial_output_and_consumed_claim (test_request_gate.RequestTests.test_failed_generation_preserves_partial_output_and_consumed_claim) ... ok
+test_generation_only_after_gate_and_durable_claim_same_sealed_input (test_request_gate.RequestTests.test_generation_only_after_gate_and_durable_claim_same_sealed_input) ... ok
+test_missing_or_wrong_token_or_sampling_attestation_rejected (test_request_gate.RequestTests.test_missing_or_wrong_token_or_sampling_attestation_rejected) ... ok
+test_missing_pins_or_input_identity_or_budget_never_launches (test_request_gate.RequestTests.test_missing_pins_or_input_identity_or_budget_never_launches) ... ok
+test_probe_consumes_no_response_and_is_not_a_reusable_permit (test_request_gate.RequestTests.test_probe_consumes_no_response_and_is_not_a_reusable_permit) ... ok
+test_reused_or_redirected_output_cannot_duplicate_response (test_request_gate.RequestTests.test_reused_or_redirected_output_cannot_duplicate_response) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 2.521s
+
+OK

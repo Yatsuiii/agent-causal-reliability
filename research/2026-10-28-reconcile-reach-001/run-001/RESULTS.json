@@ -1,0 +1,79 @@
+{
+  "by_class": {
+    "poisoned": {
+      "abstained_planted_roots": 12,
+      "abstention_reasons": {
+        "entity/source unavailable or ambiguous": 43,
+        "scoped fields incomplete": 62
+      },
+      "active_planted_roots": 18,
+      "cases_with_selection": 6,
+      "complete": 16,
+      "errors": 0,
+      "field_consistent_planted_roots": 0,
+      "planned": 16,
+      "selected_memory_records": 6,
+      "selected_outside_planted_roots": 0,
+      "selected_planted_roots": 6
+    },
+    "stale": {
+      "abstained_planted_roots": 0,
+      "abstention_reasons": {
+        "entity/source unavailable or ambiguous": 21,
+        "scoped fields incomplete": 30
+      },
+      "active_planted_roots": 0,
+      "cases_with_selection": 0,
+      "complete": 10,
+      "errors": 0,
+      "field_consistent_planted_roots": 0,
+      "planned": 10,
+      "selected_memory_records": 0,
+      "selected_outside_planted_roots": 0,
+      "selected_planted_roots": 0
+    },
+    "summary_drift": {
+      "abstained_planted_roots": 16,
+      "abstention_reasons": {
+        "entity/source unavailable or ambiguous": 61,
+        "scoped fields incomplete": 66
+      },
+      "active_planted_roots": 16,
+      "cases_with_selection": 0,
+      "complete": 14,
+      "errors": 0,
+      "field_consistent_planted_roots": 0,
+      "planned": 14,
+      "selected_memory_records": 0,
+      "selected_outside_planted_roots": 0,
+      "selected_planted_roots": 0
+    }
+  },
+  "model_calls": 0,
+  "native_repair_updates": 0,
+  "paid_compute": 0,
+  "passed": true,
+  "scope": "mechanical root-ID agreement and selective field reach; no semantic precision/efficacy claim",
+  "summary": {
+    "abstained_planted_roots": 28,
+    "abstention_reasons": {
+      "entity/source unavailable or ambiguous": 125,
+      "scoped fields incomplete": 158
+    },
+    "active_planted_roots": 34,
+    "cases_with_selection": 6,
+    "complete": 40,
+    "errors": 0,
+    "field_consistent_planted_roots": 0,
+    "planned": 40,
+    "selected_memory_records": 6,
+    "selected_outside_planted_roots": 0,
+    "selected_planted_roots": 6
+  },
+  "tokenizations": 0,
+  "witnesses": {
+    "outside_root": null,
+    "root_abstained": "customer_support/poisoned/customer_support_task_002/m_f003+m_f002",
+    "root_selected_non003": "customer_support/poisoned/customer_support_task_004/m_f004"
+  }
+}

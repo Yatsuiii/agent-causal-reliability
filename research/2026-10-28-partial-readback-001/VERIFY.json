@@ -1,0 +1,13 @@
+{
+  "consequence": "NO_OBSERVED_ANSWER_VALUE_HARM",
+  "content_deltas": 1,
+  "full_agent_execution": "UNASSESSED",
+  "independent_human_semantic_adjudication": false,
+  "native_input_gates": 2,
+  "native_lifecycles": 4,
+  "pins": 482,
+  "reference_passes": 2,
+  "stable_logical_slots": 12,
+  "verification_native_stores_updates_model_vocabulary_calls": 0,
+  "verified": true
+}

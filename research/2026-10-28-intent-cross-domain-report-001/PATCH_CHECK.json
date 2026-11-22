@@ -1,0 +1,17 @@
+{
+  "applied": false,
+  "bound_canonical_files_unchanged": true,
+  "command": [
+    "git",
+    "-C",
+    "/run/media/Yatsuiii/Windows-SSD/Users/lenovo/agent-causal-reliability",
+    "apply",
+    "--check",
+    "--whitespace=error-all",
+    "/home/Yatsuiii/.plans/research-preservation/2026-10-28-intent-cross-domain-report-001/CONTINUITY.patch"
+  ],
+  "exit_code": 0,
+  "map_refresh": "NOT_RUN",
+  "new_note_not_created": true,
+  "patch_sha256": "4a4450ca788acb74c1ce9a3396dae580ce764374e2dd4ce15d13da2499a0de7d"
+}

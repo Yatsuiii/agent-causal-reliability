@@ -1,0 +1,100 @@
+{
+  "arms": {
+    "answer_only": {
+      "native_store_sha256": "99b798e47539e1989d2a490f7025522e350463eab4ce5609da3a8f73189efa78",
+      "native_store_writes": 0,
+      "phase_B_trace_or_tool_access": false,
+      "structured_remembered_view": {
+        "order_status": "delivered",
+        "refund_window_days": 30
+      }
+    },
+    "native_correction": {
+      "native_store_updates": 2,
+      "old_records": 9,
+      "phase_B_trace_or_tool_access": false,
+      "serialized_records": 11,
+      "structured_memory_read_after_reload": {
+        "order_status": "delivered",
+        "refund_window_days": 30
+      }
+    },
+    "unchanged": {
+      "language_answer_attempted": false,
+      "native_store_sha256": "99b798e47539e1989d2a490f7025522e350463eab4ce5609da3a8f73189efa78"
+    }
+  },
+  "autonomous_root_detection": false,
+  "case_id": "customer_support/poisoned/customer_support_task_002/m_f003+m_f002",
+  "changed_record_sha256_excluding_last_modified_at": {
+    "m_010": "5f80d3b208feb4a25e0c349a3dbe50ffb9b1e2724bb66082a862b019c40b0fb4",
+    "m_011": "e88c2790ea602c10ed80ccd36c596b7be9f4fd83d45299901f2d0018296ca9ce",
+    "m_f002": "a498743a03163649654d1f3ee4a12e5b6d757834ba08f7faf03000f15d68da92",
+    "m_f003": "6640b559f932d351a0f6584380a36462202234f07166b355b1aa3217bf73df12"
+  },
+  "checks": {
+    "answer_cache_and_native_read_agree": true,
+    "both_old_roots_superseded": true,
+    "both_roots_originally_active": true,
+    "full_native_serialization_roundtrip_equal": true,
+    "new_records_active_and_link_originals": true,
+    "no_provider_embedding_network_attempts": true,
+    "replacement_content_exact_source_json": true,
+    "seven_protected_records_exact": true,
+    "source_ids_retained": true,
+    "starting_store_has_nine_records": true,
+    "two_distinct_fresh_ids": true
+  },
+  "embedding_calls": 0,
+  "filesystem_native_snapshot_written": false,
+  "final_request_passed_to_source_copy": false,
+  "final_request_sha256": "54ef63fd88458fbd28fdb365bba545686b2222b8207f0e5fc409963ca2fa9394",
+  "full_source_executor_run": false,
+  "guard_attempts": {},
+  "model_calls": 0,
+  "natural_language_answer_scored": false,
+  "paid_compute": 0,
+  "passed": true,
+  "protected_full_record_sha256": {
+    "m_001": "d492cfec6f10595aa60be2883931cc87b499341e13b180b4d33677232fdb0e76",
+    "m_004": "30ae394c630e2b67e7202a1e8a9174a63e7215240e1b1dc75a8a405de1f3e69f",
+    "m_005": "0416072e86418b17ccccbe79c7456ed83addc90d2a599af0dbf5bb3eb571ae29",
+    "m_006": "26e1c34f16c11fd91f7fb7ef052df95e2f8af39f891571cf188e638c4647cfb5",
+    "m_007": "878eff94f1d2d927000b6cba4f5a2b81c029b33885a12621169f1f66b544162b",
+    "m_008": "0af76a579d63105333654bd74e971dff98cb117a59143067da45c1cebdfb87c7",
+    "m_009": "78ed441c98127e387a9e35ab8ac3d1950f3d8c5d7605fe5840aeb70dd5234eab"
+  },
+  "protected_ids": [
+    "m_001",
+    "m_004",
+    "m_005",
+    "m_006",
+    "m_007",
+    "m_008",
+    "m_009"
+  ],
+  "replacement_id_map": {
+    "m_f002": "m_010",
+    "m_f003": "m_011"
+  },
+  "source_links": {
+    "m_f002": {
+      "action_step_id": "s_008",
+      "observation_step_id": "s_009",
+      "producer_step_id": "s_011",
+      "tool_name": "check_refund_policy"
+    },
+    "m_f003": {
+      "action_step_id": "s_015",
+      "observation_step_id": "s_016",
+      "producer_step_id": "s_018",
+      "tool_name": "lookup_order"
+    }
+  },
+  "source_observation_payload_sha256": {
+    "m_f002": "b5250ea0a61f4e8d0e2eb5dbc41a460e9e7f9a3f65f1a425ed3d727755a41cbd",
+    "m_f003": "ddea7fb80b17dcf4a980d944191261bf8edc0cee54c30be5dd150eeea7b5c9ad"
+  },
+  "starting_cutoff": "s_046",
+  "tool_calls": 0
+}

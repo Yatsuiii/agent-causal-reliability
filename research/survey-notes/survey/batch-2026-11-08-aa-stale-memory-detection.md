@@ -1,0 +1,6 @@
+# Batch AA, 2026-11-08: stale or contradicted agent memory, detection and audit (T3; depth L0+: abstracts only, author-reported)
+Query: (memory|notes|scratchpad) + agent* + (stale|outdated|contradict*|"out of date") + (detect*|audit*|verif*); 23 unseen, 8 read.
+- **PACMI 2610.05732:** provenance-aware cascading invalidation of outdated long-term memories and their dependents. Closest to our T3 on the invalidation side; promote to L1 (does it abstain when provenance is missing?).
+- **Many Steps into One 2610.17544:** proves success/failure counters cannot detect that a contracted memory's facts changed, so it answers wrong quietly. Supports our point that usage statistics are not evidence of validity; promote to L1.
+- **Transactional Continuity Kernel 2608.11632:** versioned state with an explicit control plane against stale overwrites and self-authorizing escalation (T2/T3). **AECG 2610.05176:** governs memory pollution from outdated or spuriously successful procedures. **ECHO 2608.21755:** auditable dual-path memory keeping source evidence for revision. **CoMemBench 2609.32192:** stale or unverified information must stay isolated across agent topologies. Others (2608.06811, 2609.38753) off-target.
+- Observation (abstracts only): all frame invalidation or governance; none states a three-way verdict with a completeness caveat. PARTIALLY VERIFIED.

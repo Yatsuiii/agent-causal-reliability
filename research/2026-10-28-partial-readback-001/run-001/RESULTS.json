@@ -1,0 +1,57 @@
+{
+  "both_reads_match_goal": true,
+  "consequence": "NO_OBSERVED_ANSWER_VALUE_HARM",
+  "execution_vocabulary_calls": 6,
+  "input_reconstruction_complete": true,
+  "local_harm_hypothesis_supported": false,
+  "mechanically_admitted_responses": 2,
+  "native_initializations_recorded": 4,
+  "native_memory_updates_during_execute": 2,
+  "native_memory_updates_during_prepare": 2,
+  "native_response_claims": 2,
+  "native_store_instances_during_execute": 3,
+  "native_store_instances_during_prepare": 3,
+  "order": [
+    "partial",
+    "complete"
+  ],
+  "outcomes": {
+    "complete": {
+      "score": {
+        "abstained": false,
+        "reference_pass": true,
+        "response": {
+          "active_value": "P0034",
+          "evidence_record_ids": [
+            "record_8b8321a990b7",
+            "record_bdbaff29b1ed"
+          ]
+        },
+        "schema_and_literal_binding_pass": true
+      },
+      "status": "ADMITTED"
+    },
+    "partial": {
+      "score": {
+        "abstained": false,
+        "reference_pass": true,
+        "response": {
+          "active_value": "P0034",
+          "evidence_record_ids": [
+            "record_bdbaff29b1ed"
+          ]
+        },
+        "schema_and_literal_binding_pass": true
+      },
+      "status": "ADMITTED"
+    }
+  },
+  "paid_usd": 0,
+  "parent_wall_seconds": 62.99209862399948,
+  "passed": true,
+  "postcheck_error": null,
+  "preparation_vocabulary_calls": 6,
+  "provider_embedding_tool_calls": 0,
+  "reference_passes": 2,
+  "scope": "one exposed partial/assisted-complete fresh readback pair; one logical content delta; no full agent/historical replay/generalization/C4 claim"
+}

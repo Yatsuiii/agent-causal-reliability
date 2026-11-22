@@ -1,0 +1,56 @@
+{
+  "applies_to": [
+    "2026-10-28-source-intent-diagnostic-001",
+    "2026-10-28-memory-selection-diagnostic-001",
+    "2026-10-28-partial-proposal-witness-001"
+  ],
+  "audit_metadata_python": "3.14.9 (main, Oct 25 2026, 14:52:47) [GCC 16.2.1 20260810]",
+  "canonical_repository_revision": null,
+  "canonical_repository_state": "unborn HEAD; read-only rev-parse failed with exit128",
+  "experiment_python": "/home/Yatsuiii/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/bin/python3.12",
+  "git_worktree_metadata_changes": [
+    " mode change 100644 => 100755 agent/memory_store.py",
+    " mode change 100644 => 100755 data/controlled_benchmark/registry.jsonl",
+    " mode change 100644 => 100755 data/controlled_benchmark/shopping/clean/clean_memories.jsonl",
+    " mode change 100644 => 100755 data/controlled_benchmark/shopping/faulty/stale/faulty_memories.jsonl",
+    " mode change 100644 => 100755 data/controlled_benchmark/shopping/tasks_full_session.jsonl"
+  ],
+  "paid_compute_usd": 0,
+  "platform": "Linux-7.2.11-arch1-1-x86_64-with-glibc2.44",
+  "selected_content_diff_numstat": [
+    "0\t0\tagent/memory_store.py",
+    "0\t0\tdata/controlled_benchmark/registry.jsonl",
+    "0\t0\tdata/controlled_benchmark/shopping/clean/clean_memories.jsonl",
+    "0\t0\tdata/controlled_benchmark/shopping/faulty/stale/faulty_memories.jsonl",
+    "0\t0\tdata/controlled_benchmark/shopping/tasks_full_session.jsonl"
+  ],
+  "selected_sources": {
+    "agent/memory_store.py": {
+      "bytes_equal_to_HEAD": true,
+      "disk_sha256": "9d3d49eda63c95d660560c9163c96139d43113b9eac2f82dae828324aeb0838a",
+      "git_blob_sha256": "9d3d49eda63c95d660560c9163c96139d43113b9eac2f82dae828324aeb0838a"
+    },
+    "data/controlled_benchmark/registry.jsonl": {
+      "bytes_equal_to_HEAD": true,
+      "disk_sha256": "6e05f962a63114693049a5372028632b985c8abd3be54a205a4bbb9158590ad7",
+      "git_blob_sha256": "6e05f962a63114693049a5372028632b985c8abd3be54a205a4bbb9158590ad7"
+    },
+    "data/controlled_benchmark/shopping/clean/clean_memories.jsonl": {
+      "bytes_equal_to_HEAD": true,
+      "disk_sha256": "ceb3429114fa66698e0a40c2b7aeabafbf933fd9889425ecb0a07c8679e2819d",
+      "git_blob_sha256": "ceb3429114fa66698e0a40c2b7aeabafbf933fd9889425ecb0a07c8679e2819d"
+    },
+    "data/controlled_benchmark/shopping/faulty/stale/faulty_memories.jsonl": {
+      "bytes_equal_to_HEAD": true,
+      "disk_sha256": "b801d6575ee5a6228d718f1a0b72c22065a7fe54343ad7a1f7c8f64677ec8c4a",
+      "git_blob_sha256": "b801d6575ee5a6228d718f1a0b72c22065a7fe54343ad7a1f7c8f64677ec8c4a"
+    },
+    "data/controlled_benchmark/shopping/tasks_full_session.jsonl": {
+      "bytes_equal_to_HEAD": true,
+      "disk_sha256": "22b08b80ac04a39692ef8062c1f88f38327da9b57d725f39b81e9dfa899fcd09",
+      "git_blob_sha256": "22b08b80ac04a39692ef8062c1f88f38327da9b57d725f39b81e9dfa899fcd09"
+    }
+  },
+  "source_revision": "713724491b9bbc6e55f0f9d8723da0eb0766ced7",
+  "standalone_implementation_identity": "REGISTRATION/FREEZE/MANIFEST SHA-256 bindings, no implementation commit"
+}

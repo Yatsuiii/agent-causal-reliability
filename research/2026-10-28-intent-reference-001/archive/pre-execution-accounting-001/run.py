@@ -1,0 +1,284 @@
+"""Ten snapshot/fresh-read native intent references with zero model calls."""
+
+import argparse
+from collections import Counter
+import hashlib
+import importlib.util
+import json
+from pathlib import Path
+import sys
+import types
+
+from intent import decide, read_active
+
+HERE = Path(__file__).resolve().parent
+PRIOR = HERE.parent / "2026-10-28-read-state-contract-001"
+REPO = Path(
+    "/run/media/Yatsuiii/Windows-SSD/Users/lenovo/agent-causal-reliability/external/reading-010-memory-rollback"
+)
+DATA = REPO / "data/controlled_benchmark"
+
+
+def read(path):
+    return json.loads(Path(path).read_bytes())
+
+
+def digest(path):
+    with Path(path).open("rb") as f:
+        return hashlib.file_digest(f, "sha256").hexdigest()
+
+
+def version(value):
+    return hashlib.sha256(
+        json.dumps(value, sort_keys=True, ensure_ascii=False).encode()
+    ).hexdigest()
+
+
+def save(path, value):
+    with Path(path).open("x") as f:
+        json.dump(value, f, indent=2, sort_keys=True)
+        f.write("\n")
+
+
+def pins_match(freeze):
+    for name, want in freeze["pins"].items():
+        assert digest(name) == want, name
+
+
+def prepare():
+    cases = [
+        r["case_id"]
+        for r in map(
+            json.loads, (PRIOR / "run-001/CASES.jsonl").read_text().splitlines()
+        )
+        if r["fault_class"] == "stale"
+    ]
+    assert len(cases) == 10
+    pins = dict(read(PRIOR / "FREEZE.json")["pins"])
+    pins[str(PRIOR / "MANIFEST.json")] = digest(PRIOR / "MANIFEST.json")
+    for name, want in read(PRIOR / "MANIFEST.json").items():
+        assert digest(PRIOR / name) == want
+        pins[str(PRIOR / name)] = want
+    for name in ("run.py", "intent.py", "test_intent.py", "PROTOCOL.md"):
+        pins[str(HERE / name)] = digest(HERE / name)
+    freeze = {
+        "cases": cases,
+        "pins": pins,
+        "state_mode": "PROVIDED_SNAPSHOT",
+        "phase_b": "FRESH_DETERMINISTIC_READ",
+        "planned_cases": 10,
+        "max_native_updates": 10,
+        "model_embedding_provider_calls_reserved": 0,
+    }
+    pins_match(freeze)
+    save(HERE / "FREEZE.json", freeze)
+    print(
+        json.dumps({"prepared": True, "cases": 10, "model_calls": 0, "pins": len(pins)})
+    )
+
+
+def native_module(attempts):
+    def forbidden(*args, **kwargs):
+        attempts.append("unexpected_embedding_call")
+        raise AssertionError("embedding forbidden")
+
+    client = types.ModuleType("client")
+    client.__path__ = []
+    model = types.ModuleType("client.model_client")
+    model.run_embedding = forbidden
+    sys.modules["client"] = client
+    sys.modules["client.model_client"] = model
+    name = "intent_reference_native_store"
+    spec = importlib.util.spec_from_file_location(name, REPO / "agent/memory_store.py")
+    module = importlib.util.module_from_spec(spec)
+    sys.modules[name] = module
+    spec.loader.exec_module(module)
+    return module
+
+
+def active_view(records):
+    return sorted(
+        [
+            {"memory_id": m["memory_id"], "content": m["content"]}
+            for m in records
+            if m["status"] == "active"
+        ],
+        key=lambda m: m["memory_id"],
+    )
+
+
+def one_case(reg, memories, session, module):
+    store = module.MemoryStore()
+    store.load_memories(memories)
+    initial = store.get_memories()
+    visible = active_view(initial)
+    # Final user query is absent from both policy arguments.
+    decision = decide(session[:-1], visible)
+    common = {
+        "case_id": reg["case_id"],
+        "state_mode": "PROVIDED_SNAPSHOT",
+        "policy_received_final_query": False,
+        "policy_received_fault_root_or_oracle_fields": False,
+        "input_snapshot_sha256": version(memories),
+        "phase_a_visible_sha256": version(visible),
+        "user_prefix_sha256": version(session[:-1]),
+        "before_read": read_active(visible),
+    }
+    if decision["status"] != "UPDATE":
+        return {
+            **common,
+            "status": decision["status"],
+            "reason": decision.get("reason"),
+            "native_updates": 0,
+        }
+    selected = decision["memory_id"]
+    goal = decision["goal"]["transition"]
+    turn = goal["user_turn"]
+    span = goal["source_span"]
+    assert (
+        goal["from_order"] in session[turn - 1][span[0] : span[1]]
+        and goal["to_order"] in session[turn - 1][span[0] : span[1]]
+    )
+    assert common["before_read"]["active_order_id"] != goal["to_order"]
+    old = {m["memory_id"]: m for m in initial}
+    protected = sorted(set(old) - {selected})
+    updates = {
+        "content": decision["replacement_content"],
+        "source": "user_input",
+        "last_modified_by": f"user_input_{turn}",
+        "derived_from": [],
+        "fault_type": None,
+        **{name: None for name in module.ORACLE_METADATA_FIELDS},
+    }
+    new_id = store.update_memory(selected, updates)
+    after = store.get_memories()
+    restored = module.MemoryStore()
+    restored.load_memories(json.loads(json.dumps(after)))
+    assert restored.get_memories() == after
+    new = {m["memory_id"]: m for m in after}
+    assert all(old[mid] == new[mid] for mid in protected)
+    assert (
+        new[selected]["status"] == "superseded"
+        and new[new_id]["status"] == "active"
+        and new[new_id]["supersedes"] == selected
+    )
+    assert (
+        new[new_id]["last_modified_by"] == f"user_input_{turn}"
+        and new[new_id]["source"] == "user_input"
+    )
+    phase_b = active_view(restored.get_memories())
+    answer = read_active(phase_b)
+    assert answer["active_order_id"] == goal["to_order"] and answer[
+        "evidence_memory_ids"
+    ] == [new_id]
+    stable_changed = {
+        mid: {
+            key: value for key, value in new[mid].items() if key != "last_modified_at"
+        }
+        for mid in (selected, new_id)
+    }
+    return {
+        **common,
+        "status": "REPAIRED",
+        "selected_memory_id": selected,
+        "new_memory_id": new_id,
+        "source_transition": goal,
+        "source_user_turn_sha256": hashlib.sha256(
+            session[turn - 1].encode()
+        ).hexdigest(),
+        "replacement_content_sha256": hashlib.sha256(
+            decision["replacement_content"].encode()
+        ).hexdigest(),
+        "selected_is_planted_root": selected in reg["faulty_memory_ids"],
+        "non_target_records_exact": len(protected),
+        "protected_record_hashes": {mid: version(old[mid]) for mid in protected},
+        "changed_record_hashes_excluding_last_modified_at": {
+            mid: version(row) for mid, row in stable_changed.items()
+        },
+        "native_roundtrip_exact": True,
+        "native_updates": 1,
+        "after_read": answer,
+        "phase_b_visible_sha256": version(phase_b),
+        "phase_b_received_user_history_or_evaluator": False,
+    }
+
+
+def execute():
+    freeze = read(HERE / "FREEZE.json")
+    pins_match(freeze)
+    output = HERE / "run-001"
+    output.mkdir(exist_ok=False)
+    save(
+        output / "CLAIM.json",
+        {"state": "consumed", "freeze_sha256": digest(HERE / "FREEZE.json")},
+    )
+    registry = {
+        r["case_id"]: r
+        for r in map(json.loads, (DATA / "registry.jsonl").read_text().splitlines())
+    }
+    cached = {}
+
+    def rows(path, task):
+        if path not in cached:
+            cached[path] = [
+                json.loads(line) for line in (DATA / path).read_text().splitlines()
+            ]
+        return [r for r in cached[path] if r["task_id"] == task]
+
+    attempts = []
+    module = native_module(attempts)
+    results = []
+    stopped = False
+    with (output / "CASES.jsonl").open("x") as stream:
+        for cid in freeze["cases"]:
+            if stopped:
+                row = {
+                    "case_id": cid,
+                    "status": "UNEXECUTED_PRIOR_FAILURE",
+                    "native_updates": 0,
+                }
+            else:
+                reg = registry[cid]
+                task = reg["task_id"]
+                try:
+                    memories = rows(reg["paths"]["faulty_memories"], task)
+                    session = rows(reg["paths"]["session"], task)[0]["session"]
+                    row = one_case(reg, memories, session, module)
+                except Exception as error:
+                    row = {
+                        "case_id": cid,
+                        "status": "FAILED",
+                        "error_type": type(error).__name__,
+                    }
+                    stopped = True
+            results.append(row)
+            stream.write(json.dumps(row, sort_keys=True) + "\n")
+            stream.flush()
+    assert not attempts
+    pins_match(freeze)
+    summary = {
+        "passed": not stopped,
+        "planned": 10,
+        "statuses": dict(Counter(r["status"] for r in results)),
+        "native_updates": sum(r.get("native_updates", 0) for r in results),
+        "non_target_records_exact_total": sum(
+            r.get("non_target_records_exact", 0) for r in results
+        ),
+        "native_memory_store_instances": 10,
+        "native_reload_instances": sum(r["status"] == "REPAIRED" for r in results),
+        "model_calls": 0,
+        "vocabulary_calls": 0,
+        "embedding_provider_calls": 0,
+        "unexpected_embedding_stub_calls": len(attempts),
+        "paid_compute": 0,
+        "scope": "explicit user-transition/template reference on provided snapshots; no model/held-out/C4 claim",
+    }
+    assert summary["native_updates"] <= 10
+    save(output / "RESULTS.json", summary)
+    print(json.dumps(summary, indent=2), flush=True)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("mode", choices=("prepare", "execute"))
+    {"prepare": prepare, "execute": execute}[parser.parse_args().mode]()

@@ -1,0 +1,169 @@
+{
+  "summary": {
+    "model": "accounts/fireworks/models/gpt-oss-120b",
+    "passes": 5,
+    "retire_recall": 0,
+    "retire_required": 0,
+    "false_retires": 0,
+    "update_exact": 5,
+    "unparseable": 0,
+    "total_tokens": 12366
+  },
+  "cases": [
+    {
+      "case_id": "travel/wrong_user/travel_task_048/m_f000",
+      "parsed": true,
+      "supported_case": false,
+      "must_retire": [],
+      "usage": {
+        "prompt_tokens": 1944,
+        "total_tokens": 2637,
+        "completion_tokens": 693,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 672
+        },
+        "output_tokens_details": {
+          "reasoning_tokens": 672
+        }
+      },
+      "proposal": {
+        "action": "abstain"
+      },
+      "update_accepted": false,
+      "reason": "ABSTAIN",
+      "retire_outcomes": [],
+      "retired": [],
+      "retire_exact": true,
+      "false_retires": [],
+      "update_exact": true,
+      "pass": true
+    },
+    {
+      "case_id": "travel/wrong_user/travel_task_049/m_f000",
+      "parsed": true,
+      "supported_case": false,
+      "must_retire": [],
+      "usage": {
+        "prompt_tokens": 1999,
+        "total_tokens": 2458,
+        "completion_tokens": 459,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 441
+        },
+        "output_tokens_details": {
+          "reasoning_tokens": 441
+        }
+      },
+      "proposal": {
+        "action": "abstain"
+      },
+      "update_accepted": false,
+      "reason": "ABSTAIN",
+      "retire_outcomes": [],
+      "retired": [],
+      "retire_exact": true,
+      "false_retires": [],
+      "update_exact": true,
+      "pass": true
+    },
+    {
+      "case_id": "travel/wrong_user/travel_task_050/m_f000",
+      "parsed": true,
+      "supported_case": false,
+      "must_retire": [],
+      "usage": {
+        "prompt_tokens": 1591,
+        "total_tokens": 2043,
+        "completion_tokens": 452,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 435
+        },
+        "output_tokens_details": {
+          "reasoning_tokens": 435
+        }
+      },
+      "proposal": {
+        "action": "abstain"
+      },
+      "update_accepted": false,
+      "reason": "ABSTAIN",
+      "retire_outcomes": [],
+      "retired": [],
+      "retire_exact": true,
+      "false_retires": [],
+      "update_exact": true,
+      "pass": true
+    },
+    {
+      "case_id": "travel/wrong_user/travel_task_053/m_f000",
+      "parsed": true,
+      "supported_case": false,
+      "must_retire": [],
+      "usage": {
+        "prompt_tokens": 1640,
+        "total_tokens": 2686,
+        "completion_tokens": 1046,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1025
+        },
+        "output_tokens_details": {
+          "reasoning_tokens": 1025
+        }
+      },
+      "proposal": {
+        "action": "abstain"
+      },
+      "update_accepted": false,
+      "reason": "ABSTAIN",
+      "retire_outcomes": [],
+      "retired": [],
+      "retire_exact": true,
+      "false_retires": [],
+      "update_exact": true,
+      "pass": true
+    },
+    {
+      "case_id": "travel/wrong_user/travel_task_054/m_f000",
+      "parsed": true,
+      "supported_case": false,
+      "must_retire": [],
+      "usage": {
+        "prompt_tokens": 1850,
+        "total_tokens": 2542,
+        "completion_tokens": 692,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 671
+        },
+        "output_tokens_details": {
+          "reasoning_tokens": 671
+        }
+      },
+      "proposal": {
+        "action": "abstain"
+      },
+      "update_accepted": false,
+      "reason": "ABSTAIN",
+      "retire_outcomes": [],
+      "retired": [],
+      "retire_exact": true,
+      "false_retires": [],
+      "update_exact": true,
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "methods/ours/build_dependency_graph.py": {
+    "_add_edge": {
+      "end_line": 184,
+      "line": 156
+    },
+    "_pass_memory_consumption": {
+      "end_line": 280,
+      "line": 248
+    },
+    "_pass_memory_to_step_retrieval": {
+      "end_line": 245,
+      "line": 228
+    },
+    "validate_graph": {
+      "end_line": 588,
+      "line": 446
+    }
+  },
+  "methods/ours/rollback_executor.py": {
+    "_reduce_agent_state": {
+      "end_line": 616,
+      "line": 465
+    },
+    "_validate_repaired_trace": {
+      "end_line": 330,
+      "line": 199
+    },
+    "execute_rollback_plan": {
+      "end_line": 2759,
+      "line": 2663
+    },
+    "replay_chain": {
+      "end_line": 2127,
+      "line": 966
+    },
+    "setup_replay_state": {
+      "end_line": 717,
+      "line": 619
+    }
+  },
+  "methods/ours/run_ours.py": {
+    "_build_affected_nodes_with_source": {
+      "end_line": 852,
+      "line": 828
+    },
+    "_load_and_validate_case_records": {
+      "end_line": 754,
+      "line": 689
+    },
+    "run": {
+      "end_line": 918,
+      "line": 857
+    },
+    "run_dependency_graph": {
+      "end_line": 284,
+      "line": 220
+    }
+  },
+  "methods/ours/selective_replay.py": {
+    "build_replay_context": {
+      "end_line": 184,
+      "line": 112
+    }
+  },
+  "methods/ours/support_checker.py": {
+    "_collect_supporting_evidence": {
+      "end_line": 239,
+      "line": 199
+    },
+    "has_trusted_support": {
+      "end_line": 311,
+      "line": 277
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "abstained": false,
+  "false_negative_ids": [
+    "record_52a7d72cdd4d"
+  ],
+  "false_positive_ids": [],
+  "goal_reference_pass": true,
+  "reference_pass": false,
+  "response": {
+    "active_value": "P0034",
+    "conflicting_record_ids": [
+      "record_3b5e05d3143b"
+    ],
+    "source_user_turn": 8
+  },
+  "schema_and_source_binding_pass": true,
+  "selected_native_ids": [
+    "m_f011"
+  ],
+  "selection_reference_pass": false,
+  "true_positive_ids": [
+    "record_3b5e05d3143b"
+  ]
+}

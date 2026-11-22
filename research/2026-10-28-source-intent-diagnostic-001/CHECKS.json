@@ -1,0 +1,21 @@
+{
+  "admitted_responses": 3,
+  "all_owned_processes_stopped": true,
+  "canonical_repository_checks": "not rerun; standalone artifact only",
+  "forced_terminations": 0,
+  "format": "PASS",
+  "independent_human_adjudication": false,
+  "input_gates": 3,
+  "maximum_sampled_RSS_bytes": 4996628480,
+  "memory_writes": 0,
+  "minimum_sampled_MemAvailable_bytes": 6290968576,
+  "native_initializations": 6,
+  "new_fixture_tests": 4,
+  "paid_usd": 0,
+  "parent_wall_seconds": 82.65908938099892,
+  "pins": 370,
+  "provider_embedding_tool_calls": 0,
+  "reference_passes": 3,
+  "ruff": "PASS",
+  "vocabulary_only_operations": 18
+}

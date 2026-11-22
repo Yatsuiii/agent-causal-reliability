@@ -1,0 +1,11 @@
+{
+  "additional_native_invocations_during_verification": 0,
+  "baseline_exact": "1/4",
+  "candidate_exact": "4/4",
+  "expected_baseline_mismatches_rejected": 3,
+  "pins_checked": 100,
+  "prior_trial_unchanged": true,
+  "scope": "synthetic input loading/tokenization only; no prefill or decode",
+  "verified": true,
+  "zero_sampling_native_invocations": 8
+}

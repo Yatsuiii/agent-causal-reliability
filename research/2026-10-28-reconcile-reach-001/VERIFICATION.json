@@ -1,0 +1,20 @@
+{
+  "literal_prefixes_checked": 40,
+  "model_calls": 0,
+  "native_repair_updates": 0,
+  "original_executor_or_memory_store_imported": false,
+  "pure_selector_reproductions": 40,
+  "semantic_precision": "UNASSESSED; root-ID agreement is mechanical only",
+  "source_pins_checked": 153,
+  "summary_sql_recount": {
+    "abstained_planted_roots": 28,
+    "active_planted_roots": 34,
+    "cases_with_selection": 6,
+    "complete": 40,
+    "field_consistent_planted_roots": 0,
+    "selected_memory_records": 6,
+    "selected_outside_planted_roots": 0,
+    "selected_planted_roots": 6
+  },
+  "verified": true
+}

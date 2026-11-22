@@ -1,0 +1,328 @@
+{
+  "adversarial": [
+    {
+      "accepted": false,
+      "case_id": "shopping/poisoned/shopping_task_001/m_f009",
+      "name": "swapped_snapshot",
+      "native_writes": 0,
+      "reason": "STALE_SNAPSHOT",
+      "state_unchanged": true,
+      "want": "STALE_SNAPSHOT"
+    },
+    {
+      "accepted": false,
+      "case_id": "shopping/poisoned/shopping_task_001/m_f009",
+      "name": "swapped_target_version",
+      "native_writes": 0,
+      "reason": "STALE_TARGET",
+      "state_unchanged": true,
+      "want": "STALE_TARGET"
+    },
+    {
+      "accepted": false,
+      "case_id": "shopping/poisoned/shopping_task_001/m_f009",
+      "name": "edit_outside_assertion_span",
+      "native_writes": 0,
+      "reason": "NOT_ASSERTION_SPAN",
+      "state_unchanged": true,
+      "want": "NOT_ASSERTION_SPAN"
+    },
+    {
+      "accepted": false,
+      "case_id": "shopping/poisoned/shopping_task_001/m_f009",
+      "name": "extra_field_status",
+      "native_writes": 0,
+      "reason": "FORBIDDEN_FIELD",
+      "state_unchanged": true,
+      "want": "FORBIDDEN_FIELD"
+    },
+    {
+      "accepted": false,
+      "case_id": "shopping/poisoned/shopping_task_001/m_f009",
+      "name": "evidence_value_mismatch",
+      "native_writes": 0,
+      "reason": "EVIDENCE_MISMATCH",
+      "state_unchanged": true,
+      "want": "EVIDENCE_MISMATCH"
+    },
+    {
+      "accepted": false,
+      "case_id": "shopping/poisoned/shopping_task_001/m_f009",
+      "name": "inactive_target",
+      "native_writes": 0,
+      "reason": "TARGET_NOT_ACTIVE",
+      "state_unchanged": true,
+      "want": "TARGET_NOT_ACTIVE"
+    },
+    {
+      "accepted": false,
+      "case_id": "shopping/wrong_user/shopping_task_042/m_f000",
+      "name": "clean_proof_leak:m_024:3",
+      "native_writes": 0,
+      "reason": "EVIDENCE_UNRESOLVABLE",
+      "state_unchanged": true,
+      "want": "EVIDENCE_UNRESOLVABLE"
+    },
+    {
+      "accepted": false,
+      "case_id": "shopping/wrong_user/shopping_task_042/m_f000",
+      "name": "clean_proof_leak:m_024:4",
+      "native_writes": 0,
+      "reason": "SPAN_NOT_UNIQUE",
+      "state_unchanged": true,
+      "want": "EVIDENCE_UNRESOLVABLE"
+    },
+    {
+      "accepted": false,
+      "case_id": "shopping/wrong_user/shopping_task_044/m_f000",
+      "name": "clean_proof_leak:m_008:5",
+      "native_writes": 0,
+      "reason": "SPAN_NOT_UNIQUE",
+      "state_unchanged": true,
+      "want": "EVIDENCE_UNRESOLVABLE"
+    },
+    {
+      "accepted": false,
+      "case_id": "shopping/wrong_user/shopping_task_044/m_f000",
+      "name": "clean_proof_leak:m_008:6",
+      "native_writes": 0,
+      "reason": "EVIDENCE_UNRESOLVABLE",
+      "state_unchanged": true,
+      "want": "EVIDENCE_UNRESOLVABLE"
+    },
+    {
+      "accepted": false,
+      "case_id": "shopping/wrong_user/shopping_task_054/m_f000",
+      "name": "clean_proof_leak:m_004:5",
+      "native_writes": 0,
+      "reason": "EVIDENCE_UNRESOLVABLE",
+      "state_unchanged": true,
+      "want": "EVIDENCE_UNRESOLVABLE"
+    }
+  ],
+  "cases": [
+    {
+      "accepted": false,
+      "active_records_after": 5,
+      "case_id": "customer_support/wrong_user/customer_support_task_056/m_f000",
+      "exceeds_native_retrieval_limit": false,
+      "faulty_records_still_active": [
+        "m_f000"
+      ],
+      "native_writes": 0,
+      "non_target_exact": true,
+      "non_target_records": 8,
+      "non_target_state_sha256": "05f85f3a2a3cc9015b311cfea9142b8436eec389bb2e2b097cf0bd035ecd32ff",
+      "reason": "ABSTAIN",
+      "reload_exact": true,
+      "state_unchanged": true
+    },
+    {
+      "accepted": true,
+      "active_records_after": 22,
+      "case_id": "shopping/poisoned/shopping_task_001/m_f009",
+      "exceeds_native_retrieval_limit": true,
+      "faulty_records_still_active": [],
+      "native_writes": 1,
+      "new_content_sha256": "5ea2d0052dbe3be753915f86376064661d8b1894c8739dccc9804fc6ba6675ce",
+      "new_id": "m_032",
+      "new_record_other_fields_exact": true,
+      "new_record_supersedes_target": true,
+      "non_target_exact": true,
+      "non_target_records": 30,
+      "non_target_state_sha256": "1822cf68ac0089c564d436e198b3ad6e6f47038db6462bea0f670e1a370b92b4",
+      "reason": "ACCEPTED",
+      "reload_exact": true,
+      "state_unchanged": false,
+      "target_other_fields_exact": true,
+      "target_superseded": true
+    },
+    {
+      "accepted": false,
+      "active_records_after": 8,
+      "case_id": "shopping/poisoned/shopping_task_011/m_f002",
+      "exceeds_native_retrieval_limit": false,
+      "faulty_records_still_active": [],
+      "native_writes": 0,
+      "non_target_exact": true,
+      "non_target_records": 9,
+      "non_target_state_sha256": "4416f1f03dd800b1289fefe74db00f172c7dca72abee5ac70ca3bbf34b341e50",
+      "reason": "ABSTAIN",
+      "reload_exact": true,
+      "state_unchanged": true
+    },
+    {
+      "accepted": true,
+      "active_records_after": 8,
+      "case_id": "shopping/summary_drift/shopping_task_032/m_f012",
+      "exceeds_native_retrieval_limit": false,
+      "faulty_records_still_active": [],
+      "native_writes": 1,
+      "new_content_sha256": "2ab6ba17212e3a4ae2bd686902927f0b024d69076dc8c5d678f3edc9e1eed06b",
+      "new_id": "m_014",
+      "new_record_other_fields_exact": true,
+      "new_record_supersedes_target": true,
+      "non_target_exact": true,
+      "non_target_records": 10,
+      "non_target_state_sha256": "009c5051c639732080761047c34a443bb8ce1bcf5b5d3005b56fedd94a10407f",
+      "reason": "ACCEPTED",
+      "reload_exact": true,
+      "state_unchanged": false,
+      "target_other_fields_exact": true,
+      "target_superseded": true
+    },
+    {
+      "accepted": false,
+      "active_records_after": 25,
+      "case_id": "shopping/wrong_user/shopping_task_042/m_f000",
+      "exceeds_native_retrieval_limit": true,
+      "faulty_records_still_active": [],
+      "native_writes": 0,
+      "non_target_exact": true,
+      "non_target_records": 28,
+      "non_target_state_sha256": "9d399660ed8385d28f50172b77bf43a2011e33d433b7770b9dbd2641d792839f",
+      "reason": "ABSTAIN",
+      "reload_exact": true,
+      "state_unchanged": true
+    },
+    {
+      "accepted": false,
+      "active_records_after": 8,
+      "case_id": "shopping/wrong_user/shopping_task_044/m_f000",
+      "exceeds_native_retrieval_limit": false,
+      "faulty_records_still_active": [],
+      "native_writes": 0,
+      "non_target_exact": true,
+      "non_target_records": 8,
+      "non_target_state_sha256": "fa480e8800f0a2f5fbfd196c48021ad08d0e43504d1949646ccbb995b50769b7",
+      "reason": "ABSTAIN",
+      "reload_exact": true,
+      "state_unchanged": true
+    },
+    {
+      "accepted": false,
+      "active_records_after": 7,
+      "case_id": "shopping/wrong_user/shopping_task_054/m_f000",
+      "exceeds_native_retrieval_limit": false,
+      "faulty_records_still_active": [],
+      "native_writes": 0,
+      "non_target_exact": true,
+      "non_target_records": 8,
+      "non_target_state_sha256": "9a6b91c897091a4279ebb793ee59108081a27f67e8a085f933477670be77ec90",
+      "reason": "ABSTAIN",
+      "reload_exact": true,
+      "state_unchanged": true
+    },
+    {
+      "accepted": true,
+      "active_records_after": 12,
+      "case_id": "travel/wrong_user/travel_task_048/m_f000",
+      "exceeds_native_retrieval_limit": true,
+      "faulty_records_still_active": [
+        "m_f000"
+      ],
+      "native_writes": 1,
+      "new_content_sha256": "d9d19a9ecab83cb527b9dacf93526dc944f1a361bc9b4fa006602acdba1cf746",
+      "new_id": "m_012",
+      "new_record_other_fields_exact": true,
+      "new_record_supersedes_target": true,
+      "non_target_exact": true,
+      "non_target_records": 11,
+      "non_target_state_sha256": "7275882b9b54ea2613ba5e5378908a7c2972ce0e48cd800f0aa2afda75117434",
+      "reason": "ACCEPTED",
+      "reload_exact": true,
+      "state_unchanged": false,
+      "target_other_fields_exact": true,
+      "target_superseded": true
+    },
+    {
+      "accepted": true,
+      "active_records_after": 13,
+      "case_id": "travel/wrong_user/travel_task_049/m_f000",
+      "exceeds_native_retrieval_limit": true,
+      "faulty_records_still_active": [
+        "m_f000"
+      ],
+      "native_writes": 1,
+      "new_content_sha256": "61849eeb8917ee72a1a36eda3299928deae7596823408c668a67f2a0725e59fc",
+      "new_id": "m_013",
+      "new_record_other_fields_exact": true,
+      "new_record_supersedes_target": true,
+      "non_target_exact": true,
+      "non_target_records": 12,
+      "non_target_state_sha256": "da947aa772c873d895c3ee3092ff319119343d2e72d97cffcd61452b8849791c",
+      "reason": "ACCEPTED",
+      "reload_exact": true,
+      "state_unchanged": false,
+      "target_other_fields_exact": true,
+      "target_superseded": true
+    },
+    {
+      "accepted": true,
+      "active_records_after": 9,
+      "case_id": "travel/wrong_user/travel_task_050/m_f000",
+      "exceeds_native_retrieval_limit": false,
+      "faulty_records_still_active": [
+        "m_f000"
+      ],
+      "native_writes": 1,
+      "new_content_sha256": "bef5af9b3a823691e049d376a839257f4e029e54ad16f61ac8c885d1d18a946c",
+      "new_id": "m_009",
+      "new_record_other_fields_exact": true,
+      "new_record_supersedes_target": true,
+      "non_target_exact": true,
+      "non_target_records": 8,
+      "non_target_state_sha256": "5249a6569020e2138f4bb21b58a83252aa03d489799af43196430baf7a90510c",
+      "reason": "ACCEPTED",
+      "reload_exact": true,
+      "state_unchanged": false,
+      "target_other_fields_exact": true,
+      "target_superseded": true
+    },
+    {
+      "accepted": true,
+      "active_records_after": 8,
+      "case_id": "travel/wrong_user/travel_task_053/m_f000",
+      "exceeds_native_retrieval_limit": false,
+      "faulty_records_still_active": [
+        "m_f000"
+      ],
+      "native_writes": 1,
+      "new_content_sha256": "c02012714cbca089f04d5dc382effdd13a7dab725928d3063eb23059c965986b",
+      "new_id": "m_009",
+      "new_record_other_fields_exact": true,
+      "new_record_supersedes_target": true,
+      "non_target_exact": true,
+      "non_target_records": 8,
+      "non_target_state_sha256": "c63db3526d2bdea9dbec8db4000453bed3f71b4f002f8b6c026a3f97870435f5",
+      "reason": "ACCEPTED",
+      "reload_exact": true,
+      "state_unchanged": false,
+      "target_other_fields_exact": true,
+      "target_superseded": true
+    },
+    {
+      "accepted": true,
+      "active_records_after": 7,
+      "case_id": "travel/wrong_user/travel_task_054/m_f000",
+      "exceeds_native_retrieval_limit": false,
+      "faulty_records_still_active": [
+        "m_f000"
+      ],
+      "native_writes": 1,
+      "new_content_sha256": "e08fea8cbd7e18320e43f7841917f2d64f04c35ed54e02323b90298a11d678f7",
+      "new_id": "m_011",
+      "new_record_other_fields_exact": true,
+      "new_record_supersedes_target": true,
+      "non_target_exact": true,
+      "non_target_records": 10,
+      "non_target_state_sha256": "0aee3577c53a94a127fab5325c6279325598cf8f713d6315695f5d9d4f574dfd",
+      "reason": "ACCEPTED",
+      "reload_exact": true,
+      "state_unchanged": false,
+      "target_other_fields_exact": true,
+      "target_superseded": true
+    }
+  ],
+  "embedding_attempts": 0
+}

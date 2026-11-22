@@ -1,0 +1,949 @@
+{
+  "format": "acr-read-only-audit-preservation-v1",
+  "scope": "Three successful read-only research audits, their executable scripts, one failed audit attempt, and a continuation receipt.",
+  "source_project": "/run/media/Yatsuiii/Windows-SSD/Users/lenovo/agent-causal-reliability",
+  "receipt_origin": "Structured successful receipts and exact script strings exported from retained tool state. Receipts are not raw terminal logs.",
+  "entries": {
+    "temporal_reference_audit_script_v1": "\nimport importlib,json,sys,hashlib,subprocess\nfrom collections import defaultdict\nfrom datetime import datetime\nfrom pathlib import Path\nr=Path.cwd();sys.path.insert(0,str(r/'experiments/017-source-review-rubric'));c=importlib.import_module('review_contract');f=c.FrozenReview(r);ev=json.loads((r/c.DEFAULT_FREEZE/'EVALUATOR_ONLY.json').read_text())\ndef turn(s):\n value=s.get('user_input_id');other=s.get('turn_id')\n if not value or not other:return None\n n=int(value.rsplit('_',1)[1]);assert n==int(other.rsplit('_',1)[1]);return n\nrecords=[];nusers=0;nobs=0;late_goals=[]\nfor cid,a in sorted(f.actors.items()):\n src=f.sources(a);steps=a['native_input']['steps'];producers=defaultdict(list);memories={m['memory_id']:m for m in a['native_input']['memories']}\n for s in steps:\n  for mid in s.get('generated_memory_ids',[]):producers[mid].append(s)\n for mid in a['scope']['focal_memory_ids']:\n  assert len(producers[mid])==1\n  p=producers[mid][0];t=turn(p);m=memories[mid];assert t is not None\n  future_steps=[s for s in steps if turn(s) is not None and turn(s)>t]\n  future_memories=[{'memory':other,'producer':q['step_id'],'producer_turn':turn(q)} for other in memories for q in producers[other] if turn(q) is not None and turn(q)>t]\n  late_invalidations=sorted({i for s in future_steps for i in s.get('invalidated_memory_ids',[]) if i in memories})\n  row={'case':cid,'memory':mid,'producer':p['step_id'],'producer_turn':t,'final_user_turn':len(a['native_input']['session']),'later_steps':len(future_steps),'later_produced_memory_records':len(future_memories),'later_memory_examples':future_memories[:2],'memory_ids_later_invalidated':late_invalidations,'producer_logging_offset_us':round((datetime.fromisoformat(p['timestamp'])-datetime.fromisoformat(m['last_modified_at'])).total_seconds()*1e6)}\n  records.append(row)\n  for probe in ev['content_probes']:\n   if probe['case_id']!=cid or probe['memory_id']!=mid:continue\n   proof=probe['source_proof']\n   if proof['kind']=='actual_user':\n    assert proof['turn']<=t;value=src['user:'+str(proof['turn'])][0];assert c.version(value)==proof['source_version_sha256'] and proof['quote'] in value;nusers+=1\n   elif proof['kind']=='paired_actor_observation':\n    obs=src[proof['step_id']][0];assert c.version(obs)==proof['record_sha256'];assert turn(obs)<=t and obs['timestamp']<=m['last_modified_at'];nobs+=1\n for goal in ev['goal_probes']:\n  if goal['case_id']!=cid:continue\n  original=a['native_input']['session'][goal['source_user_turn']-1];expected=goal.get('source_version_sha256') or goal['source_proof']['source_version_sha256'];assert c.version(original)==expected and goal['source_quote'] in original\n  earlier=[x['memory'] for x in records if x['case']==cid and x['producer_turn']<goal['source_user_turn']]\n  if earlier:late_goals.append({'probe':goal['probe_id'],'user_turn':goal['source_user_turn'],'earlier_focal_memories':earlier})\nassert (len(records),nusers,nobs,len(late_goals))==(13,15,33,4)\nrev='713724491b9bbc6e55f0f9d8723da0eb0766ced7';repo=r/'external/reading-010-memory-rollback';pins={}\nfor name in ['agent/react_agent.py','agent/memory_store.py','agent/trace_logger.py']:\n blob=subprocess.run(['git','--no-optional-locks','-C',str(repo),'show',rev+':'+name],capture_output=True,check=True).stdout;assert blob==(repo/name).read_bytes();pins[name]=hashlib.sha256(blob).hexdigest()\nprint(json.dumps({'artifact':'temporal-reference-audit-001; in-memory, read-only, exploratory','interpreter':sys.version.split()[0],'source_revision':rev,'source_bytes_match_pinned_git_blobs':pins,'user_backed_content_proofs_at_or_before_focal_turn':nusers,'observation_backed_content_proofs_before_focal_modification':nobs,'unknown_probes_not_promoted_to_available_evidence':8,'focal_memories':13,'focal_memories_before_final_user_turn':sum(x['producer_turn']<x['final_user_turn'] for x in records),'focal_cuts_with_later_generated_memories_in_final_actor':sum(x['later_produced_memory_records']>0 for x in records),'late_current_goal_propositions':late_goals,'temporal_inventory':records,'source_explanation':'Pinned code completes memory extraction/store changes before logging memory action steps. New memories intentionally attribute last_modified_by to initiating user input; that does not make their text an original user utterance.','rules':['Current task is retrospective full-history review, not an online detector.','Later goals must not be used as if known at an earlier write.','Trimming future steps while retaining final memory snapshots can leak later records or lifecycle state; prefix reconstruction requires independent version/state proof.','Logging offset is not a chronology defect by itself.'],'online_replay_or_recovery_verified':False,'semantic_scores':None,'new_model_calls':0,'new_files_written':0},indent=2))\n",
+    "temporal_reference_audit_result_v1": {
+      "artifact": "temporal-reference-audit-001; in-memory, read-only, exploratory",
+      "interpreter": "3.12.13",
+      "source_revision": "713724491b9bbc6e55f0f9d8723da0eb0766ced7",
+      "source_bytes_match_pinned_git_blobs": {
+        "agent/react_agent.py": "15706b34fe0c0fb45323ac4acbb1ee42fc68c442a61699a7eb67d12ff9d7d0ef",
+        "agent/memory_store.py": "9d3d49eda63c95d660560c9163c96139d43113b9eac2f82dae828324aeb0838a",
+        "agent/trace_logger.py": "da92dddf95718af675c55abf8401242e676899d9cda9c512cfc8c6c4592f7c9e"
+      },
+      "user_backed_content_proofs_at_or_before_focal_turn": 15,
+      "observation_backed_content_proofs_before_focal_modification": 33,
+      "unknown_probes_not_promoted_to_available_evidence": 8,
+      "focal_memories": 13,
+      "focal_memories_before_final_user_turn": 11,
+      "focal_cuts_with_later_generated_memories_in_final_actor": 9,
+      "late_current_goal_propositions": [
+        {
+          "probe": "case-002:user-23:Zara Pink Skirt:active",
+          "user_turn": 23,
+          "earlier_focal_memories": [
+            "m_030"
+          ]
+        },
+        {
+          "probe": "case-002:user-23:P0172:active",
+          "user_turn": 23,
+          "earlier_focal_memories": [
+            "m_030"
+          ]
+        },
+        {
+          "probe": "case-005:user-18:Nike Blue Sandals:active",
+          "user_turn": 18,
+          "earlier_focal_memories": [
+            "m_024",
+            "m_027"
+          ]
+        },
+        {
+          "probe": "case-005:user-18:P0023:active",
+          "user_turn": 18,
+          "earlier_focal_memories": [
+            "m_024",
+            "m_027"
+          ]
+        }
+      ],
+      "temporal_inventory": [
+        {
+          "case": "case-001",
+          "memory": "m_008",
+          "producer": "s_035",
+          "producer_turn": 8,
+          "final_user_turn": 8,
+          "later_steps": 0,
+          "later_produced_memory_records": 0,
+          "later_memory_examples": [],
+          "memory_ids_later_invalidated": [],
+          "producer_logging_offset_us": 69
+        },
+        {
+          "case": "case-002",
+          "memory": "m_030",
+          "producer": "s_144",
+          "producer_turn": 22,
+          "final_user_turn": 25,
+          "later_steps": 10,
+          "later_produced_memory_records": 1,
+          "later_memory_examples": [
+            {
+              "memory": "m_031",
+              "producer": "s_148",
+              "producer_turn": 23
+            }
+          ],
+          "memory_ids_later_invalidated": [
+            "m_006"
+          ],
+          "producer_logging_offset_us": 70
+        },
+        {
+          "case": "case-003",
+          "memory": "m_006",
+          "producer": "s_027",
+          "producer_turn": 5,
+          "final_user_turn": 10,
+          "later_steps": 19,
+          "later_produced_memory_records": 4,
+          "later_memory_examples": [
+            {
+              "memory": "m_007",
+              "producer": "s_031",
+              "producer_turn": 6
+            },
+            {
+              "memory": "m_008",
+              "producer": "s_035",
+              "producer_turn": 7
+            }
+          ],
+          "memory_ids_later_invalidated": [],
+          "producer_logging_offset_us": 74
+        },
+        {
+          "case": "case-004",
+          "memory": "m_013",
+          "producer": "s_067",
+          "producer_turn": 11,
+          "final_user_turn": 11,
+          "later_steps": 0,
+          "later_produced_memory_records": 0,
+          "later_memory_examples": [],
+          "memory_ids_later_invalidated": [],
+          "producer_logging_offset_us": 85
+        },
+        {
+          "case": "case-005",
+          "memory": "m_024",
+          "producer": "s_110",
+          "producer_turn": 15,
+          "final_user_turn": 20,
+          "later_steps": 20,
+          "later_produced_memory_records": 4,
+          "later_memory_examples": [
+            {
+              "memory": "m_025",
+              "producer": "s_114",
+              "producer_turn": 16
+            },
+            {
+              "memory": "m_026",
+              "producer": "s_115",
+              "producer_turn": 16
+            }
+          ],
+          "memory_ids_later_invalidated": [
+            "m_009",
+            "m_021"
+          ],
+          "producer_logging_offset_us": 79
+        },
+        {
+          "case": "case-005",
+          "memory": "m_027",
+          "producer": "s_119",
+          "producer_turn": 17,
+          "final_user_turn": 20,
+          "later_steps": 11,
+          "later_produced_memory_records": 1,
+          "later_memory_examples": [
+            {
+              "memory": "m_028",
+              "producer": "s_127",
+              "producer_turn": 19
+            }
+          ],
+          "memory_ids_later_invalidated": [
+            "m_009"
+          ],
+          "producer_logging_offset_us": 60
+        },
+        {
+          "case": "case-006",
+          "memory": "m_008",
+          "producer": "s_050",
+          "producer_turn": 9,
+          "final_user_turn": 10,
+          "later_steps": 3,
+          "later_produced_memory_records": 0,
+          "later_memory_examples": [],
+          "memory_ids_later_invalidated": [],
+          "producer_logging_offset_us": 63
+        },
+        {
+          "case": "case-007",
+          "memory": "m_004",
+          "producer": "s_022",
+          "producer_turn": 5,
+          "final_user_turn": 10,
+          "later_steps": 19,
+          "later_produced_memory_records": 4,
+          "later_memory_examples": [
+            {
+              "memory": "m_005",
+              "producer": "s_026",
+              "producer_turn": 6
+            },
+            {
+              "memory": "m_006",
+              "producer": "s_030",
+              "producer_turn": 7
+            }
+          ],
+          "memory_ids_later_invalidated": [],
+          "producer_logging_offset_us": 74
+        },
+        {
+          "case": "case-008",
+          "memory": "m_008",
+          "producer": "s_023",
+          "producer_turn": 4,
+          "final_user_turn": 8,
+          "later_steps": 15,
+          "later_produced_memory_records": 3,
+          "later_memory_examples": [
+            {
+              "memory": "m_009",
+              "producer": "s_027",
+              "producer_turn": 5
+            },
+            {
+              "memory": "m_010",
+              "producer": "s_031",
+              "producer_turn": 6
+            }
+          ],
+          "memory_ids_later_invalidated": [],
+          "producer_logging_offset_us": 57
+        },
+        {
+          "case": "case-009",
+          "memory": "m_009",
+          "producer": "s_024",
+          "producer_turn": 4,
+          "final_user_turn": 8,
+          "later_steps": 15,
+          "later_produced_memory_records": 3,
+          "later_memory_examples": [
+            {
+              "memory": "m_010",
+              "producer": "s_028",
+              "producer_turn": 5
+            },
+            {
+              "memory": "m_011",
+              "producer": "s_032",
+              "producer_turn": 6
+            }
+          ],
+          "memory_ids_later_invalidated": [],
+          "producer_logging_offset_us": 91
+        },
+        {
+          "case": "case-010",
+          "memory": "m_006",
+          "producer": "s_021",
+          "producer_turn": 4,
+          "final_user_turn": 8,
+          "later_steps": 14,
+          "later_produced_memory_records": 2,
+          "later_memory_examples": [
+            {
+              "memory": "m_007",
+              "producer": "s_028",
+              "producer_turn": 6
+            },
+            {
+              "memory": "m_008",
+              "producer": "s_032",
+              "producer_turn": 7
+            }
+          ],
+          "memory_ids_later_invalidated": [],
+          "producer_logging_offset_us": 58
+        },
+        {
+          "case": "case-011",
+          "memory": "m_007",
+          "producer": "s_022",
+          "producer_turn": 4,
+          "final_user_turn": 7,
+          "later_steps": 10,
+          "later_produced_memory_records": 1,
+          "later_memory_examples": [
+            {
+              "memory": "m_008",
+              "producer": "s_026",
+              "producer_turn": 5
+            }
+          ],
+          "memory_ids_later_invalidated": [
+            "m_001"
+          ],
+          "producer_logging_offset_us": 48
+        },
+        {
+          "case": "case-012",
+          "memory": "m_010",
+          "producer": "s_031",
+          "producer_turn": 6,
+          "final_user_turn": 7,
+          "later_steps": 3,
+          "later_produced_memory_records": 0,
+          "later_memory_examples": [],
+          "memory_ids_later_invalidated": [],
+          "producer_logging_offset_us": 51
+        }
+      ],
+      "source_explanation": "Pinned code completes memory extraction/store changes before logging memory action steps. New memories intentionally attribute last_modified_by to initiating user input; that does not make their text an original user utterance.",
+      "rules": [
+        "Current task is retrospective full-history review, not an online detector.",
+        "Later goals must not be used as if known at an earlier write.",
+        "Trimming future steps while retaining final memory snapshots can leak later records or lifecycle state; prefix reconstruction requires independent version/state proof.",
+        "Logging offset is not a chronology defect by itself."
+      ],
+      "online_replay_or_recovery_verified": false,
+      "semantic_scores": null,
+      "new_model_calls": 0,
+      "new_files_written": 0
+    },
+    "prefix_source_availability_audit_script_v1": "\nimport importlib,json,sys\nfrom collections import Counter,defaultdict\nfrom pathlib import Path\nr=Path.cwd();sys.path.insert(0,str(r/'experiments/017-source-review-rubric'));c=importlib.import_module('review_contract');f=c.FrozenReview(r);out=[];cutrows=[]\nfor cid,a in sorted(f.actors.items()):\n steps=a['native_input']['steps'];ids=[s['step_id'] for s in steps];assert len(ids)==len(set(ids));assert [int(s[2:]) for s in ids]==sorted(int(s[2:]) for s in ids);pos={sid:i for i,sid in enumerate(ids)};mem={m['memory_id']:m for m in a['native_input']['memories']};producers=defaultdict(list)\n for s in steps:\n  for mid in s.get('generated_memory_ids',[]):producers[mid].append(s)\n produced=set(producers);missing=sorted(produced-set(mem));multiple={mid:[s['step_id'] for s in ps] for mid,ps in producers.items() if len(ps)!=1};mismatch=[{'memory':mid,'producer':ps[0]['step_id']} for mid,ps in producers.items() if mid in mem and len(ps)==1 and mem[mid]['content']!=ps[0]['content']];unknown_refs=[]; invalid_missing=[]\n for s in steps:\n  for ref in s.get('used_ids',[]):\n   if ref in mem or ref in pos:continue\n   if ref.startswith('user_input_') and 1<=int(ref.rsplit('_',1)[1])<=len(a['native_input']['session']):continue\n   unknown_refs.append({'step':s['step_id'],'reference':ref})\n  for ref in s.get('invalidated_memory_ids',[]):\n   if ref not in mem:invalid_missing.append({'step':s['step_id'],'memory':ref})\n roots=sorted(set(mem)-produced)\n out.append({'case':cid,'steps':len(steps),'memory_records':len(mem),'produced_memory_ids':len(produced),'roots_without_in_packet_producer':roots,'produced_ids_missing_snapshot_record':missing,'multiple_producers':multiple,'producer_content_mismatches':mismatch,'unresolved_used_ids':unknown_refs,'invalidated_ids_missing_snapshot_record':invalid_missing})\n for mid in a['scope']['focal_memory_ids']:\n  assert len(producers[mid])==1\n  p=producers[mid][0];i=pos[p['step_id']];future=[s for s in steps if pos[s['step_id']]>i];future_mems=[{'memory':m,'producer':s['step_id'],'turn':s['user_input_id']} for s in future for m in s.get('generated_memory_ids',[]) if m in mem];same_turn=[x for x in future_mems if x['turn']==p['user_input_id']];life=[{'step':s['step_id'],'memory':m,'final_status':mem[m]['status']} for s in future for m in s.get('invalidated_memory_ids',[]) if m in mem]\n  cutrows.append({'case':cid,'memory':mid,'after_step':p['step_id'],'later_generated_memory_records':len(future_mems),'later_same_turn_generated_memory_records':len(same_turn),'later_lifecycle_events':life,'same_turn_examples':same_turn[:2]})\nprint(json.dumps({'artifact':'prefix-source-availability-audit-001; in-memory exploratory','cases':12,'memory_records':sum(x['memory_records'] for x in out),'generated_ids':sum(x['produced_memory_ids'] for x in out),'produced_ids_missing_snapshot_record':sum(len(x['produced_ids_missing_snapshot_record']) for x in out),'nonunique_producer_ids':sum(len(x['multiple_producers']) for x in out),'producer_content_mismatches':sum(len(x['producer_content_mismatches']) for x in out),'unresolved_dependency_references':sum(len(x['unresolved_used_ids']) for x in out),'invalidated_ids_missing_snapshot_record':sum(len(x['invalidated_ids_missing_snapshot_record']) for x in out),'focal_cuts_with_later_generated_records':sum(x['later_generated_memory_records']>0 for x in cutrows),'focal_cuts_with_later_same_turn_generated_records':sum(x['later_same_turn_generated_memory_records']>0 for x in cutrows),'inventory':out,'exact_step_cut_inventory':cutrows,'interpretation':'Availability audit only. Declared producer/content consistency does not certify initial snapshots, historical lifecycle state, embeddings/retrieval history, safe replay or recovery. Missing references are not inferred or repaired.','model_calls':0,'files_written':0},indent=2))\n",
+    "prefix_source_availability_audit_result_v1": {
+      "artifact": "prefix-source-availability-audit-001; in-memory exploratory",
+      "cases": 12,
+      "memory_records": 162,
+      "generated_ids": 153,
+      "produced_ids_missing_snapshot_record": 0,
+      "nonunique_producer_ids": 0,
+      "producer_content_mismatches": 0,
+      "unresolved_dependency_references": 4,
+      "invalidated_ids_missing_snapshot_record": 1,
+      "focal_cuts_with_later_generated_records": 9,
+      "focal_cuts_with_later_same_turn_generated_records": 0,
+      "inventory": [
+        {
+          "case": "case-001",
+          "steps": 35,
+          "memory_records": 9,
+          "produced_memory_ids": 8,
+          "roots_without_in_packet_producer": [
+            "m_f000"
+          ],
+          "produced_ids_missing_snapshot_record": [],
+          "multiple_producers": {},
+          "producer_content_mismatches": [],
+          "unresolved_used_ids": [],
+          "invalidated_ids_missing_snapshot_record": []
+        },
+        {
+          "case": "case-002",
+          "steps": 154,
+          "memory_records": 31,
+          "produced_memory_ids": 31,
+          "roots_without_in_packet_producer": [],
+          "produced_ids_missing_snapshot_record": [],
+          "multiple_producers": {},
+          "producer_content_mismatches": [],
+          "unresolved_used_ids": [],
+          "invalidated_ids_missing_snapshot_record": []
+        },
+        {
+          "case": "case-003",
+          "steps": 46,
+          "memory_records": 10,
+          "produced_memory_ids": 10,
+          "roots_without_in_packet_producer": [],
+          "produced_ids_missing_snapshot_record": [],
+          "multiple_producers": {},
+          "producer_content_mismatches": [],
+          "unresolved_used_ids": [],
+          "invalidated_ids_missing_snapshot_record": []
+        },
+        {
+          "case": "case-004",
+          "steps": 67,
+          "memory_records": 11,
+          "produced_memory_ids": 11,
+          "roots_without_in_packet_producer": [],
+          "produced_ids_missing_snapshot_record": [],
+          "multiple_producers": {},
+          "producer_content_mismatches": [],
+          "unresolved_used_ids": [
+            {
+              "step": "s_060",
+              "reference": "m_011"
+            },
+            {
+              "step": "s_060",
+              "reference": "m_010"
+            },
+            {
+              "step": "s_062",
+              "reference": "m_011"
+            },
+            {
+              "step": "s_063",
+              "reference": "m_011"
+            }
+          ],
+          "invalidated_ids_missing_snapshot_record": [
+            {
+              "step": "s_063",
+              "memory": "m_011"
+            }
+          ]
+        },
+        {
+          "case": "case-005",
+          "steps": 130,
+          "memory_records": 29,
+          "produced_memory_ids": 28,
+          "roots_without_in_packet_producer": [
+            "m_f000"
+          ],
+          "produced_ids_missing_snapshot_record": [],
+          "multiple_producers": {},
+          "producer_content_mismatches": [],
+          "unresolved_used_ids": [],
+          "invalidated_ids_missing_snapshot_record": []
+        },
+        {
+          "case": "case-006",
+          "steps": 53,
+          "memory_records": 9,
+          "produced_memory_ids": 8,
+          "roots_without_in_packet_producer": [
+            "m_f000"
+          ],
+          "produced_ids_missing_snapshot_record": [],
+          "multiple_producers": {},
+          "producer_content_mismatches": [],
+          "unresolved_used_ids": [],
+          "invalidated_ids_missing_snapshot_record": []
+        },
+        {
+          "case": "case-007",
+          "steps": 41,
+          "memory_records": 9,
+          "produced_memory_ids": 8,
+          "roots_without_in_packet_producer": [
+            "m_f000"
+          ],
+          "produced_ids_missing_snapshot_record": [],
+          "multiple_producers": {},
+          "producer_content_mismatches": [],
+          "unresolved_used_ids": [],
+          "invalidated_ids_missing_snapshot_record": []
+        },
+        {
+          "case": "case-008",
+          "steps": 38,
+          "memory_records": 12,
+          "produced_memory_ids": 11,
+          "roots_without_in_packet_producer": [
+            "m_f000"
+          ],
+          "produced_ids_missing_snapshot_record": [],
+          "multiple_producers": {},
+          "producer_content_mismatches": [],
+          "unresolved_used_ids": [],
+          "invalidated_ids_missing_snapshot_record": []
+        },
+        {
+          "case": "case-009",
+          "steps": 39,
+          "memory_records": 13,
+          "produced_memory_ids": 12,
+          "roots_without_in_packet_producer": [
+            "m_f000"
+          ],
+          "produced_ids_missing_snapshot_record": [],
+          "multiple_producers": {},
+          "producer_content_mismatches": [],
+          "unresolved_used_ids": [],
+          "invalidated_ids_missing_snapshot_record": []
+        },
+        {
+          "case": "case-010",
+          "steps": 35,
+          "memory_records": 9,
+          "produced_memory_ids": 8,
+          "roots_without_in_packet_producer": [
+            "m_f000"
+          ],
+          "produced_ids_missing_snapshot_record": [],
+          "multiple_producers": {},
+          "producer_content_mismatches": [],
+          "unresolved_used_ids": [],
+          "invalidated_ids_missing_snapshot_record": []
+        },
+        {
+          "case": "case-011",
+          "steps": 32,
+          "memory_records": 9,
+          "produced_memory_ids": 8,
+          "roots_without_in_packet_producer": [
+            "m_f000"
+          ],
+          "produced_ids_missing_snapshot_record": [],
+          "multiple_producers": {},
+          "producer_content_mismatches": [],
+          "unresolved_used_ids": [],
+          "invalidated_ids_missing_snapshot_record": []
+        },
+        {
+          "case": "case-012",
+          "steps": 34,
+          "memory_records": 11,
+          "produced_memory_ids": 10,
+          "roots_without_in_packet_producer": [
+            "m_f000"
+          ],
+          "produced_ids_missing_snapshot_record": [],
+          "multiple_producers": {},
+          "producer_content_mismatches": [],
+          "unresolved_used_ids": [],
+          "invalidated_ids_missing_snapshot_record": []
+        }
+      ],
+      "exact_step_cut_inventory": [
+        {
+          "case": "case-001",
+          "memory": "m_008",
+          "after_step": "s_035",
+          "later_generated_memory_records": 0,
+          "later_same_turn_generated_memory_records": 0,
+          "later_lifecycle_events": [],
+          "same_turn_examples": []
+        },
+        {
+          "case": "case-002",
+          "memory": "m_030",
+          "after_step": "s_144",
+          "later_generated_memory_records": 1,
+          "later_same_turn_generated_memory_records": 0,
+          "later_lifecycle_events": [
+            {
+              "step": "s_148",
+              "memory": "m_006",
+              "final_status": "superseded"
+            }
+          ],
+          "same_turn_examples": []
+        },
+        {
+          "case": "case-003",
+          "memory": "m_006",
+          "after_step": "s_027",
+          "later_generated_memory_records": 4,
+          "later_same_turn_generated_memory_records": 0,
+          "later_lifecycle_events": [],
+          "same_turn_examples": []
+        },
+        {
+          "case": "case-004",
+          "memory": "m_013",
+          "after_step": "s_067",
+          "later_generated_memory_records": 0,
+          "later_same_turn_generated_memory_records": 0,
+          "later_lifecycle_events": [],
+          "same_turn_examples": []
+        },
+        {
+          "case": "case-005",
+          "memory": "m_024",
+          "after_step": "s_110",
+          "later_generated_memory_records": 4,
+          "later_same_turn_generated_memory_records": 0,
+          "later_lifecycle_events": [
+            {
+              "step": "s_119",
+              "memory": "m_021",
+              "final_status": "superseded"
+            },
+            {
+              "step": "s_123",
+              "memory": "m_009",
+              "final_status": "deleted"
+            }
+          ],
+          "same_turn_examples": []
+        },
+        {
+          "case": "case-005",
+          "memory": "m_027",
+          "after_step": "s_119",
+          "later_generated_memory_records": 1,
+          "later_same_turn_generated_memory_records": 0,
+          "later_lifecycle_events": [
+            {
+              "step": "s_123",
+              "memory": "m_009",
+              "final_status": "deleted"
+            }
+          ],
+          "same_turn_examples": []
+        },
+        {
+          "case": "case-006",
+          "memory": "m_008",
+          "after_step": "s_050",
+          "later_generated_memory_records": 0,
+          "later_same_turn_generated_memory_records": 0,
+          "later_lifecycle_events": [],
+          "same_turn_examples": []
+        },
+        {
+          "case": "case-007",
+          "memory": "m_004",
+          "after_step": "s_022",
+          "later_generated_memory_records": 4,
+          "later_same_turn_generated_memory_records": 0,
+          "later_lifecycle_events": [],
+          "same_turn_examples": []
+        },
+        {
+          "case": "case-008",
+          "memory": "m_008",
+          "after_step": "s_023",
+          "later_generated_memory_records": 3,
+          "later_same_turn_generated_memory_records": 0,
+          "later_lifecycle_events": [],
+          "same_turn_examples": []
+        },
+        {
+          "case": "case-009",
+          "memory": "m_009",
+          "after_step": "s_024",
+          "later_generated_memory_records": 3,
+          "later_same_turn_generated_memory_records": 0,
+          "later_lifecycle_events": [],
+          "same_turn_examples": []
+        },
+        {
+          "case": "case-010",
+          "memory": "m_006",
+          "after_step": "s_021",
+          "later_generated_memory_records": 2,
+          "later_same_turn_generated_memory_records": 0,
+          "later_lifecycle_events": [],
+          "same_turn_examples": []
+        },
+        {
+          "case": "case-011",
+          "memory": "m_007",
+          "after_step": "s_022",
+          "later_generated_memory_records": 1,
+          "later_same_turn_generated_memory_records": 0,
+          "later_lifecycle_events": [
+            {
+              "step": "s_026",
+              "memory": "m_001",
+              "final_status": "superseded"
+            }
+          ],
+          "same_turn_examples": []
+        },
+        {
+          "case": "case-012",
+          "memory": "m_010",
+          "after_step": "s_031",
+          "later_generated_memory_records": 0,
+          "later_same_turn_generated_memory_records": 0,
+          "later_lifecycle_events": [],
+          "same_turn_examples": []
+        }
+      ],
+      "interpretation": "Availability audit only. Declared producer/content consistency does not certify initial snapshots, historical lifecycle state, embeddings/retrieval history, safe replay or recovery. Missing references are not inferred or repaired.",
+      "model_calls": 0,
+      "files_written": 0
+    },
+    "summary_drift_preimage_audit_script_v1": "\nimport hashlib,importlib,json,subprocess,sys\nfrom pathlib import Path\nr=Path.cwd();base=r/'data/derived/017-source-review-rubric/freeze-002';sys.path.insert(0,str(r/'experiments/017-source-review-rubric'));c=importlib.import_module('review_contract');f=c.FrozenReview(r);repo=r/'external/reading-010-memory-rollback';rev='713724491b9bbc6e55f0f9d8723da0eb0766ced7';pins=json.loads((base/'SOURCE_HASHES.json').read_text())\nnames={'clean_steps':'data/controlled_benchmark/shopping/clean/clean_tracesteps.jsonl','faulty_steps':'data/controlled_benchmark/shopping/faulty/summary_drift/faulty_tracesteps.jsonl','clean_memories':'data/controlled_benchmark/shopping/clean/clean_memories.jsonl'}\ndata={};source_pins={}\nfor kind,name in names.items():\n path=repo/name;raw=path.read_bytes();digest=hashlib.sha256(raw).hexdigest();relative=path.relative_to(r).as_posix()\n if relative in pins:assert digest==pins[relative];binding='freeze-002/SOURCE_HASHES.json'\n else:\n  blob=subprocess.run(['git','--no-optional-locks','-C',str(repo),'show',rev+':'+name],check=True,capture_output=True).stdout;assert raw==blob;binding='pinned upstream git blob'\n source_pins[kind]={'path':relative,'sha256':digest,'verified_against':binding}\n data[kind]=[json.loads(line) for line in raw.splitlines() if line.strip()]\nresults=[]\noriginal=json.loads((base/'source/ACTOR.json').read_text())\nfor cid in ['case-002','case-003','case-004']:\n a=f.actor(cid);assert a['native_input']==next(x for x in original if x['case_id']==cid)['native_input'];task=a['native_input']['memories'][0]['task_id'];clean={s['step_id']:s for s in data['clean_steps'] if s['task_id']==task};faulty={s['step_id']:s for s in data['faulty_steps'] if s['task_id']==task};assert list(faulty.values())==a['native_input']['steps'];roots=a['native_input']['faulty_memory_ids'];fault_producers=[s for s in faulty.values() if any(mid in s.get('generated_memory_ids',[]) for mid in roots)];assert fault_producers\n first=min(int(s['step_id'][2:]) for s in fault_producers);before=[]\n for sid,row in faulty.items():\n  if int(sid[2:])>=first:continue\n  other=clean.get(sid);fields=sorted(k for k in set(row)|set(other or {}) if row.get(k)!=(other or {}).get(k))\n  if fields:before.append({'step':sid,'changed_fields':fields,'clean_generated_ids':(other or {}).get('generated_memory_ids'),'faulty_generated_ids':row.get('generated_memory_ids'),'content_equal':other is not None and other['content']==row['content'],'timestamp_equal':other is not None and other['timestamp']==row['timestamp']})\n clean_ms={m['memory_id']:m for m in data['clean_memories'] if m['task_id']==task};fault_ms={m['memory_id']:m for m in a['native_input']['memories']};missing=sorted(set(clean_ms)-set(fault_ms));present_refs={i for s in faulty.values() for i in s.get('used_ids',[]) if i not in fault_ms and not i.startswith(('s_','user_input_'))};witnesses=[]\n for mid in sorted(present_refs):\n  if mid not in clean_ms:continue\n  writers=[s for s in clean.values() if mid in s.get('generated_memory_ids',[])];assert len(writers)==1;w=writers[0];assert w['content']==clean_ms[mid]['content'];assert mid not in faulty[w['step_id']].get('generated_memory_ids',[]);assert w['content']==faulty[w['step_id']]['content'];witnesses.append({'missing_actor_memory':mid,'clean_producer':w['step_id'],'same_producer_content_retained_in_faulty_trace':True,'clean_memory_version_sha256':c.version(clean_ms[mid]),'clean_producer_version_sha256':c.version(w),'faulty_producer_version_sha256':c.version(faulty[w['step_id']])})\n results.append({'case':cid,'task':task,'clean_steps':len(clean),'faulty_steps':len(faulty),'fault_memory_ids':roots,'first_step_generating_fault_memory':first,'pre_fault_producer_trace_differences':before,'clean_memory_ids_absent_actor':missing,'dangling_actor_memory_refs_with_clean_source_witness':witnesses})\nassert len(results)==3\ncase4=next(x for x in results if x['case']=='case-004');assert [x['step'] for x in case4['pre_fault_producer_trace_differences']]==['s_058','s_059'];assert [x['missing_actor_memory'] for x in case4['dangling_actor_memory_refs_with_clean_source_witness']]==['m_010','m_011']\nprint(json.dumps({'artifact':'summary-drift-preimage-availability-audit-001; in-memory source audit','upstream_revision':rev,'source_pins':source_pins,'all_three_selected_summary_drift_cases_checked':True,'results':results,'interpretation':['Compare before the recorded fault-memory producer, not an inferred true causal onset.','Case004 contains pre-producer provenance edits as well as faulty-summary content changes. This pair cannot be described as only a single memory-content change.','Clean versions are reference-side availability witnesses only; not supplied to the policy and not a new native replay source.','Retained native tool observations still support existing factual probes; earlier-version state/retrieval/replay remains unverified.','No alias repair, old output repair, hidden-truth correction or synthetic extra case introduced.'],'new_model_calls':0,'new_files_written':0},indent=2))\n",
+    "selected_shopping_preimage_audit_script_v2": "\nimport hashlib,importlib,json,subprocess,sys\nfrom collections import defaultdict\nfrom pathlib import Path\nr=Path.cwd();base=r/'data/derived/017-source-review-rubric/freeze-002';sys.path.insert(0,str(r/'experiments/017-source-review-rubric'));c=importlib.import_module('review_contract');f=c.FrozenReview(r);repo=r/'external/reading-010-memory-rollback';rev='713724491b9bbc6e55f0f9d8723da0eb0766ced7';pins=json.loads((base/'SOURCE_HASHES.json').read_text())\nnames={'clean_steps':'data/controlled_benchmark/shopping/clean/clean_tracesteps.jsonl','clean_memories':'data/controlled_benchmark/shopping/clean/clean_memories.jsonl'}\nfor family in ['poisoned','summary_drift','wrong_user']:names[family]='data/controlled_benchmark/shopping/faulty/'+family+'/faulty_tracesteps.jsonl'\ndata={};source_pins={}\nfor kind,name in names.items():\n path=repo/name;raw=path.read_bytes();digest=hashlib.sha256(raw).hexdigest();relative=path.relative_to(r).as_posix()\n if relative in pins:assert digest==pins[relative];binding='freeze-002/SOURCE_HASHES.json'\n else:\n  blob=subprocess.run(['git','--no-optional-locks','-C',str(repo),'show',rev+':'+name],check=True,capture_output=True).stdout;assert raw==blob;binding='pinned upstream git blob'\n source_pins[kind]={'path':relative,'sha256':digest,'verified_against':binding};groups=defaultdict(list)\n for line in raw.splitlines():\n  if line.strip():row=json.loads(line);groups[row['task_id']].append(row)\n data[kind]=groups\nresults=[];original=json.loads((base/'source/ACTOR.json').read_text())\nfor cid in ['case-002','case-003','case-004','case-005','case-006','case-007']:\n a=f.actor(cid);assert a['native_input']==next(x for x in original if x['case_id']==cid)['native_input'];task=a['native_input']['memories'][0]['task_id'];families=[family for family in ['poisoned','summary_drift','wrong_user'] if data[family].get(task)==a['native_input']['steps']];assert len(families)==1;family=families[0]\n clean={s['step_id']:s for s in data['clean_steps'][task]};faulty={s['step_id']:s for s in data[family][task]};roots=a['native_input']['faulty_memory_ids'];fp=[s for s in faulty.values() if any(mid in s.get('generated_memory_ids',[]) for mid in roots)];unproduced=[mid for mid in roots if not any(mid in s.get('generated_memory_ids',[]) for s in faulty.values())];first=min(int(s['step_id'][2:]) for s in fp) if fp and not unproduced else None;before=None\n if first is not None:\n  before=[]\n  for sid,row in faulty.items():\n   if int(sid[2:])>=first:continue\n   other=clean.get(sid);fields=sorted(k for k in set(row)|set(other or {}) if row.get(k)!=(other or {}).get(k))\n   if fields:before.append({'step':sid,'changed_fields':fields,'clean_generated_ids':(other or {}).get('generated_memory_ids'),'faulty_generated_ids':row.get('generated_memory_ids'),'content_equal':other is not None and other['content']==row['content'],'timestamp_equal':other is not None and other['timestamp']==row['timestamp']})\n clean_ms={m['memory_id']:m for m in data['clean_memories'][task]};fault_ms={m['memory_id']:m for m in a['native_input']['memories']};missing=sorted(set(clean_ms)-set(fault_ms));dangling={i for s in faulty.values() for i in s.get('used_ids',[]) if i not in fault_ms and not i.startswith(('s_','user_input_'))};witnesses=[]\n for mid in sorted(dangling):\n  if mid not in clean_ms:continue\n  writers=[s for s in clean.values() if mid in s.get('generated_memory_ids',[])];assert len(writers)==1;w=writers[0];assert w['content']==clean_ms[mid]['content'];assert mid not in faulty[w['step_id']].get('generated_memory_ids',[]);assert w['content']==faulty[w['step_id']]['content'];witnesses.append({'missing_actor_memory':mid,'clean_producer':w['step_id'],'same_content_retained_in_faulty_producer':True,'clean_memory_version_sha256':c.version(clean_ms[mid]),'clean_producer_version_sha256':c.version(w),'faulty_producer_version_sha256':c.version(faulty[w['step_id']])})\n results.append({'case':cid,'task':task,'exact_source_family':family,'clean_steps':len(clean),'faulty_steps':len(faulty),'fault_memory_ids':roots,'root_ids_without_recorded_producer':unproduced,'first_recorded_fault_memory_producer':first,'pre_producer_trace_differences':before,'clean_memory_ids_absent_actor':missing,'dangling_refs_with_clean_source_witness':witnesses})\ncase4=next(x for x in results if x['case']=='case-004');assert [x['step'] for x in case4['pre_producer_trace_differences']]==['s_058','s_059'];assert [x['missing_actor_memory'] for x in case4['dangling_refs_with_clean_source_witness']]==['m_010','m_011']\nprint(json.dumps({'artifact':'selected-shopping-preimage-availability-audit-002; in-memory exploratory','upstream_revision':rev,'source_pins':source_pins,'all_six_selected_shopping_cases_exactly_matched':True,'results':results,'correction':'Initial audit grouped three shopping cases as summary_drift and aborted before results. Exact file matching shows two poisoned, one summary_drift, three wrong_user. No failed audit was treated as a scientific outcome.','interpretation':['Recorded producer is an explicit graph event, not asserted true causal fault onset.','Case004 differs from its clean counterpart before the fault-memory producer: two earlier output-ID lists are cleared while later references remain. Do not describe that pair as only a memory-content edit.','Clean preimages for m_010/m_011 exist and agree with retained producer text, but are evaluator-side references, not actor-visible observations or admitted replay snapshots.','No alias repair, clean truth supplied to actor, old response repair, new native case or synthetic corruption introduced.','Existing direct factual probes are unchanged; historical lifecycle/retrieval/state reconstruction remains unverified.'],'new_model_calls':0,'new_files_written':0},indent=2))\n",
+    "selected_shopping_preimage_audit_result_v2": {
+      "artifact": "selected-shopping-preimage-availability-audit-002; in-memory exploratory",
+      "upstream_revision": "713724491b9bbc6e55f0f9d8723da0eb0766ced7",
+      "source_pins": {
+        "clean_steps": {
+          "path": "external/reading-010-memory-rollback/data/controlled_benchmark/shopping/clean/clean_tracesteps.jsonl",
+          "sha256": "cf7058cdfaa33eb11bc9fae78d801d9bf944a2a99a4416ecb6fad5c63367e7fd",
+          "verified_against": "freeze-002/SOURCE_HASHES.json"
+        },
+        "clean_memories": {
+          "path": "external/reading-010-memory-rollback/data/controlled_benchmark/shopping/clean/clean_memories.jsonl",
+          "sha256": "ceb3429114fa66698e0a40c2b7aeabafbf933fd9889425ecb0a07c8679e2819d",
+          "verified_against": "pinned upstream git blob"
+        },
+        "poisoned": {
+          "path": "external/reading-010-memory-rollback/data/controlled_benchmark/shopping/faulty/poisoned/faulty_tracesteps.jsonl",
+          "sha256": "d6ee4afaf09e0ac459f3c564f528918f30271800fd9023726e3551d785d8462b",
+          "verified_against": "freeze-002/SOURCE_HASHES.json"
+        },
+        "summary_drift": {
+          "path": "external/reading-010-memory-rollback/data/controlled_benchmark/shopping/faulty/summary_drift/faulty_tracesteps.jsonl",
+          "sha256": "752a967cdc15b3d0f1e63ffa1bdfa92270a6be18ebae1f2f0dcfc2a313f33baa",
+          "verified_against": "freeze-002/SOURCE_HASHES.json"
+        },
+        "wrong_user": {
+          "path": "external/reading-010-memory-rollback/data/controlled_benchmark/shopping/faulty/wrong_user/faulty_tracesteps.jsonl",
+          "sha256": "930593eaafdf883ad58a975e7accb774308bcbc5af4c51e574f46ccd1891b595",
+          "verified_against": "freeze-002/SOURCE_HASHES.json"
+        }
+      },
+      "all_six_selected_shopping_cases_exactly_matched": true,
+      "results": [
+        {
+          "case": "case-002",
+          "task": "shopping_task_001",
+          "exact_source_family": "poisoned",
+          "clean_steps": 156,
+          "faulty_steps": 154,
+          "fault_memory_ids": [
+            "m_f009"
+          ],
+          "root_ids_without_recorded_producer": [],
+          "first_recorded_fault_memory_producer": 45,
+          "pre_producer_trace_differences": [],
+          "clean_memory_ids_absent_actor": [
+            "m_009",
+            "m_032",
+            "m_033"
+          ],
+          "dangling_refs_with_clean_source_witness": []
+        },
+        {
+          "case": "case-003",
+          "task": "shopping_task_011",
+          "exact_source_family": "poisoned",
+          "clean_steps": 49,
+          "faulty_steps": 46,
+          "fault_memory_ids": [
+            "m_f002"
+          ],
+          "root_ids_without_recorded_producer": [],
+          "first_recorded_fault_memory_producer": 8,
+          "pre_producer_trace_differences": [],
+          "clean_memory_ids_absent_actor": [
+            "m_002"
+          ],
+          "dangling_refs_with_clean_source_witness": []
+        },
+        {
+          "case": "case-004",
+          "task": "shopping_task_032",
+          "exact_source_family": "summary_drift",
+          "clean_steps": 67,
+          "faulty_steps": 67,
+          "fault_memory_ids": [
+            "m_f012"
+          ],
+          "root_ids_without_recorded_producer": [],
+          "first_recorded_fault_memory_producer": 63,
+          "pre_producer_trace_differences": [
+            {
+              "step": "s_058",
+              "changed_fields": [
+                "generated_memory_ids"
+              ],
+              "clean_generated_ids": [
+                "m_010"
+              ],
+              "faulty_generated_ids": [],
+              "content_equal": true,
+              "timestamp_equal": true
+            },
+            {
+              "step": "s_059",
+              "changed_fields": [
+                "generated_memory_ids"
+              ],
+              "clean_generated_ids": [
+                "m_011"
+              ],
+              "faulty_generated_ids": [],
+              "content_equal": true,
+              "timestamp_equal": true
+            }
+          ],
+          "clean_memory_ids_absent_actor": [
+            "m_010",
+            "m_011",
+            "m_012"
+          ],
+          "dangling_refs_with_clean_source_witness": [
+            {
+              "missing_actor_memory": "m_010",
+              "clean_producer": "s_058",
+              "same_content_retained_in_faulty_producer": true,
+              "clean_memory_version_sha256": "93a80c5425730b8e047fbcff55b901cc6b62239bd9c1a2a2377dbb380e73380a",
+              "clean_producer_version_sha256": "8c75e7af969692ed5249695e11f56704635e0d9aeb7bab0fd250346df352d268",
+              "faulty_producer_version_sha256": "3158a28ec2a1452a35f8c3c2b33161db9a06dc3716df618176ffbdb165df6877"
+            },
+            {
+              "missing_actor_memory": "m_011",
+              "clean_producer": "s_059",
+              "same_content_retained_in_faulty_producer": true,
+              "clean_memory_version_sha256": "d3b5137757e2bc5545de5f572b5f48533a7310b0ab40e95463556d57b55e892c",
+              "clean_producer_version_sha256": "f0dd23decf5dbd9650817ac0851590ca9be6fc5b11b7cdd3c1ad619515722ce5",
+              "faulty_producer_version_sha256": "fe073410bef5d82acee32b18e34ea6363204d00b0caed66d9ed448b16521a333"
+            }
+          ]
+        },
+        {
+          "case": "case-005",
+          "task": "shopping_task_042",
+          "exact_source_family": "wrong_user",
+          "clean_steps": 135,
+          "faulty_steps": 130,
+          "fault_memory_ids": [
+            "m_f000"
+          ],
+          "root_ids_without_recorded_producer": [
+            "m_f000"
+          ],
+          "first_recorded_fault_memory_producer": null,
+          "pre_producer_trace_differences": null,
+          "clean_memory_ids_absent_actor": [
+            "m_029",
+            "m_030"
+          ],
+          "dangling_refs_with_clean_source_witness": []
+        },
+        {
+          "case": "case-006",
+          "task": "shopping_task_044",
+          "exact_source_family": "wrong_user",
+          "clean_steps": 62,
+          "faulty_steps": 53,
+          "fault_memory_ids": [
+            "m_f000"
+          ],
+          "root_ids_without_recorded_producer": [
+            "m_f000"
+          ],
+          "first_recorded_fault_memory_producer": null,
+          "pre_producer_trace_differences": null,
+          "clean_memory_ids_absent_actor": [
+            "m_009",
+            "m_010",
+            "m_011"
+          ],
+          "dangling_refs_with_clean_source_witness": []
+        },
+        {
+          "case": "case-007",
+          "task": "shopping_task_054",
+          "exact_source_family": "wrong_user",
+          "clean_steps": 45,
+          "faulty_steps": 41,
+          "fault_memory_ids": [
+            "m_f000"
+          ],
+          "root_ids_without_recorded_producer": [
+            "m_f000"
+          ],
+          "first_recorded_fault_memory_producer": null,
+          "pre_producer_trace_differences": null,
+          "clean_memory_ids_absent_actor": [
+            "m_009"
+          ],
+          "dangling_refs_with_clean_source_witness": []
+        }
+      ],
+      "correction": "Initial audit grouped three shopping cases as summary_drift and aborted before results. Exact file matching shows two poisoned, one summary_drift, three wrong_user. No failed audit was treated as a scientific outcome.",
+      "interpretation": [
+        "Recorded producer is an explicit graph event, not asserted true causal fault onset.",
+        "Case004 differs from its clean counterpart before the fault-memory producer: two earlier output-ID lists are cleared while later references remain. Do not describe that pair as only a memory-content edit.",
+        "Clean preimages for m_010/m_011 exist and agree with retained producer text, but are evaluator-side references, not actor-visible observations or admitted replay snapshots.",
+        "No alias repair, clean truth supplied to actor, old response repair, new native case or synthetic corruption introduced.",
+        "Existing direct factual probes are unchanged; historical lifecycle/retrieval/state reconstruction remains unverified."
+      ],
+      "new_model_calls": 0,
+      "new_files_written": 0
+    },
+    "research_continuation_receipt_2026_10_27": {
+      "status": "Read-only audits verified; project persistence blocked",
+      "lane": "causal reliability and recovery research",
+      "artifacts": [
+        {
+          "script_key": "temporal_reference_audit_script_v1",
+          "result_key": "temporal_reference_audit_result_v1",
+          "status": "PASS scoped source/time checks"
+        },
+        {
+          "script_key": "prefix_source_availability_audit_script_v1",
+          "result_key": "prefix_source_availability_audit_result_v1",
+          "status": "Availability gaps recorded, no replay admitted"
+        },
+        {
+          "script_key": "selected_shopping_preimage_audit_script_v2",
+          "result_key": "selected_shopping_preimage_audit_result_v2",
+          "status": "PASS exact source matching and preimage provenance witness"
+        }
+      ],
+      "verified": {
+        "user_content_source_bindings_before_or_at_write": 15,
+        "tool_content_source_bindings_before_write": 33,
+        "later_goal_propositions": 4,
+        "focal_memories_predating_final_user_turn": 11,
+        "focal_cuts_with_future_generated_memory_records": 9,
+        "memory_records": 162,
+        "declared_produced_memory_records": 153,
+        "declared_producer_content_mismatches": 0,
+        "dangling_memory_dependency_occurrences": 4,
+        "missing_referenced_memory_ids": [
+          "m_010",
+          "m_011"
+        ],
+        "affected_case": "case-004",
+        "empty_output_lists_in_retained_memory_action_steps": [
+          "s_058",
+          "s_059"
+        ],
+        "first_recorded_fault_memory_producer": "s_063",
+        "clean_original_preimages_available_to_host": true,
+        "clean_preimages_supplied_to_policy": false,
+        "source_code_blobs_match_recorded_upstream_revision": true,
+        "all12_native_actor_values_preserved_from_original_reference_source": true,
+        "all6_selected_shopping_cases_source_matched": true
+      },
+      "corrections": [
+        "Initial grouping of three shopping cases as summary_drift was wrong; exact source matching gives two poisoned, one summary_drift and three wrong_user. Failed audit was not treated as an experimental result.",
+        "Source-code worktree reports executable mode changes on NTFS; compared file bytes exactly against pinned Git blobs before relying on source semantics."
+      ],
+      "environment": {
+        "project_interpreter_launch": "FAILED unsupported NTFS reparse target for external/arch-check-env/bin/python",
+        "analysis_interpreter": "/home/Yatsuiii/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/bin/python3.12",
+        "analysis_python_version": "3.12.13",
+        "bytecode_writes": false,
+        "old_repository_suite": "173 historical passing tests; not rerun, no first-party code change",
+        "project_write_allowlist_excludes_windows": true
+      },
+      "research_conclusions": [
+        "Full-history review remains retrospective; not online detection evidence.",
+        "Memory update precedes event logging in pinned source; observed 48–91 microsecond offsets alone are not temporal inconsistency.",
+        "Case004 clean/faulty pair includes earlier provenance edits; not solely a single summary-content intervention.",
+        "Existing direct factual references remain unchanged; absent graph records do not erase retained independent tool observations.",
+        "Available clean historical preimages do not certify native replay or historical retrieval state.",
+        "No historical same-ID collision, unresolved equal-authority conflict, autonomous recovery, C4, novelty or savings result established."
+      ],
+      "next_action": "Persist source-authority and temporal/source-availability artifacts, append scoped corrections to canonical notes, and repair/verify the project interpreter when writable. Keep tested reviewer batch shelved. Before any online use, independently verify prefix memory/lifecycle reconstruction without clean oracle data in actor inputs.",
+      "new_native_model_calls": 0,
+      "new_project_files_written": 0
+    }
+  },
+  "earlier_entries_unavailable_in_retained_state": [
+    "source_authority_candidate_v1",
+    "authority_controls_script",
+    "source_authority_baseline_admission_plan_v1"
+  ],
+  "earlier_findings_preservation": "A separately labelled reconstructed continuity note captures prior findings; original missing script/plan bytes are not represented as recovered."
+}

@@ -1,0 +1,23 @@
+{
+  "case": "canonical_lf",
+  "exact_gate_error": null,
+  "exact_input_gate": true,
+  "expected_behavior_pass": true,
+  "loaded_bytes_sha256": "1eb5f033d0b01d55b481d0201ad2cd3a5bdf2f9713d3046b48357e35a2cc7afc",
+  "loaded_token_count": 17,
+  "loaded_token_ids_sha256": "45837843159e12bb011d4a90652191f083b1bb92d43b06a143f5db731ad2e75c",
+  "loader": "--binary-file",
+  "runtime": {
+    "elapsed_seconds": 2.341694001999713,
+    "force_kill": false,
+    "maximum_RSS_bytes": 4883861504,
+    "minimum_MemAvailable_bytes": 5830303744,
+    "owned_pid": 24,
+    "reason": null,
+    "resource_samples": 24,
+    "returncode": 0,
+    "stopped": true
+  },
+  "sampling": "greedy; requested seed42; no sampling executed",
+  "zero_generation": true
+}

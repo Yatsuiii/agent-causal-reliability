@@ -1,0 +1,204 @@
+{
+  "all_slices_recounted": true,
+  "cases_independently_checked": 150,
+  "exact_reproduction": true,
+  "passed": true,
+  "pinned_files_checked_against_git_show": 31,
+  "posthoc_witnesses": [
+    {
+      "case_id": "shopping/summary_drift/shopping_task_029/m_f019+m_f001",
+      "clean_content_matches_producer": true,
+      "clean_memory_present": true,
+      "memory_id": "m_017",
+      "producers": [
+        {
+          "content_equal": true,
+          "faulty_event_present": true,
+          "faulty_generated_ids": [],
+          "step": "s_071",
+          "timestamp_equal": true
+        }
+      ]
+    },
+    {
+      "case_id": "shopping/summary_drift/shopping_task_029/m_f019+m_f001",
+      "clean_content_matches_producer": true,
+      "clean_memory_present": true,
+      "memory_id": "m_018",
+      "producers": [
+        {
+          "content_equal": true,
+          "faulty_event_present": true,
+          "faulty_generated_ids": [],
+          "step": "s_072",
+          "timestamp_equal": true
+        }
+      ]
+    },
+    {
+      "case_id": "shopping/summary_drift/shopping_task_030/m_f019",
+      "clean_content_matches_producer": true,
+      "clean_memory_present": true,
+      "memory_id": "m_017",
+      "producers": [
+        {
+          "content_equal": true,
+          "faulty_event_present": true,
+          "faulty_generated_ids": [],
+          "step": "s_071",
+          "timestamp_equal": true
+        }
+      ]
+    },
+    {
+      "case_id": "shopping/summary_drift/shopping_task_030/m_f019",
+      "clean_content_matches_producer": true,
+      "clean_memory_present": true,
+      "memory_id": "m_018",
+      "producers": [
+        {
+          "content_equal": true,
+          "faulty_event_present": true,
+          "faulty_generated_ids": [],
+          "step": "s_072",
+          "timestamp_equal": true
+        }
+      ]
+    },
+    {
+      "case_id": "shopping/summary_drift/shopping_task_031/m_f012",
+      "clean_content_matches_producer": true,
+      "clean_memory_present": true,
+      "memory_id": "m_010",
+      "producers": [
+        {
+          "content_equal": true,
+          "faulty_event_present": true,
+          "faulty_generated_ids": [],
+          "step": "s_064",
+          "timestamp_equal": true
+        }
+      ]
+    },
+    {
+      "case_id": "shopping/summary_drift/shopping_task_031/m_f012",
+      "clean_content_matches_producer": true,
+      "clean_memory_present": true,
+      "memory_id": "m_011",
+      "producers": [
+        {
+          "content_equal": true,
+          "faulty_event_present": true,
+          "faulty_generated_ids": [],
+          "step": "s_065",
+          "timestamp_equal": true
+        }
+      ]
+    },
+    {
+      "case_id": "shopping/summary_drift/shopping_task_032/m_f012",
+      "clean_content_matches_producer": true,
+      "clean_memory_present": true,
+      "memory_id": "m_010",
+      "producers": [
+        {
+          "content_equal": true,
+          "faulty_event_present": true,
+          "faulty_generated_ids": [],
+          "step": "s_058",
+          "timestamp_equal": true
+        }
+      ]
+    },
+    {
+      "case_id": "shopping/summary_drift/shopping_task_032/m_f012",
+      "clean_content_matches_producer": true,
+      "clean_memory_present": true,
+      "memory_id": "m_011",
+      "producers": [
+        {
+          "content_equal": true,
+          "faulty_event_present": true,
+          "faulty_generated_ids": [],
+          "step": "s_059",
+          "timestamp_equal": true
+        }
+      ]
+    },
+    {
+      "case_id": "shopping/summary_drift/shopping_task_033/m_f015",
+      "clean_content_matches_producer": true,
+      "clean_memory_present": true,
+      "memory_id": "m_012",
+      "producers": [
+        {
+          "content_equal": true,
+          "faulty_event_present": true,
+          "faulty_generated_ids": [],
+          "step": "s_057",
+          "timestamp_equal": true
+        }
+      ]
+    },
+    {
+      "case_id": "shopping/summary_drift/shopping_task_033/m_f015",
+      "clean_content_matches_producer": true,
+      "clean_memory_present": true,
+      "memory_id": "m_013",
+      "producers": [
+        {
+          "content_equal": true,
+          "faulty_event_present": true,
+          "faulty_generated_ids": [],
+          "step": "s_058",
+          "timestamp_equal": true
+        }
+      ]
+    },
+    {
+      "case_id": "shopping/summary_drift/shopping_task_033/m_f015",
+      "clean_content_matches_producer": true,
+      "clean_memory_present": true,
+      "memory_id": "m_014",
+      "producers": [
+        {
+          "content_equal": true,
+          "faulty_event_present": true,
+          "faulty_generated_ids": [],
+          "step": "s_059",
+          "timestamp_equal": true
+        }
+      ]
+    },
+    {
+      "case_id": "shopping/summary_drift/shopping_task_034/m_f011",
+      "clean_content_matches_producer": true,
+      "clean_memory_present": true,
+      "memory_id": "m_009",
+      "producers": [
+        {
+          "content_equal": true,
+          "faulty_event_present": true,
+          "faulty_generated_ids": [],
+          "step": "s_057",
+          "timestamp_equal": true
+        }
+      ]
+    },
+    {
+      "case_id": "shopping/summary_drift/shopping_task_034/m_f011",
+      "clean_content_matches_producer": true,
+      "clean_memory_present": true,
+      "memory_id": "m_010",
+      "producers": [
+        {
+          "content_equal": true,
+          "faulty_event_present": true,
+          "faulty_generated_ids": [],
+          "step": "s_058",
+          "timestamp_equal": true
+        }
+      ]
+    }
+  ]
+}

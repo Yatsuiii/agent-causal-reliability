@@ -1,0 +1,39 @@
+# T4: failure attribution, replay, counterfactuals
+
+(Regenerated 2026-11-22 from COVERAGE.jsonl; the original theme note was deleted. Depth labels as recorded: L0 abstract/snippet only, L0+ abstract plus local read, L1p partial/summary reads, L2 method/code.)
+
+## Link lines recovered from the transcript
+- 2026-11-08: 2610.09581 (closest empirical neighbour: unsupported assertions under missing binding) and ClaimReceipt: [evidence-binding-2610.09581-and-claimreceipt-2609.01992.md](evidence-binding-2610.09581-and-claimreceipt-2609.01992.md)
+
+
+## Coverage entries (28)
+| paper | depth | date |
+|---|---|---|
+| arXiv:2609.20625: Chronicle: cut-point replay for regression testing of LLM agents | L1p | 2026 |
+| arXiv:2609.35659: Tracekit | L0+ | 2026-11-07 |
+| arXiv:2610.04838: MemTrace | L0+ | 2026-11-07 |
+| arXiv:2607.07702: STRACE | L0+ | 2026-11-07 |
+| arXiv:2605.07021: Behavior Cue Reasoning | L0+ | 2026-11-07 |
+| arXiv:2610.28303: Reward Misspecification Degrades CoT Monitorability | L0+ | 2026-11-07 |
+| arXiv:2603.28590: MonitorBench | L0+ | 2026-11-07 |
+| arXiv:2606.08275: Causal Agent Replay | L0+ | 2026-11-08 |
+| arXiv:2608.25920: Repair or Resample / SymTrace | L0+ | 2026-11-08 |
+| arXiv:2608.20627: AgenticRAG-FP | L0+ | 2026-11-08 |
+| arXiv:2608.17756: D2ACCI | L0+ | 2026-11-08 |
+| arXiv:2606.09071: REFLECT | L0+ | 2026-11-08 |
+| arXiv:2609.26911: TwinCheck | L0+ | 2026-11-08 |
+| arXiv:2609.32498: DAAF | L0+ | 2026-11-08 |
+| arXiv:2606.14805: Zero-Replay Debugging | L0+ | 2026-11-08 |
+| arXiv:2609.13463: RCA as search problem | L0+ | 2026-11-08 |
+| arXiv:2608.02026: HPFA | L0+ | 2026-11-08 |
+| arXiv:2607.16999: Counterfactual Shapley | L0+ | 2026-11-08 |
+| arXiv:2610.25776: From Trace to Fix: Residual Task State | L0+ | 2026-11-08 |
+| arXiv:2608.15242: LongRCA Bench | L0+ | 2026-11-08 |
+| arXiv:2608.05212: SearchAuditor | L0+ | 2026-11-08 |
+| arXiv:2608.29646: Cascade Failure Attribution | L0+ | 2026-11-08 |
+| arXiv:2608.09153: TRACE context engineering | L0+ | 2026-11-08 |
+| arXiv:2610.25776: TRACE-FIX LongH-Debug | L1p-partial | 2026-11-08 |
+| arXiv:2610.09581: Correct Answers Unsupported Findings | L1p-partial | 2026-11-08 |
+| arXiv:2609.01992: ClaimReceipt | L1p-partial | 2026-11-08 |
+| arXiv:2610.04589: StegoMemory | L1p-summary | 2026-11-08 |
+| arXiv:2608.24022: AttnLocate | L1p-summary | 2026-11-08 |

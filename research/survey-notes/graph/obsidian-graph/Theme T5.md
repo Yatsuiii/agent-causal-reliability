@@ -1,0 +1,52 @@
+---
+source_file: ""
+type: "document"
+community: "C7 survey/t5-oversight-control. / Theme T5"
+tags:
+  - graphify/document
+  - graphify/EXTRACTED
+  - community/C7_survey/t5-oversight-control_/_Theme_T5
+---
+
+# Theme T5
+
+## Connections
+- [[2312.06942 AI Control (Greenblatt et al.)]] - `in_theme` [EXTRACTED]
+- [[2512.15688 BashArena a control setting for highly privileged AI agents]] - `in_theme` [EXTRACTED]
+- [[2603.05786 Proof-of-Guardrail]] - `in_theme` [EXTRACTED]
+- [[2603.09875 Prizm CCS]] - `in_theme` [EXTRACTED]
+- [[2603.14011 Sovereign-OS]] - `in_theme` [EXTRACTED]
+- [[2603.18829 ACP]] - `in_theme` [EXTRACTED]
+- [[2603.28590 MonitorBench]] - `in_theme` [EXTRACTED]
+- [[2604.03968 TraceGuard structured monitoring]] - `in_theme` [EXTRACTED]
+- [[2604.14228 Dive into Claude Code]] - `in_theme` [EXTRACTED]
+- [[2604.24920 SUDP]] - `in_theme` [EXTRACTED]
+- [[2605.07021 Behavior Cue Reasoning]] - `in_theme` [EXTRACTED]
+- [[2606.05647 Coding with Enemy]] - `in_theme` [EXTRACTED]
+- [[2606.08919 Oversight Has a Capacity]] - `in_theme` [EXTRACTED]
+- [[2606.10198 Density Ridge Selective Prediction]] - `in_theme` [EXTRACTED]
+- [[2606.21724 DISC]] - `in_theme` [EXTRACTED]
+- [[2606.29033 HITL nugget annotation]] - `in_theme` [EXTRACTED]
+- [[2607.03528 Aligning LMs with Selective Prediction]] - `in_theme` [EXTRACTED]
+- [[2607.07702 STRACE]] - `in_theme` [EXTRACTED]
+- [[2607.09803 Self-correction blind spot]] - `in_theme` [EXTRACTED]
+- [[2607.16215 RAIL Guard]] - `in_theme` [EXTRACTED]
+- [[2607.26117 Try Again Don't Look Back]] - `in_theme` [EXTRACTED]
+- [[2608.19376 Marginal Coverage Class-Conditional Safety]] - `in_theme` [EXTRACTED]
+- [[2608.26529 Multi-Expert Conformal Risk Control Judging]] - `in_theme` [EXTRACTED]
+- [[2608.26846 Confidence-Gated Retrieval Matched Replay]] - `in_theme` [EXTRACTED]
+- [[2609.21081 Loopjacking]] - `in_theme` [EXTRACTED]
+- [[2609.29522 Stale Does Not Mean Unsafe]] - `in_theme` [EXTRACTED]
+- [[2609.35659 Tracekit]] - `in_theme` [EXTRACTED]
+- [[2610.00371 FlowReview]] - `in_theme` [EXTRACTED]
+- [[2610.00961 Cybernetic and Epistemic]] - `in_theme` [EXTRACTED]
+- [[2610.04838 MemTrace]] - `in_theme` [EXTRACTED]
+- [[2610.13821 Can LMs Learn When to Abstain]] - `in_theme` [EXTRACTED]
+- [[2610.18614 Agent Predict Own Failure]] - `in_theme` [EXTRACTED]
+- [[2610.21270 Escalation Reliability Healthcare Agents]] - `in_theme` [EXTRACTED]
+- [[2610.22869 MS-Eval]] - `in_theme` [EXTRACTED]
+- [[2610.22987 From Approval to Abuse]] - `in_theme` [EXTRACTED]
+- [[2610.28303 Reward Misspecification Degrades CoT Monitorability]] - `in_theme` [EXTRACTED]
+- [[2610.31657 Cost-Aware Abstention IT tickets]] - `in_theme` [EXTRACTED]
+
+#graphify/document #graphify/EXTRACTED #community/C7_survey/t5-oversight-control_/_Theme_T5

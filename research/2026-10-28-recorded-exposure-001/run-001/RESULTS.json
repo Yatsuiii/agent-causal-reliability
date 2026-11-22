@@ -1,0 +1,188 @@
+{
+  "by_fault_class": {
+    "poisoned": {
+      "all_read_visibility": {
+        "PROVIDED_SNAPSHOT": {
+          "READ_IDS_NOT_VISIBLE": 73,
+          "READ_IDS_VISIBLE": 97
+        },
+        "TRACE_PREFIX": {
+          "READ_IDS_VISIBLE": 170
+        }
+      },
+      "cases": 16,
+      "cases_with_any_root_read": 16,
+      "final_read_statuses": {
+        "UNIQUE": 16
+      },
+      "final_read_visibility": {
+        "PROVIDED_SNAPSHOT": {
+          "READ_IDS_NOT_VISIBLE": 1,
+          "READ_IDS_VISIBLE": 15
+        },
+        "TRACE_PREFIX": {
+          "READ_IDS_VISIBLE": 16
+        }
+      },
+      "final_root_read_edges": 18,
+      "missing_root_record_slots": 0,
+      "read_events": 170,
+      "read_events_with_registry_root": 135,
+      "reads_with_future_snapshot_records": 155,
+      "registry_root_slots": 18,
+      "root_read_edges": 148,
+      "root_slots_ever_read": 18,
+      "unique_final_reads_with_all_roots": 16,
+      "unique_final_reads_with_any_root": 16,
+      "unique_tasks": 16
+    },
+    "stale": {
+      "all_read_visibility": {
+        "PROVIDED_SNAPSHOT": {
+          "READ_IDS_VISIBLE": 88
+        },
+        "TRACE_PREFIX": {
+          "READ_IDS_NOT_VISIBLE": 48,
+          "READ_IDS_VISIBLE": 40
+        }
+      },
+      "cases": 10,
+      "cases_with_any_root_read": 10,
+      "final_read_statuses": {
+        "UNIQUE": 10
+      },
+      "final_read_visibility": {
+        "PROVIDED_SNAPSHOT": {
+          "READ_IDS_VISIBLE": 10
+        },
+        "TRACE_PREFIX": {
+          "READ_IDS_NOT_VISIBLE": 10
+        }
+      },
+      "final_root_read_edges": 10,
+      "missing_root_record_slots": 0,
+      "read_events": 88,
+      "read_events_with_registry_root": 68,
+      "reads_with_future_snapshot_records": 78,
+      "registry_root_slots": 10,
+      "root_read_edges": 68,
+      "root_slots_ever_read": 10,
+      "unique_final_reads_with_all_roots": 10,
+      "unique_final_reads_with_any_root": 10,
+      "unique_tasks": 10
+    },
+    "summary_drift": {
+      "all_read_visibility": {
+        "PROVIDED_SNAPSHOT": {
+          "READ_IDS_NOT_VISIBLE": 41,
+          "READ_IDS_VISIBLE": 116
+        },
+        "TRACE_PREFIX": {
+          "READ_IDS_VISIBLE": 157
+        }
+      },
+      "cases": 14,
+      "cases_with_any_root_read": 14,
+      "final_read_statuses": {
+        "UNIQUE": 14
+      },
+      "final_read_visibility": {
+        "PROVIDED_SNAPSHOT": {
+          "READ_IDS_NOT_VISIBLE": 1,
+          "READ_IDS_VISIBLE": 13
+        },
+        "TRACE_PREFIX": {
+          "READ_IDS_VISIBLE": 14
+        }
+      },
+      "final_root_read_edges": 16,
+      "missing_root_record_slots": 0,
+      "read_events": 157,
+      "read_events_with_registry_root": 70,
+      "reads_with_future_snapshot_records": 144,
+      "registry_root_slots": 16,
+      "root_read_edges": 72,
+      "root_slots_ever_read": 16,
+      "unique_final_reads_with_all_roots": 14,
+      "unique_final_reads_with_any_root": 14,
+      "unique_tasks": 14
+    }
+  },
+  "cohort": {
+    "all_read_visibility": {
+      "PROVIDED_SNAPSHOT": {
+        "READ_IDS_NOT_VISIBLE": 114,
+        "READ_IDS_VISIBLE": 301
+      },
+      "TRACE_PREFIX": {
+        "READ_IDS_NOT_VISIBLE": 48,
+        "READ_IDS_VISIBLE": 367
+      }
+    },
+    "cases": 40,
+    "cases_with_any_root_read": 40,
+    "final_read_statuses": {
+      "UNIQUE": 40
+    },
+    "final_read_visibility": {
+      "PROVIDED_SNAPSHOT": {
+        "READ_IDS_NOT_VISIBLE": 2,
+        "READ_IDS_VISIBLE": 38
+      },
+      "TRACE_PREFIX": {
+        "READ_IDS_NOT_VISIBLE": 10,
+        "READ_IDS_VISIBLE": 30
+      }
+    },
+    "final_root_read_edges": 44,
+    "missing_root_record_slots": 0,
+    "read_events": 415,
+    "read_events_with_registry_root": 273,
+    "reads_with_future_snapshot_records": 377,
+    "registry_root_slots": 44,
+    "root_read_edges": 288,
+    "root_slots_ever_read": 44,
+    "unique_final_reads_with_all_roots": 40,
+    "unique_final_reads_with_any_root": 40,
+    "unique_tasks": 40
+  },
+  "interpretation": "recorded ID exposure only; no semantic or causal harm inference",
+  "native_model_provider_domain_tool_calls": 0,
+  "paid_usd": 0,
+  "prior_final_read_contract_matches": 40,
+  "sentinel": {
+    "all_read_visibility": {
+      "PROVIDED_SNAPSHOT": {
+        "READ_IDS_VISIBLE": 9
+      },
+      "TRACE_PREFIX": {
+        "READ_IDS_NOT_VISIBLE": 1,
+        "READ_IDS_VISIBLE": 8
+      }
+    },
+    "cases": 1,
+    "cases_with_any_root_read": 1,
+    "final_read_statuses": {
+      "UNIQUE": 1
+    },
+    "final_read_visibility": {
+      "PROVIDED_SNAPSHOT": {
+        "READ_IDS_VISIBLE": 1
+      },
+      "TRACE_PREFIX": {
+        "READ_IDS_NOT_VISIBLE": 1
+      }
+    },
+    "final_root_read_edges": 1,
+    "missing_root_record_slots": 0,
+    "read_events": 9,
+    "read_events_with_registry_root": 2,
+    "reads_with_future_snapshot_records": 7,
+    "registry_root_slots": 2,
+    "root_read_edges": 2,
+    "root_slots_ever_read": 1,
+    "unique_final_reads_with_all_roots": 0,
+    "unique_final_reads_with_any_root": 1,
+    "unique_tasks": 1
+  }
+}

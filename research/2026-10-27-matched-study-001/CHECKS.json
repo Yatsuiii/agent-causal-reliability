@@ -1,0 +1,16 @@
+{
+  "admitted_responses": 2,
+  "baseline_equal_both_arms": true,
+  "independent_verify_exit_code": 0,
+  "known_gap": "One assisted exposed case; no model advantage, autonomous repair or generalization result",
+  "native_initializations": 4,
+  "paid_compute": 0,
+  "parent_wall_seconds": 82.07525985300163,
+  "pins_checked": 317,
+  "ruff_check_exit_code": 0,
+  "ruff_format_check_exit_code": 0,
+  "source_truth_matches_after": 2,
+  "source_truth_matches_before": 0,
+  "suite_exit_code": 0,
+  "unique_tests": 23
+}

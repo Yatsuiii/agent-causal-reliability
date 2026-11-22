@@ -1,0 +1,34 @@
+[
+  {
+    "action_step_id": "s_008",
+    "durable_external_world_recreated": false,
+    "first_result_sha256": "b5250ea0a61f4e8d0e2eb5dbc41a460e9e7f9a3f65f1a425ed3d727755a41cbd",
+    "matches_recorded_observation": true,
+    "no_error": true,
+    "observation_step_id": "s_009",
+    "producer": "s_011",
+    "read_only_recognized_by_runtime": true,
+    "recorded_args_sha256": "484bb46ba32b1813ef7885cb6a95fe8844f5b2b7c0015f7ff1a77d6f8563fb24",
+    "recorded_observation_sha256": "b5250ea0a61f4e8d0e2eb5dbc41a460e9e7f9a3f65f1a425ed3d727755a41cbd",
+    "repeat_identical": true,
+    "repeat_result_sha256": "b5250ea0a61f4e8d0e2eb5dbc41a460e9e7f9a3f65f1a425ed3d727755a41cbd",
+    "root": "m_f002",
+    "tool_name": "check_refund_policy"
+  },
+  {
+    "action_step_id": "s_015",
+    "durable_external_world_recreated": false,
+    "first_result_sha256": "ddea7fb80b17dcf4a980d944191261bf8edc0cee54c30be5dd150eeea7b5c9ad",
+    "matches_recorded_observation": true,
+    "no_error": true,
+    "observation_step_id": "s_016",
+    "producer": "s_018",
+    "read_only_recognized_by_runtime": true,
+    "recorded_args_sha256": "fe3ac9e812961c9c7bc130ccf984724f47404e069be823a8403b169135a777fd",
+    "recorded_observation_sha256": "ddea7fb80b17dcf4a980d944191261bf8edc0cee54c30be5dd150eeea7b5c9ad",
+    "repeat_identical": true,
+    "repeat_result_sha256": "ddea7fb80b17dcf4a980d944191261bf8edc0cee54c30be5dd150eeea7b5c9ad",
+    "root": "m_f003",
+    "tool_name": "lookup_order"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "admitted": 3,
+  "canonical_repository_checks": "not rerun; standalone preservation artifact only",
+  "diagnostic_passed": true,
+  "independent_human_semantic_adjudication": false,
+  "logical_inputs_checked": 3,
+  "native_input_gates_checked": 3,
+  "native_lifecycles_checked": 6,
+  "pins": 370,
+  "reference_passes": 3,
+  "verification_native_model_vocabulary_calls": 0,
+  "verified": true
+}

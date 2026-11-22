@@ -1,0 +1,15 @@
+{
+  "all_150_clean_closed": true,
+  "all_300_packets_accounted": true,
+  "all_six_known_faulty_rejections_match": true,
+  "every_partition_accounts_for_300": true,
+  "known_35_used_and_4_invalidated_reproduced": true,
+  "model_calls": 0,
+  "no_invalid_source_packet": true,
+  "no_replay_admission_claim": true,
+  "paid_compute": 0,
+  "passed": true,
+  "python": "3.12.13 (main, Jul 18 2026, 17:02:19) [Clang 22.1.3 ]",
+  "replay_runs": 0,
+  "source_pins_unchanged": true
+}

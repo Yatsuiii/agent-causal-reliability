@@ -1,0 +1,6 @@
+_task_048/m_f000 ACCEPTED retired [] need ['m_f000'] False
+_task_049/m_f000 ACCEPTED retired ['m_f000'] need ['m_f000'] True
+_task_050/m_f000 ACCEPTED retired ['m_005', 'm_f000'] need ['m_f000'] False
+_task_053/m_f000 ACCEPTED retired ['m_006', 'm_f000'] need ['m_f000'] False
+_task_054/m_f000 UNPARSEABLE retired [] need ['m_f000'] False
+{"model": "accounts/fireworks/models/deepseek-v4p1-flash", "passes": 1, "retire_recall": 3, "retire_required": 5, "false_retires": 2, "update_exact": 4, "unparseable": 1, "total_tokens": 47604}

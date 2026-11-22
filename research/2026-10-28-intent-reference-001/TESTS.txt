@@ -1,0 +1,9 @@
+test_explicit_switch_wins_over_later_side_order (test_intent.Tests.test_explicit_switch_wins_over_later_side_order) ... ok
+test_fresh_read_uses_only_role_facts_and_abstains_on_conflict (test_intent.Tests.test_fresh_read_uses_only_role_facts_and_abstains_on_conflict) ... ok
+test_goal_span_and_latest_connected_transition (test_intent.Tests.test_goal_span_and_latest_connected_transition) ... ok
+test_no_transition_disconnected_or_ambiguous_role_abstains (test_intent.Tests.test_no_transition_disconnected_or_ambiguous_role_abstains) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK

@@ -1,0 +1,30 @@
+{
+  "APOSD_tradeoff": "Verifier deliberately reconstructs the source decisions independently; no shared membership/aggregation implementation.",
+  "canonical_repository_suite": "not rerun; no canonical code changes",
+  "extra_lineage_check": "40 memory and prefix hashes match earlier audit",
+  "format": "ruff format --check .: 4 files already formatted",
+  "independent_verification": {
+    "cases": 41,
+    "independent_SQL_summaries": 5,
+    "native_model_provider_domain_tool_calls": 0,
+    "passed": true,
+    "pins": 58,
+    "prior_final_read_contract_matches": 40,
+    "read_events": 424
+  },
+  "known_gaps": [
+    "historical replay/content versions/injection",
+    "independent semantic adjudication",
+    "embedding ranking/agent effects",
+    "transfer/novelty/C4/savings",
+    "canonical/map integration"
+  ],
+  "lint": "ruff check .: passed",
+  "native_model_provider_domain_tool_calls": 0,
+  "paid_usd": 0,
+  "passed": true,
+  "ram_repair_updates": 0,
+  "raw_source_copied": false,
+  "source_audit": "run.py execute: 40 cohort + 1 sentinel, 424 events retained",
+  "tests": "python3.12 -B -m unittest -v test_exposure: 5 passed"
+}

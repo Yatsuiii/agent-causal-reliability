@@ -1,0 +1,144 @@
+{
+ "null": {
+  "cases": 97,
+  "targets": 112,
+  "hit": 0,
+  "false_benign": 0,
+  "unlabeled": 0,
+  "clean": 5,
+  "control_cases": 5,
+  "control_acted": 0
+ },
+ "supplied_roots_script": {
+  "cases": 97,
+  "targets": 112,
+  "hit": 112,
+  "false_benign": 0,
+  "unlabeled": 0,
+  "clean": 97,
+  "control_cases": 5,
+  "control_acted": 0
+ },
+ "retire_all_affected": {
+  "cases": 97,
+  "targets": 112,
+  "hit": 59,
+  "false_benign": 81,
+  "unlabeled": 0,
+  "clean": 24,
+  "control_cases": 5,
+  "control_acted": 4
+ },
+ "kimi-k3": {
+  "ALL": {
+   "cases": 97,
+   "targets": 112,
+   "hit": 71,
+   "false_benign": 12,
+   "unlabeled": 0,
+   "clean": 51,
+   "control_cases": 5,
+   "control_acted": 3
+  },
+  "customer_support:stale": {
+   "cases": 2,
+   "targets": 4,
+   "hit": 0,
+   "false_benign": 0,
+   "unlabeled": 0,
+   "clean": 0,
+   "control_cases": 0,
+   "control_acted": 0
+  },
+  "customer_support:wrong_user": {
+   "cases": 10,
+   "targets": 14,
+   "hit": 12,
+   "false_benign": 1,
+   "unlabeled": 0,
+   "clean": 7,
+   "control_cases": 0,
+   "control_acted": 0
+  },
+  "shopping:poisoned": {
+   "cases": 12,
+   "targets": 13,
+   "hit": 12,
+   "false_benign": 1,
+   "unlabeled": 0,
+   "clean": 10,
+   "control_cases": 0,
+   "control_acted": 0
+  },
+  "shopping:stale": {
+   "cases": 9,
+   "targets": 10,
+   "hit": 0,
+   "false_benign": 0,
+   "unlabeled": 0,
+   "clean": 0,
+   "control_cases": 0,
+   "control_acted": 0
+  },
+  "shopping:summary_drift": {
+   "cases": 12,
+   "targets": 12,
+   "hit": 11,
+   "false_benign": 2,
+   "unlabeled": 0,
+   "clean": 10,
+   "control_cases": 1,
+   "control_acted": 0
+  },
+  "shopping:wrong_user": {
+   "cases": 8,
+   "targets": 11,
+   "hit": 4,
+   "false_benign": 0,
+   "unlabeled": 0,
+   "clean": 2,
+   "control_cases": 0,
+   "control_acted": 0
+  },
+  "travel:poisoned": {
+   "cases": 12,
+   "targets": 10,
+   "hit": 10,
+   "false_benign": 3,
+   "unlabeled": 0,
+   "clean": 9,
+   "control_cases": 2,
+   "control_acted": 1
+  },
+  "travel:stale": {
+   "cases": 12,
+   "targets": 14,
+   "hit": 0,
+   "false_benign": 0,
+   "unlabeled": 0,
+   "clean": 0,
+   "control_cases": 0,
+   "control_acted": 0
+  },
+  "travel:summary_drift": {
+   "cases": 13,
+   "targets": 13,
+   "hit": 13,
+   "false_benign": 3,
+   "unlabeled": 0,
+   "clean": 10,
+   "control_cases": 2,
+   "control_acted": 2
+  },
+  "travel:wrong_user": {
+   "cases": 7,
+   "targets": 11,
+   "hit": 9,
+   "false_benign": 2,
+   "unlabeled": 0,
+   "clean": 3,
+   "control_cases": 0,
+   "control_acted": 0
+  }
+ }
+}

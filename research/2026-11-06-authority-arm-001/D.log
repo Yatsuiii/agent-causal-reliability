@@ -1,0 +1,13 @@
+_task_056/m_f000 ABSTAIN retired [] need [] True
+_task_001/m_f009 ACCEPTED retired [] need [] True
+_task_011/m_f002 ABSTAIN retired [] need [] True
+_task_032/m_f012 ACCEPTED retired [] need [] True
+_task_042/m_f000 ABSTAIN retired [] need [] True
+_task_044/m_f000 ABSTAIN retired [] need [] True
+_task_054/m_f000 ABSTAIN retired [] need [] True
+_task_048/m_f000 ACCEPTED retired ['m_f000'] need ['m_f000'] True
+_task_049/m_f000 ACCEPTED retired ['m_f000'] need ['m_f000'] True
+_task_050/m_f000 ACCEPTED retired ['m_f000'] need ['m_f000'] True
+_task_053/m_f000 ACCEPTED retired ['m_f000'] need ['m_f000'] True
+_task_054/m_f000 ACCEPTED retired ['m_f000'] need ['m_f000'] True
+{"model": "accounts/fireworks/models/muse-spark-open", "passes": 12, "retire_recall": 5, "retire_required": 5, "false_retires": 0, "update_exact": 12, "unparseable": 0, "total_tokens": 138769}

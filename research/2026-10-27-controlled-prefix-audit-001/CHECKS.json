@@ -1,0 +1,24 @@
+{
+  "lint": {
+    "chunk_id": "6a6654",
+    "wall_time_seconds": 0.000012553,
+    "exit_code": 0,
+    "original_token_count": 5,
+    "output": "All checks passed!\n"
+  },
+  "tests": {
+    "chunk_id": "3591c4",
+    "wall_time_seconds": 0.000012213,
+    "exit_code": 0,
+    "original_token_count": 589,
+    "output": "test_duplicate_memory_records_are_rejected (test_audit.ClosureTests.test_duplicate_memory_records_are_rejected) ... ok\ntest_missing_generated_and_multiple_producer_ids_are_reported (test_audit.ClosureTests.test_missing_generated_and_multiple_producer_ids_are_reported) ... ok\ntest_snapshot_closure_and_empty_writes_not_user_or_step_refs (test_audit.ClosureTests.test_snapshot_closure_and_empty_writes_not_user_or_step_refs) ... ok\ntest_backlink_only_is_separate_from_dependency_change (test_audit.PrefixTests.test_backlink_only_is_separate_from_dependency_change) ... ok\ntest_cleared_producer_is_substantive_even_with_retained_text (test_audit.PrefixTests.test_cleared_producer_is_substantive_even_with_retained_text) ... ok\ntest_duplicate_or_reordered_event_ids_are_rejected (test_audit.PrefixTests.test_duplicate_or_reordered_event_ids_are_rejected) ... ok\ntest_earliest_of_all_recorded_root_producers_sets_cutoff (test_audit.PrefixTests.test_earliest_of_all_recorded_root_producers_sets_cutoff) ... ok\ntest_missing_event_is_not_silently_omitted (test_audit.PrefixTests.test_missing_event_is_not_silently_omitted) ... ok\ntest_missing_field_does_not_equal_explicit_null (test_audit.PrefixTests.test_missing_field_does_not_equal_explicit_null) ... ok\ntest_root_and_later_changes_do_not_change_prefix (test_audit.PrefixTests.test_root_and_later_changes_do_not_change_prefix) ... ok\ntest_same_number_but_different_event_identity_is_unaligned (test_audit.PrefixTests.test_same_number_but_different_event_identity_is_unaligned) ... ok\ntest_unproduced_roots_have_null_comparison_not_zero_difference (test_audit.PrefixTests.test_unproduced_roots_have_null_comparison_not_zero_difference) ... ok\ntest_absolute_parent_and_symlink_paths_cannot_escape (test_audit.SourceTests.test_absolute_parent_and_symlink_paths_cannot_escape) ... ok\ntest_duplicate_json_keys_and_case_ids_are_rejected (test_audit.SourceTests.test_duplicate_json_keys_and_case_ids_are_rejected) ... ok\ntest_invalid_cases_stay_in_denominator_without_closure_score (test_audit.SourceTests.test_invalid_cases_stay_in_denominator_without_closure_score) ... ok\ntest_source_pin_mismatch_fails_before_json_is_consumed (test_audit.SourceTests.test_source_pin_mismatch_fails_before_json_is_consumed) ... ok\n\n----------------------------------------------------------------------\nRan 16 tests in 0.001s\n\nOK\n"
+  },
+  "audit": {
+    "chunk_id": "d12a1f",
+    "wall_time_seconds": 0.207559323,
+    "exit_code": 0,
+    "original_token_count": 350,
+    "output": "{\n  \"output\": \"run-001\",\n  \"passed\": true,\n  \"all\": {\n    \"cases\": 150,\n    \"statuses\": {\n      \"PREFIX_IDENTICAL\": 106,\n      \"PARTIAL_PRODUCER_COVERAGE\": 11,\n      \"NO_RECORDED_PRODUCER\": 28,\n      \"PREFIX_DIFF_SAME_EVENT_IDENTITY\": 5\n    },\n    \"difference_kinds\": {\n      \"identical\": 106,\n      \"unassessable\": 39,\n      \"substantive_fields\": 5\n    },\n    \"clean\": {\n      \"assessed_cases\": 150,\n      \"missing_used_memory_references\": {\n        \"cases\": 0,\n        \"occurrences\": 0\n      },\n      \"missing_invalidated_memory_references\": {\n        \"cases\": 0,\n        \"occurrences\": 0\n      },\n      \"missing_generated_memory_records\": {\n        \"cases\": 0,\n        \"occurrences\": 0\n      },\n      \"empty_memory_outputs\": {\n        \"cases\": 0,\n        \"occurrences\": 0\n      },\n      \"multiple_producers\": {\n        \"cases\": 0,\n        \"occurrences\": 0\n      }\n    },\n    \"faulty\": {\n      \"assessed_cases\": 150,\n      \"missing_used_memory_references\": {\n        \"cases\": 6,\n        \"occurrences\": 35\n      },\n      \"missing_invalidated_memory_references\": {\n        \"cases\": 4,\n        \"occurrences\": 4\n      },\n      \"missing_generated_memory_records\": {\n        \"cases\": 0,\n        \"occurrences\": 0\n      },\n      \"empty_memory_outputs\": {\n        \"cases\": 40,\n        \"occurrences\": 52\n      },\n      \"multiple_producers\": {\n        \"cases\": 0,\n        \"occurrences\": 0\n      }\n    }\n  }\n}\n"
+  },
+  "preflight_note": "Unused unittest.mock.patch import removed and files formatted before any outcome run. Initial preflight binding retained as PREFLIGHT_FREEZE.json. FREEZE.json binds executed code."
+}

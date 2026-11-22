@@ -1,0 +1,20 @@
+{
+  "cases_checked": 40,
+  "full_historical_replay": "UNASSESSED; explicit state contract and injection timing still required",
+  "native_fixture_returned_counts": {
+    "PROVIDED_SNAPSHOT": 5,
+    "TRACE_PREFIX": 4
+  },
+  "pins_checked": 170,
+  "prior_admitted_task003_visibility": {
+    "PROVIDED_SNAPSHOT": "READ_IDS_VISIBLE",
+    "TRACE_PREFIX": "READ_IDS_VISIBLE"
+  },
+  "provided_snapshot_visible": 38,
+  "provider_model_embedding_calls": 0,
+  "requested_state_disagreements": 12,
+  "snapshot_future_record_cases": 3,
+  "trace_prefix_visible": 30,
+  "verification_native_retrieval_calls": 0,
+  "verified": true
+}

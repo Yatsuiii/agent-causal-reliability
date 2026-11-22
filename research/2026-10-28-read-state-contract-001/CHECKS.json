@@ -1,0 +1,17 @@
+{
+  "cases": 40,
+  "full_historical_replay": "UNASSESSED",
+  "independent_verify_exit_code": 0,
+  "local_embedding_failure_stubs": 2,
+  "native_repair_updates": 0,
+  "native_retrieval_calls": 2,
+  "provided_snapshot_read_visible": 38,
+  "provider_model_embedding_calls": 0,
+  "requested_state_disagreements": 12,
+  "ruff_check_exit_code": 0,
+  "ruff_format_check_exit_code": 0,
+  "snapshot_future_record_cases": 3,
+  "test_exit_code": 0,
+  "tests": 5,
+  "trace_prefix_read_visible": 30
+}

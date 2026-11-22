@@ -1,0 +1,5 @@
+# Batch AF, 2026-11-08: coding-agent instruction files and documentation use (T3 stale-docs lane; depth L0+: abstracts only, author-reported)
+Query: (agent*|"coding agent*") + ("instruction file*"|AGENTS.md|CLAUDE.md|"cursor rules"|"context file*") + (empirical|study|analysis|mining); 7 unseen, 7 read.
+- **From Agent Behaviour to Agent-Friendly Documentation 2608.20195:** behaviour-grounded study of which documents coding agents consult, when and what follows. Complements 2610.30571 (stale CLAUDE.md) and 2610.18927 (skill inconsistencies); promote to L1 to check whether stale or conflicting docs are examined.
+- **Role of Agentic Instruction Categories 2610.21421:** which AGENTS.md instruction categories enable accurate code generation (five Python libraries). Useful for stale-docs task design (which categories matter; we planted logging, paths, exceptions, test files).
+- **Claude Code plugin marketplaces 2608.28497:** maintenance and co-evolution of plugins; staleness at the plugin level. **2609.32014** (methodological harness for agentic SE), **2609.00065** (scientific skills library): background only. Off-target: 2608.07637, 2610.01799.

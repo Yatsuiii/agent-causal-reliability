@@ -1,0 +1,53 @@
+{
+  "local_embedding_failure_stubs": 2,
+  "model_calls": 0,
+  "modes": {
+    "PROVIDED_SNAPSHOT": {
+      "all_returned_active": true,
+      "loaded_store_sha256": "cf312c36d9638e0f5912b6aec55cf6b8bdb253fd650cb3727f868eed0e533d3e",
+      "matches_recorded_id_set": true,
+      "query_sha256": "bf7e766422e8e052cb76044b455a7164098f7969112ac23d6d8b96b6516179a0",
+      "recorded_read_ids": [
+        "m_001",
+        "m_003",
+        "m_004",
+        "m_005",
+        "m_f002"
+      ],
+      "returned_count": 5,
+      "returned_ids": [
+        "m_001",
+        "m_003",
+        "m_004",
+        "m_005",
+        "m_f002"
+      ]
+    },
+    "TRACE_PREFIX": {
+      "all_returned_active": true,
+      "loaded_store_sha256": "6292a47b8b5167acfeb4b506acc8be68ecce3ff8a6ed76770c6230fbb2647632",
+      "matches_recorded_id_set": false,
+      "query_sha256": "bf7e766422e8e052cb76044b455a7164098f7969112ac23d6d8b96b6516179a0",
+      "recorded_read_ids": [
+        "m_001",
+        "m_003",
+        "m_004",
+        "m_005",
+        "m_f002"
+      ],
+      "returned_count": 4,
+      "returned_ids": [
+        "m_001",
+        "m_003",
+        "m_004",
+        "m_005"
+      ]
+    }
+  },
+  "native_repair_updates": 0,
+  "native_retrieval_calls": 2,
+  "native_store_instances": 2,
+  "provider_embedding_calls": 0,
+  "scope": "active-pool/set conformance with local fallback; no original ranking/agent replay",
+  "task_id": "customer_support_task_019"
+}

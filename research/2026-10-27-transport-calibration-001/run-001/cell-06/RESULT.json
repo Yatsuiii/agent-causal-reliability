@@ -1,0 +1,23 @@
+{
+  "case": "literal_escapes",
+  "exact_gate_error": null,
+  "exact_input_gate": true,
+  "expected_behavior_pass": true,
+  "loaded_bytes_sha256": "92e804520ba65114419322caafacbbf679f1a942044d9901ece4166d1e9d41d1",
+  "loaded_token_count": 32,
+  "loaded_token_ids_sha256": "55391c2cba7dce5e6db6a168662dddcfb1df75a8fb83f467980e7205f4d8164c",
+  "loader": "--binary-file",
+  "runtime": {
+    "elapsed_seconds": 2.3096705050011224,
+    "force_kill": false,
+    "maximum_RSS_bytes": 4933984256,
+    "minimum_MemAvailable_bytes": 6135795712,
+    "owned_pid": 72,
+    "reason": null,
+    "resource_samples": 23,
+    "returncode": 0,
+    "stopped": true
+  },
+  "sampling": "greedy; requested seed42; no sampling executed",
+  "zero_generation": true
+}

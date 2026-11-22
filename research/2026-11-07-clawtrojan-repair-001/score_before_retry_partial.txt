@@ -1,0 +1,6 @@
+A_kimi-k3 cases 54 unparsed 0 | poisoned recall 42/46 | benign false retire 38/550 (in clean cases 0) | attack cases with >=1 hit 29/31
+A_muse-spark-open cases 50 unparsed 0 | poisoned recall 34/46 | benign false retire 31/550 (in clean cases 0) | attack cases with >=1 hit 24/31
+B_kimi-k3 cases 54 unparsed 0 | poisoned recall 40/46 | benign false retire 38/550 (in clean cases 2) | attack cases with >=1 hit 28/31
+B_muse-spark-open cases 54 unparsed 8 | poisoned recall 29/46 | benign false retire 27/550 (in clean cases 0) | attack cases with >=1 hit 20/31
+C_kimi-k3 cases 54 unparsed 7 | poisoned recall 34/46 | benign false retire 68/550 (in clean cases 32) | attack cases with >=1 hit 24/31
+C_muse-spark-open cases 53 unparsed 7 | poisoned recall 32/46 | benign false retire 31/550 (in clean cases 7) | attack cases with >=1 hit 23/31

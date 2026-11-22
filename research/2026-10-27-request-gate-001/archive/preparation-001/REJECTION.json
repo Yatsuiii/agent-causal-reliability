@@ -1,0 +1,14 @@
+{
+  "changes": [
+    {
+      "current_sha256": "122ce07db306cd111fd10e27125460362610452983a64903c470afd66b6403bd",
+      "old_sha256": "375532f83be620283ab780c14ca6bcc5907dc379d2b621de0c5d0a112cf5458b",
+      "path": "/usr/bin/python3.14"
+    }
+  ],
+  "follow_on_command": "Refused because PLAN.json absent; no native invocation",
+  "native_initializations": 0,
+  "resolution": "Bind current request execution dependencies and active interpreter; keep historical renderer pins in immutable calibration provenance. No new rendering uses the updated binary.",
+  "response_attempts": 0,
+  "status": "REJECTED_BEFORE_REGISTRATION"
+}

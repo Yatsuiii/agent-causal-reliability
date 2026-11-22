@@ -1,0 +1,19 @@
+{
+  "current_execution_evidence_pins_checked": 148,
+  "final_suite_exit_code": 0,
+  "generated_responses": 0,
+  "historical_renderer_binary_changed": true,
+  "independent_verify_exit_code": 0,
+  "known_gaps": [
+    "Native new-request prefill/decode untested",
+    "Parent two-arm budget and source-case adapter pending",
+    "Power-loss durability untested"
+  ],
+  "native_initializations": 1,
+  "native_probe": "PASS_17_EXACT_INPUT_TOKENS",
+  "prior_evidence_files_unchanged": true,
+  "response_claimed": false,
+  "ruff_check_exit_code": 0,
+  "ruff_format_check_exit_code": 0,
+  "unique_integration_tests": 12
+}

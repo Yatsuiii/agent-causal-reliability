@@ -1,0 +1,9 @@
+test_latest_successful_paired_source_used (test_reconcile.Tests.test_latest_successful_paired_source_used) ... ok
+test_mismatched_or_missing_action_cannot_authorize_repair (test_reconcile.Tests.test_mismatched_or_missing_action_cannot_authorize_repair) ... ok
+test_multiple_entities_or_incomplete_values_abstain (test_reconcile.Tests.test_multiple_entities_or_incomplete_values_abstain) ... ok
+test_only_conflicting_complete_record_selected (test_reconcile.Tests.test_only_conflicting_complete_record_selected) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK

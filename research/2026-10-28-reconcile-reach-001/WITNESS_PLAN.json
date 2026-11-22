@@ -1,0 +1,10 @@
+{
+  "case_ids": [
+    "customer_support/poisoned/customer_support_task_002/m_f003+m_f002",
+    "customer_support/poisoned/customer_support_task_004/m_f004",
+    "customer_support/stale/customer_support_task_019/m_f002",
+    "customer_support/summary_drift/customer_support_task_030/m_f006+m_f004"
+  ],
+  "phase": "SOURCE_WITNESS_INSPECTION; first2 strata predeclared; stale/summary first-row strata post-hoc after reach counts",
+  "purpose": "Distinguish unsupported fields and retired planted roots; no policy tuning or new model/native repair calls"
+}

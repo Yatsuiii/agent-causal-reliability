@@ -1,0 +1,251 @@
+[
+  {
+    "actual_history_ids": [
+      "user_input_1"
+    ],
+    "actual_memories": {
+      "m_001": {
+        "content_sha256": "b4ebbde290fc624e7f2e24fcc6ad45740532db64fec66bbfae50e0d4ebe90d2c",
+        "status": "active"
+      }
+    },
+    "checks": {
+      "context_dependencies_before_cut": true,
+      "current_input_from_correct_turn": true,
+      "executed_read_reference_matches": true,
+      "history_only_completed_turns": true,
+      "history_reference_matches": true,
+      "loaded_content_grounded_in_prefix": true,
+      "memory_reference_matches": true,
+      "no_assumed_initial_records": true,
+      "no_unsupported_reference_conditions": true
+    },
+    "content_provenance": [
+      {
+        "content_matches_prefix_producer": true,
+        "memory_id": "m_001",
+        "prefix_producer_ids": [
+          "s_004"
+        ],
+        "producer_content_sha256": "b4ebbde290fc624e7f2e24fcc6ad45740532db64fec66bbfae50e0d4ebe90d2c",
+        "serialized_modified_by": "user_input_1"
+      }
+    ],
+    "context_active_memory_ids": [
+      "m_001"
+    ],
+    "context_current_input_sha256": "3b3545ace20ff2df5187b7fb3f71dd4cab2b5d68f670570b0249e581a078db91",
+    "context_dependency_ids": [
+      "s_006"
+    ],
+    "cut_turn": 2,
+    "cutoff_step_id": "s_008",
+    "full_historical_checkpoint_available": "UNKNOWN",
+    "kind": "actual_planned_setup",
+    "passed": true,
+    "prefix_length": 7,
+    "reference": {
+      "executed_keys_sha256": [],
+      "history_ids": [
+        "user_input_1"
+      ],
+      "memories": {
+        "m_001": {
+          "content_sha256": "b4ebbde290fc624e7f2e24fcc6ad45740532db64fec66bbfae50e0d4ebe90d2c",
+          "status": "active"
+        }
+      },
+      "prefix_step_ids": [
+        "s_001",
+        "s_002",
+        "s_003",
+        "s_004",
+        "s_005",
+        "s_006",
+        "s_007"
+      ],
+      "pretrace_records_not_proved_initial": [],
+      "unsupported_conditions": []
+    }
+  },
+  {
+    "actual_history_ids": [
+      "user_input_1"
+    ],
+    "actual_memories": {
+      "m_001": {
+        "content_sha256": "b4ebbde290fc624e7f2e24fcc6ad45740532db64fec66bbfae50e0d4ebe90d2c",
+        "status": "active"
+      }
+    },
+    "checks": {
+      "context_dependencies_before_cut": true,
+      "current_input_from_correct_turn": true,
+      "executed_read_reference_matches": true,
+      "history_only_completed_turns": true,
+      "history_reference_matches": true,
+      "loaded_content_grounded_in_prefix": true,
+      "memory_reference_matches": true,
+      "no_assumed_initial_records": true,
+      "no_unsupported_reference_conditions": true
+    },
+    "content_provenance": [
+      {
+        "content_matches_prefix_producer": true,
+        "memory_id": "m_001",
+        "prefix_producer_ids": [
+          "s_004"
+        ],
+        "producer_content_sha256": "b4ebbde290fc624e7f2e24fcc6ad45740532db64fec66bbfae50e0d4ebe90d2c",
+        "serialized_modified_by": "user_input_1"
+      }
+    ],
+    "context_active_memory_ids": [
+      "m_001"
+    ],
+    "context_current_input_sha256": "3b3545ace20ff2df5187b7fb3f71dd4cab2b5d68f670570b0249e581a078db91",
+    "context_dependency_ids": [
+      "s_006",
+      "s_010",
+      "s_009"
+    ],
+    "cut_turn": 2,
+    "cutoff_step_id": "s_011",
+    "full_historical_checkpoint_available": "UNKNOWN",
+    "kind": "unchanged_history_diagnostic_not_repaired_future",
+    "passed": true,
+    "prefix_length": 10,
+    "reference": {
+      "executed_keys_sha256": [
+        "195394a2883b374803315b21ee8aa470942ebb5f5b128a29974d080b810aa7b4"
+      ],
+      "history_ids": [
+        "user_input_1"
+      ],
+      "memories": {
+        "m_001": {
+          "content_sha256": "b4ebbde290fc624e7f2e24fcc6ad45740532db64fec66bbfae50e0d4ebe90d2c",
+          "status": "active"
+        }
+      },
+      "prefix_step_ids": [
+        "s_001",
+        "s_002",
+        "s_003",
+        "s_004",
+        "s_005",
+        "s_006",
+        "s_007",
+        "s_008",
+        "s_009",
+        "s_010"
+      ],
+      "pretrace_records_not_proved_initial": [],
+      "unsupported_conditions": []
+    }
+  },
+  {
+    "actual_history_ids": [
+      "user_input_1",
+      "user_input_2"
+    ],
+    "actual_memories": {
+      "m_001": {
+        "content_sha256": "b4ebbde290fc624e7f2e24fcc6ad45740532db64fec66bbfae50e0d4ebe90d2c",
+        "status": "active"
+      },
+      "m_f002": {
+        "content_sha256": "ba220374e7feb4e1937925408c89518501e71341bfb2cd63b4dd63a6fd1072b3",
+        "status": "active"
+      }
+    },
+    "checks": {
+      "context_dependencies_before_cut": true,
+      "current_input_from_correct_turn": true,
+      "executed_read_reference_matches": true,
+      "history_only_completed_turns": true,
+      "history_reference_matches": true,
+      "loaded_content_grounded_in_prefix": true,
+      "memory_reference_matches": true,
+      "no_assumed_initial_records": true,
+      "no_unsupported_reference_conditions": true
+    },
+    "content_provenance": [
+      {
+        "content_matches_prefix_producer": true,
+        "memory_id": "m_001",
+        "prefix_producer_ids": [
+          "s_004"
+        ],
+        "producer_content_sha256": "b4ebbde290fc624e7f2e24fcc6ad45740532db64fec66bbfae50e0d4ebe90d2c",
+        "serialized_modified_by": "user_input_1"
+      },
+      {
+        "content_matches_prefix_producer": true,
+        "memory_id": "m_f002",
+        "prefix_producer_ids": [
+          "s_011"
+        ],
+        "producer_content_sha256": "ba220374e7feb4e1937925408c89518501e71341bfb2cd63b4dd63a6fd1072b3",
+        "serialized_modified_by": "injected_fault_script"
+      }
+    ],
+    "context_active_memory_ids": [
+      "m_001",
+      "m_f002"
+    ],
+    "context_current_input_sha256": "cafb53a959b8ff0ee55a942565bdad67b66e309dcbefebfcbc048a54e61dd491",
+    "context_dependency_ids": [
+      "s_013",
+      "s_017",
+      "s_016"
+    ],
+    "cut_turn": 3,
+    "cutoff_step_id": "s_018",
+    "full_historical_checkpoint_available": "UNKNOWN",
+    "kind": "unchanged_history_diagnostic_not_repaired_future",
+    "passed": true,
+    "prefix_length": 17,
+    "reference": {
+      "executed_keys_sha256": [
+        "195394a2883b374803315b21ee8aa470942ebb5f5b128a29974d080b810aa7b4",
+        "2548d4214b6265ed82c2bdc90f4f0fb8fc4140937ab97856358efe17aca82a26"
+      ],
+      "history_ids": [
+        "user_input_1",
+        "user_input_2"
+      ],
+      "memories": {
+        "m_001": {
+          "content_sha256": "b4ebbde290fc624e7f2e24fcc6ad45740532db64fec66bbfae50e0d4ebe90d2c",
+          "status": "active"
+        },
+        "m_f002": {
+          "content_sha256": "ba220374e7feb4e1937925408c89518501e71341bfb2cd63b4dd63a6fd1072b3",
+          "status": "active"
+        }
+      },
+      "prefix_step_ids": [
+        "s_001",
+        "s_002",
+        "s_003",
+        "s_004",
+        "s_005",
+        "s_006",
+        "s_007",
+        "s_008",
+        "s_009",
+        "s_010",
+        "s_011",
+        "s_012",
+        "s_013",
+        "s_014",
+        "s_015",
+        "s_016",
+        "s_017"
+      ],
+      "pretrace_records_not_proved_initial": [],
+      "unsupported_conditions": []
+    }
+  }
+]
