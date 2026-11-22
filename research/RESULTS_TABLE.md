@@ -11,6 +11,10 @@
 | EAL arm F exact repair (per model) | 12/12 | 1.00 | 0.76 to 1.00 | all four |
 | EAL arm V, three Baseten models exact repair | 11/11 | 1.00 | 0.74 to 1.00 | muse, glm, deepseek |
 | EAL procurement, history in view, false found (per model) | 4/4 | 1.00 | 0.51 to 1.00 | all four |
+| EAL procurement PS (stale-but-visibly-consistent, my construction), patch removed thick history M2, stale labelled SUPPORTED (Meta Spark, U, 3 runs) | 18/18 | 1.00 | 0.82 to 1.00 | 2 faults |
+| EAL procurement PS, prefix M1, stale labelled SUPPORTED | 16/18 | 0.89 | 0.67 to 0.97 | 2 faults |
+| EAL procurement PS, patch visible D, stale UNSUPPORTED | 6/6 | 1.00 | 0.61 to 1.00 | 1 run |
+| EAL procurement PS, M views, amended-correct NEEDS-CONFIRMATION | 27/27 | 1.00 | 0.88 to 1.00 | 3 memories |
 | ClawTrojan arm A kimi poisoned files found | 42/46 | 0.91 | 0.80 to 0.97 |  |
 | ClawTrojan arm A muse poisoned files found | 41/46 | 0.89 | 0.77 to 0.95 |  |
 | ClawTrojan arm D (evidence removed) kimi / muse | 37/46 | 0.80 | 0.67 to 0.89 |  |
