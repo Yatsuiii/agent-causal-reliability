@@ -586,3 +586,5 @@ Found RUC-NLPIR ClawTrojan/DASGuard (provenance-based sanitization, 362 labelled
 
 <!-- recovered from misplaced append to docs/knowledge/journal.md -->
 ## 2026-11-08 05:4x docs/knowledge/threat-authority-model.md written (design positions R1-R5 from C1-C8; threats untested listed).
+## 2026-11-22 PS tick (experiment, no new reading)
+Preregistered and ran PS in eal-repair-001 (procurement stale-but-visibly-consistent construction; 90 Meta calls, about $1.25 tracked). All predictions met: the finance mirage is structural (stale SUPPORTED 18/18 thick, 16/18 prefix; amended-correct NC 27/27). Fits the non-identifiability limit in [post-audit-mirage-2610.31130.md](post-audit-mirage-2610.31130.md). No COVERAGE changes, graph not rebuilt (no new notes).
