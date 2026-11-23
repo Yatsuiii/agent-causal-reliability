@@ -22,3 +22,4 @@
 | memory-rollback held-out, muse faulty records found | 65/112 | 0.58 | 0.49 to 0.67 |  |
 
 Effective independence: EAL finance 17 memories come from 5 cases (3 to 5 near-copies each), so the number of independent faults is about 5; intervals on those cells should be read as at least that wide. No inferential claims; these are exploratory development cells.
+PH (2026-11-23, Muse Spark 1.3, 9 memories from 2 faults, effective n about 2): stale-visibly-consistent memories SUPPORTED in prefix views: PS caveat only 16/18; ledger head, no caveat 0/18; head plus computed missing-entries line 0/18 (arm T) and 1/18 (arm U). Amended-correct UNSUPPORTED in prefix views: head only 3/9, head plus missing line 0/9. Over-abstention control (patch visible, filler missing): amended-correct NEEDS-CONFIRMATION 2/3 (T), stale NEEDS-CONFIRMATION 4/6 (U).
