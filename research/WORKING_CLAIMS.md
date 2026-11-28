@@ -41,6 +41,7 @@ so the +20 point end-to-end prediction failed for both models (+5, +7). Judged a
 (kimi-k3) and 90% (muse-spark-open) vs 7% unrepaired; clean-twin rules left EQUIVALENT only 5% (kimi-k3, which edits 95% of clean rules) and 49%
 (muse-spark-open, which abstains on 29/59 clean twins). Status: PARTIALLY VERIFIED, development split, one run, LLM-judge proxy. Lesson: measure baseline
 susceptibility before predicting an end-to-end gain; a repairer that cannot abstain on a correct rule harms it.
+C5 update (2026-11-28, JS judge spot check, preregistered; P1 and P3 met, P2 not met): a second model rater (Claude, blind, 48 items stratified by judge label; not human) agrees with the glm-5p3 judge at 3-class kappa 0.56, EQUIVALENT vs not kappa 0.91, but EQUIVALENT-or-PARTIAL vs DIFFERENT only 0.31. All 12 split cases are rewrites that keep the guard as default and add a bypass; the judge calls them DIFFERENT, I call them PARTIAL. So the clean-twin 'left intact' numbers are robust, and the 83 / 90 percent EQUIVALENT-or-PARTIAL headline is a conservative count; the 'guard kept, bypass added' rewrite is the common failure and needs its own label. Human labels pending. See 2026-11-28-judge-spotcheck-001/OUTCOME.md.
 
 ## C6. Independent check on PurgeBench (programmatic poison set): models repair well; provenance did not clearly help
 Preregistered (purgebench-run-001): 50 entries, 30 poisons in five classes, 20 benign probes; my re-implemented scorer reproduces published baselines (two exactly, two within 0.04 on
