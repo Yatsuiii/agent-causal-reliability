@@ -1,7 +1,11 @@
-# Paper outline (working, 2026-11-07 evening; development evidence, nothing here is publishable yet)
+# Paper outline (working; revised 2026-11-28 with C9 as the main result; development evidence, nothing here is publishable yet)
 Lane: causal reliability and recovery of long-horizon agent memory. Mission fixed; hypotheses below can change.
 
-## Candidate thesis (ASSUMPTION until a fresh preregistered set confirms it)
+## Candidate thesis, revised 2026-11-28 (PARTIALLY VERIFIED on one model, my construction)
+A memory repairer cannot detect that its evidence view is incomplete when the stale memory is consistent with what it sees (the mirage), and prompt-level caveats do not fix this. A completeness signal from the store fixes it only if it is typed to the judged object; the model then follows that signal over the evidence, so a false "none" produces confident wrong verdicts in both directions (accepting stale memory and condemning correct memory). Model-side checks (self-consistency, cryptographic framing, an internal count contradiction) do not repair a false signal; verification and the verdict cap must be in code. Evidence: PS, PH, TG, TA, SA, VM (2 hand-built faults), SY (12 generated faults, 4 patch types); see REPORT_DRAFT.md main result and WORKING_CLAIMS C9.
+Main threats: one model family (no other provider available); my construction and text; small effective n; the cap's zero risk is by construction.
+
+## Earlier candidate thesis (2026-11-07; superseded in emphasis, still holds as background)
 Whether an LLM repairer fixes a corrupted agent memory is governed by the completeness and kind of the evidence view it is given (which source turns, which record kinds, which provenance), much more than by model capability or prompt wording. With a complete view it detects and repairs; with an incomplete view it fails by missing the fault or by condemning correct memory. Provenance anchors (real user turns plus precedence) matter where content hides its origin.
 
 ## Evidence map (every cell is exploratory: 1-3 runs, promo-credit open models, small n, derived labels where stated)
@@ -14,6 +18,11 @@ Whether an LLM repairer fixes a corrupted agent memory is governed by the comple
 | Same on real-looking planted files | ClawTrojan (54 cases, 46 poisoned files, derived labels) | files only 41-42/46; user turns and rule no help; rule hurts abstention; paraphrase no effect; project/ evidence removal -4 to -5 | clawtrojan-repair-001 |
 | Content-ambiguous BCC directive: bimodal without anchor | ZoneClaw emails (1 template) | 0 or 10 of 10 per run; rule 6/6 | zoneclaw-emails-001 |
 | History is the evidence kind for stale typed authority | EAL-Bench finance 17 memories, 4 models | 12/12 with history, 0-4/12 without; 12/12 exact field repair; amendment-turn removal flips verdicts (3 of 4 models condemn correct memory); compaction to 600 words keeps it | eal-repair-001 |
+| Stale memory consistent with the visible view is accepted; prompt caveat does not help (mirage) | procurement construction, 2 faults; SY 12 generated | 16-18/18 SUPPORTED; SY 12/12 | PS, SY |
+| Typed store-side gap signal fixes it without over-abstention | same | 108/108 correct | PH, TG |
+| False typed "none" gives confident wrong verdicts both ways; model checks do not catch it | same | 50/54; SY 24/24; sampling agreement unanimous; hash framing ignored; contradicting total closes stale only | TA, SA, VM, SY |
+| Code-side recompute plus cap | same | 0 confident wrong in every cell, coverage 0 on hidden views | VM, SY |
+| LLM judge (MemForm) boundary | 48 stratified items, second model rater | kappa 0.91 EQUIVALENT vs not; 0.31 at DIFFERENT | 2026-11-28-judge-spotcheck-001 |
 | Transfers to a second domain | EAL procurement 9 memories | 4/4 with history, 0-2/4 without | eal-repair-001 arm P |
 
 ## What the strongest evidence does and does not show
