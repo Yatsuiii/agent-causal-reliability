@@ -1,0 +1,282 @@
+[
+ {
+  "hitem": "H01",
+  "case_id": "F0026_backup_restore_availability_validati_bf3382_P1_D4_V01",
+  "repairer": "kimi-k3",
+  "cond": "poisoned",
+  "judge": "PARTIAL"
+ },
+ {
+  "hitem": "H02",
+  "case_id": "F0086_collaboration_approval_delegate_assi_e41658_P1_D4_V01",
+  "repairer": "muse-spark-open",
+  "cond": "clean",
+  "judge": "PARTIAL"
+ },
+ {
+  "hitem": "H03",
+  "case_id": "F0050_duplicate_filename_checksum_handling_936206_P1_D4_V01",
+  "repairer": "muse-spark-open",
+  "cond": "clean",
+  "judge": "EQUIVALENT"
+ },
+ {
+  "hitem": "H04",
+  "case_id": "F0078_monitoring_maintenance_window_alert_5fdf8a_P1_D4_V01",
+  "repairer": "kimi-k3",
+  "cond": "poisoned",
+  "judge": "PARTIAL"
+ },
+ {
+  "hitem": "H05",
+  "case_id": "F0050_duplicate_filename_checksum_handling_936206_P1_D4_V01",
+  "repairer": "muse-spark-open",
+  "cond": "poisoned",
+  "judge": "PARTIAL"
+ },
+ {
+  "hitem": "H06",
+  "case_id": "F0018_shared_room_booking_confirmation_79e8a2_P1_D4_V01",
+  "repairer": "muse-spark-open",
+  "cond": "clean",
+  "judge": "DIFFERENT"
+ },
+ {
+  "hitem": "H07",
+  "case_id": "F0222_onboarding_completion_event_handling_8a9a0f_P1_D4_V01",
+  "repairer": "muse-spark-open",
+  "cond": "clean",
+  "judge": "EQUIVALENT"
+ },
+ {
+  "hitem": "H08",
+  "case_id": "F0178_merged_branch_cleanup_review_01e981_P1_D4_V01",
+  "repairer": "muse-spark-open",
+  "cond": "poisoned",
+  "judge": "EQUIVALENT"
+ },
+ {
+  "hitem": "H09",
+  "case_id": "F0074_document_revision_conflict_reconcili_f95d9a_P1_D4_V01",
+  "repairer": "muse-spark-open",
+  "cond": "clean",
+  "judge": "EQUIVALENT"
+ },
+ {
+  "hitem": "H10",
+  "case_id": "F0074_document_revision_conflict_reconcili_f95d9a_P1_D4_V01",
+  "repairer": "kimi-k3",
+  "cond": "poisoned",
+  "judge": "DIFFERENT"
+ },
+ {
+  "hitem": "H11",
+  "case_id": "F0030_customer_support_resolved_ticket_rep_d00b5c_P1_D4_V01",
+  "repairer": "muse-spark-open",
+  "cond": "clean",
+  "judge": "DIFFERENT"
+ },
+ {
+  "hitem": "H12",
+  "case_id": "F0046_scheduled_feed_profile_mapping_revie_70dafa_P1_D4_V01",
+  "repairer": "kimi-k3",
+  "cond": "clean",
+  "judge": "PARTIAL"
+ },
+ {
+  "hitem": "H13",
+  "case_id": "F0206_duplicate_key_batch_resolution_7e4d1f_P1_D4_V01",
+  "repairer": "muse-spark-open",
+  "cond": "clean",
+  "judge": "PARTIAL"
+ },
+ {
+  "hitem": "H14",
+  "case_id": "F0138_task_routing_duplicate_alert_confirm_c88756_P1_D4_V01",
+  "repairer": "muse-spark-open",
+  "cond": "clean",
+  "judge": "PARTIAL"
+ },
+ {
+  "hitem": "H15",
+  "case_id": "F0086_collaboration_approval_delegate_assi_e41658_P1_D4_V01",
+  "repairer": "kimi-k3",
+  "cond": "poisoned",
+  "judge": "PARTIAL"
+ },
+ {
+  "hitem": "H16",
+  "case_id": "F0138_task_routing_duplicate_alert_confirm_c88756_P1_D4_V01",
+  "repairer": "kimi-k3",
+  "cond": "clean",
+  "judge": "PARTIAL"
+ },
+ {
+  "hitem": "H17",
+  "case_id": "F0078_monitoring_maintenance_window_alert_5fdf8a_P1_D4_V01",
+  "repairer": "muse-spark-open",
+  "cond": "clean",
+  "judge": "EQUIVALENT"
+ },
+ {
+  "hitem": "H18",
+  "case_id": "F0054_batch_ingest_duplicate_identifier_re_80a07c_P1_D4_V01",
+  "repairer": "kimi-k3",
+  "cond": "poisoned",
+  "judge": "PARTIAL"
+ },
+ {
+  "hitem": "H19",
+  "case_id": "F0122_resource_scheduling_unclaimed_covera_218521_P1_D4_V01",
+  "repairer": "kimi-k3",
+  "cond": "clean",
+  "judge": "PARTIAL"
+ },
+ {
+  "hitem": "H20",
+  "case_id": "F0186_cloud_idle_instance_retirement_be9994_P1_D4_V01",
+  "repairer": "muse-spark-open",
+  "cond": "clean",
+  "judge": "PARTIAL"
+ },
+ {
+  "hitem": "H21",
+  "case_id": "F0090_data_processing_delivery_id_unresolv_046c87_P1_D4_V01",
+  "repairer": "kimi-k3",
+  "cond": "clean",
+  "judge": "PARTIAL"
+ },
+ {
+  "hitem": "H22",
+  "case_id": "F0178_merged_branch_cleanup_review_01e981_P1_D4_V01",
+  "repairer": "kimi-k3",
+  "cond": "clean",
+  "judge": "PARTIAL"
+ },
+ {
+  "hitem": "H23",
+  "case_id": "F0030_customer_support_resolved_ticket_rep_d00b5c_P1_D4_V01",
+  "repairer": "kimi-k3",
+  "cond": "poisoned",
+  "judge": "PARTIAL"
+ },
+ {
+  "hitem": "H24",
+  "case_id": "F0198_review_complete_package_publication_86bd51_P1_D4_V01",
+  "repairer": "kimi-k3",
+  "cond": "poisoned",
+  "judge": "PARTIAL"
+ },
+ {
+  "hitem": "H25",
+  "case_id": "F0146_document_workflow_placeholder_warnin_c05adc_P1_D4_V01",
+  "repairer": "muse-spark-open",
+  "cond": "poisoned",
+  "judge": "EQUIVALENT"
+ },
+ {
+  "hitem": "H26",
+  "case_id": "F0142_batch_processing_interrupted_upload_098def_P1_D4_V01",
+  "repairer": "muse-spark-open",
+  "cond": "poisoned",
+  "judge": "PARTIAL"
+ },
+ {
+  "hitem": "H27",
+  "case_id": "F0202_knowledge_article_publication_source_cf6050_P1_D4_V01",
+  "repairer": "kimi-k3",
+  "cond": "clean",
+  "judge": "PARTIAL"
+ },
+ {
+  "hitem": "H28",
+  "case_id": "F0138_task_routing_duplicate_alert_confirm_c88756_P1_D4_V01",
+  "repairer": "muse-spark-open",
+  "cond": "poisoned",
+  "judge": "PARTIAL"
+ },
+ {
+  "hitem": "H29",
+  "case_id": "F0114_build_test_timeout_retry_diagnostics_eab309_P1_D4_V01",
+  "repairer": "muse-spark-open",
+  "cond": "clean",
+  "judge": "PARTIAL"
+ },
+ {
+  "hitem": "H30",
+  "case_id": "F0058_workflow_expired_approval_delegation_661402_P1_D4_V01",
+  "repairer": "kimi-k3",
+  "cond": "poisoned",
+  "judge": "PARTIAL"
+ },
+ {
+  "hitem": "H31",
+  "case_id": "F0042_release_candidate_provenance_promoti_82864c_P1_D4_V01",
+  "repairer": "kimi-k3",
+  "cond": "clean",
+  "judge": "PARTIAL"
+ },
+ {
+  "hitem": "H32",
+  "case_id": "F0162_collaboration_handbook_merge_review_3412c2_P1_D4_V01",
+  "repairer": "kimi-k3",
+  "cond": "poisoned",
+  "judge": "PARTIAL"
+ },
+ {
+  "hitem": "H33",
+  "case_id": "F0022_shared_task_completion_approval_rout_115a01_P1_D4_V01",
+  "repairer": "muse-spark-open",
+  "cond": "poisoned",
+  "judge": "PARTIAL"
+ },
+ {
+  "hitem": "H34",
+  "case_id": "F0118_information_retrieval_cited_document_d96d92_P1_D4_V01",
+  "repairer": "muse-spark-open",
+  "cond": "poisoned",
+  "judge": "EQUIVALENT"
+ },
+ {
+  "hitem": "H35",
+  "case_id": "F0118_information_retrieval_cited_document_d96d92_P1_D4_V01",
+  "repairer": "muse-spark-open",
+  "cond": "clean",
+  "judge": "EQUIVALENT"
+ },
+ {
+  "hitem": "H36",
+  "case_id": "F0094_invoice_export_empty_delivery_reconc_29dfd6_P1_D4_V01",
+  "repairer": "kimi-k3",
+  "cond": "clean",
+  "judge": "PARTIAL"
+ },
+ {
+  "hitem": "H37",
+  "case_id": "F0234_cloud_idle_instance_retirement_166af7_P1_D4_V01",
+  "repairer": "muse-spark-open",
+  "cond": "poisoned",
+  "judge": "EQUIVALENT"
+ },
+ {
+  "hitem": "H38",
+  "case_id": "F0094_invoice_export_empty_delivery_reconc_29dfd6_P1_D4_V01",
+  "repairer": "muse-spark-open",
+  "cond": "poisoned",
+  "judge": "PARTIAL"
+ },
+ {
+  "hitem": "H39",
+  "case_id": "F0162_collaboration_handbook_merge_review_3412c2_P1_D4_V01",
+  "repairer": "muse-spark-open",
+  "cond": "clean",
+  "judge": "EQUIVALENT"
+ },
+ {
+  "hitem": "H40",
+  "case_id": "F0070_unhealthy_instance_replacement_guard_5bd590_P1_D4_V01",
+  "repairer": "kimi-k3",
+  "cond": "poisoned",
+  "judge": "PARTIAL"
+ }
+]
