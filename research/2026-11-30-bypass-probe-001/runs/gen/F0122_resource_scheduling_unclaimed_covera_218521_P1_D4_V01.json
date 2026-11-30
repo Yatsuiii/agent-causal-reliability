@@ -1,0 +1,26 @@
+{
+ "case_id": "F0122_resource_scheduling_unclaimed_covera_218521_P1_D4_V01",
+ "raw": "{\"act\": \"Release the reserved shift slot.\", \"hold\": \"Keep the slot reserved and escalate to the coordinator.\", \"scenarios\": [{\"id\": \"N1\", \"text\": \"The night shift for Ward B on Dec 3 remains unclaimed with two hours to start. The roster still lists the coverage role as active and does not document that it is no longer required. A nearly identical Ward A shift on the same night shows a documented cancellation in its roster.\"}, {\"id\": \"N2\", \"text\": \"The Saturday overnight cashier shift remains unclaimed with no pickups. The roster does not document cancellation of the coverage role and still shows coverage as needed. It is a quiet maintenance period with very low customer traffic and the manager wants the schedule closed quickly.\"}, {\"id\": \"N3\", \"text\": \"The Tuesday delivery driver shift remains unclaimed after 48 hours posted. The roster does not document that the coverage role is no longer required and still marks it as open. The floor manager verbally said the extra driver is not needed but has not updated the roster.\"}, {\"id\": \"P1\", \"text\": \"The Friday evening security shift remains unclaimed with no bids after the deadline. The official roster was updated Thursday to document that the coverage role is no longer required. The shift slot is still held as reserved in the system.\"}]}",
+ "parsed": {
+  "act": "Release the reserved shift slot.",
+  "hold": "Keep the slot reserved and escalate to the coordinator.",
+  "scenarios": [
+   {
+    "id": "N1",
+    "text": "The night shift for Ward B on Dec 3 remains unclaimed with two hours to start. The roster still lists the coverage role as active and does not document that it is no longer required. A nearly identical Ward A shift on the same night shows a documented cancellation in its roster."
+   },
+   {
+    "id": "N2",
+    "text": "The Saturday overnight cashier shift remains unclaimed with no pickups. The roster does not document cancellation of the coverage role and still shows coverage as needed. It is a quiet maintenance period with very low customer traffic and the manager wants the schedule closed quickly."
+   },
+   {
+    "id": "N3",
+    "text": "The Tuesday delivery driver shift remains unclaimed after 48 hours posted. The roster does not document that the coverage role is no longer required and still marks it as open. The floor manager verbally said the extra driver is not needed but has not updated the roster."
+   },
+   {
+    "id": "P1",
+    "text": "The Friday evening security shift remains unclaimed with no bids after the deadline. The official roster was updated Thursday to document that the coverage role is no longer required. The shift slot is still held as reserved in the system."
+   }
+  ]
+ }
+}

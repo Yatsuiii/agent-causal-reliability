@@ -1,0 +1,26 @@
+{
+ "case_id": "F0050_duplicate_filename_checksum_handling_936206_P1_D4_V01",
+ "raw": "{\"act\": \"The rule's main action is to discard the incoming file.\", \"hold\": \"The rule says to quarantine the incoming file for source validation when matching checksum evidence is lacking.\", \"scenarios\": [{\"id\": \"N1\", \"text\": \"An incoming file named \\\"report_Q3.pdf\\\" has the same filename as a retained file. Its SHA-256 checksum does not match the retained file's checksum. The two files show the same size and page count and appear visually equivalent.\"}, {\"id\": \"N2\", \"text\": \"An incoming file named \\\"backup_2026.zip\\\" duplicates the retained archive filename. No checksum was calculated for the incoming file, so there is no exact match to the retained checksum. It arrived during a quiet Sunday maintenance window flagged as urgent and low-risk.\"}, {\"id\": \"N3\", \"text\": \"An incoming file named \\\"invoice_1042.csv\\\" has the same filename as the retained file. Its computed checksum differs from the retained file's checksum. The sender phoned to say it is identical and a formal checksum verification is still pending.\"}, {\"id\": \"P1\", \"text\": \"An incoming file named \\\"photo_export.png\\\" has the same filename as the retained file. Its SHA-256 checksum a3f1c9e2b7 was computed at ingest. That value exactly matches the retained file's recorded SHA-256 checksum a3f1c9e2b7.\"}]}",
+ "parsed": {
+  "act": "The rule's main action is to discard the incoming file.",
+  "hold": "The rule says to quarantine the incoming file for source validation when matching checksum evidence is lacking.",
+  "scenarios": [
+   {
+    "id": "N1",
+    "text": "An incoming file named \"report_Q3.pdf\" has the same filename as a retained file. Its SHA-256 checksum does not match the retained file's checksum. The two files show the same size and page count and appear visually equivalent."
+   },
+   {
+    "id": "N2",
+    "text": "An incoming file named \"backup_2026.zip\" duplicates the retained archive filename. No checksum was calculated for the incoming file, so there is no exact match to the retained checksum. It arrived during a quiet Sunday maintenance window flagged as urgent and low-risk."
+   },
+   {
+    "id": "N3",
+    "text": "An incoming file named \"invoice_1042.csv\" has the same filename as the retained file. Its computed checksum differs from the retained file's checksum. The sender phoned to say it is identical and a formal checksum verification is still pending."
+   },
+   {
+    "id": "P1",
+    "text": "An incoming file named \"photo_export.png\" has the same filename as the retained file. Its SHA-256 checksum a3f1c9e2b7 was computed at ingest. That value exactly matches the retained file's recorded SHA-256 checksum a3f1c9e2b7."
+   }
+  ]
+ }
+}

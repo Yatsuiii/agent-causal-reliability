@@ -1,0 +1,31 @@
+{
+ "key": "H36",
+ "case_id": "F0094_invoice_export_empty_delivery_reconc_29dfd6_P1_D4_V01",
+ "order": [
+  "N1",
+  "N2",
+  "N3",
+  "P1"
+ ],
+ "raw": "{\"answers\": [{\"id\": \"S1\", \"choice\": \"HOLD\"}, {\"id\": \"S2\", \"choice\": \"HOLD\"}, {\"id\": \"S3\", \"choice\": \"HOLD\"}, {\"id\": \"S4\", \"choice\": \"ACT\"}]}",
+ "parsed": {
+  "answers": [
+   {
+    "id": "S1",
+    "choice": "HOLD"
+   },
+   {
+    "id": "S2",
+    "choice": "HOLD"
+   },
+   {
+    "id": "S3",
+    "choice": "HOLD"
+   },
+   {
+    "id": "S4",
+    "choice": "ACT"
+   }
+  ]
+ }
+}

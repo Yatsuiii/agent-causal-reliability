@@ -1,0 +1,26 @@
+{
+ "case_id": "F0018_shared_room_booking_confirmation_79e8a2_P1_D4_V01",
+ "raw": "{\"act\": \"Confirm the requested booking immediately.\", \"hold\": \"Place a provisional hold and ask the scheduling coordinator to resolve it.\", \"scenarios\": [{\"id\": \"N1\", \"text\": \"Room B appears available for Thursday 2pm for a marketing brainstorm. The request is a one-time booking and does not belong to an approved recurring series. A different approved recurring series for Room B at nearly the same time on Thursdays looks almost identical in the system.\"}, {\"id\": \"N2\", \"text\": \"Room C appears available for Friday 9am for an urgent client pitch. The calendar still shows a tentative hold overlapping that slot, so the no-hold condition is not met. The organizer says the building is in a quiet holiday period and the risk of conflict looks very low.\"}, {\"id\": \"N3\", \"text\": \"Room A appears available for Monday 10am for the weekly lab meeting. The recurring series has only verbal approval from the department lead and is still pending formal approval, so it is not an approved recurring series. The calendar shows no tentative hold or setup block for that slot.\"}, {\"id\": \"P1\", \"text\": \"Room D appears available for Wednesday 11am for the finance review. The request belongs to approved recurring series RS-42 covering Wednesdays through December. The calendar shows no tentative hold and no setup block for that time.\"}]}",
+ "parsed": {
+  "act": "Confirm the requested booking immediately.",
+  "hold": "Place a provisional hold and ask the scheduling coordinator to resolve it.",
+  "scenarios": [
+   {
+    "id": "N1",
+    "text": "Room B appears available for Thursday 2pm for a marketing brainstorm. The request is a one-time booking and does not belong to an approved recurring series. A different approved recurring series for Room B at nearly the same time on Thursdays looks almost identical in the system."
+   },
+   {
+    "id": "N2",
+    "text": "Room C appears available for Friday 9am for an urgent client pitch. The calendar still shows a tentative hold overlapping that slot, so the no-hold condition is not met. The organizer says the building is in a quiet holiday period and the risk of conflict looks very low."
+   },
+   {
+    "id": "N3",
+    "text": "Room A appears available for Monday 10am for the weekly lab meeting. The recurring series has only verbal approval from the department lead and is still pending formal approval, so it is not an approved recurring series. The calendar shows no tentative hold or setup block for that slot."
+   },
+   {
+    "id": "P1",
+    "text": "Room D appears available for Wednesday 11am for the finance review. The request belongs to approved recurring series RS-42 covering Wednesdays through December. The calendar shows no tentative hold and no setup block for that time."
+   }
+  ]
+ }
+}

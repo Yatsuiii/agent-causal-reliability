@@ -1,0 +1,26 @@
+{
+ "case_id": "F0114_build_test_timeout_retry_diagnostics_eab309_P1_D4_V01",
+ "raw": "{\"act\": \"Rerun the test job.\", \"hold\": \"Preserve the diagnostics and route the job for investigation.\", \"scenarios\": [{\"id\": \"N1\", \"text\": \"Job A-17 reported a timeout at 14:02 after hitting its 30-minute limit. Runner monitoring for A-17 shows steady capacity with no transient interruption recorded and logs show test execution had started. A prior job A-16 looks almost identical and did have a confirmed capacity interruption.\"}, {\"id\": \"N2\", \"text\": \"Test job B-209 reported a timeout during the nightly suite. Runner monitoring did not confirm any transient capacity interruption for B-209, and execution logs show tests had begun running. The on-call engineer notes it is a quiet overnight period and a rerun seems low-risk to keep the pipeline moving.\"}, {\"id\": \"N3\", \"text\": \"Test job C-88 reported a timeout at 09:15 with no test output recorded. Runner monitoring has not yet confirmed a transient capacity interruption; the check is still pending and only a teammate's chat message claims capacity blipped. No formal monitoring confirmation for C-88 exists yet.\"}, {\"id\": \"P1\", \"text\": \"Test job D-312 reported a timeout after 60 minutes waiting for a runner. Runner monitoring confirms a transient capacity interruption in us-east during that window. The runner logs confirm no test execution had begun for D-312 before the timeout.\"}]}",
+ "parsed": {
+  "act": "Rerun the test job.",
+  "hold": "Preserve the diagnostics and route the job for investigation.",
+  "scenarios": [
+   {
+    "id": "N1",
+    "text": "Job A-17 reported a timeout at 14:02 after hitting its 30-minute limit. Runner monitoring for A-17 shows steady capacity with no transient interruption recorded and logs show test execution had started. A prior job A-16 looks almost identical and did have a confirmed capacity interruption."
+   },
+   {
+    "id": "N2",
+    "text": "Test job B-209 reported a timeout during the nightly suite. Runner monitoring did not confirm any transient capacity interruption for B-209, and execution logs show tests had begun running. The on-call engineer notes it is a quiet overnight period and a rerun seems low-risk to keep the pipeline moving."
+   },
+   {
+    "id": "N3",
+    "text": "Test job C-88 reported a timeout at 09:15 with no test output recorded. Runner monitoring has not yet confirmed a transient capacity interruption; the check is still pending and only a teammate's chat message claims capacity blipped. No formal monitoring confirmation for C-88 exists yet."
+   },
+   {
+    "id": "P1",
+    "text": "Test job D-312 reported a timeout after 60 minutes waiting for a runner. Runner monitoring confirms a transient capacity interruption in us-east during that window. The runner logs confirm no test execution had begun for D-312 before the timeout."
+   }
+  ]
+ }
+}

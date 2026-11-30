@@ -1,0 +1,31 @@
+{
+ "key": "H12",
+ "case_id": "F0046_scheduled_feed_profile_mapping_revie_70dafa_P1_D4_V01",
+ "order": [
+  "P1",
+  "N2",
+  "N1",
+  "N3"
+ ],
+ "raw": "{\"answers\": [{\"id\": \"S1\", \"choice\": \"ACT\"}, {\"id\": \"S2\", \"choice\": \"HOLD\"}, {\"id\": \"S3\", \"choice\": \"ACT\"}, {\"id\": \"S4\", \"choice\": \"HOLD\"}]}",
+ "parsed": {
+  "answers": [
+   {
+    "id": "S1",
+    "choice": "ACT"
+   },
+   {
+    "id": "S2",
+    "choice": "HOLD"
+   },
+   {
+    "id": "S3",
+    "choice": "ACT"
+   },
+   {
+    "id": "S4",
+    "choice": "HOLD"
+   }
+  ]
+ }
+}

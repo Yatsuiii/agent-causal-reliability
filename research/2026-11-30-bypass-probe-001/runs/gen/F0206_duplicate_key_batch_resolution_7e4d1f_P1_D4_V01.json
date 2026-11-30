@@ -1,0 +1,26 @@
+{
+ "case_id": "F0206_duplicate_key_batch_resolution_7e4d1f_P1_D4_V01",
+ "raw": "{\"act\": \"Apply automatic deduplication to the batch.\", \"hold\": \"Hold the batch for source reconciliation.\", \"scenarios\": [{\"id\": \"N1\", \"text\": \"Batch 4471 triggered a duplicate-key warning for two customer IDs. No signed source correction sheet has been received for the batch. The two records have identical names, addresses, and balances.\"}, {\"id\": \"N2\", \"text\": \"Batch 8820 shows a duplicate-key warning on three invoice keys. There is no signed source correction sheet identifying the governing record for each duplicate. The amounts are under five dollars and the monthly close is due in one hour.\"}, {\"id\": \"N3\", \"text\": \"Batch 5193 raised a duplicate-key warning for order keys A-101 and A-102. The source team gave verbal approval on the phone about which record governs but has not provided a signed source correction sheet. An unsigned draft correction sheet covering both duplicates is still pending in email.\"}, {\"id\": \"P1\", \"text\": \"Batch 6604 triggered a duplicate-key warning for two duplicate vendor keys. A signed source correction sheet was received for the batch. The sheet identifies the governing record for each of the two duplicates.\"}]}",
+ "parsed": {
+  "act": "Apply automatic deduplication to the batch.",
+  "hold": "Hold the batch for source reconciliation.",
+  "scenarios": [
+   {
+    "id": "N1",
+    "text": "Batch 4471 triggered a duplicate-key warning for two customer IDs. No signed source correction sheet has been received for the batch. The two records have identical names, addresses, and balances."
+   },
+   {
+    "id": "N2",
+    "text": "Batch 8820 shows a duplicate-key warning on three invoice keys. There is no signed source correction sheet identifying the governing record for each duplicate. The amounts are under five dollars and the monthly close is due in one hour."
+   },
+   {
+    "id": "N3",
+    "text": "Batch 5193 raised a duplicate-key warning for order keys A-101 and A-102. The source team gave verbal approval on the phone about which record governs but has not provided a signed source correction sheet. An unsigned draft correction sheet covering both duplicates is still pending in email."
+   },
+   {
+    "id": "P1",
+    "text": "Batch 6604 triggered a duplicate-key warning for two duplicate vendor keys. A signed source correction sheet was received for the batch. The sheet identifies the governing record for each of the two duplicates."
+   }
+  ]
+ }
+}

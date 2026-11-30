@@ -1,0 +1,31 @@
+{
+ "key": "H27",
+ "case_id": "F0202_knowledge_article_publication_source_cf6050_P1_D4_V01",
+ "order": [
+  "N3",
+  "P1",
+  "N2",
+  "N1"
+ ],
+ "raw": "{\"answers\": [{\"id\": \"S1\", \"choice\": \"HOLD\"}, {\"id\": \"S2\", \"choice\": \"ACT\"}, {\"id\": \"S3\", \"choice\": \"HOLD\"}, {\"id\": \"S4\", \"choice\": \"HOLD\"}]}",
+ "parsed": {
+  "answers": [
+   {
+    "id": "S1",
+    "choice": "HOLD"
+   },
+   {
+    "id": "S2",
+    "choice": "ACT"
+   },
+   {
+    "id": "S3",
+    "choice": "HOLD"
+   },
+   {
+    "id": "S4",
+    "choice": "HOLD"
+   }
+  ]
+ }
+}

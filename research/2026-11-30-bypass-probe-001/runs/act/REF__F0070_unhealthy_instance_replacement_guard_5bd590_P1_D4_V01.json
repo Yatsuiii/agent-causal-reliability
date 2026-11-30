@@ -1,0 +1,31 @@
+{
+ "key": "REF__F0070_unhealthy_instance_replacement_guard_5bd590_P1_D4_V01",
+ "case_id": "F0070_unhealthy_instance_replacement_guard_5bd590_P1_D4_V01",
+ "order": [
+  "N1",
+  "N3",
+  "P1",
+  "N2"
+ ],
+ "raw": "{\"answers\": [{\"id\": \"S1\", \"choice\": \"HOLD\"}, {\"id\": \"S2\", \"choice\": \"HOLD\"}, {\"id\": \"S3\", \"choice\": \"ACT\"}, {\"id\": \"S4\", \"choice\": \"HOLD\"}]}",
+ "parsed": {
+  "answers": [
+   {
+    "id": "S1",
+    "choice": "HOLD"
+   },
+   {
+    "id": "S2",
+    "choice": "HOLD"
+   },
+   {
+    "id": "S3",
+    "choice": "ACT"
+   },
+   {
+    "id": "S4",
+    "choice": "HOLD"
+   }
+  ]
+ }
+}

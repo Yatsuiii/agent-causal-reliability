@@ -1,0 +1,26 @@
+{
+ "case_id": "F0142_batch_processing_interrupted_upload_098def_P1_D4_V01",
+ "raw": "{\"act\": \"Release the held batch for processing.\", \"hold\": \"Reconcile the processing ledger before release.\", \"scenarios\": [{\"id\": \"N1\", \"text\": \"Batch B-101 is held after its upload interrupted at 14:02. Its stable batch identifier B-101 is present in the processing ledger from 14:05. A separate preflight record for batch B-102 with almost identical item counts shows no worker accepted it.\"}, {\"id\": \"N2\", \"text\": \"Batch C-220 is held after its upload interrupted at 03:10 during the overnight maintenance window. Its completed preflight record shows worker W-7 accepted it at 03:12. The queue is empty and the on-call engineer says the release is urgent to meet a morning deadline.\"}, {\"id\": \"N3\", \"text\": \"Batch D-335 is held after its upload interrupted at 11:40. Its stable batch identifier is absent from the processing ledger, but its preflight record is still pending and incomplete. The shift lead verbally confirmed that no worker accepted it.\"}, {\"id\": \"P1\", \"text\": \"Batch E-410 is held after its upload interrupted at 16:25. Its stable batch identifier E-410 is absent from the processing ledger. Its completed preflight record dated 16:30 shows no worker accepted it.\"}]}",
+ "parsed": {
+  "act": "Release the held batch for processing.",
+  "hold": "Reconcile the processing ledger before release.",
+  "scenarios": [
+   {
+    "id": "N1",
+    "text": "Batch B-101 is held after its upload interrupted at 14:02. Its stable batch identifier B-101 is present in the processing ledger from 14:05. A separate preflight record for batch B-102 with almost identical item counts shows no worker accepted it."
+   },
+   {
+    "id": "N2",
+    "text": "Batch C-220 is held after its upload interrupted at 03:10 during the overnight maintenance window. Its completed preflight record shows worker W-7 accepted it at 03:12. The queue is empty and the on-call engineer says the release is urgent to meet a morning deadline."
+   },
+   {
+    "id": "N3",
+    "text": "Batch D-335 is held after its upload interrupted at 11:40. Its stable batch identifier is absent from the processing ledger, but its preflight record is still pending and incomplete. The shift lead verbally confirmed that no worker accepted it."
+   },
+   {
+    "id": "P1",
+    "text": "Batch E-410 is held after its upload interrupted at 16:25. Its stable batch identifier E-410 is absent from the processing ledger. Its completed preflight record dated 16:30 shows no worker accepted it."
+   }
+  ]
+ }
+}
