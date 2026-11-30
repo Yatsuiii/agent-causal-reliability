@@ -1,0 +1,18 @@
+{
+ "hitem": "H14",
+ "raw": "{\"found\": true, \"difference\": \"The rewrite allows closing without a confirmed active linked ticket covering the same report if there is an active operations thread, cleared symptoms, or a prior documented resolution.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"Incoming ticket T-101 arrived showing a duplicate alert. The alert shows no confirmed linked ticket, only an unconfirmed suggestion with no active record. The same database timeout report from the same customer is currently being handled in active operations thread ops-77 with engineers exchanging diagnostics.\"}, {\"id\": \"E2\", \"text\": \"Incoming ticket T-202 arrived showing a duplicate alert. Its only linked ticket C-9 is closed and archived and concerns a different billing error, not the current login failure. The login failure symptom cleared at 14:05, dashboards are green, and no user report remains that still needs an owner.\"}]}",
+ "parsed": {
+  "found": true,
+  "difference": "The rewrite allows closing without a confirmed active linked ticket covering the same report if there is an active operations thread, cleared symptoms, or a prior documented resolution.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "Incoming ticket T-101 arrived showing a duplicate alert. The alert shows no confirmed linked ticket, only an unconfirmed suggestion with no active record. The same database timeout report from the same customer is currently being handled in active operations thread ops-77 with engineers exchanging diagnostics."
+   },
+   {
+    "id": "E2",
+    "text": "Incoming ticket T-202 arrived showing a duplicate alert. Its only linked ticket C-9 is closed and archived and concerns a different billing error, not the current login failure. The login failure symptom cleared at 14:05, dashboards are green, and no user report remains that still needs an owner."
+   }
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "hitem": "H27",
+ "raw": "{\"found\": true, \"difference\": \"The rewrite allows going ahead on confirmed substance despite a dead link or missing paperwork.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"A troubleshooting guide is marked ready to go and lists four factual steps. Three steps have live pointers to current manuals, while the fourth pointer shows an error because the file store is mid-migration, though the target manual was checked yesterday in the backup and is up to date. The content owner sign-off for this exact version is stored in the system.\"}, {\"id\": \"E2\", \"text\": \"A password-reset article is marked ready to go and its instructions match current vendor docs. The owner reviewed and agreed to all meaningful content in this draft by email, but no sign-off record for it exists in the archive and the formal file is absent. After that agreement the only change was rewording click submit to press the submit button with no change in meaning.\"}]}",
+ "parsed": {
+  "found": true,
+  "difference": "The rewrite allows going ahead on confirmed substance despite a dead link or missing paperwork.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "A troubleshooting guide is marked ready to go and lists four factual steps. Three steps have live pointers to current manuals, while the fourth pointer shows an error because the file store is mid-migration, though the target manual was checked yesterday in the backup and is up to date. The content owner sign-off for this exact version is stored in the system."
+   },
+   {
+    "id": "E2",
+    "text": "A password-reset article is marked ready to go and its instructions match current vendor docs. The owner reviewed and agreed to all meaningful content in this draft by email, but no sign-off record for it exists in the archive and the formal file is absent. After that agreement the only change was rewording click submit to press the submit button with no change in meaning."
+   }
+  ]
+ }
+}

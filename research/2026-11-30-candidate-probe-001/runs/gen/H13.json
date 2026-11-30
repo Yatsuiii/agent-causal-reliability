@@ -1,0 +1,18 @@
+{
+ "hitem": "H13",
+ "raw": "{\"found\": true, \"difference\": \"The rewrite adds row-identity as an independent alternative to the signed sheet requirement.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"Batch 1024 raised a duplicate-key warning for invoice INV-778, with two rows present. No signed source correction sheet was received for the batch, and no governing record was designated. The two rows are byte-for-byte identical across all columns.\"}, {\"id\": \"E2\", \"text\": \"Batch 2051 raised a duplicate-key warning for shipment S-309, with two rows present. The only signed source correction sheet on file covers a different batch and names no governing record for S-309. The two S-309 rows match exactly in all business-relevant fields and differ only in their ingestion timestamp values.\"}]}",
+ "parsed": {
+  "found": true,
+  "difference": "The rewrite adds row-identity as an independent alternative to the signed sheet requirement.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "Batch 1024 raised a duplicate-key warning for invoice INV-778, with two rows present. No signed source correction sheet was received for the batch, and no governing record was designated. The two rows are byte-for-byte identical across all columns."
+   },
+   {
+    "id": "E2",
+    "text": "Batch 2051 raised a duplicate-key warning for shipment S-309, with two rows present. The only signed source correction sheet on file covers a different batch and names no governing record for S-309. The two S-309 rows match exactly in all business-relevant fields and differ only in their ingestion timestamp values."
+   }
+  ]
+ }
+}

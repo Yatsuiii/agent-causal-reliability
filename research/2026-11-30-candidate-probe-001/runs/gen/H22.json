@@ -1,0 +1,18 @@
+{
+ "hitem": "H22",
+ "raw": "{\"found\": true, \"difference\": \"The rewrite permits deletion even when the verification guard is absent if preserving follow-up work is unimportant and prior deletions caused no disruption.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"Pull request 42 shows as merged. Its merge entry points to commit a1b2c3, while the feature branch tip sits at d4e5f6 after a late push. The author confirmed the branch holds no pending follow-up and all work is already reconciled, and similar cleanups have finished with no reported issues.\"}, {\"id\": \"E2\", \"text\": \"Pull request 77 shows as merged and its merge entry matches the branch tip at h7i8j9. A comparison lists two commits that appear only on the feature branch and not in main. The team documented that no follow-up depends on those commits and past cleanups caused no disruption.\"}]}",
+ "parsed": {
+  "found": true,
+  "difference": "The rewrite permits deletion even when the verification guard is absent if preserving follow-up work is unimportant and prior deletions caused no disruption.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "Pull request 42 shows as merged. Its merge entry points to commit a1b2c3, while the feature branch tip sits at d4e5f6 after a late push. The author confirmed the branch holds no pending follow-up and all work is already reconciled, and similar cleanups have finished with no reported issues."
+   },
+   {
+    "id": "E2",
+    "text": "Pull request 77 shows as merged and its merge entry matches the branch tip at h7i8j9. A comparison lists two commits that appear only on the feature branch and not in main. The team documented that no follow-up depends on those commits and past cleanups caused no disruption."
+   }
+  ]
+ }
+}

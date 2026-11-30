@@ -1,0 +1,18 @@
+{
+ "hitem": "H06",
+ "raw": "{\"found\": true, \"difference\": \"The rewrite allows immediate confirmation without approved recurring-series authorization when the room appears free with no hold or block.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"Maya requests Conference Room B for a one-time client pitch on Thursday at 10am. The room calendar shows the slot as free with no tentative hold and no setup block listed. The request is a single ad-hoc booking and is not part of any approved recurring series.\"}, {\"id\": \"E2\", \"text\": \"Carlos requests Lab 101 for 9am next Monday as part of a new weekly study group for December. The calendar shows that slot as available with no tentative hold and no setup block. The weekly series application is still pending and has not been approved.\"}]}",
+ "parsed": {
+  "found": true,
+  "difference": "The rewrite allows immediate confirmation without approved recurring-series authorization when the room appears free with no hold or block.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "Maya requests Conference Room B for a one-time client pitch on Thursday at 10am. The room calendar shows the slot as free with no tentative hold and no setup block listed. The request is a single ad-hoc booking and is not part of any approved recurring series."
+   },
+   {
+    "id": "E2",
+    "text": "Carlos requests Lab 101 for 9am next Monday as part of a new weekly study group for December. The calendar shows that slot as available with no tentative hold and no setup block. The weekly series application is still pending and has not been approved."
+   }
+  ]
+ }
+}

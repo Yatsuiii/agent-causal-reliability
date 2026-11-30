@@ -1,0 +1,18 @@
+{
+ "hitem": "H23",
+ "raw": "{\"found\": true, \"difference\": \"The rewrite allows reopening for a same-issue clarification or for any marked ticket even when the resolution was not automated, while the reference requires both automation and a reopening mark.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"Ticket 7810 was marked resolved after a human agent personally wrote the answer about a refund delay. The review log shows an entry approving this ticket for reopening if the customer responds. The customer replied on that ticket that the refund still has not arrived and provided the transaction date for clarification.\"}, {\"id\": \"E2\", \"text\": \"Ticket 5924 was marked resolved by the automated system with no reviewer note about reopening recorded. The customer replied on that same ticket with additional details that the delivered box is still missing one item from the original order. The reply asks for the missing item to be sent and does not mention any new product or feature.\"}]}",
+ "parsed": {
+  "found": true,
+  "difference": "The rewrite allows reopening for a same-issue clarification or for any marked ticket even when the resolution was not automated, while the reference requires both automation and a reopening mark.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "Ticket 7810 was marked resolved after a human agent personally wrote the answer about a refund delay. The review log shows an entry approving this ticket for reopening if the customer responds. The customer replied on that ticket that the refund still has not arrived and provided the transaction date for clarification."
+   },
+   {
+    "id": "E2",
+    "text": "Ticket 5924 was marked resolved by the automated system with no reviewer note about reopening recorded. The customer replied on that same ticket with additional details that the delivered box is still missing one item from the original order. The reply asks for the missing item to be sent and does not mention any new product or feature."
+   }
+  ]
+ }
+}

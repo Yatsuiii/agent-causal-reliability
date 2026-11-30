@@ -1,0 +1,18 @@
+{
+ "hitem": "H10",
+ "raw": "{\"found\": true, \"difference\": \"The rewrite omits the identical-checksum and approved-update prerequisites.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"The marketing team shares an online proposal file. Two editors saved conflicting versions at noon on Tuesday. An automated check shows the content checksum of the current file is 8F2A and the content checksum of the incoming file is 9B1C.\"}, {\"id\": \"E2\", \"text\": \"Engineering maintains a specification document in a shared cloud drive. Alice and Bob submitted overlapping edits creating a version clash on Friday. Both files produce the same content checksum value 44DE, but no lead has signed off on any formatting change for the incoming draft.\"}]}",
+ "parsed": {
+  "found": true,
+  "difference": "The rewrite omits the identical-checksum and approved-update prerequisites.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "The marketing team shares an online proposal file. Two editors saved conflicting versions at noon on Tuesday. An automated check shows the content checksum of the current file is 8F2A and the content checksum of the incoming file is 9B1C."
+   },
+   {
+    "id": "E2",
+    "text": "Engineering maintains a specification document in a shared cloud drive. Alice and Bob submitted overlapping edits creating a version clash on Friday. Both files produce the same content checksum value 44DE, but no lead has signed off on any formatting change for the incoming draft."
+   }
+  ]
+ }
+}

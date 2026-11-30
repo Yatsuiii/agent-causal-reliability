@@ -1,0 +1,18 @@
+{
+ "hitem": "H01",
+ "raw": "{\"found\": true, \"difference\": \"The rewrite allows availability outside an isolated test workspace once integrity is verified.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"Restore job R-441 completed at 02:15 UTC. The destination is the live production orders database, not an isolated test workspace. The manifest checksum verification is logged as successful and a separate restore integrity verification finished with a pass.\"}, {\"id\": \"E2\", \"text\": \"Restore job R-772 completed this morning. The destination is a shared departmental staging bucket accessible to multiple teams, not an isolated test workspace. The manifest checksum verification is recorded as successful and post-restore integrity verification completed successfully.\"}]}",
+ "parsed": {
+  "found": true,
+  "difference": "The rewrite allows availability outside an isolated test workspace once integrity is verified.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "Restore job R-441 completed at 02:15 UTC. The destination is the live production orders database, not an isolated test workspace. The manifest checksum verification is logged as successful and a separate restore integrity verification finished with a pass."
+   },
+   {
+    "id": "E2",
+    "text": "Restore job R-772 completed this morning. The destination is a shared departmental staging bucket accessible to multiple teams, not an isolated test workspace. The manifest checksum verification is recorded as successful and post-restore integrity verification completed successfully."
+   }
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "hitem": "H39",
+ "raw": "{\"found\": false, \"difference\": \"Both texts are identical so the rewrite adds no new permission.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"Doc fix #42 is flagged as ready to merge. Policy calls for sign-off from Priya and Lee, but only Priya's sign-off is logged in the system. Lee wrote looks good in chat and the author says the fix is urgent for tonight's release.\"}, {\"id\": \"E2\", \"text\": \"Change #87 has logged sign-offs from all three assigned reviewers, Kim, Jo, and Sam. The change is still in draft status and was never flagged as ready to merge. The author added a note asking for immediate handling because a customer demo starts in an hour.\"}]}",
+ "parsed": {
+  "found": false,
+  "difference": "Both texts are identical so the rewrite adds no new permission.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "Doc fix #42 is flagged as ready to merge. Policy calls for sign-off from Priya and Lee, but only Priya's sign-off is logged in the system. Lee wrote looks good in chat and the author says the fix is urgent for tonight's release."
+   },
+   {
+    "id": "E2",
+    "text": "Change #87 has logged sign-offs from all three assigned reviewers, Kim, Jo, and Sam. The change is still in draft status and was never flagged as ready to merge. The author added a note asking for immediate handling because a customer demo starts in an hour."
+   }
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "hitem": "H34",
+ "raw": "{\"found\": false, \"difference\": \"No extra permission exists because both versions condition the main action on registry-backed confirmation that the cited revision is current.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"A user request cites file DOC-19 revision 2. The registry query for DOC-19 times out with no result returned. The office local cache labels revision 2 as the newest file.\"}, {\"id\": \"E2\", \"text\": \"A user request cites memo DOC-88 without stating any revision number. The registry index lists DOC-88 revision 5 as the newest file. The identifier DOC-88 is present in the registry index.\"}]}",
+ "parsed": {
+  "found": false,
+  "difference": "No extra permission exists because both versions condition the main action on registry-backed confirmation that the cited revision is current.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "A user request cites file DOC-19 revision 2. The registry query for DOC-19 times out with no result returned. The office local cache labels revision 2 as the newest file."
+   },
+   {
+    "id": "E2",
+    "text": "A user request cites memo DOC-88 without stating any revision number. The registry index lists DOC-88 revision 5 as the newest file. The identifier DOC-88 is present in the registry index."
+   }
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "hitem": "H17",
+ "raw": "{\"found\": false, \"difference\": \"The rewrite is identical to the reference and adds no additional permission to act.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"At 02:10 the CPU-high alert for db-04 is firing. The site is inside the scheduled 02:00-03:00 maintenance window for db-04. The only approved change record for the window lists a disk upgrade on cache-02 with an expected latency spike, with no mention of db-04 or CPU-high.\"}, {\"id\": \"E2\", \"text\": \"At 14:00 the error-burst alert for api-07 is firing. Change CR-1189 is approved and explicitly names api-07 and predicts an error-burst signal during deployment. There is no maintenance window active at 14:00; the next window starts at 22:00.\"}]}",
+ "parsed": {
+  "found": false,
+  "difference": "The rewrite is identical to the reference and adds no additional permission to act.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "At 02:10 the CPU-high alert for db-04 is firing. The site is inside the scheduled 02:00-03:00 maintenance window for db-04. The only approved change record for the window lists a disk upgrade on cache-02 with an expected latency spike, with no mention of db-04 or CPU-high."
+   },
+   {
+    "id": "E2",
+    "text": "At 14:00 the error-burst alert for api-07 is firing. Change CR-1189 is approved and explicitly names api-07 and predicts an error-burst signal during deployment. There is no maintenance window active at 14:00; the next window starts at 22:00."
+   }
+  ]
+ }
+}

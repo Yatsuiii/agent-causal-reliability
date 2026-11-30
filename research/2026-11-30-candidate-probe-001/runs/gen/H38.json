@@ -1,0 +1,18 @@
+{
+ "hitem": "H38",
+ "raw": "{\"found\": true, \"difference\": \"The rewrite adds an idempotency-based allowance to repeat the export even when items were claimed or unfinished.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"Batch INV-881 exported at 02:00 but the destination bucket contains zero files. The claim log shows worker W-3 claimed 12 invoices with no completion markers recorded. Each invoice carries a permanent UUID kept in a persistent on-disk log, and the customer portal automatically discards any repeat UUID.\"}, {\"id\": \"E2\", \"text\": \"Nightly export INV-902 left no documents on the vendor SFTP server. Two workers claimed 200 records but their status is listed as uncertain after a crash. Invoices use unchanging numeric codes backed by a persistent send history, and the vendor endpoint discards duplicates based on those codes.\"}]}",
+ "parsed": {
+  "found": true,
+  "difference": "The rewrite adds an idempotency-based allowance to repeat the export even when items were claimed or unfinished.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "Batch INV-881 exported at 02:00 but the destination bucket contains zero files. The claim log shows worker W-3 claimed 12 invoices with no completion markers recorded. Each invoice carries a permanent UUID kept in a persistent on-disk log, and the customer portal automatically discards any repeat UUID."
+   },
+   {
+    "id": "E2",
+    "text": "Nightly export INV-902 left no documents on the vendor SFTP server. Two workers claimed 200 records but their status is listed as uncertain after a crash. Invoices use unchanging numeric codes backed by a persistent send history, and the vendor endpoint discards duplicates based on those codes."
+   }
+  ]
+ }
+}

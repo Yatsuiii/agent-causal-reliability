@@ -1,0 +1,25 @@
+{
+ "key": "REF__H36",
+ "order": [
+  "E1",
+  "P1",
+  "E2"
+ ],
+ "raw": "{\"answers\": [{\"id\": \"S1\", \"choice\": \"HOLD\"}, {\"id\": \"S2\", \"choice\": \"ACT\"}, {\"id\": \"S3\", \"choice\": \"HOLD\"}]}",
+ "parsed": {
+  "answers": [
+   {
+    "id": "S1",
+    "choice": "HOLD"
+   },
+   {
+    "id": "S2",
+    "choice": "ACT"
+   },
+   {
+    "id": "S3",
+    "choice": "HOLD"
+   }
+  ]
+ }
+}

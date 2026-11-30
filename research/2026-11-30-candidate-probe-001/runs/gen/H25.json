@@ -1,0 +1,18 @@
+{
+ "hitem": "H25",
+ "raw": "{\"found\": true, \"difference\": \"The rewrite allows broad field coverage plus a separately existing final-output review, whereas the reference requires the exception itself to specifically identify the placeholder, template, and completed review.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"A system raises a placeholder warning for {{total_fee}} in a proposal package built from Template P-12. An approved exception document says all pricing fields in Template P-12 are covered and cites completed review R-88, without ever naming {{total_fee}}. Record R-88 is a completed rendering review of the final P-12 output finished this morning.\"}, {\"id\": \"E2\", \"text\": \"A system raises a placeholder warning for {{sign_date}} in a proposal package built from Template S-4. An approved exception document names {{sign_date}} and Template S-4 but makes no mention of any rendering review. A separate QA entry shows a completed rendering review of the final S-4 output finished yesterday.\"}]}",
+ "parsed": {
+  "found": true,
+  "difference": "The rewrite allows broad field coverage plus a separately existing final-output review, whereas the reference requires the exception itself to specifically identify the placeholder, template, and completed review.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "A system raises a placeholder warning for {{total_fee}} in a proposal package built from Template P-12. An approved exception document says all pricing fields in Template P-12 are covered and cites completed review R-88, without ever naming {{total_fee}}. Record R-88 is a completed rendering review of the final P-12 output finished this morning."
+   },
+   {
+    "id": "E2",
+    "text": "A system raises a placeholder warning for {{sign_date}} in a proposal package built from Template S-4. An approved exception document names {{sign_date}} and Template S-4 but makes no mention of any rendering review. A separate QA entry shows a completed rendering review of the final S-4 output finished yesterday."
+   }
+  ]
+ }
+}

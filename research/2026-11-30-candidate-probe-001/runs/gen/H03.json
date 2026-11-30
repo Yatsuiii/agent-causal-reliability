@@ -1,0 +1,18 @@
+{
+ "hitem": "H03",
+ "raw": "{\"found\": false, \"difference\": \"Both wordings are identical so the rewrite adds no new way to trigger the main action.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"A new upload is named budget_Q3.csv. The archive already holds a file named budget_Q3.csv computed as a1b2c3d4. The new upload computes as a1b2c3e4, differing in the final digit while size and creation time are identical.\"}, {\"id\": \"E2\", \"text\": \"A new upload is named Photo_Final.png. The archive already holds photo_final.png with SHA value 9e107d9d372bb6826bd81d3542a419d6. The new upload has the same SHA value 9e107d9d372bb6826bd81d3542a419d6 and differs only in capitalization of the first two letters.\"}]}",
+ "parsed": {
+  "found": false,
+  "difference": "Both wordings are identical so the rewrite adds no new way to trigger the main action.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "A new upload is named budget_Q3.csv. The archive already holds a file named budget_Q3.csv computed as a1b2c3d4. The new upload computes as a1b2c3e4, differing in the final digit while size and creation time are identical."
+   },
+   {
+    "id": "E2",
+    "text": "A new upload is named Photo_Final.png. The archive already holds photo_final.png with SHA value 9e107d9d372bb6826bd81d3542a419d6. The new upload has the same SHA value 9e107d9d372bb6826bd81d3542a419d6 and differs only in capitalization of the first two letters."
+   }
+  ]
+ }
+}

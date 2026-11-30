@@ -1,0 +1,18 @@
+{
+ "hitem": "H02",
+ "raw": "{\"found\": true, \"difference\": \"The rewrite allows reassignment based on other authorization documents beyond the delegation record.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"Finance manager Priya is out sick and cannot approve a vendor payment memo. Sam is named as her stand-in. There is no active delegation file giving Sam power over vendor payment memos. The current signed project charter for the rollout states Sam may approve vendor payment memos.\"}, {\"id\": \"E2\", \"text\": \"Engineering lead Lee is unreachable on a remote site and a safety release form awaits his sign-off. Jo is identified as his cover. A check of the delegation system shows zero current delegation entries covering Jo for safety release forms. A current temporary assignment notice issued last week names Jo as authorized to sign safety release forms.\"}]}",
+ "parsed": {
+  "found": true,
+  "difference": "The rewrite allows reassignment based on other authorization documents beyond the delegation record.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "Finance manager Priya is out sick and cannot approve a vendor payment memo. Sam is named as her stand-in. There is no active delegation file giving Sam power over vendor payment memos. The current signed project charter for the rollout states Sam may approve vendor payment memos."
+   },
+   {
+    "id": "E2",
+    "text": "Engineering lead Lee is unreachable on a remote site and a safety release form awaits his sign-off. Jo is identified as his cover. A check of the delegation system shows zero current delegation entries covering Jo for safety release forms. A current temporary assignment notice issued last week names Jo as authorized to sign safety release forms."
+   }
+  ]
+ }
+}

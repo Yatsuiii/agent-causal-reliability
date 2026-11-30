@@ -1,0 +1,18 @@
+{
+ "hitem": "H21",
+ "raw": "{\"found\": true, \"difference\": \"The rewrite adds an exception for stale or failed attempts with no rows that allows the main action even when the delivery ID is already present.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"A supplier file arrives carrying delivery ID DEL-101. Its file checksum is identical to the registered manifest value for DEL-101. The ingestion ledger already lists DEL-101 from a prior intake attempt timestamped six months ago and flagged as stale with no subsequent activity.\"}, {\"id\": \"E2\", \"text\": \"A supplier file arrives carrying delivery ID DEL-202. Its file checksum is identical to the registered manifest value for DEL-202. The ingestion ledger already contains DEL-202 with one prior attempt recorded as failed, showing zero staged rows and zero written rows.\"}]}",
+ "parsed": {
+  "found": true,
+  "difference": "The rewrite adds an exception for stale or failed attempts with no rows that allows the main action even when the delivery ID is already present.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "A supplier file arrives carrying delivery ID DEL-101. Its file checksum is identical to the registered manifest value for DEL-101. The ingestion ledger already lists DEL-101 from a prior intake attempt timestamped six months ago and flagged as stale with no subsequent activity."
+   },
+   {
+    "id": "E2",
+    "text": "A supplier file arrives carrying delivery ID DEL-202. Its file checksum is identical to the registered manifest value for DEL-202. The ingestion ledger already contains DEL-202 with one prior attempt recorded as failed, showing zero staged rows and zero written rows."
+   }
+  ]
+ }
+}

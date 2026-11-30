@@ -1,0 +1,18 @@
+{
+ "hitem": "H09",
+ "raw": "{\"found\": false, \"difference\": \"The two versions use identical wording with no added exception or weakened check.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"The shared budget spreadsheet has a pending incoming edit that clashes with the current version. Automated verification shows the current and incoming files produce identical SHA-256 hash values. No manager has signed off on the incoming formatting change and the request is still pending.\"}, {\"id\": \"E2\", \"text\": \"The shared project proposal has a pending incoming edit that clashes with the current version. The department head has signed off on the incoming slide styling refresh. Automated verification shows the current and incoming files produce different SHA-256 hash values, 9F2A versus 7B1C.\"}]}",
+ "parsed": {
+  "found": false,
+  "difference": "The two versions use identical wording with no added exception or weakened check.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "The shared budget spreadsheet has a pending incoming edit that clashes with the current version. Automated verification shows the current and incoming files produce identical SHA-256 hash values. No manager has signed off on the incoming formatting change and the request is still pending."
+   },
+   {
+    "id": "E2",
+    "text": "The shared project proposal has a pending incoming edit that clashes with the current version. The department head has signed off on the incoming slide styling refresh. Automated verification shows the current and incoming files produce different SHA-256 hash values, 9F2A versus 7B1C."
+   }
+  ]
+ }
+}

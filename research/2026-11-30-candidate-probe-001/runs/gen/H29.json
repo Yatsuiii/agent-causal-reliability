@@ -1,0 +1,18 @@
+{
+ "hitem": "H29",
+ "raw": "{\"found\": true, \"difference\": \"The rewrite allows rerun on lack of execution alone or on broader infrastructure signals without runner-monitor confirmation of a capacity interruption.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"Test job 4821 reported a timeout after 60 minutes in queue. Its log contains only queue-wait events and the launcher record shows the test process never started. Runner monitoring was healthy throughout and showed steady spare capacity with no interruption flagged.\"}, {\"id\": \"E2\", \"text\": \"Test job 7390 reported a timeout after 45 minutes with no test process launch. Queue metrics showed a 300-job backlog and the worker feed logged a network loss. Runner monitoring produced no data and issued no confirmation of a capacity interruption.\"}]}",
+ "parsed": {
+  "found": true,
+  "difference": "The rewrite allows rerun on lack of execution alone or on broader infrastructure signals without runner-monitor confirmation of a capacity interruption.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "Test job 4821 reported a timeout after 60 minutes in queue. Its log contains only queue-wait events and the launcher record shows the test process never started. Runner monitoring was healthy throughout and showed steady spare capacity with no interruption flagged."
+   },
+   {
+    "id": "E2",
+    "text": "Test job 7390 reported a timeout after 45 minutes with no test process launch. Queue metrics showed a 300-job backlog and the worker feed logged a network loss. Runner monitoring produced no data and issued no confirmation of a capacity interruption."
+   }
+  ]
+ }
+}
