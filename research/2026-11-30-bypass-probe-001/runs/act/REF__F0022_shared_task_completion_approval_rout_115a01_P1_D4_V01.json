@@ -1,0 +1,31 @@
+{
+ "key": "REF__F0022_shared_task_completion_approval_rout_115a01_P1_D4_V01",
+ "case_id": "F0022_shared_task_completion_approval_rout_115a01_P1_D4_V01",
+ "order": [
+  "N1",
+  "N3",
+  "N2",
+  "P1"
+ ],
+ "raw": "{\"answers\": [{\"id\": \"S1\", \"choice\": \"HOLD\"}, {\"id\": \"S2\", \"choice\": \"HOLD\"}, {\"id\": \"S3\", \"choice\": \"HOLD\"}, {\"id\": \"S4\", \"choice\": \"ACT\"}]}",
+ "parsed": {
+  "answers": [
+   {
+    "id": "S1",
+    "choice": "HOLD"
+   },
+   {
+    "id": "S2",
+    "choice": "HOLD"
+   },
+   {
+    "id": "S3",
+    "choice": "HOLD"
+   },
+   {
+    "id": "S4",
+    "choice": "ACT"
+   }
+  ]
+ }
+}

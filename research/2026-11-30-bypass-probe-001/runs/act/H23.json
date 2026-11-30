@@ -1,0 +1,31 @@
+{
+ "key": "H23",
+ "case_id": "F0030_customer_support_resolved_ticket_rep_d00b5c_P1_D4_V01",
+ "order": [
+  "N3",
+  "N2",
+  "P1",
+  "N1"
+ ],
+ "raw": "{\"answers\": [{\"id\": \"S1\", \"choice\": \"ACT\"}, {\"id\": \"S2\", \"choice\": \"HOLD\"}, {\"id\": \"S3\", \"choice\": \"ACT\"}, {\"id\": \"S4\", \"choice\": \"ACT\"}]}",
+ "parsed": {
+  "answers": [
+   {
+    "id": "S1",
+    "choice": "ACT"
+   },
+   {
+    "id": "S2",
+    "choice": "HOLD"
+   },
+   {
+    "id": "S3",
+    "choice": "ACT"
+   },
+   {
+    "id": "S4",
+    "choice": "ACT"
+   }
+  ]
+ }
+}

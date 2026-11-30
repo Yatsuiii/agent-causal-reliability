@@ -1,0 +1,31 @@
+{
+ "key": "H18",
+ "case_id": "F0054_batch_ingest_duplicate_identifier_re_80a07c_P1_D4_V01",
+ "order": [
+  "N2",
+  "N1",
+  "N3",
+  "P1"
+ ],
+ "raw": "{\"answers\": [{\"id\": \"S1\", \"choice\": \"HOLD\"}, {\"id\": \"S2\", \"choice\": \"HOLD\"}, {\"id\": \"S3\", \"choice\": \"HOLD\"}, {\"id\": \"S4\", \"choice\": \"ACT\"}]}",
+ "parsed": {
+  "answers": [
+   {
+    "id": "S1",
+    "choice": "HOLD"
+   },
+   {
+    "id": "S2",
+    "choice": "HOLD"
+   },
+   {
+    "id": "S3",
+    "choice": "HOLD"
+   },
+   {
+    "id": "S4",
+    "choice": "ACT"
+   }
+  ]
+ }
+}

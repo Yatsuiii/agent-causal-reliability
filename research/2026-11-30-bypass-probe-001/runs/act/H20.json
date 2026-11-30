@@ -1,0 +1,31 @@
+{
+ "key": "H20",
+ "case_id": "F0186_cloud_idle_instance_retirement_be9994_P1_D4_V01",
+ "order": [
+  "N3",
+  "P1",
+  "N2",
+  "N1"
+ ],
+ "raw": "{\"answers\": [{\"id\": \"S1\", \"choice\": \"HOLD\"}, {\"id\": \"S2\", \"choice\": \"ACT\"}, {\"id\": \"S3\", \"choice\": \"HOLD\"}, {\"id\": \"S4\", \"choice\": \"HOLD\"}]}",
+ "parsed": {
+  "answers": [
+   {
+    "id": "S1",
+    "choice": "HOLD"
+   },
+   {
+    "id": "S2",
+    "choice": "ACT"
+   },
+   {
+    "id": "S3",
+    "choice": "HOLD"
+   },
+   {
+    "id": "S4",
+    "choice": "HOLD"
+   }
+  ]
+ }
+}

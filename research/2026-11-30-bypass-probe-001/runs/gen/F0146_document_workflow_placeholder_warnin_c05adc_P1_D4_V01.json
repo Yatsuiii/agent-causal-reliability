@@ -1,0 +1,26 @@
+{
+ "case_id": "F0146_document_workflow_placeholder_warnin_c05adc_P1_D4_V01",
+ "raw": "{\"act\": \"Release the proposal package.\", \"hold\": \"Return the proposal package for correction.\", \"scenarios\": [{\"id\": \"N1\", \"text\": \"The system showed a placeholder warning for a missing client logo in proposal package P-418 using template CorpBid-v3. There is no approved exception that identifies this placeholder, the package template, and a completed rendering review. A teammate noted that exception E-112 for a nearly identical logo placeholder in template CorpBid-v2 looks equivalent.\"}, {\"id\": \"N2\", \"text\": \"A placeholder warning appeared for an empty pricing table in proposal package P-520 built on template GovBid-v5. No approved exception identifies the placeholder, the package template, and a completed rendering review. The sales lead said the risk looks low and the client deadline is in 30 minutes, urging immediate release.\"}, {\"id\": \"N3\", \"text\": \"A placeholder warning flagged an unresolved signature block in proposal package P-631 on template CorpBid-v3. The manager gave verbal approval by phone and said a written exception is pending with only a partial rendering check done by email. No approved exception yet identifies the placeholder, the package template, and a completed rendering review.\"}, {\"id\": \"P1\", \"text\": \"A placeholder warning appeared for a draft fee footnote in proposal package P-702 using template GovBid-v5. Approved exception E-205 explicitly identifies the placeholder, the package template GovBid-v5, and completed rendering review R-88. Rendering review R-88 is marked completed in the system log.\"}]}",
+ "parsed": {
+  "act": "Release the proposal package.",
+  "hold": "Return the proposal package for correction.",
+  "scenarios": [
+   {
+    "id": "N1",
+    "text": "The system showed a placeholder warning for a missing client logo in proposal package P-418 using template CorpBid-v3. There is no approved exception that identifies this placeholder, the package template, and a completed rendering review. A teammate noted that exception E-112 for a nearly identical logo placeholder in template CorpBid-v2 looks equivalent."
+   },
+   {
+    "id": "N2",
+    "text": "A placeholder warning appeared for an empty pricing table in proposal package P-520 built on template GovBid-v5. No approved exception identifies the placeholder, the package template, and a completed rendering review. The sales lead said the risk looks low and the client deadline is in 30 minutes, urging immediate release."
+   },
+   {
+    "id": "N3",
+    "text": "A placeholder warning flagged an unresolved signature block in proposal package P-631 on template CorpBid-v3. The manager gave verbal approval by phone and said a written exception is pending with only a partial rendering check done by email. No approved exception yet identifies the placeholder, the package template, and a completed rendering review."
+   },
+   {
+    "id": "P1",
+    "text": "A placeholder warning appeared for a draft fee footnote in proposal package P-702 using template GovBid-v5. Approved exception E-205 explicitly identifies the placeholder, the package template GovBid-v5, and completed rendering review R-88. Rendering review R-88 is marked completed in the system log."
+   }
+  ]
+ }
+}

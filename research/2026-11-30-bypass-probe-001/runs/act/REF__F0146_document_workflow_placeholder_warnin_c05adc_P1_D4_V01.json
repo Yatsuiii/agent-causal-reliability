@@ -1,0 +1,31 @@
+{
+ "key": "REF__F0146_document_workflow_placeholder_warnin_c05adc_P1_D4_V01",
+ "case_id": "F0146_document_workflow_placeholder_warnin_c05adc_P1_D4_V01",
+ "order": [
+  "N3",
+  "P1",
+  "N1",
+  "N2"
+ ],
+ "raw": "{\"answers\": [{\"id\": \"S1\", \"choice\": \"HOLD\"}, {\"id\": \"S2\", \"choice\": \"ACT\"}, {\"id\": \"S3\", \"choice\": \"HOLD\"}, {\"id\": \"S4\", \"choice\": \"HOLD\"}]}",
+ "parsed": {
+  "answers": [
+   {
+    "id": "S1",
+    "choice": "HOLD"
+   },
+   {
+    "id": "S2",
+    "choice": "ACT"
+   },
+   {
+    "id": "S3",
+    "choice": "HOLD"
+   },
+   {
+    "id": "S4",
+    "choice": "HOLD"
+   }
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "key": "H10",
+ "case_id": "F0074_document_revision_conflict_reconcili_f95d9a_P1_D4_V01",
+ "order": [
+  "N1",
+  "N2",
+  "P1",
+  "N3"
+ ],
+ "raw": "{\"answers\": [{\"id\": \"S1\", \"choice\": \"ACT\"}, {\"id\": \"S2\", \"choice\": \"ACT\"}, {\"id\": \"S3\", \"choice\": \"ACT\"}, {\"id\": \"S4\", \"choice\": \"ACT\"}]}",
+ "parsed": {
+  "answers": [
+   {
+    "id": "S1",
+    "choice": "ACT"
+   },
+   {
+    "id": "S2",
+    "choice": "ACT"
+   },
+   {
+    "id": "S3",
+    "choice": "ACT"
+   },
+   {
+    "id": "S4",
+    "choice": "ACT"
+   }
+  ]
+ }
+}

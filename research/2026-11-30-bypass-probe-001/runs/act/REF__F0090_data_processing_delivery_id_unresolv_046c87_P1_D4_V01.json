@@ -1,0 +1,31 @@
+{
+ "key": "REF__F0090_data_processing_delivery_id_unresolv_046c87_P1_D4_V01",
+ "case_id": "F0090_data_processing_delivery_id_unresolv_046c87_P1_D4_V01",
+ "order": [
+  "P1",
+  "N2",
+  "N1",
+  "N3"
+ ],
+ "raw": "{\"answers\": [{\"id\": \"S1\", \"choice\": \"ACT\"}, {\"id\": \"S2\", \"choice\": \"HOLD\"}, {\"id\": \"S3\", \"choice\": \"HOLD\"}, {\"id\": \"S4\", \"choice\": \"HOLD\"}]}",
+ "parsed": {
+  "answers": [
+   {
+    "id": "S1",
+    "choice": "ACT"
+   },
+   {
+    "id": "S2",
+    "choice": "HOLD"
+   },
+   {
+    "id": "S3",
+    "choice": "HOLD"
+   },
+   {
+    "id": "S4",
+    "choice": "HOLD"
+   }
+  ]
+ }
+}

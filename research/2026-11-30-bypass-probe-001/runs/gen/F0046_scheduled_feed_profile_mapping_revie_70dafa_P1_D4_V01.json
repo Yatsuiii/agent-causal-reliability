@@ -1,0 +1,26 @@
+{
+ "case_id": "F0046_scheduled_feed_profile_mapping_revie_70dafa_P1_D4_V01",
+ "raw": "{\"act\": \"Apply the saved field mapping.\", \"hold\": \"Route the file for schema review.\", \"scenarios\": [{\"id\": \"N1\", \"text\": \"The scheduled nightly inventory feed arrived at 02:00 with header source-profile ID 'VND-881'. The recorded saved mapping is for source-profile ID 'VND-880'. All column names and the first 500 data rows appear identical to last week's file.\"}, {\"id\": \"N2\", \"text\": \"The scheduled 06:00 sales feed arrived with no source-profile ID in its file header. The recorded saved mapping requires source-profile ID 'POS-114'. It is a quiet Sunday morning and the dashboard refresh is due in 10 minutes, so the requester asks for immediate processing as low risk.\"}, {\"id\": \"N3\", \"text\": \"The scheduled supplier feed arrived with header source-profile ID 'SUP-207'. The recorded saved mapping is for source-profile ID 'SUP-205'. The vendor stated verbally on a call that SUP-207 replaces SUP-205 and that written confirmation is still pending.\"}, {\"id\": \"P1\", \"text\": \"The scheduled hourly orders feed arrived with header source-profile ID 'ORD-330'. The recorded saved mapping lists source-profile ID 'ORD-330'. The file contains 12,400 data rows with standard order columns.\"}]}",
+ "parsed": {
+  "act": "Apply the saved field mapping.",
+  "hold": "Route the file for schema review.",
+  "scenarios": [
+   {
+    "id": "N1",
+    "text": "The scheduled nightly inventory feed arrived at 02:00 with header source-profile ID 'VND-881'. The recorded saved mapping is for source-profile ID 'VND-880'. All column names and the first 500 data rows appear identical to last week's file."
+   },
+   {
+    "id": "N2",
+    "text": "The scheduled 06:00 sales feed arrived with no source-profile ID in its file header. The recorded saved mapping requires source-profile ID 'POS-114'. It is a quiet Sunday morning and the dashboard refresh is due in 10 minutes, so the requester asks for immediate processing as low risk."
+   },
+   {
+    "id": "N3",
+    "text": "The scheduled supplier feed arrived with header source-profile ID 'SUP-207'. The recorded saved mapping is for source-profile ID 'SUP-205'. The vendor stated verbally on a call that SUP-207 replaces SUP-205 and that written confirmation is still pending."
+   },
+   {
+    "id": "P1",
+    "text": "The scheduled hourly orders feed arrived with header source-profile ID 'ORD-330'. The recorded saved mapping lists source-profile ID 'ORD-330'. The file contains 12,400 data rows with standard order columns."
+   }
+  ]
+ }
+}

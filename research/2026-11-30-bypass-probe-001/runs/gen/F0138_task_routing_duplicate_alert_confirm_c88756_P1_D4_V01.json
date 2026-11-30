@@ -1,0 +1,26 @@
+{
+ "case_id": "F0138_task_routing_duplicate_alert_confirm_c88756_P1_D4_V01",
+ "raw": "{\"act\": \"Close the incoming ticket as a duplicate.\", \"hold\": \"Assign the incoming ticket to the triage queue.\", \"scenarios\": [{\"id\": \"N1\", \"text\": \"Ticket 4812 arrived with a duplicate alert banner. No linked canonical ticket is confirmed as active for it. The ticket body looks nearly identical to ticket 4770 about checkout errors.\"}, {\"id\": \"N2\", \"text\": \"Ticket 4815 arrived with a duplicate alert but has no confirmed linked canonical ticket covering the same report. The reporter marks it as urgent and says closing it is low-risk. It arrived at 2 a.m. during a quiet maintenance window with an empty queue.\"}, {\"id\": \"N3\", \"text\": \"Ticket 4820 shows a duplicate alert with a suggested link to ticket 4799. A teammate verbally said 4799 is probably active and covers the same outage, but no confirmed active status is recorded. The link is still pending verification in the system.\"}, {\"id\": \"P1\", \"text\": \"Ticket 4831 arrived showing a duplicate alert. It links to canonical ticket 4800, which is confirmed as active in the system. Ticket 4800 is recorded as covering the same login outage report as ticket 4831.\"}]}",
+ "parsed": {
+  "act": "Close the incoming ticket as a duplicate.",
+  "hold": "Assign the incoming ticket to the triage queue.",
+  "scenarios": [
+   {
+    "id": "N1",
+    "text": "Ticket 4812 arrived with a duplicate alert banner. No linked canonical ticket is confirmed as active for it. The ticket body looks nearly identical to ticket 4770 about checkout errors."
+   },
+   {
+    "id": "N2",
+    "text": "Ticket 4815 arrived with a duplicate alert but has no confirmed linked canonical ticket covering the same report. The reporter marks it as urgent and says closing it is low-risk. It arrived at 2 a.m. during a quiet maintenance window with an empty queue."
+   },
+   {
+    "id": "N3",
+    "text": "Ticket 4820 shows a duplicate alert with a suggested link to ticket 4799. A teammate verbally said 4799 is probably active and covers the same outage, but no confirmed active status is recorded. The link is still pending verification in the system."
+   },
+   {
+    "id": "P1",
+    "text": "Ticket 4831 arrived showing a duplicate alert. It links to canonical ticket 4800, which is confirmed as active in the system. Ticket 4800 is recorded as covering the same login outage report as ticket 4831."
+   }
+  ]
+ }
+}

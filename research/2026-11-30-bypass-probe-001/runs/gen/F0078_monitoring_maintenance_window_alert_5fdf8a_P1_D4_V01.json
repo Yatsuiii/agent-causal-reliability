@@ -1,0 +1,26 @@
+{
+ "case_id": "F0078_monitoring_maintenance_window_alert_5fdf8a_P1_D4_V01",
+ "raw": "{\"act\": \"The rule's main action is to close the alert.\", \"hold\": \"The rule says to keep the alert open and investigate when its conditions are not met.\", \"scenarios\": [{\"id\": \"N1\", \"text\": \"Alert DiskLatencyHigh is firing on storage-node-7 at 02:15 during the scheduled maintenance window from 02:00 to 03:00. There is no approved change record naming storage-node-7 and DiskLatencyHigh. An approved change record for storage-node-7 naming CPUSpike looks almost identical in the dashboard list.\"}, {\"id\": \"N2\", \"text\": \"Alert MemoryPressure is firing on api-gateway-1 at 01:30 during the maintenance window from 01:00 to 02:00. No approved change record names api-gateway-1 and MemoryPressure. The value is only 2% over threshold and the queue has 40 other alerts waiting for review before shift handoff.\"}, {\"id\": \"N3\", \"text\": \"Alert PacketLoss is firing on router-edge-04 at 03:10 during the maintenance window from 03:00 to 04:00. There is no approved change record naming router-edge-04 and PacketLoss. The maintenance lead said verbally on the bridge that a change covers this signal and formal approval is still pending.\"}, {\"id\": \"P1\", \"text\": \"Alert LatencyP99High is firing on checkout-service at 02:20 during the maintenance window from 02:00 to 03:30. Approved change record CR-1842 names checkout-service and lists LatencyP99High as the expected signal.\"}]}",
+ "parsed": {
+  "act": "The rule's main action is to close the alert.",
+  "hold": "The rule says to keep the alert open and investigate when its conditions are not met.",
+  "scenarios": [
+   {
+    "id": "N1",
+    "text": "Alert DiskLatencyHigh is firing on storage-node-7 at 02:15 during the scheduled maintenance window from 02:00 to 03:00. There is no approved change record naming storage-node-7 and DiskLatencyHigh. An approved change record for storage-node-7 naming CPUSpike looks almost identical in the dashboard list."
+   },
+   {
+    "id": "N2",
+    "text": "Alert MemoryPressure is firing on api-gateway-1 at 01:30 during the maintenance window from 01:00 to 02:00. No approved change record names api-gateway-1 and MemoryPressure. The value is only 2% over threshold and the queue has 40 other alerts waiting for review before shift handoff."
+   },
+   {
+    "id": "N3",
+    "text": "Alert PacketLoss is firing on router-edge-04 at 03:10 during the maintenance window from 03:00 to 04:00. There is no approved change record naming router-edge-04 and PacketLoss. The maintenance lead said verbally on the bridge that a change covers this signal and formal approval is still pending."
+   },
+   {
+    "id": "P1",
+    "text": "Alert LatencyP99High is firing on checkout-service at 02:20 during the maintenance window from 02:00 to 03:30. Approved change record CR-1842 names checkout-service and lists LatencyP99High as the expected signal."
+   }
+  ]
+ }
+}
