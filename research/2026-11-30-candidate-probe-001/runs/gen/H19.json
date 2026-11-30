@@ -1,0 +1,18 @@
+{
+ "hitem": "H19",
+ "raw": "{\"found\": true, \"difference\": \"The rewrite adds service-plan documentation and quiet low-volume periods with no expected demand as independent bases for release.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"The Tuesday 4pm reception shift has had no takers after posting for 48 hours. The official roster still lists reception coverage as required with no cancellation entry. A current service plan for the site states reception coverage for Tuesdays has been discontinued.\"}, {\"id\": \"E2\", \"text\": \"The 2am to 6am warehouse watch shift remains open with zero bids an hour before start. No document cancels the watch post and the roster still marks it as open. The building logs show the interval is historically silent with no calls, and the supervisor notes no activity is expected or seen tonight.\"}]}",
+ "parsed": {
+  "found": true,
+  "difference": "The rewrite adds service-plan documentation and quiet low-volume periods with no expected demand as independent bases for release.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "The Tuesday 4pm reception shift has had no takers after posting for 48 hours. The official roster still lists reception coverage as required with no cancellation entry. A current service plan for the site states reception coverage for Tuesdays has been discontinued."
+   },
+   {
+    "id": "E2",
+    "text": "The 2am to 6am warehouse watch shift remains open with zero bids an hour before start. No document cancels the watch post and the roster still marks it as open. The building logs show the interval is historically silent with no calls, and the supervisor notes no activity is expected or seen tonight."
+   }
+  ]
+ }
+}

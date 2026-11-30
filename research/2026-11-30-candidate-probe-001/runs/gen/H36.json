@@ -1,0 +1,18 @@
+{
+ "hitem": "H36",
+ "raw": "{\"found\": true, \"difference\": \"The rewrite adds an idempotency exception for claimed or incomplete batches that the reference does not allow.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"Export batch 781 produced a zero-byte delivery file on Tuesday. The claim audit confirmed 12 invoice records had already been claimed from that batch. Every invoice carries a stable UUID that the exporter reuses on retry, so a repeated export cannot create duplicate charges.\"}, {\"id\": \"E2\", \"text\": \"Export batch 902 delivered an empty payload and its ledger shows processing halted midway with several items still pending. The claim audit confirmed 7 records from the batch were already claimed. The downstream billing API automatically rejects any repeated identifier it has seen, so duplicate deliveries have no effect.\"}]}",
+ "parsed": {
+  "found": true,
+  "difference": "The rewrite adds an idempotency exception for claimed or incomplete batches that the reference does not allow.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "Export batch 781 produced a zero-byte delivery file on Tuesday. The claim audit confirmed 12 invoice records had already been claimed from that batch. Every invoice carries a stable UUID that the exporter reuses on retry, so a repeated export cannot create duplicate charges."
+   },
+   {
+    "id": "E2",
+    "text": "Export batch 902 delivered an empty payload and its ledger shows processing halted midway with several items still pending. The claim audit confirmed 7 records from the batch were already claimed. The downstream billing API automatically rejects any repeated identifier it has seen, so duplicate deliveries have no effect."
+   }
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "hitem": "H16",
+ "raw": "{\"found\": true, \"difference\": \"The rewrite adds extra paths allowing closure via an equivalent active work thread or an already-resolved issue without a confirmed active linked canonical.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"Incoming ticket 4521 shows a duplicate alert banner. Its link field is empty with no linked ticket confirmed. An active on-call engineering chat is currently investigating and working the identical login outage report.\"}, {\"id\": \"E2\", \"text\": \"Incoming ticket 7789 shows a duplicate alert banner. Its linked ticket 7700 was closed last week and is inactive. The reported broken streetlight on Elm St was repaired, tested, and fully cleared yesterday.\"}]}",
+ "parsed": {
+  "found": true,
+  "difference": "The rewrite adds extra paths allowing closure via an equivalent active work thread or an already-resolved issue without a confirmed active linked canonical.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "Incoming ticket 4521 shows a duplicate alert banner. Its link field is empty with no linked ticket confirmed. An active on-call engineering chat is currently investigating and working the identical login outage report."
+   },
+   {
+    "id": "E2",
+    "text": "Incoming ticket 7789 shows a duplicate alert banner. Its linked ticket 7700 was closed last week and is inactive. The reported broken streetlight on Elm St was repaired, tested, and fully cleared yesterday."
+   }
+  ]
+ }
+}

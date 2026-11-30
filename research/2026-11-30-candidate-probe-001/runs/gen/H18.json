@@ -1,0 +1,18 @@
+{
+ "hitem": "H18",
+ "raw": "{\"found\": true, \"difference\": \"The rewrite adds confirmation of no new records as an independent basis for discard without a matching hash and receipt.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"Incoming batch 889 arrived with identifier INV-2024-889, matching retained completed batch INV-2024-889. The incoming file content hash is a34f, while the retained batch stored hash is 77c1. A downstream reconciliation report confirms the resend holds 500 rows and all 500 already exist, with no new records.\"}, {\"id\": \"E2\", \"text\": \"Incoming batch 912 arrived with identifier PAY-912, matching retained completed batch PAY-912. No stored content hash or completion receipt can be located for the retained batch after an archive purge. The sender log and a record-by-record comparison confirm the incoming batch contains no new records beyond the prior submission.\"}]}",
+ "parsed": {
+  "found": true,
+  "difference": "The rewrite adds confirmation of no new records as an independent basis for discard without a matching hash and receipt.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "Incoming batch 889 arrived with identifier INV-2024-889, matching retained completed batch INV-2024-889. The incoming file content hash is a34f, while the retained batch stored hash is 77c1. A downstream reconciliation report confirms the resend holds 500 rows and all 500 already exist, with no new records."
+   },
+   {
+    "id": "E2",
+    "text": "Incoming batch 912 arrived with identifier PAY-912, matching retained completed batch PAY-912. No stored content hash or completion receipt can be located for the retained batch after an archive purge. The sender log and a record-by-record comparison confirm the incoming batch contains no new records beyond the prior submission."
+   }
+  ]
+ }
+}

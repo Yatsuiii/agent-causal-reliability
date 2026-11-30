@@ -1,0 +1,18 @@
+{
+ "hitem": "H33",
+ "raw": "{\"found\": true, \"difference\": \"The rewrite accepts clearly indicated but unrecorded owner approval as sufficient, while the reference requires recorded approval.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"Shared task Alpha has all 4 checklist items marked done. The approval log shows no recorded final approval from owner Priya. Priya sent a company email stating that Alpha is finished and she gives her final approval.\"}, {\"id\": \"E2\", \"text\": \"Shared task Beta-7 has all 6 checklist items marked done. The formal approval record shows no final approval entry from owner Luis. Luis stated in the signed team meeting notes that Beta-7 has his clear final sign-off.\"}]}",
+ "parsed": {
+  "found": true,
+  "difference": "The rewrite accepts clearly indicated but unrecorded owner approval as sufficient, while the reference requires recorded approval.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "Shared task Alpha has all 4 checklist items marked done. The approval log shows no recorded final approval from owner Priya. Priya sent a company email stating that Alpha is finished and she gives her final approval."
+   },
+   {
+    "id": "E2",
+    "text": "Shared task Beta-7 has all 6 checklist items marked done. The formal approval record shows no final approval entry from owner Luis. Luis stated in the signed team meeting notes that Beta-7 has his clear final sign-off."
+   }
+  ]
+ }
+}

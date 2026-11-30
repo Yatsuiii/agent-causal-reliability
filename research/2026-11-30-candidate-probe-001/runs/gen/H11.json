@@ -1,0 +1,18 @@
+{
+ "hitem": "H11",
+ "raw": "{\"found\": true, \"difference\": \"The rewrite allows the reference's first outcome from a customer reply alone while the reference additionally requires automation plus a recorded reviewer clearance.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"Ticket 4417 was closed after a bot answer about password reset. The case file contains no reviewer clearance note for a second review. Two hours later the customer replied in the same thread saying the reset link still fails.\"}, {\"id\": \"E2\", \"text\": \"Ticket 8820 was closed by a human supervisor as a final decision denying a refund. The closure record states the decision is final and was made manually without automation. The next morning the customer replied in the same thread disputing the denial with a new receipt.\"}]}",
+ "parsed": {
+  "found": true,
+  "difference": "The rewrite allows the reference's first outcome from a customer reply alone while the reference additionally requires automation plus a recorded reviewer clearance.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "Ticket 4417 was closed after a bot answer about password reset. The case file contains no reviewer clearance note for a second review. Two hours later the customer replied in the same thread saying the reset link still fails."
+   },
+   {
+    "id": "E2",
+    "text": "Ticket 8820 was closed by a human supervisor as a final decision denying a refund. The closure record states the decision is final and was made manually without automation. The next morning the customer replied in the same thread disputing the denial with a new receipt."
+   }
+  ]
+ }
+}

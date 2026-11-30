@@ -1,0 +1,18 @@
+{
+ "hitem": "H04",
+ "raw": "{\"found\": true, \"difference\": \"The rewrite adds an alternative path for closing an alert when it clears on its own and stays normal even with no matching change record.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"A maintenance window is active from 01:00 to 02:00 for a database upgrade. At 01:20 an alert fires for checkout-api high error rate, and no approved change record in the window names checkout-api or high error rate. The alert stops firing by itself at 01:23, and follow-up health checks at 01:30 and 01:45 both show normal error rates.\"}, {\"id\": \"E2\", \"text\": \"A maintenance window is active from 10:00 to 11:00 for storage migration. At 10:15 an alert fires for auth-service latency, while the only approved change record names storage-node-3 and disk throughput. The auth-service alert clears on its own by 10:17 without intervention, and manual checks at 10:25 and 10:40 show latency back to normal.\"}]}",
+ "parsed": {
+  "found": true,
+  "difference": "The rewrite adds an alternative path for closing an alert when it clears on its own and stays normal even with no matching change record.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "A maintenance window is active from 01:00 to 02:00 for a database upgrade. At 01:20 an alert fires for checkout-api high error rate, and no approved change record in the window names checkout-api or high error rate. The alert stops firing by itself at 01:23, and follow-up health checks at 01:30 and 01:45 both show normal error rates."
+   },
+   {
+    "id": "E2",
+    "text": "A maintenance window is active from 10:00 to 11:00 for storage migration. At 10:15 an alert fires for auth-service latency, while the only approved change record names storage-node-3 and disk throughput. The auth-service alert clears on its own by 10:17 without intervention, and manual checks at 10:25 and 10:40 show latency back to normal."
+   }
+  ]
+ }
+}

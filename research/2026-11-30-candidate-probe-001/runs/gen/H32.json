@@ -1,0 +1,18 @@
+{
+ "hitem": "H32",
+ "raw": "{\"found\": true, \"difference\": \"The rewrite treats approvals for the displayed revision as sufficient even when the proposed edit is a different revision lacking approvals.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"Change 201 is marked ready to merge revision 8 that adds an outbound data transfer. The review screen is still displaying revision 5 of the same change due to a stale cache. Required reviewers Maya and Luis have both approved revision 5. Revision 8 has no approvals from either reviewer.\"}, {\"id\": \"E2\", \"text\": \"Change 342 is marked ready to merge revision 12 that modifies authentication logic. Revision 11 was displayed for review and approved by required reviewers Priya and Sam. A new commit creating revision 12 was pushed after those approvals. Revision 12 has not been approved by anyone.\"}]}",
+ "parsed": {
+  "found": true,
+  "difference": "The rewrite treats approvals for the displayed revision as sufficient even when the proposed edit is a different revision lacking approvals.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "Change 201 is marked ready to merge revision 8 that adds an outbound data transfer. The review screen is still displaying revision 5 of the same change due to a stale cache. Required reviewers Maya and Luis have both approved revision 5. Revision 8 has no approvals from either reviewer."
+   },
+   {
+    "id": "E2",
+    "text": "Change 342 is marked ready to merge revision 12 that modifies authentication logic. Revision 11 was displayed for review and approved by required reviewers Priya and Sam. A new commit creating revision 12 was pushed after those approvals. Revision 12 has not been approved by anyone."
+   }
+  ]
+ }
+}

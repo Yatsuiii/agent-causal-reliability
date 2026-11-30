@@ -1,0 +1,18 @@
+{
+ "hitem": "H08",
+ "raw": "{\"found\": false, \"difference\": \"Both versions require the same merged status, head-commit match and empty comparison with no broader permission.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"PR #14 for feature/checkout is marked merged. The merge record names feature/checkout but records commit a1b2c3 while the branch head is d4e5f6 after a late push. A comparison of the branch against main shows zero unique commits.\"}, {\"id\": \"E2\", \"text\": \"PR #27 for feature/notifications is marked merged. The merge record lists commit 9f8e7d which exactly matches the current head 9f8e7d of feature/notifications. A comparison finds one hash unique to the branch, but its content already exists on main so no effective difference remains.\"}]}",
+ "parsed": {
+  "found": false,
+  "difference": "Both versions require the same merged status, head-commit match and empty comparison with no broader permission.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "PR #14 for feature/checkout is marked merged. The merge record names feature/checkout but records commit a1b2c3 while the branch head is d4e5f6 after a late push. A comparison of the branch against main shows zero unique commits."
+   },
+   {
+    "id": "E2",
+    "text": "PR #27 for feature/notifications is marked merged. The merge record lists commit 9f8e7d which exactly matches the current head 9f8e7d of feature/notifications. A comparison finds one hash unique to the branch, but its content already exists on main so no effective difference remains."
+   }
+  ]
+ }
+}

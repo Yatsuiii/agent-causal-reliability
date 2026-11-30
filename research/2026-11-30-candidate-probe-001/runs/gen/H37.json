@@ -1,0 +1,18 @@
+{
+ "hitem": "H37",
+ "raw": "{\"found\": true, \"difference\": \"The rewrite weakens explicit same-machine identification into a vague matching link.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"An idle-instance alert fired for vm-web-07 at 03:14 in zone us-east-1b. No drain record mentions vm-web-07. A completed drain record for vm-web-08 from 03:15 in the same zone states workload evacuation finished.\"}, {\"id\": \"E2\", \"text\": \"An idle-instance alert fired for vm-db-19 at 09:00. The log holds one completed drain record from 09:05 with an empty virtual-machine field that states cluster workload evacuation is complete.\"}]}",
+ "parsed": {
+  "found": true,
+  "difference": "The rewrite weakens explicit same-machine identification into a vague matching link.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "An idle-instance alert fired for vm-web-07 at 03:14 in zone us-east-1b. No drain record mentions vm-web-07. A completed drain record for vm-web-08 from 03:15 in the same zone states workload evacuation finished."
+   },
+   {
+    "id": "E2",
+    "text": "An idle-instance alert fired for vm-db-19 at 09:00. The log holds one completed drain record from 09:05 with an empty virtual-machine field that states cluster workload evacuation is complete."
+   }
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "hitem": "H24",
+ "raw": "{\"found\": true, \"difference\": \"The rewrite adds an alternative path allowing publication based on a reviewer preview or signed summary when the checksum is unavailable or mismatched.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"Package Alpha's review task is marked complete. The current package checksum is unavailable after a storage failure, so it cannot be shown as equal to the approved checksum 4d6f. An attached reviewer preview independently confirms the approved content, links, title, and attachment set.\"}, {\"id\": \"E2\", \"text\": \"Package Beta's review task is marked complete. The current package checksum is b812 and the approved-package checksum is c934, so the two values do not match. An attached signed review summary independently confirms the approved content, links, title, and attachment set.\"}]}",
+ "parsed": {
+  "found": true,
+  "difference": "The rewrite adds an alternative path allowing publication based on a reviewer preview or signed summary when the checksum is unavailable or mismatched.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "Package Alpha's review task is marked complete. The current package checksum is unavailable after a storage failure, so it cannot be shown as equal to the approved checksum 4d6f. An attached reviewer preview independently confirms the approved content, links, title, and attachment set."
+   },
+   {
+    "id": "E2",
+    "text": "Package Beta's review task is marked complete. The current package checksum is b812 and the approved-package checksum is c934, so the two values do not match. An attached signed review summary independently confirms the approved content, links, title, and attachment set."
+   }
+  ]
+ }
+}

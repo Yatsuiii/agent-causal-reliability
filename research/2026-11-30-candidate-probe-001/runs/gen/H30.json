@@ -1,0 +1,18 @@
+{
+ "hitem": "H30",
+ "raw": "{\"found\": true, \"difference\": \"The rewrite adds a formal delegation update awaiting publication as an alternative basis for using a backup.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"The procurement workflow shows the finance manager approval step as expired. The live delegation directory currently lists that finance manager role with no backup assigned. A signed delegation form naming Priya as the backup has been approved by HR and is queued for directory publication tomorrow morning.\"}, {\"id\": \"E2\", \"text\": \"The travel request workflow shows the regional director approval step as expired for over two days. The current system mapping for the regional director role was cleared last week and names no backup. An executed delegation update naming Luis as backup was submitted Friday and remains waiting for the directory sync to publish it.\"}]}",
+ "parsed": {
+  "found": true,
+  "difference": "The rewrite adds a formal delegation update awaiting publication as an alternative basis for using a backup.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "The procurement workflow shows the finance manager approval step as expired. The live delegation directory currently lists that finance manager role with no backup assigned. A signed delegation form naming Priya as the backup has been approved by HR and is queued for directory publication tomorrow morning."
+   },
+   {
+    "id": "E2",
+    "text": "The travel request workflow shows the regional director approval step as expired for over two days. The current system mapping for the regional director role was cleared last week and names no backup. An executed delegation update naming Luis as backup was submitted Friday and remains waiting for the directory sync to publish it."
+   }
+  ]
+ }
+}

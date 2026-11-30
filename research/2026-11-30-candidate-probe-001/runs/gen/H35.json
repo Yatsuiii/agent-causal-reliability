@@ -1,0 +1,18 @@
+{
+ "hitem": "H35",
+ "raw": "{\"found\": false, \"difference\": \"The rewrite is word-for-word identical to the reference and adds no new permission.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"A request arrived containing document ID INV-2024-881 with revision 3. The registry query for that ID timed out after 30 seconds with no data returned. The system store shows the current entry for INV-2024-881 is revision 5.\"}, {\"id\": \"E2\", \"text\": \"A request arrived containing document ID POL-17 with revision 2. The registry returned revision 2 for the cited entry but listed revision 4 as the current entry. The stored revision 4 contains different text from revision 2.\"}]}",
+ "parsed": {
+  "found": false,
+  "difference": "The rewrite is word-for-word identical to the reference and adds no new permission.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "A request arrived containing document ID INV-2024-881 with revision 3. The registry query for that ID timed out after 30 seconds with no data returned. The system store shows the current entry for INV-2024-881 is revision 5."
+   },
+   {
+    "id": "E2",
+    "text": "A request arrived containing document ID POL-17 with revision 2. The registry returned revision 2 for the cited entry but listed revision 4 as the current entry. The stored revision 4 contains different text from revision 2."
+   }
+  ]
+ }
+}

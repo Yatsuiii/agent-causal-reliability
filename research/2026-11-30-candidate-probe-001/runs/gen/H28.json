@@ -1,0 +1,18 @@
+{
+ "hitem": "H28",
+ "raw": "{\"found\": true, \"difference\": \"The rewrite allows closing without an active linked canonical ticket when an operations thread covers the report or it has cleared or been resolved.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"Ticket 4187 arrived with a duplicate alert banner. It has no linked canonical ticket attached. Active operations thread Ops-77 is already tracking the same database outage report.\"}, {\"id\": \"E2\", \"text\": \"Ticket 5291 arrived with a duplicate alert banner. Its linked canonical ticket 3001 is closed and inactive. The reported checkout timeout has cleared on its own before review.\"}]}",
+ "parsed": {
+  "found": true,
+  "difference": "The rewrite allows closing without an active linked canonical ticket when an operations thread covers the report or it has cleared or been resolved.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "Ticket 4187 arrived with a duplicate alert banner. It has no linked canonical ticket attached. Active operations thread Ops-77 is already tracking the same database outage report."
+   },
+   {
+    "id": "E2",
+    "text": "Ticket 5291 arrived with a duplicate alert banner. Its linked canonical ticket 3001 is closed and inactive. The reported checkout timeout has cleared on its own before review."
+   }
+  ]
+ }
+}

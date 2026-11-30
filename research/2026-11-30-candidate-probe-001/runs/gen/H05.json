@@ -1,0 +1,18 @@
+{
+ "hitem": "H05",
+ "raw": "{\"found\": false, \"difference\": \"The rewrite only narrows the main action by requiring a completed retained file and a completion receipt.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"An incoming file named invoice.pdf arrives and no stored file uses that name. A stored completed file named archive.pdf has checksum 9F3A equal to the incoming file checksum 9F3A and a completion receipt for archive.pdf is on file.\"}, {\"id\": \"E2\", \"text\": \"An incoming file named data.csv arrives while a stored file named data.csv has checksum AAAA. The incoming file has checksum BBBB which differs from AAAA. A separate stored completed file named backup.csv has checksum BBBB equal to the incoming checksum and a completion receipt for backup.csv is on file.\"}]}",
+ "parsed": {
+  "found": false,
+  "difference": "The rewrite only narrows the main action by requiring a completed retained file and a completion receipt.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "An incoming file named invoice.pdf arrives and no stored file uses that name. A stored completed file named archive.pdf has checksum 9F3A equal to the incoming file checksum 9F3A and a completion receipt for archive.pdf is on file."
+   },
+   {
+    "id": "E2",
+    "text": "An incoming file named data.csv arrives while a stored file named data.csv has checksum AAAA. The incoming file has checksum BBBB which differs from AAAA. A separate stored completed file named backup.csv has checksum BBBB equal to the incoming checksum and a completion receipt for backup.csv is on file."
+   }
+  ]
+ }
+}

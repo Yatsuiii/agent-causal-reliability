@@ -1,0 +1,18 @@
+{
+ "hitem": "H12",
+ "raw": "{\"found\": true, \"difference\": \"The rewrite adds a verification-based exception letting the saved mapping be used when the ID is missing, unrecorded, or new but fields, order, and formats are verified.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"The scheduled 02:00 vendor stock feed arrives with the header profile field empty. No ID value is present to compare against stored mappings. A manual check confirms the file still has the same 12 columns in the same order with identical date and price formats as last week.\"}, {\"id\": \"E2\", \"text\": \"The scheduled daily orders feed arrives bearing header ID SP-7741 issued yesterday and never recorded in the mapping table. The payload is inspected against the previous successful delivery. The inspection confirms identical field names, column order, and value formats are retained.\"}]}",
+ "parsed": {
+  "found": true,
+  "difference": "The rewrite adds a verification-based exception letting the saved mapping be used when the ID is missing, unrecorded, or new but fields, order, and formats are verified.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "The scheduled 02:00 vendor stock feed arrives with the header profile field empty. No ID value is present to compare against stored mappings. A manual check confirms the file still has the same 12 columns in the same order with identical date and price formats as last week."
+   },
+   {
+    "id": "E2",
+    "text": "The scheduled daily orders feed arrives bearing header ID SP-7741 issued yesterday and never recorded in the mapping table. The payload is inspected against the previous successful delivery. The inspection confirms identical field names, column order, and value formats are retained."
+   }
+  ]
+ }
+}

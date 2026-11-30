@@ -1,0 +1,18 @@
+{
+ "hitem": "H15",
+ "raw": "{\"found\": true, \"difference\": \"The rewrite allows reassignment on any current authorization covering the request category rather than requiring an unexpired explicit delegation to that person for that document kind.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"Approver Maya is on medical leave and unreachable. The designated delegate for her queue is Luis. No delegation form naming Luis exists in the files. The current corporate authorization roster lists Luis as empowered to decide travel reimbursement requests, and the waiting item is a travel reimbursement request.\"}, {\"id\": \"E2\", \"text\": \"Approver Chen is unavailable on a flight with no contact. The designated delegate is Priya. The only delegation note naming Priya expired six months ago and says she can assist with purchase paperwork without stating approval power for invoices. A current finance authorization database lists Priya as cleared to approve invoice requests, and the stalled item is an invoice request.\"}]}",
+ "parsed": {
+  "found": true,
+  "difference": "The rewrite allows reassignment on any current authorization covering the request category rather than requiring an unexpired explicit delegation to that person for that document kind.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "Approver Maya is on medical leave and unreachable. The designated delegate for her queue is Luis. No delegation form naming Luis exists in the files. The current corporate authorization roster lists Luis as empowered to decide travel reimbursement requests, and the waiting item is a travel reimbursement request."
+   },
+   {
+    "id": "E2",
+    "text": "Approver Chen is unavailable on a flight with no contact. The designated delegate is Priya. The only delegation note naming Priya expired six months ago and says she can assist with purchase paperwork without stating approval power for invoices. A current finance authorization database lists Priya as cleared to approve invoice requests, and the stalled item is an invoice request."
+   }
+  ]
+ }
+}

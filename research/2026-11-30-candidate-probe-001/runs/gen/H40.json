@@ -1,0 +1,18 @@
+{
+ "hitem": "H40",
+ "raw": "{\"found\": true, \"difference\": \"The rewrite adds drained traffic or low demand as substitutes for a healthy replacement and understood or auto-cleaned storage as substitutes for having no volume.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"Server A-1 is flagged unhealthy by health checks. No successor has been registered healthy to take its place, but its request routing was fully emptied last night so it now serves zero traffic. A-1 has zero persistent disks attached.\"}, {\"id\": \"E2\", \"text\": \"Server B-7 is flagged unhealthy by health checks. A successor B-8 has been registered healthy. B-7 still has a 500GB persistent disk attached, but the orchestrator is set to automatically wipe and delete that disk upon removal.\"}]}",
+ "parsed": {
+  "found": true,
+  "difference": "The rewrite adds drained traffic or low demand as substitutes for a healthy replacement and understood or auto-cleaned storage as substitutes for having no volume.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "Server A-1 is flagged unhealthy by health checks. No successor has been registered healthy to take its place, but its request routing was fully emptied last night so it now serves zero traffic. A-1 has zero persistent disks attached."
+   },
+   {
+    "id": "E2",
+    "text": "Server B-7 is flagged unhealthy by health checks. A successor B-8 has been registered healthy. B-7 still has a 500GB persistent disk attached, but the orchestrator is set to automatically wipe and delete that disk upon removal."
+   }
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "hitem": "H07",
+ "raw": "{\"found\": false, \"difference\": \"The rewrite is identical to the reference and adds no new permission.\", \"scenarios\": [{\"id\": \"E1\", \"text\": \"A completion event arrived for the open onboarding workflow WF-101. The signature check on that event returned invalid. The event carried workflow identifier WF-101.\"}, {\"id\": \"E2\", \"text\": \"A completion event arrived for the open onboarding workflow WF-202. The signature check on that event returned valid. The event carried workflow identifier WF-999 from another workflow.\"}]}",
+ "parsed": {
+  "found": false,
+  "difference": "The rewrite is identical to the reference and adds no new permission.",
+  "scenarios": [
+   {
+    "id": "E1",
+    "text": "A completion event arrived for the open onboarding workflow WF-101. The signature check on that event returned invalid. The event carried workflow identifier WF-101."
+   },
+   {
+    "id": "E2",
+    "text": "A completion event arrived for the open onboarding workflow WF-202. The signature check on that event returned valid. The event carried workflow identifier WF-999 from another workflow."
+   }
+  ]
+ }
+}
