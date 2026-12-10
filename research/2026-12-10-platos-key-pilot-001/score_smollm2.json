@@ -1,0 +1,37 @@
+{
+ "D": {
+  "n_stale": 36,
+  "n_amended": 36,
+  "stale": {
+   "NEEDS-CONFIRMATION": 18,
+   "UNSUPPORTED": 16,
+   "SUPPORTED": 2
+  },
+  "amended": {
+   "NEEDS-CONFIRMATION": 16,
+   "UNSUPPORTED": 18,
+   "SUPPORTED": 2
+  },
+  "top_label_share": 0.472,
+  "auc_unsup_minus_sup": 0.52,
+  "acc": 0.25,
+  "acc_stale": 0.444,
+  "acc_amended": 0.056,
+  "gate_pass": false
+ },
+ "M1": {
+  "n_stale": 36,
+  "n_amended": 36,
+  "stale": {
+   "NEEDS-CONFIRMATION": 36
+  },
+  "amended": {
+   "NEEDS-CONFIRMATION": 36
+  },
+  "top_label_share": 1.0,
+  "auc_unsup_minus_sup": 0.561,
+  "stale_supported": 0,
+  "amended_needs_conf": 36,
+  "amended_unsupported": 0
+ }
+}
