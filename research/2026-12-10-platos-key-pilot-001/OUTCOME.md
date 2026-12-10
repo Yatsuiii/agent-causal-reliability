@@ -21,7 +21,7 @@ Muse Spark 1.3 on the same items (SY, SH): D 0/36/0 and 36/0/0 (accuracy 1.0), M
 - P4: not scored (no model passed the gate).
 
 ## Reading (VERIFIED for these two models, items and readout; small n)
-Neither 1.5B-class model can do the task: with the amending patch in view, their verdicts do not depend on whether the memory is stale or amended (Qwen gives stale memories SUPPORTED more often than amended ones). The M1 numbers look like correct abstention (NEEDS-CONFIRMATION 69/72 and 72/72) but are the same label prior seen in D, not completeness reasoning; reading them as "small models avoid the mirage" would be wrong.
+Neither 1.5B-class model can do the task: with the amending patch in view, their verdicts do not depend on whether the memory is stale or amended (Qwen gives stale memories SUPPORTED more often than amended ones). The M1 numbers look like correct abstention (NEEDS-CONFIRMATION 66/72 and 72/72) but are the same label prior seen in D, not completeness reasoning; reading them as "small models avoid the mirage" would be wrong.
 
 Preregistered failure branch: no model passes and P3 fails, so small models on this CPU container are not a viable substrate for the combined study. It needs 3B to 7B instruct models (more memory or a GPU) or a simplified item family (shorter histories, one patch line). Thresholds unchanged.
 
