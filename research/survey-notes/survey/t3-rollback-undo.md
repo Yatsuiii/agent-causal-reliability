@@ -3,6 +3,7 @@
 (Regenerated 2026-11-22 from COVERAGE.jsonl; the original theme note was deleted. Depth labels as recorded: L0 abstract/snippet only, L0+ abstract plus local read, L1p partial/summary reads, L2 method/code.)
 
 ## Link lines recovered from the transcript
+- 2026-12-12 novelty check for C9 (memory verification gates, derivation certificates, read boundaries): [novelty-check-2026-12-12.md](novelty-check-2026-12-12.md)
 - 2026-11-08 batch AA (stale memory detection): [batch-2026-11-08-aa-stale-memory-detection.md](batch-2026-11-08-aa-stale-memory-detection.md)
 - 2026-11-08: PACMI + 2610.17544 read to L1p-partial: [pacmi-and-reasoning-contraction.md](pacmi-and-reasoning-contraction.md)
 - 2026-11-08 batch AF (agent instruction files and docs): [batch-2026-11-08-af-agent-instruction-files.md](batch-2026-11-08-af-agent-instruction-files.md)
