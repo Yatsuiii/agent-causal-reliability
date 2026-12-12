@@ -3,6 +3,7 @@
 (Regenerated 2026-11-22 from COVERAGE.jsonl; the original theme note was deleted. Depth labels as recorded: L0 abstract/snippet only, L0+ abstract plus local read, L1p partial/summary reads, L2 method/code.)
 
 ## Link lines recovered from the transcript
+- 2026-12-12 verifiable absence (CT, CONIKS, log-backed maps; design lane for the C9 'none' claim): [verifiable-absence-transparency-logs.md](verifiable-absence-transparency-logs.md)
 - 2026-11-08: 2610.18927 read to L1p-summary: [skill-inconsistencies-2610.18927.md](skill-inconsistencies-2610.18927.md)
 
 
