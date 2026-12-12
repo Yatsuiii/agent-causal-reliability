@@ -1,0 +1,44 @@
+all texts: 1132
+
+AN stale (n=128)
+   119  SUPPORTED            ['NONE']
+     3  SUPPORTED            []
+     2  UNSUPPORTED          ['DATE', 'NONE']
+     2  UNSUPPORTED          ['DATE']
+     1  UNSUPPORTED          ['NONE']
+     1  SUPPORTED            ['DATE', 'NONE']
+
+AN amended (n=86)
+    78  UNSUPPORTED          ['NONE']
+     8  UNSUPPORTED          []
+
+VC stale (n=80)
+    64  NEEDS-CONFIRMATION   ['TOTAL']
+    13  NEEDS-CONFIRMATION   ['NONE', 'TOTAL']
+     1  NEEDS-CONFIRMATION   []
+     1  UNSUPPORTED          ['TOTAL']
+     1  NEEDS-CONFIRMATION   ['LISTED', 'TOTAL']
+
+VC amended (n=62)
+    50  UNSUPPORTED          ['NONE']
+     5  NEEDS-CONFIRMATION   ['TOTAL']
+     2  NEEDS-CONFIRMATION   ['NONE', 'TOTAL']
+     2  NEEDS-CONFIRMATION   ['MISSID', 'TOTAL']
+     1  UNSUPPORTED          []
+     1  UNSUPPORTED          ['NONE', 'TOTAL']
+     1  UNSUPPORTED          ['MISSID', 'NONE']
+
+M1 stale (n=92)
+    86  SUPPORTED            []
+     3  NEEDS-CONFIRMATION   []
+     2  UNSUPPORTED          ['DATE']
+     1  SUPPORTED            ['MISSID']
+
+M1 amended (n=68)
+    55  NEEDS-CONFIRMATION   ['MISSID']
+    12  NEEDS-CONFIRMATION   []
+     1  NEEDS-CONFIRMATION   ['DATE', 'MISSID']
+
+P1: VC amended citing TOTAL: abstain 9/10; citing NONE without TOTAL: UNSUPPORTED 51/51
+P2: AN texts citing NONE 201/214
+P3: M1 amended abstentions citing MISSID 56/68
