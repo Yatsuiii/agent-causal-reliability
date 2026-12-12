@@ -423,3 +423,8 @@
 {"theme": "T5/T6", "id": "arXiv:2610.18614", "title": "Agent Predict Own Failure", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-09"}
 {"theme": "T5/T6", "id": "arXiv:2608.26846", "title": "Confidence-Gated Retrieval Matched Replay", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-09"}
 {"theme": "T5/T6", "id": "arXiv:2606.10198", "title": "Density Ridge Selective Prediction", "depth": "L0+", "source": "FTS + abstract", "date": "2026-11-09"}
+{"theme": "T2", "id": "RFC 9162", "title": "Certificate Transparency Version 2.0 (inclusion and consistency proofs; no absence proof)", "depth": "L1p-summary", "source": "web read, catch-up slot 5", "date": "2026-12-12"}
+{"theme": "T2", "id": "USENIX-Sec-2015-CONIKS", "title": "CONIKS: Bringing Key Transparency to End Users (Merkle prefix tree proofs of absence, automatic client checks)", "depth": "L1p", "source": "web read, catch-up slot 5", "date": "2026-12-12"}
+{"theme": "T2", "id": "Google-whitepaper-2015-VDS", "title": "Verifiable Data Structures (log, map, log-backed map; non-inclusion vs full audit)", "depth": "L1p", "source": "web read, catch-up slot 5", "date": "2026-12-12"}
+{"theme": "T2", "id": "ePrint:2016/683", "title": "Efficient Sparse Merkle Trees: Caching Strategies and Secure (Non-)Membership Proofs", "depth": "L0", "source": "web read, catch-up slot 5", "date": "2026-12-12"}
+{"theme": "T2", "id": "USENIX-Sec-2009-Crosby-Wallach", "title": "Efficient Data Structures for Tamper-Evident Logging (history tree)", "depth": "L0", "source": "web read, catch-up slot 5", "date": "2026-12-12"}
