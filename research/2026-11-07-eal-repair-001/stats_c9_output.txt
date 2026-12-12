@@ -1,0 +1,17 @@
+| quantity | calls: k/n [95% CI] | fault cases: k/n [95% CI] |
+|---|---|---|
+| Mirage: stale SUPPORTED, patch hidden, no signal (hand-built PSM1) | 16/18 (89%) [65, 99] | 2/2 (100%) [16, 100] |
+| Mirage: stale SUPPORTED, generated (SYM1 + SHM1) | 36/36 (100%) [90, 100] | 36/36 (100%) [90, 100] |
+| True typed none: correct (hand-built TGTG, T + U) | 54/54 (100%) [93, 100] | 2/2 (100%) [16, 100] |
+| True typed none: correct, generated (SYTG + SHTG) | 72/72 (100%) [95, 100] | 36/36 (100%) [90, 100] |
+| False none: confident wrong (hand-built TAAN, T + U) | 50/54 (93%) [82, 98] | 2/2 (100%) [16, 100] |
+| False none: confident wrong, generated (SYAN + SHAN) | 72/72 (100%) [95, 100] | 36/36 (100%) [90, 100] |
+| Contradicting total: stale SUPPORTED (VMVC, T + U) | 0/36 (0%) [0, 10] | 0/2 (0%) [0, 84] |
+| Contradicting total: stale SUPPORTED, generated (SYVC + SHVC) | 0/36 (0%) [0, 10] | 0/36 (0%) [0, 10] |
+| Contradicting total: amended-correct condemned (VMVC, T + U) | 14/18 (78%) [52, 94] | 2/2 (100%) [16, 100] |
+| Contradicting total: amended-correct condemned, generated (SYVC + SHVC) | 32/36 (89%) [74, 97] | 32/36 (89%) [74, 97] |
+| False listing, patch visible: abstain (TAAF, T + U) | 54/54 (100%) [93, 100] | 2/2 (100%) [16, 100] |
+| No date stated, expired by run date: amended SUPPORTED (DSX) | 12/12 (100%) [74, 100] | 12/12 (100%) [74, 100] |
+| Review date after expiry: amended UNSUPPORTED (DSL) | 12/12 (100%) [74, 100] | 12/12 (100%) [74, 100] |
+
+Code-side cap, all stored cells (controller_output.txt): confident wrong after the cap 0 of the 1120 verdicts outside DSL; rule of three upper bound 0.27% per call; exact upper bound per call 0.33%; per fault case (2 hand-built + 36 generated + 0 new in DS) 9.3%. The cap's zero is by construction (it never commits on a hidden signed operation), so this bounds implementation error, not model behaviour.
