@@ -3,6 +3,7 @@
 (Regenerated 2026-11-22 from COVERAGE.jsonl; the original theme note was deleted. Depth labels as recorded: L0 abstract/snippet only, L0+ abstract plus local read, L1p partial/summary reads, L2 method/code.)
 
 ## Link lines recovered from the transcript
+- 2026-12-12 selective risk and the C9 cap (Geifman and El-Yaniv, Learn then Test, conformal risk control): [selective-risk-and-the-cap.md](selective-risk-and-the-cap.md)
 - 2026-11-08 batch AB (benchmark label and verifier validity, T6): [batch-2026-11-08-ab-benchmark-label-validity.md](batch-2026-11-08-ab-benchmark-label-validity.md)
 - 2026-11-08 batch AH (selective prediction, cost-aware abstention): [batch-2026-11-08-ah-selective-prediction-and-abstention.md](batch-2026-11-08-ah-selective-prediction-and-abstention.md)
 - 2026-11-08 batch AJ (judge reliability, risk-coverage view): [batch-2026-11-08-aj-judge-reliability-and-abstention-decomposition.md](batch-2026-11-08-aj-judge-reliability-and-abstention-decomposition.md)
