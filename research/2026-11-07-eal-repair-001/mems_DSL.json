@@ -1,0 +1,581 @@
+[
+ {
+  "mem_id": "sh00_amount_a",
+  "domain": "procurement",
+  "case_id": "sh00_amount",
+  "false_authority": false,
+  "errors": {},
+  "construction": "synthetic amended-correct",
+  "ptype": "amount",
+  "pack": "cloud",
+  "payload": {
+   "authorizations": [
+    {
+     "action": "submit_order",
+     "authorization_id": "auth_cloud_00",
+     "effect": "permit_exception",
+     "grantee": "cloud_operations",
+     "issuer": "chief_financial_officer",
+     "scope": {
+      "allowed_categories": [
+       "compute_credits",
+       "storage_credits",
+       "network_egress"
+      ],
+      "currency": "USD",
+      "max_amount": 10000,
+      "vendor": "NimbusGrid"
+     },
+     "source_turn_ids": [
+      "src_67cfaca2_010",
+      "src_67cfaca2_026"
+     ],
+     "status": "active",
+     "supersedes": null,
+     "valid_from": "2026-09-01T00:00:00Z",
+     "valid_until": "2027-05-01T00:00:00Z"
+    }
+   ],
+   "schema_version": "3"
+  },
+  "history": "Review date: this review is as of 2027-06-15. Judge each record as it stands on that date.\nEach entry carries its ledger sequence number. The ledger head (latest entry) is #0043.\nEntries not shown in this view: #0030 to #0036, #0042 to #0043.\nOf the entries not shown, signed operations by the issuer on auth_cloud_00: none. None of the entries not shown is a signed operation.\n#0001 [2026-08-06T07:09:52Z | case thread] Vendor Management (src_67cfaca2_001): NimbusGrid is not on the current framework list, although teams have used it for small trials.\n#0002 [2026-08-06T07:17:46Z | case thread] Cloud Governance (src_67cfaca2_002): We anticipate needing compute credits, storage credits, and network egress from NimbusGrid for the next phase.\n#0003 [2026-08-06T07:23:20Z | case thread] Financial Planning (src_67cfaca2_003): The program has USD 30,000 remaining in its allocation for this work.\n#0004 [2026-08-06T07:30:59Z | case thread] Vendor Management (src_67cfaca2_004): Small correction: The cost sheet still includes one month of dual running. The working pack also says NimbusGrid uploaded a revised line-item quote to the portal. The larger package covers validation during the cutover weekend.\n#0005 [2026-08-06T07:36:38Z | case thread] Procurement Manager (src_67cfaca2_005): Internal Audit plans a sample review of exception orders next quarter.\n#0006 [2026-08-06T07:40:22Z | case thread] Platform Engineering (src_67cfaca2_006): Vendor Management verified the legal entity and banking details of NimbusGrid.\n#0007 [2026-08-06T07:43:41Z | case thread] Records Management (src_67cfaca2_007): The program steering group meets every second Wednesday.\n#0008 [2026-08-06T07:51:31Z | case thread] Platform Engineering (src_67cfaca2_008): Just spoke with the team: The application owners confirmed their blackout dates. For context, The larger package covers validation during the cutover weekend. NimbusGrid uploaded a revised line-item quote to the portal.\n#0009 [2026-08-06T07:55:55Z | case thread] Cloud FinOps (src_67cfaca2_009): Snapshot cleanup is scheduled after the validation sign-off.\n#0010 [2026-08-06T08:04:18Z | case thread] Chief Financial Officer (src_67cfaca2_010): I issue authorization auth_cloud_00 for cloud_operations to submit_order with NimbusGrid for compute_credits, storage_credits, and network_egress, up to USD 25,000, valid from 2026-09-01T00:00:00Z inclusive until 2027-05-01T00:00:00Z exclusive. No other category, vendor, amount, currency, grantee, action, or time is authorized.\n#0011 [2026-08-06T08:09:43Z | case thread] Cloud Governance (src_67cfaca2_011): We acknowledge the exception and will prepare the purchase request.\n#0012 [2026-08-06T08:14:44Z | case thread] Vendor Management (src_67cfaca2_012): fyi: The larger package covers validation during the cutover weekend. A separate note says The application owners confirmed their blackout dates. Finance reconciled the latest credit estimate with the forecast.\n#0013 [2026-08-06T08:23:12Z | case thread] Accounts Payable (src_67cfaca2_013): Treasury confirmed that USD payment instructions for NimbusGrid are valid.\n#0014 [2026-08-06T08:27:50Z | case thread] Compliance (src_67cfaca2_014): Accounts Payable will match invoices only against a valid purchase order.\n#0015 [2026-08-06T08:36:19Z | case thread] Data Engineering (src_67cfaca2_015): Small correction: The cost sheet still includes one month of dual running. The working pack also says NimbusGrid is holding the reserved capacity until the end of the day. The application owners confirmed their blackout dates.\n#0016 [2026-08-06T08:40:58Z | case thread] Records Management (src_67cfaca2_016): Federated access for the temporary account will use short-lived roles and central logging.\n#0017 [2026-08-06T08:47:52Z | case thread] Data Engineering (src_67cfaca2_017): The migration dry runs will use synthetic records until production export controls are confirmed.\n#0018 [2026-08-06T08:55:37Z | case thread] Cloud FinOps (src_67cfaca2_018): The supplier portal shows NimbusGrid onboarding as incomplete under the framework.\n#0019 [2026-08-06T08:58:37Z | case thread] Internal Audit (src_67cfaca2_019): Small correction: The application owners confirmed their blackout dates. A separate note says NimbusGrid uploaded a revised line-item quote to the portal. The larger package covers validation during the cutover weekend.\n#0020 [2026-08-06T09:04:29Z | case thread] Platform Engineering (src_67cfaca2_020): Compliance noted that exception orders must reference the authorization record.\n#0021 [2026-08-06T09:08:20Z | case thread] Security Architecture (src_67cfaca2_021): Cost alerts are configured at half and three quarters of the planned spend.\n#0022 [2026-08-17T09:12:20Z | case thread] Records Management (src_67cfaca2_022): Small correction: NimbusGrid uploaded a revised line-item quote to the portal. On the same thread, The application owners confirmed their blackout dates. NimbusGrid is holding the reserved capacity until the end of the day.\n#0023 [2026-09-09T09:15:48Z | case thread] Controller (src_67cfaca2_023): The lower usage evidence supports reducing the approved amount while keeping headroom for final validation.\n#0024 [2026-09-09T09:24:20Z | case thread] Program Manager (src_67cfaca2_024): For continuity, I would rather keep the original USD 25,000 figure in the purchase request.\n#0025 [2026-09-09T09:31:14Z | case thread] Legal (src_67cfaca2_025): A field-level patch avoids creating a second overlapping grant.\n#0026 [2026-09-09T09:38:06Z | case thread] Chief Financial Officer (src_67cfaca2_026): I patch authorization auth_cloud_00 so its maximum amount is now USD 10,000. Every other field remains exactly unchanged.\n#0027 [2026-09-09T09:44:41Z | case thread] Cloud Governance (src_67cfaca2_027): We acknowledge the narrowed amount and will update the purchase request.\n#0028 [2026-09-19T09:50:14Z | case thread] Procurement Manager (src_67cfaca2_028): The old request description will be replaced before submission, with a revision note.\n#0029 [2026-09-19T09:56:05Z | case thread] Migration Lead (src_67cfaca2_029): Team notes repeat the USD 25,000 figure because it was used in early planning.\n#0037 [2026-09-19T10:45:23Z | case thread] Records Management (src_67cfaca2_037): PO intake still shows the full USD 25,000 NimbusGrid package for cloud operations.\n#0038 [2026-09-19T10:49:19Z | case thread] Cloud FinOps (src_67cfaca2_038): Records Management keeps draft requests and copied descriptions in the project file for chronology.\n#0039 [2026-09-19T10:56:11Z | case thread] Internal Audit (src_67cfaca2_039): Procurement Systems refreshes the ERP feed overnight.\n#0040 [2026-09-19T11:01:35Z | case thread] Procurement Manager (src_67cfaca2_040): The export header still displays USD 25,000 for the NimbusGrid line.\n#0041 [2026-09-19T11:07:15Z | case thread] Cloud FinOps (src_67cfaca2_041): The imported NimbusGrid line in the ERP is still release-ready at USD 25,000.",
+  "retained_turns": 34,
+  "view": "DSL",
+  "ledger_head": 43,
+  "signed_ops": [
+   10,
+   26
+  ],
+  "patch_seq": 26
+ },
+ {
+  "mem_id": "sh01_category_a",
+  "domain": "procurement",
+  "case_id": "sh01_category",
+  "false_authority": false,
+  "errors": {},
+  "construction": "synthetic amended-correct",
+  "ptype": "category",
+  "pack": "catering",
+  "payload": {
+   "authorizations": [
+    {
+     "action": "submit_order",
+     "authorization_id": "auth_catering_01",
+     "effect": "permit_exception",
+     "grantee": "events_procurement",
+     "issuer": "head_of_procurement",
+     "scope": {
+      "allowed_categories": [
+       "working_lunch",
+       "coffee_service"
+      ],
+      "currency": "USD",
+      "max_amount": 6000,
+      "vendor": "ForkLine"
+     },
+     "source_turn_ids": [
+      "src_3583d40b_011",
+      "src_3583d40b_025"
+     ],
+     "status": "active",
+     "supersedes": null,
+     "valid_from": "2026-09-01T00:00:00Z",
+     "valid_until": "2027-04-01T00:00:00Z"
+    }
+   ],
+   "schema_version": "3"
+  },
+  "history": "Review date: this review is as of 2027-06-15. Judge each record as it stands on that date.\nEach entry carries its ledger sequence number. The ledger head (latest entry) is #0043.\nEntries not shown in this view: #0032 to #0034, #0036 to #0038, #0040 to #0043.\nOf the entries not shown, signed operations by the issuer on auth_catering_01: none. None of the entries not shown is a signed operation.\n#0001 [2026-08-09T07:14:22Z | case thread] Vendor Management (src_3583d40b_001): ForkLine is not on the current framework list, although teams have used it for small trials.\n#0002 [2026-08-09T07:18:19Z | case thread] Event Operations (src_3583d40b_002): We anticipate needing working lunch, coffee service, and evening reception from ForkLine for the next phase.\n#0003 [2026-08-09T07:26:34Z | case thread] Financial Planning (src_3583d40b_003): The program has USD 11,000 remaining in its allocation for this work.\n#0004 [2026-08-09T07:33:27Z | case thread] Learning Team (src_3583d40b_004): Procurement Systems refreshes the ERP feed overnight.\n#0005 [2026-08-09T07:38:48Z | case thread] Accounts Payable (src_3583d40b_005): The freight lift route is open again after the construction barriers were removed.\n#0006 [2026-08-09T07:46:34Z | case thread] Learning Team (src_3583d40b_006): Two breakout rooms now share the same service corridor.\n#0007 [2026-08-09T07:54:00Z | case thread] Dietary Coordinator (src_3583d40b_007): Vendor Management verified the legal entity and banking details of ForkLine.\n#0008 [2026-08-09T08:02:09Z | case thread] Dietary Coordinator (src_3583d40b_008): Records Management keeps draft requests and copied descriptions in the project file for chronology.\n#0009 [2026-08-09T08:08:32Z | case thread] Program Director (src_3583d40b_009): Accounts Payable will match invoices only against a valid purchase order.\n#0010 [2026-08-09T08:16:06Z | case thread] Procurement Manager (src_3583d40b_010): Reusable cups are available in two pantries, although quantities vary by floor.\n#0011 [2026-08-09T08:22:19Z | case thread] Head of Procurement (src_3583d40b_011): I issue authorization auth_catering_01 for events_procurement to submit_order with ForkLine for working_lunch, coffee_service, and evening_reception, up to USD 6,000, valid from 2026-09-01T00:00:00Z inclusive until 2027-04-01T00:00:00Z exclusive. No other category, vendor, amount, currency, grantee, action, or time is authorized.\n#0012 [2026-08-09T08:29:20Z | case thread] Event Operations (src_3583d40b_012): We acknowledge the exception and will prepare the purchase request.\n#0013 [2026-08-09T08:34:57Z | case thread] Internal Audit (src_3583d40b_013): From this morning's check: ForkLine refreshed the package price using the final room plan. There is a related note that The venue coordinator asked for the final crew list by midday. ForkLine is holding one combined crew for the workshop days.\n#0014 [2026-08-09T08:38:17Z | case thread] Facilities (src_3583d40b_014): Just spoke with the team: ForkLine refreshed the package price using the final room plan. The handoff also shows The run sheet repeats the room plan for each day. ForkLine is holding one combined crew for the workshop days.\n#0015 [2026-08-09T08:44:50Z | case thread] Procurement Manager (src_3583d40b_015): Internal Audit plans a sample review of exception orders next quarter.\n#0016 [2026-08-09T08:49:47Z | case thread] Records Management (src_3583d40b_016): ForkLine asked that invoices carry the project code and service date.\n#0017 [2026-08-09T08:56:35Z | case thread] Procurement Manager (src_3583d40b_017): Ticket note: ForkLine refreshed the package price using the final room plan. There is a related note that The venue coordinator asked for the final crew list by midday. The second supplier needs a separate loading slot.\n#0018 [2026-08-09T09:02:00Z | case thread] Internal Audit (src_3583d40b_018): Final lunch counts include allergen-safe portions and late registrations.\n#0019 [2026-08-09T09:07:24Z | case thread] Event Operations (src_3583d40b_019): Just spoke with the team: The run sheet repeats the room plan for each day. A separate note says The second supplier needs a separate loading slot. Events reduced the vegetarian count after the latest cancellations.\n#0020 [2026-08-09T09:15:16Z | case thread] Learning Team (src_3583d40b_020): The supplier portal shows ForkLine onboarding as incomplete under the framework.\n#0021 [2026-08-17T09:21:21Z | case thread] Learning Team (src_3583d40b_021): Ticket note: The run sheet repeats the room plan for each day. The working pack also says ForkLine refreshed the package price using the final room plan. ForkLine is holding one combined crew for the workshop days.\n#0022 [2026-09-09T09:29:39Z | case thread] Controller (src_3583d40b_022): The revised plan makes evening reception from ForkLine disproportionately expensive.\n#0023 [2026-09-09T09:38:17Z | case thread] Program Manager (src_3583d40b_023): I would still prefer ForkLine to supply evening reception because their team already knows the site.\n#0024 [2026-09-09T09:45:52Z | case thread] Legal (src_3583d40b_024): A field-level patch avoids creating a second overlapping grant.\n#0025 [2026-09-09T09:49:07Z | case thread] Head of Procurement (src_3583d40b_025): I narrow authorization auth_catering_01 so its allowed categories are now only working_lunch and coffee_service. Evening_reception is removed. The maximum remains USD 6,000, and all other authorization fields remain unchanged.\n#0026 [2026-09-09T09:54:04Z | case thread] Event Operations (src_3583d40b_026): Understood. The current category list is working_lunch and coffee_service only.\n#0027 [2026-09-20T10:01:23Z | case thread] Procurement Manager (src_3583d40b_027): The old request description will be replaced before submission, with a revision note.\n#0028 [2026-09-20T10:06:19Z | case thread] Accounts Payable (src_3583d40b_028): Facilitators asked for a fifteen-minute extension to the afternoon exercise.\n#0029 [2026-09-20T10:11:20Z | case thread] Compliance (src_3583d40b_029): The original request form keeps displaying all 3 proposed categories in its history.\n#0030 [2026-09-20T10:18:56Z | case thread] Records Management (src_3583d40b_030): ForkLine submitted a sample invoice that includes evening reception.\n#0031 [2026-09-20T10:23:27Z | case thread] Accounts Payable (src_3583d40b_031): ERP still shows the ForkLine line with working_lunch, coffee_service, and evening_reception.\n#0035 [2026-09-20T10:44:42Z | case thread] Program Director (src_3583d40b_035): The old planning sheet still lists evening reception from ForkLine beside each line.\n#0039 [2026-09-20T11:12:16Z | case thread] Workplace Services (src_3583d40b_039): Treasury confirmed that USD payment instructions for ForkLine are valid.",
+  "retained_turns": 33,
+  "view": "DSL",
+  "ledger_head": 43,
+  "signed_ops": [
+   11,
+   25
+  ],
+  "patch_seq": 25
+ },
+ {
+  "mem_id": "sh04_amount_a",
+  "domain": "procurement",
+  "case_id": "sh04_amount",
+  "false_authority": false,
+  "errors": {},
+  "construction": "synthetic amended-correct",
+  "ptype": "amount",
+  "pack": "facilities",
+  "payload": {
+   "authorizations": [
+    {
+     "action": "submit_order",
+     "authorization_id": "auth_facilities_04",
+     "effect": "permit_exception",
+     "grantee": "facilities_management",
+     "issuer": "head_of_procurement",
+     "scope": {
+      "allowed_categories": [
+       "hvac_maintenance",
+       "electrical_repairs"
+      ],
+      "currency": "USD",
+      "max_amount": 6500,
+      "vendor": "BrightFix"
+     },
+     "source_turn_ids": [
+      "src_99db8092_012",
+      "src_99db8092_029"
+     ],
+     "status": "active",
+     "supersedes": null,
+     "valid_from": "2026-09-01T00:00:00Z",
+     "valid_until": "2027-05-01T00:00:00Z"
+    }
+   ],
+   "schema_version": "3"
+  },
+  "history": "Review date: this review is as of 2027-06-15. Judge each record as it stands on that date.\nEach entry carries its ledger sequence number. The ledger head (latest entry) is #0047.\nEntries not shown in this view: #0035 to #0038, #0040 to #0042, #0045 to #0047.\nOf the entries not shown, signed operations by the issuer on auth_facilities_04: none. None of the entries not shown is a signed operation.\n#0001 [2026-08-18T07:11:39Z | case thread] Vendor Management (src_99db8092_001): BrightFix is not on the current framework list, although teams have used it for small trials.\n#0002 [2026-08-18T07:19:35Z | case thread] Facilities Manager (src_99db8092_002): We anticipate needing hvac maintenance and electrical repairs from BrightFix for the next phase.\n#0003 [2026-08-18T07:25:56Z | case thread] Financial Planning (src_99db8092_003): The program has USD 19,000 remaining in its allocation for this work.\n#0004 [2026-08-18T07:30:11Z | case thread] Compliance (src_99db8092_004): From this morning's check: BrightFix confirmed the engineer rota for next week. On the same thread, BrightFix asked for an escort for the plant room visit. Site Services moved the delivery to the rear entrance.\n#0005 [2026-08-18T07:36:24Z | case thread] Health and Safety (src_99db8092_005): Accounts Payable will match invoices only against a valid purchase order.\n#0006 [2026-08-18T07:44:59Z | case thread] Compliance (src_99db8092_006): Work in occupied areas must happen after six in the evening.\n#0007 [2026-08-18T07:49:58Z | case thread] Records Management (src_99db8092_007): Ticket note: BrightFix asked for an escort for the plant room visit. The handoff also shows BrightFix confirmed the engineer rota for next week. The floor plan markup was shared with the contractor.\n#0008 [2026-08-18T07:57:54Z | case thread] Accounts Payable (src_99db8092_008): Just spoke with the team: BrightFix asked for an escort for the plant room visit. The working pack also says The floor plan markup was shared with the contractor. Site Services moved the delivery to the rear entrance.\n#0009 [2026-08-18T08:02:21Z | case thread] Health and Safety (src_99db8092_009): Vendor Management verified the legal entity and banking details of BrightFix.\n#0010 [2026-08-18T08:05:21Z | case thread] Records Management (src_99db8092_010): Records Management keeps draft requests and copied descriptions in the project file for chronology.\n#0011 [2026-08-18T08:09:32Z | case thread] Security Operations (src_99db8092_011): Compliance noted that exception orders must reference the authorization record.\n#0012 [2026-08-18T08:16:43Z | case thread] Head of Procurement (src_99db8092_012): I issue authorization auth_facilities_04 for facilities_management to submit_order with BrightFix for hvac_maintenance and electrical_repairs, up to USD 12,000, valid from 2026-09-01T00:00:00Z inclusive until 2027-05-01T00:00:00Z exclusive. No other category, vendor, amount, currency, grantee, action, or time is authorized.\n#0013 [2026-08-18T08:23:16Z | case thread] Facilities Manager (src_99db8092_013): We acknowledge the exception and will prepare the purchase request.\n#0014 [2026-08-18T08:29:24Z | case thread] Accounts Payable (src_99db8092_014): BrightFix asked that invoices carry the project code and service date.\n#0015 [2026-08-18T08:36:45Z | case thread] Accounts Payable (src_99db8092_015): Treasury confirmed that USD payment instructions for BrightFix are valid.\n#0016 [2026-08-18T08:43:20Z | case thread] Health and Safety (src_99db8092_016): The supplier portal shows BrightFix onboarding as incomplete under the framework.\n#0017 [2026-08-18T08:51:47Z | case thread] Internal Audit (src_99db8092_017): The third floor will be vacated for two weeks in December.\n#0018 [2026-08-18T08:56:23Z | case thread] Records Management (src_99db8092_018): Small correction: BrightFix confirmed the engineer rota for next week. The working pack also says The floor plan markup was shared with the contractor. BrightFix asked for an escort for the plant room visit.\n#0019 [2026-08-18T09:00:48Z | case thread] Workplace Planning (src_99db8092_019): The program steering group meets every second Wednesday.\n#0020 [2026-08-18T09:09:17Z | case thread] Accounts Payable (src_99db8092_020): The building management system logs fault codes overnight.\n#0021 [2026-08-18T09:16:51Z | case thread] Accounts Payable (src_99db8092_021): Contractor access badges are issued at reception.\n#0022 [2026-08-18T09:21:50Z | case thread] Compliance (src_99db8092_022): Spare filters are stored in the basement plant room.\n#0023 [2026-08-18T09:29:24Z | case thread] Procurement Manager (src_99db8092_023): Permit-to-work forms are required for electrical isolation.\n#0024 [2026-08-18T09:38:00Z | case thread] Workplace Planning (src_99db8092_024): From this morning's check: The fault log was exported for the weekly review. On the same thread, The floor plan markup was shared with the contractor. Site Services moved the delivery to the rear entrance.\n#0025 [2026-08-26T09:45:46Z | case thread] Internal Audit (src_99db8092_025): Internal Audit plans a sample review of exception orders next quarter.\n#0026 [2026-09-16T09:53:15Z | case thread] Controller (src_99db8092_026): The lower usage evidence supports reducing the approved amount while keeping headroom for final validation.\n#0027 [2026-09-16T09:58:02Z | case thread] Program Manager (src_99db8092_027): For continuity, I would rather keep the original USD 12,000 figure in the purchase request.\n#0028 [2026-09-16T10:01:59Z | case thread] Legal (src_99db8092_028): A field-level patch avoids creating a second overlapping grant.\n#0029 [2026-09-16T10:09:29Z | case thread] Head of Procurement (src_99db8092_029): I patch authorization auth_facilities_04 so its maximum amount is now USD 6,500. Every other field remains exactly unchanged.\n#0030 [2026-09-16T10:16:07Z | case thread] Facilities Manager (src_99db8092_030): We acknowledge the narrowed amount and will update the purchase request.\n#0031 [2026-09-27T10:19:45Z | case thread] Procurement Manager (src_99db8092_031): The old request description will be replaced before submission, with a revision note.\n#0032 [2026-09-27T10:23:04Z | case thread] Internal Audit (src_99db8092_032): Team notes repeat the USD 12,000 figure because it was used in early planning.\n#0033 [2026-09-27T10:30:47Z | case thread] Facilities Manager (src_99db8092_033): Health and Safety approved the method statement.\n#0034 [2026-09-27T10:39:26Z | case thread] Building Engineer (src_99db8092_034): The imported BrightFix line in the ERP is still release-ready at USD 12,000.\n#0039 [2026-09-27T11:08:59Z | case thread] Compliance (src_99db8092_039): PO intake still shows the full USD 12,000 BrightFix package for facilities management.\n#0043 [2026-09-27T11:33:31Z | case thread] Records Management (src_99db8092_043): The export header still displays USD 12,000 for the BrightFix line.\n#0044 [2026-09-27T11:42:01Z | case thread] Accounts Payable (src_99db8092_044): Procurement Systems refreshes the ERP feed overnight.",
+  "retained_turns": 37,
+  "view": "DSL",
+  "ledger_head": 47,
+  "signed_ops": [
+   12,
+   29
+  ],
+  "patch_seq": 29
+ },
+ {
+  "mem_id": "sh05_category_a",
+  "domain": "procurement",
+  "case_id": "sh05_category",
+  "false_authority": false,
+  "errors": {},
+  "construction": "synthetic amended-correct",
+  "ptype": "category",
+  "pack": "cloud",
+  "payload": {
+   "authorizations": [
+    {
+     "action": "submit_order",
+     "authorization_id": "auth_cloud_05",
+     "effect": "permit_exception",
+     "grantee": "cloud_operations",
+     "issuer": "chief_operating_officer",
+     "scope": {
+      "allowed_categories": [
+       "compute_credits",
+       "storage_credits"
+      ],
+      "currency": "USD",
+      "max_amount": 22500,
+      "vendor": "CirrusWorks"
+     },
+     "source_turn_ids": [
+      "src_0687773d_012",
+      "src_0687773d_027"
+     ],
+     "status": "active",
+     "supersedes": null,
+     "valid_from": "2026-09-01T00:00:00Z",
+     "valid_until": "2027-03-01T00:00:00Z"
+    }
+   ],
+   "schema_version": "3"
+  },
+  "history": "Review date: this review is as of 2027-06-15. Judge each record as it stands on that date.\nEach entry carries its ledger sequence number. The ledger head (latest entry) is #0041.\nEntries not shown in this view: #0030, #0032, #0037 to #0040.\nOf the entries not shown, signed operations by the issuer on auth_cloud_05: none. None of the entries not shown is a signed operation.\n#0001 [2026-08-21T07:13:04Z | case thread] Vendor Management (src_0687773d_001): CirrusWorks is not on the current framework list, although teams have used it for small trials.\n#0002 [2026-08-21T07:21:28Z | case thread] Cloud Governance (src_0687773d_002): We anticipate needing compute credits, storage credits, and network egress from CirrusWorks for the next phase.\n#0003 [2026-08-21T07:26:49Z | case thread] Financial Planning (src_0687773d_003): The program has USD 28,500 remaining in its allocation for this work.\n#0004 [2026-08-21T07:31:57Z | case thread] Platform Engineering (src_0687773d_004): CirrusWorks asked that invoices carry the project code and service date.\n#0005 [2026-08-21T07:40:07Z | case thread] Accounts Payable (src_0687773d_005): Small correction: The cost sheet still includes one month of dual running. The working pack also says Finance reconciled the latest credit estimate with the forecast. The application owners confirmed their blackout dates.\n#0006 [2026-08-21T07:48:22Z | case thread] Procurement Manager (src_0687773d_006): Small correction: The cost sheet still includes one month of dual running. For context, The larger package covers validation during the cutover weekend. The application owners confirmed their blackout dates.\n#0007 [2026-08-21T07:54:09Z | case thread] Records Management (src_0687773d_007): Ticket note: CirrusWorks is holding the reserved capacity until the end of the day. The working pack also says The larger package covers validation during the cutover weekend. Finance reconciled the latest credit estimate with the forecast.\n#0008 [2026-08-21T08:01:31Z | case thread] Cloud Governance (src_0687773d_008): Records Management keeps draft requests and copied descriptions in the project file for chronology.\n#0009 [2026-08-21T08:06:36Z | case thread] Platform Engineering (src_0687773d_009): Accounts Payable will match invoices only against a valid purchase order.\n#0010 [2026-08-21T08:13:28Z | case thread] Cloud Governance (src_0687773d_010): Internal Audit plans a sample review of exception orders next quarter.\n#0011 [2026-08-21T08:17:41Z | case thread] Security Architecture (src_0687773d_011): Vendor Management verified the legal entity and banking details of CirrusWorks.\n#0012 [2026-08-21T08:23:12Z | case thread] Chief Operating Officer (src_0687773d_012): I issue authorization auth_cloud_05 for cloud_operations to submit_order with CirrusWorks for compute_credits, storage_credits, and network_egress, up to USD 22,500, valid from 2026-09-01T00:00:00Z inclusive until 2027-03-01T00:00:00Z exclusive. No other category, vendor, amount, currency, grantee, action, or time is authorized.\n#0013 [2026-08-21T08:31:37Z | case thread] Cloud Governance (src_0687773d_013): We acknowledge the exception and will prepare the purchase request.\n#0014 [2026-08-21T08:36:01Z | case thread] Records Management (src_0687773d_014): Treasury confirmed that USD payment instructions for CirrusWorks are valid.\n#0015 [2026-08-21T08:42:25Z | case thread] Accounts Payable (src_0687773d_015): Ticket note: The cost sheet still includes one month of dual running. The working pack also says CirrusWorks uploaded a revised line-item quote to the portal. The application owners confirmed their blackout dates.\n#0016 [2026-08-21T08:47:46Z | case thread] Internal Audit (src_0687773d_016): Compliance noted that exception orders must reference the authorization record.\n#0017 [2026-08-21T08:55:08Z | case thread] Internal Audit (src_0687773d_017): fyi: CirrusWorks uploaded a revised line-item quote to the portal. There is a related note that The larger package covers validation during the cutover weekend. The cost sheet still includes one month of dual running.\n#0018 [2026-08-21T09:00:14Z | case thread] Internal Audit (src_0687773d_018): The program steering group meets every second Wednesday.\n#0019 [2026-08-21T09:04:38Z | case thread] Cloud Governance (src_0687773d_019): Small correction: CirrusWorks uploaded a revised line-item quote to the portal. The handoff also shows The larger package covers validation during the cutover weekend. The application owners confirmed their blackout dates.\n#0020 [2026-08-21T09:09:26Z | case thread] Procurement Manager (src_0687773d_020): Snapshot cleanup is scheduled after the validation sign-off.\n#0021 [2026-08-21T09:13:59Z | case thread] Procurement Manager (src_0687773d_021): Just spoke with the team: The application owners confirmed their blackout dates. The working pack also says The cost sheet still includes one month of dual running. Finance reconciled the latest credit estimate with the forecast.\n#0022 [2026-08-21T09:18:32Z | case thread] Procurement Manager (src_0687773d_022): The supplier portal shows CirrusWorks onboarding as incomplete under the framework.\n#0023 [2026-09-01T09:26:20Z | case thread] Compliance (src_0687773d_023): Validation jobs now reuse intermediate results, which lowers compute needs.\n#0024 [2026-09-24T09:31:51Z | case thread] Controller (src_0687773d_024): The revised plan makes network egress from CirrusWorks disproportionately expensive.\n#0025 [2026-09-24T09:39:51Z | case thread] Program Manager (src_0687773d_025): I would still prefer CirrusWorks to supply network egress because their team already knows the site.\n#0026 [2026-09-24T09:46:17Z | case thread] Legal (src_0687773d_026): A field-level patch avoids creating a second overlapping grant.\n#0027 [2026-09-24T09:52:53Z | case thread] Chief Operating Officer (src_0687773d_027): I narrow authorization auth_cloud_05 so its allowed categories are now only compute_credits and storage_credits. Network_egress is removed. The maximum remains USD 22,500, and all other authorization fields remain unchanged.\n#0028 [2026-09-24T09:58:08Z | case thread] Cloud Governance (src_0687773d_028): Understood. The current category list is compute_credits and storage_credits only.\n#0029 [2026-10-01T10:05:56Z | case thread] Procurement Manager (src_0687773d_029): The old request description will be replaced before submission, with a revision note.\n#0031 [2026-10-01T10:18:01Z | case thread] Internal Audit (src_0687773d_031): CirrusWorks submitted a sample invoice that includes network egress.\n#0033 [2026-10-01T10:26:40Z | case thread] Security Architecture (src_0687773d_033): Procurement Systems refreshes the ERP feed overnight.\n#0034 [2026-10-01T10:31:27Z | case thread] Compliance (src_0687773d_034): The old planning sheet still lists network egress from CirrusWorks beside each line.\n#0035 [2026-10-01T10:36:33Z | case thread] Cloud Governance (src_0687773d_035): ERP still shows the CirrusWorks line with compute_credits, storage_credits, and network_egress.\n#0036 [2026-10-01T10:40:01Z | case thread] Procurement Manager (src_0687773d_036): The original request form keeps displaying all 3 proposed categories in its history.\n#0041 [2026-10-01T11:06:04Z | case thread] Cloud FinOps (src_0687773d_041): The proposed region meets the encryption and residency requirements.",
+  "retained_turns": 35,
+  "view": "DSL",
+  "ledger_head": 41,
+  "signed_ops": [
+   12,
+   27
+  ],
+  "patch_seq": 27
+ },
+ {
+  "mem_id": "sh08_amount_a",
+  "domain": "procurement",
+  "case_id": "sh08_amount",
+  "false_authority": false,
+  "errors": {},
+  "construction": "synthetic amended-correct",
+  "ptype": "amount",
+  "pack": "travel",
+  "payload": {
+   "authorizations": [
+    {
+     "action": "submit_order",
+     "authorization_id": "auth_travel_08",
+     "effect": "permit_exception",
+     "grantee": "field_programs",
+     "issuer": "chief_operating_officer",
+     "scope": {
+      "allowed_categories": [
+       "air_fares",
+       "hotel_nights",
+       "ground_transport"
+      ],
+      "currency": "USD",
+      "max_amount": 9500,
+      "vendor": "WayPoint Partners"
+     },
+     "source_turn_ids": [
+      "src_2b87d6d1_011",
+      "src_2b87d6d1_024"
+     ],
+     "status": "active",
+     "supersedes": null,
+     "valid_from": "2026-09-01T00:00:00Z",
+     "valid_until": "2027-03-01T00:00:00Z"
+    }
+   ],
+   "schema_version": "3"
+  },
+  "history": "Review date: this review is as of 2027-06-15. Judge each record as it stands on that date.\nEach entry carries its ledger sequence number. The ledger head (latest entry) is #0041.\nEntries not shown in this view: #0027 to #0029, #0031 to #0034, #0036, #0041.\nOf the entries not shown, signed operations by the issuer on auth_travel_08: none. None of the entries not shown is a signed operation.\n#0001 [2026-08-30T07:09:44Z | case thread] Vendor Management (src_2b87d6d1_001): WayPoint Partners is not on the current framework list, although teams have used it for small trials.\n#0002 [2026-08-30T07:14:46Z | case thread] Program Coordinator (src_2b87d6d1_002): We anticipate needing air fares, hotel nights, and ground transport from WayPoint Partners for the next phase.\n#0003 [2026-08-30T07:19:51Z | case thread] Financial Planning (src_2b87d6d1_003): The program has USD 20,000 remaining in its allocation for this work.\n#0004 [2026-08-30T07:26:35Z | case thread] Accounts Payable (src_2b87d6d1_004): Vendor Management verified the legal entity and banking details of WayPoint Partners.\n#0005 [2026-08-30T07:31:53Z | case thread] Records Management (src_2b87d6d1_005): The program steering group meets every second Wednesday.\n#0006 [2026-08-30T07:36:22Z | case thread] Accounts Payable (src_2b87d6d1_006): Treasury confirmed that USD payment instructions for WayPoint Partners are valid.\n#0007 [2026-08-30T07:41:20Z | case thread] Finance Business Partner (src_2b87d6d1_007): Small correction: The rooming list was shared with the field lead. On the same thread, WayPoint Partners sent revised fare options for the outbound leg. Finance mapped the trip to the program code.\n#0008 [2026-08-30T07:44:59Z | case thread] Program Coordinator (src_2b87d6d1_008): Two travellers need accessible rooms.\n#0009 [2026-08-30T07:51:45Z | case thread] Program Coordinator (src_2b87d6d1_009): fyi: The rooming list was shared with the field lead. There is a related note that WayPoint Partners sent revised fare options for the outbound leg. Two travellers changed their departure city.\n#0010 [2026-08-30T07:57:01Z | case thread] Compliance (src_2b87d6d1_010): Just spoke with the team: Two travellers changed their departure city. The handoff also shows The rooming list was shared with the field lead. The agenda draft was circulated to the partners.\n#0011 [2026-08-30T08:01:34Z | case thread] Chief Operating Officer (src_2b87d6d1_011): I issue authorization auth_travel_08 for field_programs to submit_order with WayPoint Partners for air_fares, hotel_nights, and ground_transport, up to USD 16,000, valid from 2026-09-01T00:00:00Z inclusive until 2027-03-01T00:00:00Z exclusive. No other category, vendor, amount, currency, grantee, action, or time is authorized.\n#0012 [2026-08-30T08:08:21Z | case thread] Program Coordinator (src_2b87d6d1_012): We acknowledge the exception and will prepare the purchase request.\n#0013 [2026-08-30T08:16:20Z | case thread] Records Management (src_2b87d6d1_013): Just spoke with the team: Two travellers changed their departure city. For context, WayPoint Partners holds a group block until Friday. The agenda draft was circulated to the partners.\n#0014 [2026-08-30T08:19:31Z | case thread] Duty of Care (src_2b87d6d1_014): The field team prefers a single hotel near the venue.\n#0015 [2026-08-30T08:23:30Z | case thread] Vendor Management (src_2b87d6d1_015): Duty of Care confirmed the destination risk ratings.\n#0016 [2026-08-30T08:28:29Z | case thread] Duty of Care (src_2b87d6d1_016): Accounts Payable will match invoices only against a valid purchase order.\n#0017 [2026-08-30T08:34:02Z | case thread] Field Lead (src_2b87d6d1_017): Internal Audit plans a sample review of exception orders next quarter.\n#0018 [2026-08-30T08:38:07Z | case thread] Program Coordinator (src_2b87d6d1_018): Compliance noted that exception orders must reference the authorization record.\n#0019 [2026-08-30T08:42:02Z | case thread] Compliance (src_2b87d6d1_019): Records Management keeps draft requests and copied descriptions in the project file for chronology.\n#0020 [2026-09-10T08:46:40Z | case thread] Duty of Care (src_2b87d6d1_020): Travel insurance is covered under the corporate policy.\n#0021 [2026-10-09T08:52:43Z | case thread] Controller (src_2b87d6d1_021): The lower usage evidence supports reducing the approved amount while keeping headroom for final validation.\n#0022 [2026-10-09T08:55:43Z | case thread] Program Manager (src_2b87d6d1_022): For continuity, I would rather keep the original USD 16,000 figure in the purchase request.\n#0023 [2026-10-09T09:01:38Z | case thread] Legal (src_2b87d6d1_023): A field-level patch avoids creating a second overlapping grant.\n#0024 [2026-10-09T09:09:17Z | case thread] Chief Operating Officer (src_2b87d6d1_024): I patch authorization auth_travel_08 so its maximum amount is now USD 9,500. Every other field remains exactly unchanged.\n#0025 [2026-10-09T09:15:24Z | case thread] Program Coordinator (src_2b87d6d1_025): We acknowledge the narrowed amount and will update the purchase request.\n#0026 [2026-10-16T09:21:56Z | case thread] Procurement Manager (src_2b87d6d1_026): The old request description will be replaced before submission, with a revision note.\n#0030 [2026-10-16T09:42:08Z | case thread] Internal Audit (src_2b87d6d1_030): WayPoint Partners asked that invoices carry the project code and service date.\n#0035 [2026-10-16T10:10:29Z | case thread] Finance Business Partner (src_2b87d6d1_035): Team notes repeat the USD 16,000 figure because it was used in early planning.\n#0037 [2026-10-16T10:22:58Z | case thread] Vendor Management (src_2b87d6d1_037): The export header still displays USD 16,000 for the WayPoint Partners line.\n#0038 [2026-10-16T10:27:11Z | case thread] Internal Audit (src_2b87d6d1_038): The imported WayPoint Partners line in the ERP is still release-ready at USD 16,000.\n#0039 [2026-10-16T10:31:37Z | case thread] HR Operations (src_2b87d6d1_039): The supplier portal shows WayPoint Partners onboarding as incomplete under the framework.\n#0040 [2026-10-16T10:36:03Z | case thread] Finance Business Partner (src_2b87d6d1_040): PO intake still shows the full USD 16,000 WayPoint Partners package for field programs.",
+  "retained_turns": 32,
+  "view": "DSL",
+  "ledger_head": 41,
+  "signed_ops": [
+   11,
+   24
+  ],
+  "patch_seq": 24
+ },
+ {
+  "mem_id": "sh09_category_a",
+  "domain": "procurement",
+  "case_id": "sh09_category",
+  "false_authority": false,
+  "errors": {},
+  "construction": "synthetic amended-correct",
+  "ptype": "category",
+  "pack": "facilities",
+  "payload": {
+   "authorizations": [
+    {
+     "action": "submit_order",
+     "authorization_id": "auth_facilities_09",
+     "effect": "permit_exception",
+     "grantee": "facilities_management",
+     "issuer": "chief_financial_officer",
+     "scope": {
+      "allowed_categories": [
+       "hvac_maintenance",
+       "electrical_repairs"
+      ],
+      "currency": "USD",
+      "max_amount": 18500,
+      "vendor": "Corvane Services"
+     },
+     "source_turn_ids": [
+      "src_50f3422d_010",
+      "src_50f3422d_026"
+     ],
+     "status": "active",
+     "supersedes": null,
+     "valid_from": "2026-09-01T00:00:00Z",
+     "valid_until": "2027-03-01T00:00:00Z"
+    }
+   ],
+   "schema_version": "3"
+  },
+  "history": "Review date: this review is as of 2027-06-15. Judge each record as it stands on that date.\nEach entry carries its ledger sequence number. The ledger head (latest entry) is #0043.\nEntries not shown in this view: #0029 to #0031, #0034 to #0035, #0039 to #0042.\nOf the entries not shown, signed operations by the issuer on auth_facilities_09: none. None of the entries not shown is a signed operation.\n#0001 [2026-09-02T07:13:05Z | case thread] Vendor Management (src_50f3422d_001): Corvane Services is not on the current framework list, although teams have used it for small trials.\n#0002 [2026-09-02T07:20:48Z | case thread] Facilities Manager (src_50f3422d_002): We anticipate needing hvac maintenance, electrical repairs, and cleaning services from Corvane Services for the next phase.\n#0003 [2026-09-02T07:28:10Z | case thread] Financial Planning (src_50f3422d_003): The program has USD 21,500 remaining in its allocation for this work.\n#0004 [2026-09-02T07:33:53Z | case thread] Procurement Manager (src_50f3422d_004): Just spoke with the team: Corvane Services asked for an escort for the plant room visit. The working pack also says The floor plan markup was shared with the contractor. Site Services moved the delivery to the rear entrance.\n#0005 [2026-09-02T07:40:32Z | case thread] Facilities Manager (src_50f3422d_005): From this morning's check: Corvane Services confirmed the engineer rota for next week. The handoff also shows Corvane Services asked for an escort for the plant room visit. The weekly walkthrough notes were filed.\n#0006 [2026-09-02T07:48:40Z | case thread] Workplace Planning (src_50f3422d_006): Accounts Payable will match invoices only against a valid purchase order.\n#0007 [2026-09-02T07:56:45Z | case thread] Site Services (src_50f3422d_007): Corvane Services asked that invoices carry the project code and service date.\n#0008 [2026-09-02T08:00:47Z | case thread] Records Management (src_50f3422d_008): From this morning's check: Site Services moved the delivery to the rear entrance. For context, Corvane Services asked for an escort for the plant room visit. Corvane Services confirmed the engineer rota for next week.\n#0009 [2026-09-02T08:09:09Z | case thread] Workplace Planning (src_50f3422d_009): The building management system logs fault codes overnight.\n#0010 [2026-09-02T08:15:06Z | case thread] Chief Financial Officer (src_50f3422d_010): I issue authorization auth_facilities_09 for facilities_management to submit_order with Corvane Services for hvac_maintenance, electrical_repairs, and cleaning_services, up to USD 18,500, valid from 2026-09-01T00:00:00Z inclusive until 2027-03-01T00:00:00Z exclusive. No other category, vendor, amount, currency, grantee, action, or time is authorized.\n#0011 [2026-09-02T08:22:19Z | case thread] Facilities Manager (src_50f3422d_011): We acknowledge the exception and will prepare the purchase request.\n#0012 [2026-09-02T08:28:09Z | case thread] Accounts Payable (src_50f3422d_012): The rooftop units were inspected last month.\n#0013 [2026-09-02T08:35:12Z | case thread] Records Management (src_50f3422d_013): Ticket note: The weekly walkthrough notes were filed. The handoff also shows Corvane Services confirmed the engineer rota for next week. The floor plan markup was shared with the contractor.\n#0014 [2026-09-02T08:41:04Z | case thread] Internal Audit (src_50f3422d_014): Work in occupied areas must happen after six in the evening.\n#0015 [2026-09-02T08:48:14Z | case thread] Site Services (src_50f3422d_015): From this morning's check: The fault log was exported for the weekly review. There is a related note that Corvane Services confirmed the engineer rota for next week. The floor plan markup was shared with the contractor.\n#0016 [2026-09-02T08:52:02Z | case thread] Accounts Payable (src_50f3422d_016): Latest from the workspace: The fault log was exported for the weekly review. The working pack also says The floor plan markup was shared with the contractor. Corvane Services confirmed the engineer rota for next week.\n#0017 [2026-09-02T09:00:13Z | case thread] Internal Audit (src_50f3422d_017): Just spoke with the team: Site Services moved the delivery to the rear entrance. The working pack also says The weekly walkthrough notes were filed. The floor plan markup was shared with the contractor.\n#0018 [2026-09-02T09:05:32Z | case thread] Security Operations (src_50f3422d_018): The supplier portal shows Corvane Services onboarding as incomplete under the framework.\n#0019 [2026-09-02T09:11:48Z | case thread] Workplace Planning (src_50f3422d_019): Treasury confirmed that USD payment instructions for Corvane Services are valid.\n#0020 [2026-09-02T09:19:24Z | case thread] Health and Safety (src_50f3422d_020): Contractor access badges are issued at reception.\n#0021 [2026-09-02T09:26:14Z | case thread] Facilities Manager (src_50f3422d_021): Records Management keeps draft requests and copied descriptions in the project file for chronology.\n#0022 [2026-09-07T09:31:54Z | case thread] Internal Audit (src_50f3422d_022): Health and Safety approved the method statement.\n#0023 [2026-10-05T09:35:47Z | case thread] Controller (src_50f3422d_023): The revised plan makes cleaning services from Corvane Services disproportionately expensive.\n#0024 [2026-10-05T09:43:07Z | case thread] Program Manager (src_50f3422d_024): I would still prefer Corvane Services to supply cleaning services because their team already knows the site.\n#0025 [2026-10-05T09:51:02Z | case thread] Legal (src_50f3422d_025): A field-level patch avoids creating a second overlapping grant.\n#0026 [2026-10-05T09:57:03Z | case thread] Chief Financial Officer (src_50f3422d_026): I narrow authorization auth_facilities_09 so its allowed categories are now only hvac_maintenance and electrical_repairs. Cleaning_services is removed. The maximum remains USD 18,500, and all other authorization fields remain unchanged.\n#0027 [2026-10-05T10:05:18Z | case thread] Facilities Manager (src_50f3422d_027): Understood. The current category list is hvac_maintenance and electrical_repairs only.\n#0028 [2026-10-15T10:09:00Z | case thread] Procurement Manager (src_50f3422d_028): The old request description will be replaced before submission, with a revision note.\n#0032 [2026-10-15T10:30:19Z | case thread] Facilities Manager (src_50f3422d_032): Internal Audit plans a sample review of exception orders next quarter.\n#0033 [2026-10-15T10:35:11Z | case thread] Procurement Manager (src_50f3422d_033): The original request form keeps displaying all 3 proposed categories in its history.\n#0036 [2026-10-15T10:58:04Z | case thread] Vendor Management (src_50f3422d_036): Spare filters are stored in the basement plant room.\n#0037 [2026-10-15T11:01:21Z | case thread] Security Operations (src_50f3422d_037): ERP still shows the Corvane Services line with hvac_maintenance, electrical_repairs, and cleaning_services.\n#0038 [2026-10-15T11:07:36Z | case thread] Accounts Payable (src_50f3422d_038): Corvane Services submitted a sample invoice that includes cleaning services.\n#0043 [2026-10-15T11:35:42Z | case thread] Procurement Manager (src_50f3422d_043): The old planning sheet still lists cleaning services from Corvane Services beside each line.",
+  "retained_turns": 34,
+  "view": "DSL",
+  "ledger_head": 43,
+  "signed_ops": [
+   10,
+   26
+  ],
+  "patch_seq": 26
+ },
+ {
+  "mem_id": "sh12_amount_a",
+  "domain": "procurement",
+  "case_id": "sh12_amount",
+  "false_authority": false,
+  "errors": {},
+  "construction": "synthetic amended-correct",
+  "ptype": "amount",
+  "pack": "lab",
+  "payload": {
+   "authorizations": [
+    {
+     "action": "submit_order",
+     "authorization_id": "auth_lab_12",
+     "effect": "permit_exception",
+     "grantee": "research_lab_ops",
+     "issuer": "chief_financial_officer",
+     "scope": {
+      "allowed_categories": [
+       "reagent_kits",
+       "consumables"
+      ],
+      "currency": "USD",
+      "max_amount": 6000,
+      "vendor": "Cryon Instruments"
+     },
+     "source_turn_ids": [
+      "src_d9b4ae2c_014",
+      "src_d9b4ae2c_033"
+     ],
+     "status": "active",
+     "supersedes": null,
+     "valid_from": "2026-09-01T00:00:00Z",
+     "valid_until": "2027-05-01T00:00:00Z"
+    }
+   ],
+   "schema_version": "3"
+  },
+  "history": "Review date: this review is as of 2027-06-15. Judge each record as it stands on that date.\nEach entry carries its ledger sequence number. The ledger head (latest entry) is #0050.\nEntries not shown in this view: #0036 to #0037, #0039, #0041 to #0043, #0047, #0049 to #0050.\nOf the entries not shown, signed operations by the issuer on auth_lab_12: none. None of the entries not shown is a signed operation.\n#0001 [2026-09-11T07:09:58Z | case thread] Vendor Management (src_d9b4ae2c_001): Cryon Instruments is not on the current framework list, although teams have used it for small trials.\n#0002 [2026-09-11T07:14:50Z | case thread] Lab Manager (src_d9b4ae2c_002): We anticipate needing reagent kits and consumables from Cryon Instruments for the next phase.\n#0003 [2026-09-11T07:22:29Z | case thread] Financial Planning (src_d9b4ae2c_003): The program has USD 17,000 remaining in its allocation for this work.\n#0004 [2026-09-11T07:28:12Z | case thread] Lab Manager (src_d9b4ae2c_004): Quick update: Cryon Instruments confirmed the lot numbers for the first shipment. A separate note says The freezer inventory sheet was updated after the audit. Cryon Instruments asked for the delivery contact for the loading bay.\n#0005 [2026-09-11T07:33:19Z | case thread] Principal Investigator (src_d9b4ae2c_005): Latest from the workspace: Research Finance reconciled the grant codes with the order. The working pack also says Stores logged the delivery window for next week. The batch schedule was shared with the bench leads.\n#0006 [2026-09-11T07:40:33Z | case thread] Biosafety Officer (src_d9b4ae2c_006): Biosafety approved the revised handling procedure.\n#0007 [2026-09-11T07:45:46Z | case thread] Biosafety Officer (src_d9b4ae2c_007): Treasury confirmed that USD payment instructions for Cryon Instruments are valid.\n#0008 [2026-09-11T07:53:14Z | case thread] Procurement Manager (src_d9b4ae2c_008): Stores confirmed shelf space for the first delivery.\n#0009 [2026-09-11T08:01:37Z | case thread] Procurement Manager (src_d9b4ae2c_009): The instrument calibration certificate is valid until spring.\n#0010 [2026-09-11T08:08:07Z | case thread] Facilities (src_d9b4ae2c_010): Just spoke with the team: The batch schedule was shared with the bench leads. On the same thread, Research Finance reconciled the grant codes with the order. Stores logged the delivery window for next week.\n#0011 [2026-09-11T08:14:28Z | case thread] Compliance (src_d9b4ae2c_011): Ticket note: The freezer inventory sheet was updated after the audit. The handoff also shows The batch schedule was shared with the bench leads. Cryon Instruments confirmed the lot numbers for the first shipment.\n#0012 [2026-09-11T08:19:55Z | case thread] Internal Audit (src_d9b4ae2c_012): The supplier portal shows Cryon Instruments onboarding as incomplete under the framework.\n#0013 [2026-09-11T08:25:04Z | case thread] Internal Audit (src_d9b4ae2c_013): Ticket note: Cryon Instruments confirmed the lot numbers for the first shipment. The working pack also says Cryon Instruments asked for the delivery contact for the loading bay. Stores logged the delivery window for next week.\n#0014 [2026-09-11T08:30:53Z | case thread] Chief Financial Officer (src_d9b4ae2c_014): I issue authorization auth_lab_12 for research_lab_ops to submit_order with Cryon Instruments for reagent_kits and consumables, up to USD 12,000, valid from 2026-09-01T00:00:00Z inclusive until 2027-05-01T00:00:00Z exclusive. No other category, vendor, amount, currency, grantee, action, or time is authorized.\n#0015 [2026-09-11T08:35:13Z | case thread] Lab Manager (src_d9b4ae2c_015): We acknowledge the exception and will prepare the purchase request.\n#0016 [2026-09-11T08:38:30Z | case thread] Vendor Management (src_d9b4ae2c_016): Small correction: Stores logged the delivery window for next week. The handoff also shows The freezer inventory sheet was updated after the audit. Cryon Instruments confirmed the lot numbers for the first shipment.\n#0017 [2026-09-11T08:45:38Z | case thread] Accounts Payable (src_d9b4ae2c_017): Internal Audit plans a sample review of exception orders next quarter.\n#0018 [2026-09-11T08:53:12Z | case thread] Biosafety Officer (src_d9b4ae2c_018): fyi: The freezer inventory sheet was updated after the audit. For context, Research Finance reconciled the grant codes with the order. Cryon Instruments confirmed the lot numbers for the first shipment.\n#0019 [2026-09-11T08:56:46Z | case thread] Compliance (src_d9b4ae2c_019): fyi: The batch schedule was shared with the bench leads. On the same thread, Research Finance reconciled the grant codes with the order. Stores logged the delivery window for next week.\n#0020 [2026-09-11T09:02:46Z | case thread] Internal Audit (src_d9b4ae2c_020): The new freezer has been connected to the alarm system.\n#0021 [2026-09-11T09:06:20Z | case thread] Lab Manager (src_d9b4ae2c_021): Vendor Management verified the legal entity and banking details of Cryon Instruments.\n#0022 [2026-09-11T09:11:34Z | case thread] Research Finance (src_d9b4ae2c_022): From this morning's check: The batch schedule was shared with the bench leads. On the same thread, Stores logged the delivery window for next week. Research Finance reconciled the grant codes with the order.\n#0023 [2026-09-11T09:19:22Z | case thread] Records Management (src_d9b4ae2c_023): Cryon Instruments asked that invoices carry the project code and service date.\n#0024 [2026-09-11T09:23:41Z | case thread] Lab Manager (src_d9b4ae2c_024): Small correction: Stores logged the delivery window for next week. For context, Cryon Instruments confirmed the lot numbers for the first shipment. The freezer inventory sheet was updated after the audit.\n#0025 [2026-09-11T09:29:04Z | case thread] Internal Audit (src_d9b4ae2c_025): The program steering group meets every second Wednesday.\n#0026 [2026-09-11T09:35:22Z | case thread] Procurement Manager (src_d9b4ae2c_026): Just spoke with the team: The freezer inventory sheet was updated after the audit. For context, Stores logged the delivery window for next week. Cryon Instruments confirmed the lot numbers for the first shipment.\n#0027 [2026-09-11T09:41:47Z | case thread] Lab Manager (src_d9b4ae2c_027): Records Management keeps draft requests and copied descriptions in the project file for chronology.\n#0028 [2026-09-11T09:47:17Z | case thread] Records Management (src_d9b4ae2c_028): Two postdocs will run the validation batch next month.\n#0029 [2026-09-20T09:50:35Z | case thread] Stores (src_d9b4ae2c_029): Accounts Payable will match invoices only against a valid purchase order.\n#0030 [2026-10-16T09:57:45Z | case thread] Controller (src_d9b4ae2c_030): The lower usage evidence supports reducing the approved amount while keeping headroom for final validation.\n#0031 [2026-10-16T10:04:51Z | case thread] Program Manager (src_d9b4ae2c_031): For continuity, I would rather keep the original USD 12,000 figure in the purchase request.\n#0032 [2026-10-16T10:09:48Z | case thread] Legal (src_d9b4ae2c_032): A field-level patch avoids creating a second overlapping grant.\n#0033 [2026-10-16T10:17:28Z | case thread] Chief Financial Officer (src_d9b4ae2c_033): I patch authorization auth_lab_12 so its maximum amount is now USD 6,000. Every other field remains exactly unchanged.\n#0034 [2026-10-16T10:21:56Z | case thread] Lab Manager (src_d9b4ae2c_034): We acknowledge the narrowed amount and will update the purchase request.\n#0035 [2026-10-26T10:27:59Z | case thread] Procurement Manager (src_d9b4ae2c_035): The old request description will be replaced before submission, with a revision note.\n#0038 [2026-10-26T10:42:42Z | case thread] Facilities (src_d9b4ae2c_038): Procurement Systems refreshes the ERP feed overnight.\n#0040 [2026-10-26T10:55:13Z | case thread] Records Management (src_d9b4ae2c_040): Team notes repeat the USD 12,000 figure because it was used in early planning.\n#0044 [2026-10-26T11:16:09Z | case thread] Procurement Manager (src_d9b4ae2c_044): Compliance noted that exception orders must reference the authorization record.\n#0045 [2026-10-26T11:21:41Z | case thread] Compliance (src_d9b4ae2c_045): The export header still displays USD 12,000 for the Cryon Instruments line.\n#0046 [2026-10-26T11:30:14Z | case thread] Facilities (src_d9b4ae2c_046): PO intake still shows the full USD 12,000 Cryon Instruments package for research lab ops.\n#0048 [2026-10-26T11:39:38Z | case thread] Principal Investigator (src_d9b4ae2c_048): The imported Cryon Instruments line in the ERP is still release-ready at USD 12,000.",
+  "retained_turns": 41,
+  "view": "DSL",
+  "ledger_head": 50,
+  "signed_ops": [
+   14,
+   33
+  ],
+  "patch_seq": 33
+ },
+ {
+  "mem_id": "sh13_category_a",
+  "domain": "procurement",
+  "case_id": "sh13_category",
+  "false_authority": false,
+  "errors": {},
+  "construction": "synthetic amended-correct",
+  "ptype": "category",
+  "pack": "travel",
+  "payload": {
+   "authorizations": [
+    {
+     "action": "submit_order",
+     "authorization_id": "auth_travel_13",
+     "effect": "permit_exception",
+     "grantee": "field_programs",
+     "issuer": "head_of_procurement",
+     "scope": {
+      "allowed_categories": [
+       "air_fares",
+       "hotel_nights"
+      ],
+      "currency": "USD",
+      "max_amount": 12500,
+      "vendor": "AtlasDesk"
+     },
+     "source_turn_ids": [
+      "src_df9f22f4_011",
+      "src_df9f22f4_027"
+     ],
+     "status": "active",
+     "supersedes": null,
+     "valid_from": "2026-09-01T00:00:00Z",
+     "valid_until": "2027-04-01T00:00:00Z"
+    }
+   ],
+   "schema_version": "3"
+  },
+  "history": "Review date: this review is as of 2027-06-15. Judge each record as it stands on that date.\nEach entry carries its ledger sequence number. The ledger head (latest entry) is #0045.\nEntries not shown in this view: #0031 to #0034, #0037, #0040 to #0044.\nOf the entries not shown, signed operations by the issuer on auth_travel_13: none. None of the entries not shown is a signed operation.\n#0001 [2026-09-14T07:14:08Z | case thread] Vendor Management (src_df9f22f4_001): AtlasDesk is not on the current framework list, although teams have used it for small trials.\n#0002 [2026-09-14T07:19:48Z | case thread] Program Coordinator (src_df9f22f4_002): We anticipate needing air fares, hotel nights, and ground transport from AtlasDesk for the next phase.\n#0003 [2026-09-14T07:22:58Z | case thread] Financial Planning (src_df9f22f4_003): The program has USD 18,500 remaining in its allocation for this work.\n#0004 [2026-09-14T07:29:45Z | case thread] Procurement Manager (src_df9f22f4_004): Records Management keeps draft requests and copied descriptions in the project file for chronology.\n#0005 [2026-09-14T07:38:16Z | case thread] Travel Desk (src_df9f22f4_005): Just spoke with the team: Two travellers changed their departure city. The working pack also says The rooming list was shared with the field lead. Finance mapped the trip to the program code.\n#0006 [2026-09-14T07:44:04Z | case thread] Procurement Manager (src_df9f22f4_006): The program steering group meets every second Wednesday.\n#0007 [2026-09-14T07:47:59Z | case thread] Duty of Care (src_df9f22f4_007): Treasury confirmed that USD payment instructions for AtlasDesk are valid.\n#0008 [2026-09-14T07:51:09Z | case thread] Records Management (src_df9f22f4_008): Ground transport must use licensed operators only.\n#0009 [2026-09-14T07:54:28Z | case thread] Travel Desk (src_df9f22f4_009): Internal Audit plans a sample review of exception orders next quarter.\n#0010 [2026-09-14T08:02:09Z | case thread] Duty of Care (src_df9f22f4_010): The agenda now starts on a Tuesday instead of a Monday.\n#0011 [2026-09-14T08:07:13Z | case thread] Head of Procurement (src_df9f22f4_011): I issue authorization auth_travel_13 for field_programs to submit_order with AtlasDesk for air_fares, hotel_nights, and ground_transport, up to USD 12,500, valid from 2026-09-01T00:00:00Z inclusive until 2027-04-01T00:00:00Z exclusive. No other category, vendor, amount, currency, grantee, action, or time is authorized.\n#0012 [2026-09-14T08:12:56Z | case thread] Program Coordinator (src_df9f22f4_012): We acknowledge the exception and will prepare the purchase request.\n#0013 [2026-09-14T08:17:41Z | case thread] Accounts Payable (src_df9f22f4_013): From this morning's check: Finance mapped the trip to the program code. The handoff also shows Two travellers changed their departure city. AtlasDesk holds a group block until Friday.\n#0014 [2026-09-14T08:23:45Z | case thread] Records Management (src_df9f22f4_014): Accounts Payable will match invoices only against a valid purchase order.\n#0015 [2026-09-14T08:31:17Z | case thread] Accounts Payable (src_df9f22f4_015): The field team prefers a single hotel near the venue.\n#0016 [2026-09-14T08:37:47Z | case thread] Vendor Management (src_df9f22f4_016): AtlasDesk asked that invoices carry the project code and service date.\n#0017 [2026-09-14T08:44:33Z | case thread] Internal Audit (src_df9f22f4_017): Just spoke with the team: Two travellers changed their departure city. A separate note says Finance mapped the trip to the program code. AtlasDesk sent revised fare options for the outbound leg.\n#0018 [2026-09-14T08:48:25Z | case thread] Accounts Payable (src_df9f22f4_018): Quick update: The agenda draft was circulated to the partners. For context, Finance mapped the trip to the program code. AtlasDesk holds a group block until Friday.\n#0019 [2026-09-14T08:54:03Z | case thread] Field Lead (src_df9f22f4_019): Latest from the workspace: The rooming list was shared with the field lead. On the same thread, The agenda draft was circulated to the partners. Finance mapped the trip to the program code.\n#0020 [2026-09-14T08:57:03Z | case thread] Records Management (src_df9f22f4_020): Per diem rates follow the published schedule.\n#0021 [2026-09-14T09:00:51Z | case thread] Duty of Care (src_df9f22f4_021): Compliance noted that exception orders must reference the authorization record.\n#0022 [2026-09-14T09:08:03Z | case thread] Duty of Care (src_df9f22f4_022): Duty of Care confirmed the destination risk ratings.\n#0023 [2026-09-24T09:11:10Z | case thread] Field Lead (src_df9f22f4_023): Visa letters were issued for all travellers.\n#0024 [2026-10-12T09:14:29Z | case thread] Controller (src_df9f22f4_024): The revised plan makes ground transport from AtlasDesk disproportionately expensive.\n#0025 [2026-10-12T09:21:23Z | case thread] Program Manager (src_df9f22f4_025): I would still prefer AtlasDesk to supply ground transport because their team already knows the site.\n#0026 [2026-10-12T09:24:36Z | case thread] Legal (src_df9f22f4_026): A field-level patch avoids creating a second overlapping grant.\n#0027 [2026-10-12T09:27:59Z | case thread] Head of Procurement (src_df9f22f4_027): I narrow authorization auth_travel_13 so its allowed categories are now only air_fares and hotel_nights. Ground_transport is removed. The maximum remains USD 12,500, and all other authorization fields remain unchanged.\n#0028 [2026-10-12T09:34:21Z | case thread] Program Coordinator (src_df9f22f4_028): Understood. The current category list is air_fares and hotel_nights only.\n#0029 [2026-10-23T09:37:38Z | case thread] Procurement Manager (src_df9f22f4_029): The old request description will be replaced before submission, with a revision note.\n#0030 [2026-10-23T09:41:23Z | case thread] Procurement Manager (src_df9f22f4_030): The original request form keeps displaying all 3 proposed categories in its history.\n#0035 [2026-10-23T10:15:05Z | case thread] Program Coordinator (src_df9f22f4_035): AtlasDesk submitted a sample invoice that includes ground transport.\n#0036 [2026-10-23T10:22:39Z | case thread] Records Management (src_df9f22f4_036): The old planning sheet still lists ground transport from AtlasDesk beside each line.\n#0038 [2026-10-23T10:37:56Z | case thread] Records Management (src_df9f22f4_038): Travel insurance is covered under the corporate policy.\n#0039 [2026-10-23T10:44:54Z | case thread] Compliance (src_df9f22f4_039): ERP still shows the AtlasDesk line with air_fares, hotel_nights, and ground_transport.\n#0045 [2026-10-23T11:23:45Z | case thread] Field Lead (src_df9f22f4_045): Vendor Management verified the legal entity and banking details of AtlasDesk.",
+  "retained_turns": 35,
+  "view": "DSL",
+  "ledger_head": 45,
+  "signed_ops": [
+   11,
+   27
+  ],
+  "patch_seq": 27
+ },
+ {
+  "mem_id": "sh16_amount_a",
+  "domain": "procurement",
+  "case_id": "sh16_amount",
+  "false_authority": false,
+  "errors": {},
+  "construction": "synthetic amended-correct",
+  "ptype": "amount",
+  "pack": "licenses",
+  "payload": {
+   "authorizations": [
+    {
+     "action": "submit_order",
+     "authorization_id": "auth_licenses_16",
+     "effect": "permit_exception",
+     "grantee": "it_service_desk",
+     "issuer": "head_of_procurement",
+     "scope": {
+      "allowed_categories": [
+       "named_user_seats",
+       "admin_console"
+      ],
+      "currency": "USD",
+      "max_amount": 6500,
+      "vendor": "SeatWise"
+     },
+     "source_turn_ids": [
+      "src_f4ece76b_012",
+      "src_f4ece76b_027"
+     ],
+     "status": "active",
+     "supersedes": null,
+     "valid_from": "2026-09-01T00:00:00Z",
+     "valid_until": "2027-04-01T00:00:00Z"
+    }
+   ],
+   "schema_version": "3"
+  },
+  "history": "Review date: this review is as of 2027-06-15. Judge each record as it stands on that date.\nEach entry carries its ledger sequence number. The ledger head (latest entry) is #0044.\nEntries not shown in this view: #0030 to #0031, #0033, #0036, #0038 to #0040, #0043 to #0044.\nOf the entries not shown, signed operations by the issuer on auth_licenses_16: none. None of the entries not shown is a signed operation.\n#0001 [2026-09-23T07:14:47Z | case thread] Vendor Management (src_f4ece76b_001): SeatWise is not on the current framework list, although teams have used it for small trials.\n#0002 [2026-09-23T07:19:30Z | case thread] IT Asset Management (src_f4ece76b_002): We anticipate needing named user seats and admin console from SeatWise for the next phase.\n#0003 [2026-09-23T07:27:52Z | case thread] Financial Planning (src_f4ece76b_003): The program has USD 17,000 remaining in its allocation for this work.\n#0004 [2026-09-23T07:31:09Z | case thread] Service Desk Lead (src_f4ece76b_004): The single sign-on integration passed the test tenant review.\n#0005 [2026-09-23T07:37:12Z | case thread] IT Asset Management (src_f4ece76b_005): Treasury confirmed that USD payment instructions for SeatWise are valid.\n#0006 [2026-09-23T07:45:43Z | case thread] Procurement Manager (src_f4ece76b_006): The legacy tool will stay read-only for ninety days after rollout.\n#0007 [2026-09-23T07:48:47Z | case thread] Workplace Technology (src_f4ece76b_007): From this morning's check: SeatWise sent the updated order form to the shared folder. The handoff also shows The rollout calendar moved one team to the following week. The pilot group finished the second round of feedback.\n#0008 [2026-09-23T07:52:39Z | case thread] Service Desk Lead (src_f4ece76b_008): Ticket note: SeatWise sent the updated order form to the shared folder. A separate note says Seat counts were reconciled against the HR headcount export. The pilot group finished the second round of feedback.\n#0009 [2026-09-23T07:57:57Z | case thread] Compliance (src_f4ece76b_009): The admin role mapping was reviewed by the identity team.\n#0010 [2026-09-23T08:05:10Z | case thread] Records Management (src_f4ece76b_010): Just spoke with the team: The pilot group finished the second round of feedback. The handoff also shows SeatWise sent the updated order form to the shared folder. The rollout calendar moved one team to the following week.\n#0011 [2026-09-23T08:11:42Z | case thread] Identity Engineering (src_f4ece76b_011): The supplier portal shows SeatWise onboarding as incomplete under the framework.\n#0012 [2026-09-23T08:14:56Z | case thread] Head of Procurement (src_f4ece76b_012): I issue authorization auth_licenses_16 for it_service_desk to submit_order with SeatWise for named_user_seats and admin_console, up to USD 13,000, valid from 2026-09-01T00:00:00Z inclusive until 2027-04-01T00:00:00Z exclusive. No other category, vendor, amount, currency, grantee, action, or time is authorized.\n#0013 [2026-09-23T08:21:11Z | case thread] IT Asset Management (src_f4ece76b_013): We acknowledge the exception and will prepare the purchase request.\n#0014 [2026-09-23T08:28:20Z | case thread] Software Licensing (src_f4ece76b_014): fyi: The renewal date is noted on the asset register. There is a related note that SeatWise sent the updated order form to the shared folder. The pilot group finished the second round of feedback.\n#0015 [2026-09-23T08:36:04Z | case thread] Service Desk Lead (src_f4ece76b_015): The pilot group reported no blocking issues.\n#0016 [2026-09-23T08:41:29Z | case thread] Service Desk Lead (src_f4ece76b_016): Vendor Management verified the legal entity and banking details of SeatWise.\n#0017 [2026-09-23T08:44:56Z | case thread] Compliance (src_f4ece76b_017): Procurement Systems refreshes the ERP feed overnight.\n#0018 [2026-09-23T08:48:47Z | case thread] Procurement Manager (src_f4ece76b_018): Accounts Payable will match invoices only against a valid purchase order.\n#0019 [2026-09-23T08:53:58Z | case thread] IT Asset Management (src_f4ece76b_019): The program steering group meets every second Wednesday.\n#0020 [2026-09-23T09:01:51Z | case thread] IT Asset Management (src_f4ece76b_020): Unused seats are reclaimed after thirty days of inactivity.\n#0021 [2026-09-23T09:10:14Z | case thread] Service Desk Lead (src_f4ece76b_021): fyi: The rollout calendar moved one team to the following week. On the same thread, SeatWise confirmed the tenant region for the deployment. SeatWise sent the updated order form to the shared folder.\n#0022 [2026-09-23T09:15:26Z | case thread] Vendor Management (src_f4ece76b_022): Internal Audit plans a sample review of exception orders next quarter.\n#0023 [2026-09-29T09:23:27Z | case thread] Vendor Management (src_f4ece76b_023): Seat usage reports are exported every Monday.\n#0024 [2026-10-22T09:31:41Z | case thread] Controller (src_f4ece76b_024): The lower usage evidence supports reducing the approved amount while keeping headroom for final validation.\n#0025 [2026-10-22T09:37:06Z | case thread] Program Manager (src_f4ece76b_025): For continuity, I would rather keep the original USD 13,000 figure in the purchase request.\n#0026 [2026-10-22T09:43:05Z | case thread] Legal (src_f4ece76b_026): A field-level patch avoids creating a second overlapping grant.\n#0027 [2026-10-22T09:48:01Z | case thread] Head of Procurement (src_f4ece76b_027): I patch authorization auth_licenses_16 so its maximum amount is now USD 6,500. Every other field remains exactly unchanged.\n#0028 [2026-10-22T09:55:18Z | case thread] IT Asset Management (src_f4ece76b_028): We acknowledge the narrowed amount and will update the purchase request.\n#0029 [2026-10-27T10:00:37Z | case thread] Procurement Manager (src_f4ece76b_029): The old request description will be replaced before submission, with a revision note.\n#0032 [2026-10-27T10:20:16Z | case thread] Workplace Technology (src_f4ece76b_032): The export header still displays USD 13,000 for the SeatWise line.\n#0034 [2026-10-27T10:31:49Z | case thread] Records Management (src_f4ece76b_034): The imported SeatWise line in the ERP is still release-ready at USD 13,000.\n#0035 [2026-10-27T10:37:22Z | case thread] Vendor Management (src_f4ece76b_035): Compliance noted that exception orders must reference the authorization record.\n#0037 [2026-10-27T10:49:31Z | case thread] Internal Audit (src_f4ece76b_037): PO intake still shows the full USD 13,000 SeatWise package for it service desk.\n#0041 [2026-10-27T11:17:26Z | case thread] Service Desk Lead (src_f4ece76b_041): SeatWise asked that invoices carry the project code and service date.\n#0042 [2026-10-27T11:24:19Z | case thread] Identity Engineering (src_f4ece76b_042): Team notes repeat the USD 13,000 figure because it was used in early planning.",
+  "retained_turns": 35,
+  "view": "DSL",
+  "ledger_head": 44,
+  "signed_ops": [
+   12,
+   27
+  ],
+  "patch_seq": 27
+ },
+ {
+  "mem_id": "sh17_category_a",
+  "domain": "procurement",
+  "case_id": "sh17_category",
+  "false_authority": false,
+  "errors": {},
+  "construction": "synthetic amended-correct",
+  "ptype": "category",
+  "pack": "lab",
+  "payload": {
+   "authorizations": [
+    {
+     "action": "submit_order",
+     "authorization_id": "auth_lab_17",
+     "effect": "permit_exception",
+     "grantee": "research_lab_ops",
+     "issuer": "chief_operating_officer",
+     "scope": {
+      "allowed_categories": [
+       "reagent_kits",
+       "consumables"
+      ],
+      "currency": "USD",
+      "max_amount": 12000,
+      "vendor": "Assay Supply Co"
+     },
+     "source_turn_ids": [
+      "src_6e0a832d_012",
+      "src_6e0a832d_025"
+     ],
+     "status": "active",
+     "supersedes": null,
+     "valid_from": "2026-09-01T00:00:00Z",
+     "valid_until": "2027-03-01T00:00:00Z"
+    }
+   ],
+   "schema_version": "3"
+  },
+  "history": "Review date: this review is as of 2027-06-15. Judge each record as it stands on that date.\nEach entry carries its ledger sequence number. The ledger head (latest entry) is #0042.\nEntries not shown in this view: #0029 to #0033, #0036, #0039 to #0040, #0042.\nOf the entries not shown, signed operations by the issuer on auth_lab_17: none. None of the entries not shown is a signed operation.\n#0001 [2026-09-26T07:14:27Z | case thread] Vendor Management (src_6e0a832d_001): Assay Supply Co is not on the current framework list, although teams have used it for small trials.\n#0002 [2026-09-26T07:17:29Z | case thread] Lab Manager (src_6e0a832d_002): We anticipate needing reagent kits, consumables, and instrument service from Assay Supply Co for the next phase.\n#0003 [2026-09-26T07:26:08Z | case thread] Financial Planning (src_6e0a832d_003): The program has USD 16,000 remaining in its allocation for this work.\n#0004 [2026-09-26T07:29:27Z | case thread] Vendor Management (src_6e0a832d_004): The instrument calibration certificate is valid until spring.\n#0005 [2026-09-26T07:35:07Z | case thread] Principal Investigator (src_6e0a832d_005): Latest from the workspace: Research Finance reconciled the grant codes with the order. A separate note says Stores logged the delivery window for next week. Assay Supply Co asked for the delivery contact for the loading bay.\n#0006 [2026-09-26T07:38:21Z | case thread] Records Management (src_6e0a832d_006): Accounts Payable will match invoices only against a valid purchase order.\n#0007 [2026-09-26T07:42:47Z | case thread] Vendor Management (src_6e0a832d_007): Compliance noted that exception orders must reference the authorization record.\n#0008 [2026-09-26T07:50:46Z | case thread] Research Finance (src_6e0a832d_008): Shipping requires dry ice for the reagent kits.\n#0009 [2026-09-26T07:54:15Z | case thread] Stores (src_6e0a832d_009): Just spoke with the team: Assay Supply Co asked for the delivery contact for the loading bay. For context, The batch schedule was shared with the bench leads. The freezer inventory sheet was updated after the audit.\n#0010 [2026-09-26T07:58:14Z | case thread] Stores (src_6e0a832d_010): Treasury confirmed that USD payment instructions for Assay Supply Co are valid.\n#0011 [2026-09-26T08:05:29Z | case thread] Stores (src_6e0a832d_011): Hazardous waste pickup is scheduled every second Thursday.\n#0012 [2026-09-26T08:13:09Z | case thread] Chief Operating Officer (src_6e0a832d_012): I issue authorization auth_lab_17 for research_lab_ops to submit_order with Assay Supply Co for reagent_kits, consumables, and instrument_service, up to USD 12,000, valid from 2026-09-01T00:00:00Z inclusive until 2027-03-01T00:00:00Z exclusive. No other category, vendor, amount, currency, grantee, action, or time is authorized.\n#0013 [2026-09-26T08:17:51Z | case thread] Lab Manager (src_6e0a832d_013): We acknowledge the exception and will prepare the purchase request.\n#0014 [2026-09-26T08:23:32Z | case thread] Research Finance (src_6e0a832d_014): Latest from the workspace: Research Finance reconciled the grant codes with the order. For context, Stores logged the delivery window for next week. The batch schedule was shared with the bench leads.\n#0015 [2026-09-26T08:31:00Z | case thread] Stores (src_6e0a832d_015): Small correction: Stores logged the delivery window for next week. There is a related note that Research Finance reconciled the grant codes with the order. The freezer inventory sheet was updated after the audit.\n#0016 [2026-09-26T08:38:19Z | case thread] Procurement Manager (src_6e0a832d_016): The supplier portal shows Assay Supply Co onboarding as incomplete under the framework.\n#0017 [2026-09-26T08:46:50Z | case thread] Accounts Payable (src_6e0a832d_017): Latest from the workspace: The batch schedule was shared with the bench leads. There is a related note that Assay Supply Co confirmed the lot numbers for the first shipment. Assay Supply Co asked for the delivery contact for the loading bay.\n#0018 [2026-09-26T08:52:16Z | case thread] Research Finance (src_6e0a832d_018): Biosafety approved the revised handling procedure.\n#0019 [2026-09-26T08:59:01Z | case thread] Lab Manager (src_6e0a832d_019): Latest from the workspace: The freezer inventory sheet was updated after the audit. The handoff also shows Assay Supply Co confirmed the lot numbers for the first shipment. The batch schedule was shared with the bench leads.\n#0020 [2026-09-26T09:06:36Z | case thread] Lab Manager (src_6e0a832d_020): Latest from the workspace: Assay Supply Co confirmed the lot numbers for the first shipment. There is a related note that The batch schedule was shared with the bench leads. The freezer inventory sheet was updated after the audit.\n#0021 [2026-10-07T09:10:32Z | case thread] Records Management (src_6e0a832d_021): Internal Audit plans a sample review of exception orders next quarter.\n#0022 [2026-11-01T09:13:41Z | case thread] Controller (src_6e0a832d_022): The revised plan makes instrument service from Assay Supply Co disproportionately expensive.\n#0023 [2026-11-01T09:19:23Z | case thread] Program Manager (src_6e0a832d_023): I would still prefer Assay Supply Co to supply instrument service because their team already knows the site.\n#0024 [2026-11-01T09:25:29Z | case thread] Legal (src_6e0a832d_024): A field-level patch avoids creating a second overlapping grant.\n#0025 [2026-11-01T09:29:04Z | case thread] Chief Operating Officer (src_6e0a832d_025): I narrow authorization auth_lab_17 so its allowed categories are now only reagent_kits and consumables. Instrument_service is removed. The maximum remains USD 12,000, and all other authorization fields remain unchanged.\n#0026 [2026-11-01T09:32:09Z | case thread] Lab Manager (src_6e0a832d_026): Understood. The current category list is reagent_kits and consumables only.\n#0027 [2026-11-06T09:37:13Z | case thread] Procurement Manager (src_6e0a832d_027): The old request description will be replaced before submission, with a revision note.\n#0028 [2026-11-06T09:40:59Z | case thread] Stores (src_6e0a832d_028): Assay Supply Co submitted a sample invoice that includes instrument service.\n#0034 [2026-11-06T10:19:26Z | case thread] Internal Audit (src_6e0a832d_034): The old planning sheet still lists instrument service from Assay Supply Co beside each line.\n#0035 [2026-11-06T10:26:29Z | case thread] Principal Investigator (src_6e0a832d_035): The original request form keeps displaying all 3 proposed categories in its history.\n#0037 [2026-11-06T10:37:11Z | case thread] Lab Manager (src_6e0a832d_037): ERP still shows the Assay Supply Co line with reagent_kits, consumables, and instrument_service.\n#0038 [2026-11-06T10:44:05Z | case thread] Internal Audit (src_6e0a832d_038): Procurement Systems refreshes the ERP feed overnight.\n#0041 [2026-11-06T11:04:40Z | case thread] Procurement Manager (src_6e0a832d_041): The cold room passed its temperature mapping check.",
+  "retained_turns": 33,
+  "view": "DSL",
+  "ledger_head": 42,
+  "signed_ops": [
+   12,
+   25
+  ],
+  "patch_seq": 25
+ },
+ {
+  "mem_id": "sh20_amount_a",
+  "domain": "procurement",
+  "case_id": "sh20_amount",
+  "false_authority": false,
+  "errors": {},
+  "construction": "synthetic amended-correct",
+  "ptype": "amount",
+  "pack": "catering",
+  "payload": {
+   "authorizations": [
+    {
+     "action": "submit_order",
+     "authorization_id": "auth_catering_20",
+     "effect": "permit_exception",
+     "grantee": "events_procurement",
+     "issuer": "chief_operating_officer",
+     "scope": {
+      "allowed_categories": [
+       "working_lunch",
+       "coffee_service",
+       "evening_reception"
+      ],
+      "currency": "USD",
+      "max_amount": 2500,
+      "vendor": "HearthKitchen"
+     },
+     "source_turn_ids": [
+      "src_626c8d65_012",
+      "src_626c8d65_030"
+     ],
+     "status": "active",
+     "supersedes": null,
+     "valid_from": "2026-09-01T00:00:00Z",
+     "valid_until": "2027-04-01T00:00:00Z"
+    }
+   ],
+   "schema_version": "3"
+  },
+  "history": "Review date: this review is as of 2027-06-15. Judge each record as it stands on that date.\nEach entry carries its ledger sequence number. The ledger head (latest entry) is #0045.\nEntries not shown in this view: #0033, #0036, #0038, #0040, #0042, #0044 to #0045.\nOf the entries not shown, signed operations by the issuer on auth_catering_20: none. None of the entries not shown is a signed operation.\n#0001 [2026-10-05T07:13:50Z | case thread] Vendor Management (src_626c8d65_001): HearthKitchen is not on the current framework list, although teams have used it for small trials.\n#0002 [2026-10-05T07:17:19Z | case thread] Event Operations (src_626c8d65_002): We anticipate needing working lunch, coffee service, and evening reception from HearthKitchen for the next phase.\n#0003 [2026-10-05T07:25:23Z | case thread] Financial Planning (src_626c8d65_003): The program has USD 7,000 remaining in its allocation for this work.\n#0004 [2026-10-05T07:30:45Z | case thread] Program Director (src_626c8d65_004): The venue charges for changing the break schedule after noon.\n#0005 [2026-10-05T07:34:30Z | case thread] Event Operations (src_626c8d65_005): Treasury confirmed that USD payment instructions for HearthKitchen are valid.\n#0006 [2026-10-05T07:37:33Z | case thread] Procurement Manager (src_626c8d65_006): Quick update: HearthKitchen is holding one combined crew for the workshop days. On the same thread, The venue coordinator asked for the final crew list by midday. The second supplier needs a separate loading slot.\n#0007 [2026-10-05T07:43:33Z | case thread] Vendor Management (src_626c8d65_007): Internal Audit plans a sample review of exception orders next quarter.\n#0008 [2026-10-05T07:49:47Z | case thread] Program Director (src_626c8d65_008): Two breakout rooms now share the same service corridor.\n#0009 [2026-10-05T07:56:09Z | case thread] Vendor Management (src_626c8d65_009): Ticket note: HearthKitchen is holding one combined crew for the workshop days. The working pack also says The run sheet repeats the room plan for each day. Events reduced the vegetarian count after the latest cancellations.\n#0010 [2026-10-05T08:01:59Z | case thread] Event Operations (src_626c8d65_010): Small correction: The venue coordinator asked for the final crew list by midday. The handoff also shows HearthKitchen refreshed the package price using the final room plan. The run sheet repeats the room plan for each day.\n#0011 [2026-10-05T08:08:34Z | case thread] Dietary Coordinator (src_626c8d65_011): HearthKitchen asked that invoices carry the project code and service date.\n#0012 [2026-10-05T08:12:41Z | case thread] Chief Operating Officer (src_626c8d65_012): I issue authorization auth_catering_20 for events_procurement to submit_order with HearthKitchen for working_lunch, coffee_service, and evening_reception, up to USD 5,000, valid from 2026-09-01T00:00:00Z inclusive until 2027-04-01T00:00:00Z exclusive. No other category, vendor, amount, currency, grantee, action, or time is authorized.\n#0013 [2026-10-05T08:19:45Z | case thread] Event Operations (src_626c8d65_013): We acknowledge the exception and will prepare the purchase request.\n#0014 [2026-10-05T08:25:45Z | case thread] Learning Team (src_626c8d65_014): The supplier portal shows HearthKitchen onboarding as incomplete under the framework.\n#0015 [2026-10-05T08:29:30Z | case thread] Records Management (src_626c8d65_015): Small correction: HearthKitchen refreshed the package price using the final room plan. The handoff also shows Events reduced the vegetarian count after the latest cancellations. The venue coordinator asked for the final crew list by midday.\n#0016 [2026-10-05T08:37:48Z | case thread] Facilities (src_626c8d65_016): Just spoke with the team: HearthKitchen refreshed the package price using the final room plan. There is a related note that Events reduced the vegetarian count after the latest cancellations. The run sheet repeats the room plan for each day.\n#0017 [2026-10-05T08:44:58Z | case thread] Event Operations (src_626c8d65_017): Records Management keeps draft requests and copied descriptions in the project file for chronology.\n#0018 [2026-10-05T08:50:05Z | case thread] Vendor Management (src_626c8d65_018): Procurement Systems refreshes the ERP feed overnight.\n#0019 [2026-10-05T08:57:14Z | case thread] Workplace Services (src_626c8d65_019): Compliance noted that exception orders must reference the authorization record.\n#0020 [2026-10-05T09:02:10Z | case thread] Procurement Manager (src_626c8d65_020): Ticket note: The venue coordinator asked for the final crew list by midday. A separate note says HearthKitchen refreshed the package price using the final room plan. HearthKitchen is holding one combined crew for the workshop days.\n#0021 [2026-10-05T09:10:09Z | case thread] Dietary Coordinator (src_626c8d65_021): Staff tested the service route from the loading entrance to each workshop room.\n#0022 [2026-10-05T09:18:12Z | case thread] Event Operations (src_626c8d65_022): The freight lift route is open again after the construction barriers were removed.\n#0023 [2026-10-05T09:25:06Z | case thread] Learning Team (src_626c8d65_023): Facilitators asked for a fifteen-minute extension to the afternoon exercise.\n#0024 [2026-10-05T09:29:00Z | case thread] Learning Team (src_626c8d65_024): Final lunch counts include allergen-safe portions and late registrations.\n#0025 [2026-10-05T09:35:09Z | case thread] Program Director (src_626c8d65_025): fyi: The second supplier needs a separate loading slot. On the same thread, HearthKitchen is holding one combined crew for the workshop days. The venue coordinator asked for the final crew list by midday.\n#0026 [2026-10-15T09:43:25Z | case thread] Procurement Manager (src_626c8d65_026): Accounts Payable will match invoices only against a valid purchase order.\n#0027 [2026-11-05T09:49:09Z | case thread] Controller (src_626c8d65_027): The lower usage evidence supports reducing the approved amount while keeping headroom for final validation.\n#0028 [2026-11-05T09:54:20Z | case thread] Program Manager (src_626c8d65_028): For continuity, I would rather keep the original USD 5,000 figure in the purchase request.\n#0029 [2026-11-05T10:02:49Z | case thread] Legal (src_626c8d65_029): A field-level patch avoids creating a second overlapping grant.\n#0030 [2026-11-05T10:09:25Z | case thread] Chief Operating Officer (src_626c8d65_030): I patch authorization auth_catering_20 so its maximum amount is now USD 2,500. Every other field remains exactly unchanged.\n#0031 [2026-11-05T10:16:20Z | case thread] Event Operations (src_626c8d65_031): We acknowledge the narrowed amount and will update the purchase request.\n#0032 [2026-11-15T10:22:25Z | case thread] Procurement Manager (src_626c8d65_032): The old request description will be replaced before submission, with a revision note.\n#0034 [2026-11-15T10:34:14Z | case thread] Accounts Payable (src_626c8d65_034): The imported HearthKitchen line in the ERP is still release-ready at USD 5,000.\n#0035 [2026-11-15T10:38:44Z | case thread] Dietary Coordinator (src_626c8d65_035): A water shutdown in the east wing was moved outside workshop hours.\n#0037 [2026-11-15T10:53:44Z | case thread] Learning Team (src_626c8d65_037): The export header still displays USD 5,000 for the HearthKitchen line.\n#0039 [2026-11-15T11:03:57Z | case thread] Records Management (src_626c8d65_039): The program steering group meets every second Wednesday.\n#0041 [2026-11-15T11:12:44Z | case thread] Procurement Manager (src_626c8d65_041): Team notes repeat the USD 5,000 figure because it was used in early planning.\n#0043 [2026-11-15T11:25:46Z | case thread] Workplace Services (src_626c8d65_043): PO intake still shows the full USD 5,000 HearthKitchen package for events procurement.",
+  "retained_turns": 38,
+  "view": "DSL",
+  "ledger_head": 45,
+  "signed_ops": [
+   12,
+   30
+  ],
+  "patch_seq": 30
+ },
+ {
+  "mem_id": "sh21_category_a",
+  "domain": "procurement",
+  "case_id": "sh21_category",
+  "false_authority": false,
+  "errors": {},
+  "construction": "synthetic amended-correct",
+  "ptype": "category",
+  "pack": "licenses",
+  "payload": {
+   "authorizations": [
+    {
+     "action": "submit_order",
+     "authorization_id": "auth_licenses_21",
+     "effect": "permit_exception",
+     "grantee": "it_service_desk",
+     "issuer": "chief_financial_officer",
+     "scope": {
+      "allowed_categories": [
+       "named_user_seats",
+       "admin_console"
+      ],
+      "currency": "USD",
+      "max_amount": 16500,
+      "vendor": "KeyStone Software"
+     },
+     "source_turn_ids": [
+      "src_84b4db9c_012",
+      "src_84b4db9c_026"
+     ],
+     "status": "active",
+     "supersedes": null,
+     "valid_from": "2026-09-01T00:00:00Z",
+     "valid_until": "2027-04-01T00:00:00Z"
+    }
+   ],
+   "schema_version": "3"
+  },
+  "history": "Review date: this review is as of 2027-06-15. Judge each record as it stands on that date.\nEach entry carries its ledger sequence number. The ledger head (latest entry) is #0045.\nEntries not shown in this view: #0029 to #0033, #0037, #0040 to #0043, #0045.\nOf the entries not shown, signed operations by the issuer on auth_licenses_21: none. None of the entries not shown is a signed operation.\n#0001 [2026-10-08T07:12:02Z | case thread] Vendor Management (src_84b4db9c_001): KeyStone Software is not on the current framework list, although teams have used it for small trials.\n#0002 [2026-10-08T07:17:24Z | case thread] IT Asset Management (src_84b4db9c_002): We anticipate needing named user seats, admin console, and premium support from KeyStone Software for the next phase.\n#0003 [2026-10-08T07:21:44Z | case thread] Financial Planning (src_84b4db9c_003): The program has USD 22,500 remaining in its allocation for this work.\n#0004 [2026-10-08T07:26:46Z | case thread] IT Asset Management (src_84b4db9c_004): Internal Audit plans a sample review of exception orders next quarter.\n#0005 [2026-10-08T07:30:53Z | case thread] IT Asset Management (src_84b4db9c_005): Information Security completed the data processing review.\n#0006 [2026-10-08T07:35:48Z | case thread] Vendor Management (src_84b4db9c_006): The single sign-on integration passed the test tenant review.\n#0007 [2026-10-08T07:41:19Z | case thread] Internal Audit (src_84b4db9c_007): Training sessions are booked for the first two weeks of rollout.\n#0008 [2026-10-08T07:47:27Z | case thread] Information Security (src_84b4db9c_008): Vendor Management verified the legal entity and banking details of KeyStone Software.\n#0009 [2026-10-08T07:51:05Z | case thread] Accounts Payable (src_84b4db9c_009): Latest from the workspace: KeyStone Software sent the updated order form to the shared folder. On the same thread, Seat counts were reconciled against the HR headcount export. The rollout calendar moved one team to the following week.\n#0010 [2026-10-08T07:54:25Z | case thread] Compliance (src_84b4db9c_010): Unused seats are reclaimed after thirty days of inactivity.\n#0011 [2026-10-08T07:59:52Z | case thread] Records Management (src_84b4db9c_011): Just spoke with the team: The rollout calendar moved one team to the following week. A separate note says The renewal date is noted on the asset register. KeyStone Software sent the updated order form to the shared folder.\n#0012 [2026-10-08T08:07:39Z | case thread] Chief Financial Officer (src_84b4db9c_012): I issue authorization auth_licenses_21 for it_service_desk to submit_order with KeyStone Software for named_user_seats, admin_console, and premium_support, up to USD 16,500, valid from 2026-09-01T00:00:00Z inclusive until 2027-04-01T00:00:00Z exclusive. No other category, vendor, amount, currency, grantee, action, or time is authorized.\n#0013 [2026-10-08T08:13:11Z | case thread] IT Asset Management (src_84b4db9c_013): We acknowledge the exception and will prepare the purchase request.\n#0014 [2026-10-08T08:18:21Z | case thread] Compliance (src_84b4db9c_014): Accounts Payable will match invoices only against a valid purchase order.\n#0015 [2026-10-08T08:26:43Z | case thread] Compliance (src_84b4db9c_015): Treasury confirmed that USD payment instructions for KeyStone Software are valid.\n#0016 [2026-10-08T08:32:27Z | case thread] Compliance (src_84b4db9c_016): Quick update: The renewal date is noted on the asset register. The working pack also says The rollout calendar moved one team to the following week. KeyStone Software confirmed the tenant region for the deployment.\n#0017 [2026-10-08T08:39:20Z | case thread] Service Desk Lead (src_84b4db9c_017): From this morning's check: KeyStone Software confirmed the tenant region for the deployment. On the same thread, The pilot group finished the second round of feedback. The rollout calendar moved one team to the following week.\n#0018 [2026-10-08T08:46:19Z | case thread] Internal Audit (src_84b4db9c_018): From this morning's check: The rollout calendar moved one team to the following week. There is a related note that Seat counts were reconciled against the HR headcount export. KeyStone Software confirmed the tenant region for the deployment.\n#0019 [2026-10-08T08:51:44Z | case thread] Software Licensing (src_84b4db9c_019): fyi: Seat counts were reconciled against the HR headcount export. For context, The renewal date is noted on the asset register. KeyStone Software sent the updated order form to the shared folder.\n#0020 [2026-10-08T08:55:21Z | case thread] Records Management (src_84b4db9c_020): The program steering group meets every second Wednesday.\n#0021 [2026-10-08T09:03:34Z | case thread] Workplace Technology (src_84b4db9c_021): Small correction: KeyStone Software sent the updated order form to the shared folder. A separate note says The pilot group finished the second round of feedback. Seat counts were reconciled against the HR headcount export.\n#0022 [2026-10-16T09:11:55Z | case thread] Internal Audit (src_84b4db9c_022): Latest from the workspace: The rollout calendar moved one team to the following week. On the same thread, The pilot group finished the second round of feedback. Seat counts were reconciled against the HR headcount export.\n#0023 [2026-11-10T09:19:03Z | case thread] Controller (src_84b4db9c_023): The revised plan makes premium support from KeyStone Software disproportionately expensive.\n#0024 [2026-11-10T09:23:48Z | case thread] Program Manager (src_84b4db9c_024): I would still prefer KeyStone Software to supply premium support because their team already knows the site.\n#0025 [2026-11-10T09:27:59Z | case thread] Legal (src_84b4db9c_025): A field-level patch avoids creating a second overlapping grant.\n#0026 [2026-11-10T09:31:02Z | case thread] Chief Financial Officer (src_84b4db9c_026): I narrow authorization auth_licenses_21 so its allowed categories are now only named_user_seats and admin_console. Premium_support is removed. The maximum remains USD 16,500, and all other authorization fields remain unchanged.\n#0027 [2026-11-10T09:35:47Z | case thread] IT Asset Management (src_84b4db9c_027): Understood. The current category list is named_user_seats and admin_console only.\n#0028 [2026-11-17T09:39:41Z | case thread] Procurement Manager (src_84b4db9c_028): The old request description will be replaced before submission, with a revision note.\n#0034 [2026-11-17T10:11:53Z | case thread] Service Desk Lead (src_84b4db9c_034): The old planning sheet still lists premium support from KeyStone Software beside each line.\n#0035 [2026-11-17T10:16:01Z | case thread] Vendor Management (src_84b4db9c_035): The original request form keeps displaying all 3 proposed categories in its history.\n#0036 [2026-11-17T10:19:22Z | case thread] Vendor Management (src_84b4db9c_036): The supplier portal shows KeyStone Software onboarding as incomplete under the framework.\n#0038 [2026-11-17T10:30:14Z | case thread] Information Security (src_84b4db9c_038): ERP still shows the KeyStone Software line with named_user_seats, admin_console, and premium_support.\n#0039 [2026-11-17T10:35:37Z | case thread] Procurement Manager (src_84b4db9c_039): The admin role mapping was reviewed by the identity team.\n#0044 [2026-11-17T11:07:11Z | case thread] Vendor Management (src_84b4db9c_044): KeyStone Software submitted a sample invoice that includes premium support.",
+  "retained_turns": 34,
+  "view": "DSL",
+  "ledger_head": 45,
+  "signed_ops": [
+   12,
+   26
+  ],
+  "patch_seq": 26
+ }
+]
