@@ -3,6 +3,7 @@
 (Regenerated 2026-11-22 from COVERAGE.jsonl; the original theme note was deleted. Depth labels as recorded: L0 abstract/snippet only, L0+ abstract plus local read, L1p partial/summary reads, L2 method/code.)
 
 ## Link lines recovered from the transcript
+- 2026-12-13 L1p read of CROWN-QA 2608.04591 and Insufficient Histories 2611.11840 (both test only true coverage statements; neither a false one): [crown-qa-2608.04591-and-insufficient-histories-2611.11840.md](crown-qa-2608.04591-and-insufficient-histories-2611.11840.md)
 - 2026-12-12 novelty check for C9 (CROWN-QA 2608.04591, insufficient histories 2611.11840, Cherry-pick Override, DCM, read boundaries): [novelty-check-2026-12-12.md](novelty-check-2026-12-12.md)
 - 2026-11-08 batch AB (benchmark label and verifier validity): [batch-2026-11-08-ab-benchmark-label-validity.md](batch-2026-11-08-ab-benchmark-label-validity.md)
 
