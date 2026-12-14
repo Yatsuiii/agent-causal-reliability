@@ -4,6 +4,7 @@
 
 ## Link lines recovered from the transcript
 - 2026-12-12 verifiable absence (CT, CONIKS, log-backed maps; design lane for the C9 'none' claim): [verifiable-absence-transparency-logs.md](verifiable-absence-transparency-logs.md)
+- 2026-12-14 completeness statements over partially complete databases (Motro, Levy, Razniewski and Nutt; the typed gap line is a table completeness statement, verifiable because the ideal ledger is held by the store): [completeness-statements-databases.md](completeness-statements-databases.md)
 - 2026-11-08: 2610.18927 read to L1p-summary: [skill-inconsistencies-2610.18927.md](skill-inconsistencies-2610.18927.md)
 
 
