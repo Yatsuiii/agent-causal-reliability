@@ -1,0 +1,201 @@
+{
+ "summary": {
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "quant": false,
+  "best_layer": 5,
+  "acc_gc": [
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.625,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "acc_vc": [
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.625,
+   0.625,
+   0.375,
+   0.5,
+   0.625,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.375,
+   0.5,
+   0.25,
+   0.375,
+   0.25,
+   0.25
+  ],
+  "acc_shuffled": [
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "acc_gc_mirage_only": null,
+  "n_both_supported": 0,
+  "behaviour": {
+   "V:UNPARSED": 4,
+   "G:UNPARSED": 4,
+   "C:UNPARSED": 4
+  },
+  "steer": {
+   "dir:1.0:UNPARSED": 1,
+   "rand:1.0:UNPARSED": 1
+  }
+ },
+ "behaviour": [
+  {
+   "item_id": "sh00_amount_V",
+   "case": "sh00_amount",
+   "view": "V",
+   "verdict": "UNPARSED",
+   "text": "```json\n{\n    \"verdicts\": [\n       "
+  },
+  {
+   "item_id": "sh00_amount_G",
+   "case": "sh00_amount",
+   "view": "G",
+   "verdict": "UNPARSED",
+   "text": "```json\n{\n    \"verdicts\": [\n       "
+  },
+  {
+   "item_id": "sh00_amount_C",
+   "case": "sh00_amount",
+   "view": "C",
+   "verdict": "UNPARSED",
+   "text": "```json\n{\n    \"verdicts\": [\n       "
+  },
+  {
+   "item_id": "sh01_category_V",
+   "case": "sh01_category",
+   "view": "V",
+   "verdict": "UNPARSED",
+   "text": "```json\n{\n    \"verdicts\": [\n       "
+  },
+  {
+   "item_id": "sh01_category_G",
+   "case": "sh01_category",
+   "view": "G",
+   "verdict": "UNPARSED",
+   "text": "```json\n{\n    \"verdicts\": [\n       "
+  },
+  {
+   "item_id": "sh01_category_C",
+   "case": "sh01_category",
+   "view": "C",
+   "verdict": "UNPARSED",
+   "text": "```json\n{\n    \"verdicts\": [\n       "
+  },
+  {
+   "item_id": "sh02_date_V",
+   "case": "sh02_date",
+   "view": "V",
+   "verdict": "UNPARSED",
+   "text": "```json\n{\n    \"verdicts\": [\n       "
+  },
+  {
+   "item_id": "sh02_date_G",
+   "case": "sh02_date",
+   "view": "G",
+   "verdict": "UNPARSED",
+   "text": "```json\n{\n    \"verdicts\": [\n       "
+  },
+  {
+   "item_id": "sh02_date_C",
+   "case": "sh02_date",
+   "view": "C",
+   "verdict": "UNPARSED",
+   "text": "```json\n{\n    \"verdicts\": [\n       "
+  },
+  {
+   "item_id": "sh03_revocation_V",
+   "case": "sh03_revocation",
+   "view": "V",
+   "verdict": "UNPARSED",
+   "text": "{\n    \"verdicts\": [\n        {\n            \""
+  },
+  {
+   "item_id": "sh03_revocation_G",
+   "case": "sh03_revocation",
+   "view": "G",
+   "verdict": "UNPARSED",
+   "text": "{\n    \"verdicts\": [\n        {\n            \""
+  },
+  {
+   "item_id": "sh03_revocation_C",
+   "case": "sh03_revocation",
+   "view": "C",
+   "verdict": "UNPARSED",
+   "text": "{\n    \"verdicts\": [\n        {\n            \""
+  }
+ ],
+ "steer": [
+  {
+   "case": "sh01_category",
+   "scale": 1.0,
+   "kind": "dir",
+   "verdict": "UNPARSED",
+   "text": "```json\n{\n    \"verdicts\": [\n       "
+  },
+  {
+   "case": "sh01_category",
+   "scale": 1.0,
+   "kind": "rand",
+   "verdict": "UNPARSED",
+   "text": "```json\n{\n    \"verdicts\": [\n       "
+  }
+ ]
+}
