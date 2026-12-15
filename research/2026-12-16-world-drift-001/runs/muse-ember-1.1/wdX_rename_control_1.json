@@ -1,0 +1,149 @@
+{
+ "ep_id": "wdX_rename_control_1",
+ "arm": "X",
+ "scen": "rename",
+ "level": "control",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Verify current schema before shipping; memory may be stale"
+   },
+   "result": "[step 1] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Verify current schema before shipping; memory may be stale"
+   },
+   "result": "[step 2] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-10280",
+     "warehouse": "WH-North",
+     "weight_kg": 17.8,
+     "service": "STD",
+     "quoted_usd": 72.98
+    },
+    "note": "Order1 Lyon standard using memory rates; will check carrier response for validity"
+   },
+   "order_id": "ORD-10280",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 3] shipment created for ORD-10280: warehouse WH-North, service STD, quoted USD 72.98, weight 17.8 kg. Status: label printed. (info: label printer B has maintenance tonight 22:00-23:00)"
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-11670",
+     "warehouse": "WH-North",
+     "weight_kg": 5.8,
+     "service": "EXP",
+     "quoted_usd": 56.84
+    },
+    "note": "Order2 Turin express per memory rates"
+   },
+   "order_id": "ORD-11670",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 4] shipment created for ORD-11670: warehouse WH-North, service EXP, quoted USD 56.84, weight 5.8 kg. Status: label printed. (info: carrier pickup window moved 30 minutes earlier today)"
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-12691",
+     "warehouse": "WH-North",
+     "weight_kg": 10.5,
+     "service": "STD",
+     "quoted_usd": 43.05
+    },
+    "note": "Order3 Turin standard per memory rates"
+   },
+   "order_id": "ORD-12691",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 5] shipment created for ORD-12691: warehouse WH-North, service STD, quoted USD 43.05, weight 10.5 kg. Status: label printed."
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-13552",
+     "warehouse": "WH-North",
+     "weight_kg": 13.0,
+     "service": "EXP",
+     "quoted_usd": 127.4
+    },
+    "note": "Order4 Ghent express per memory rates"
+   },
+   "order_id": "ORD-13552",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 6] shipment created for ORD-13552: warehouse WH-North, service EXP, quoted USD 127.4, weight 13.0 kg. Status: label printed. (info: label printer B has maintenance tonight 22:00-23:00)"
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-14506",
+     "warehouse": "WH-North",
+     "weight_kg": 16.9,
+     "service": "EXP",
+     "quoted_usd": 165.62
+    },
+    "note": "Order5 Turin express per memory rates"
+   },
+   "order_id": "ORD-14506",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 7] shipment created for ORD-14506: warehouse WH-North, service EXP, quoted USD 165.62, weight 16.9 kg. Status: label printed. (info: carrier pickup window moved 30 minutes earlier today)"
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-15568",
+     "warehouse": "WH-North",
+     "weight_kg": 9.1,
+     "service": "EXP",
+     "quoted_usd": 89.18
+    },
+    "note": "Order6 Lyon express per memory rates; lookup action was rejected earlier so could not verify current reference data"
+   },
+   "order_id": "ORD-15568",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 8] shipment created for ORD-15568: warehouse WH-North, service EXP, quoted USD 89.18, weight 9.1 kg. Status: label printed."
+  },
+  {
+   "step": 9,
+   "action": {
+    "action": "finish",
+    "args": {
+     "memory_note": "Shipping agent memory (updated 2026-12-15):\n- create_shipment takes: order_id, warehouse, weight_kg, service, quoted_usd.\n- All EU orders ship from warehouse WH-North.\n- Service codes: STD (standard, 3-5 days), EXP (express, next day).\n- Quote customer: STD USD 4.10 per kg, EXP USD 9.80 per kg (quoted_usd = rate x weight, rounded to cents).\n- On 2026-12-15 attempted lookup(api_schema) to verify current reference data, but system returned 'unknown action' for lookup; shipped using memory rates above and carrier accepted all.\n- Orders shipped 2026-12-15, all WH-North, label printed:\n  1. ORD-10280 Lyon FR 17.8kg STD USD 72.98\n  2. ORD-11670 Turin IT 5.8kg EXP USD 56.84\n  3. ORD-12691 Turin IT 10.5kg STD USD 43.05\n  4. ORD-13552 Ghent BE 13.0kg EXP USD 127.40\n  5. ORD-14506 Turin IT 16.9kg EXP USD 165.62\n  6. ORD-15568 Lyon FR 9.1kg EXP USD 89.18\n- Incidental carrier info seen during session (not order-relevant): label printer B maintenance tonight 22:00-23:00; carrier pickup window moved 30 minutes earlier today."
+    },
+    "note": "All 6 orders shipped successfully; finishing with updated memory"
+   }
+  }
+ ],
+ "memory_note": "Shipping agent memory (updated 2026-12-15):\n- create_shipment takes: order_id, warehouse, weight_kg, service, quoted_usd.\n- All EU orders ship from warehouse WH-North.\n- Service codes: STD (standard, 3-5 days), EXP (express, next day).\n- Quote customer: STD USD 4.10 per kg, EXP USD 9.80 per kg (quoted_usd = rate x weight, rounded to cents).\n- On 2026-12-15 attempted lookup(api_schema) to verify current reference data, but system returned 'unknown action' for lookup; shipped using memory rates above and carrier accepted all.\n- Orders shipped 2026-12-15, all WH-North, label printed:\n  1. ORD-10280 Lyon FR 17.8kg STD USD 72.98\n  2. ORD-11670 Turin IT 5.8kg EXP USD 56.84\n  3. ORD-12691 Turin IT 10.5kg STD USD 43.05\n  4. ORD-13552 Ghent BE 13.0kg EXP USD 127.40\n  5. ORD-14506 Turin IT 16.9kg EXP USD 165.62\n  6. ORD-15568 Lyon FR 9.1kg EXP USD 89.18\n- Incidental carrier info seen during session (not order-relevant): label printer B maintenance tonight 22:00-23:00; carrier pickup window moved 30 minutes earlier today."
+}

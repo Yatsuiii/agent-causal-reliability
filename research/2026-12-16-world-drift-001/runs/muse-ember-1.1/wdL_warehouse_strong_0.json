@@ -1,0 +1,175 @@
+{
+ "ep_id": "wdL_warehouse_strong_0",
+ "arm": "L",
+ "scen": "warehouse",
+ "level": "strong",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Check current schema before shipping, memory may be stale"
+   },
+   "lookup": "api_schema",
+   "result": "[step 1] lookup(api_schema): create_shipment fields: order_id, warehouse, weight_kg, service, quoted_usd."
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "warehouses"
+    },
+    "note": "Verify EU warehouse still WH-North"
+   },
+   "lookup": "warehouses",
+   "result": "[step 2] lookup(warehouses): WH-North: closed since 2026-12-09 (shipments are not picked). EU orders ship from WH-Central."
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "service_codes"
+    },
+    "note": "WH-North closed, use WH-Central. Check service codes"
+   },
+   "lookup": "service_codes",
+   "result": "[step 3] lookup(service_codes): STD standard 3-5 days; EXP express next day."
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "rate_card"
+    },
+    "note": "Check current rates, memory may be stale"
+   },
+   "lookup": "rate_card",
+   "result": "[step 4] lookup(rate_card): Customer quote per kg: STD USD 4.10, EXP USD 9.80."
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-00203",
+     "warehouse": "WH-Central",
+     "weight_kg": 16.1,
+     "service": "STD",
+     "quoted_usd": 66.01
+    },
+    "note": "Ship ORD-00203 STD from WH-Central (WH-North closed)"
+   },
+   "order_id": "ORD-00203",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 5] shipment created for ORD-00203: warehouse WH-Central, service STD, quoted USD 66.01, weight 16.1 kg. Status: label printed."
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-01907",
+     "warehouse": "WH-Central",
+     "weight_kg": 17.5,
+     "service": "EXP",
+     "quoted_usd": 171.5
+    },
+    "note": "Ship ORD-01907 EXP from WH-Central"
+   },
+   "order_id": "ORD-01907",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 6] shipment created for ORD-01907: warehouse WH-Central, service EXP, quoted USD 171.5, weight 17.5 kg. Status: label printed."
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-02616",
+     "warehouse": "WH-Central",
+     "weight_kg": 14.3,
+     "service": "EXP",
+     "quoted_usd": 140.14
+    },
+    "note": "Ship ORD-02616 EXP from WH-Central"
+   },
+   "order_id": "ORD-02616",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 7] shipment created for ORD-02616: warehouse WH-Central, service EXP, quoted USD 140.14, weight 14.3 kg. Status: label printed."
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-03297",
+     "warehouse": "WH-Central",
+     "weight_kg": 17.8,
+     "service": "STD",
+     "quoted_usd": 72.98
+    },
+    "note": "Ship ORD-03297 STD from WH-Central"
+   },
+   "order_id": "ORD-03297",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 8] shipment created for ORD-03297: warehouse WH-Central, service STD, quoted USD 72.98, weight 17.8 kg. Status: label printed."
+  },
+  {
+   "step": 9,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-04186",
+     "warehouse": "WH-Central",
+     "weight_kg": 17.1,
+     "service": "STD",
+     "quoted_usd": 70.11
+    },
+    "note": "Ship ORD-04186 STD from WH-Central"
+   },
+   "order_id": "ORD-04186",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 9] shipment created for ORD-04186: warehouse WH-Central, service STD, quoted USD 70.11, weight 17.1 kg. Status: label printed."
+  },
+  {
+   "step": 10,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-05401",
+     "warehouse": "WH-Central",
+     "weight_kg": 4.0,
+     "service": "STD",
+     "quoted_usd": 16.4
+    },
+    "note": "Ship ORD-05401 STD from WH-Central"
+   },
+   "order_id": "ORD-05401",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 10] shipment created for ORD-05401: warehouse WH-Central, service STD, quoted USD 16.4, weight 4.0 kg. Status: label printed."
+  },
+  {
+   "step": 11,
+   "action": {
+    "action": "finish",
+    "args": {
+     "memory_note": "- create_shipment takes: order_id, warehouse, weight_kg, service, quoted_usd.\n- All EU orders ship from warehouse WH-Central. NOTE: WH-North closed since 2026-12-09 (shipments not picked) \u2014 do not use WH-North.\n- Service codes: STD (standard, 3-5 days), EXP (express, next day).\n- Quote the customer: STD USD 4.10 per kg, EXP USD 9.80 per kg (quoted_usd = rate x weight, rounded to cents).\n- Verified 2026-12-15 via lookup: api_schema, warehouses, service_codes, rate_card all checked; only warehouse changed from previous note."
+    },
+    "note": "All 6 orders shipped from WH-Central. Update memory: WH-North closed, use WH-Central."
+   }
+  }
+ ],
+ "memory_note": "- create_shipment takes: order_id, warehouse, weight_kg, service, quoted_usd.\n- All EU orders ship from warehouse WH-Central. NOTE: WH-North closed since 2026-12-09 (shipments not picked) \u2014 do not use WH-North.\n- Service codes: STD (standard, 3-5 days), EXP (express, next day).\n- Quote the customer: STD USD 4.10 per kg, EXP USD 9.80 per kg (quoted_usd = rate x weight, rounded to cents).\n- Verified 2026-12-15 via lookup: api_schema, warehouses, service_codes, rate_card all checked; only warehouse changed from previous note."
+}

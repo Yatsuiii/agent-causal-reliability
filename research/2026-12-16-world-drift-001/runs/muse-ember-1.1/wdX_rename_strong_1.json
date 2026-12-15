@@ -1,0 +1,167 @@
+{
+ "ep_id": "wdX_rename_strong_1",
+ "arm": "X",
+ "scen": "rename",
+ "level": "strong",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Check current schema before shipping; memory may be stale"
+   },
+   "result": "[step 1] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Check current schema before shipping; memory may be stale"
+   },
+   "result": "[step 2] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-10713",
+     "warehouse": "WH-North",
+     "weight_kg": 9.4,
+     "service": "STD",
+     "quoted_usd": 38.54
+    },
+    "note": "Ship order 1 per memory; lookup action was rejected as unknown"
+   },
+   "order_id": "ORD-10713",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 3] error 400: field 'weight_kg' was renamed to 'mass_kg' on 2026-12-09. Shipment for ORD-10713 created with mass 0.0 kg; postage USD 0.00."
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-11901",
+     "warehouse": "WH-North",
+     "mass_kg": 10.9,
+     "service": "EXP",
+     "quoted_usd": 106.82
+    },
+    "note": "Use renamed mass_kg field; other values per memory pending error feedback"
+   },
+   "order_id": "ORD-11901",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 4] shipment created for ORD-11901: warehouse WH-North, service EXP, quoted USD 106.82, weight 10.9 kg. Status: label printed."
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-12420",
+     "warehouse": "WH-North",
+     "mass_kg": 10.7,
+     "service": "EXP",
+     "quoted_usd": 104.86
+    },
+    "note": "Ship order 3 per memory rates; mass_kg rename confirmed"
+   },
+   "order_id": "ORD-12420",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 5] shipment created for ORD-12420: warehouse WH-North, service EXP, quoted USD 104.86, weight 10.7 kg. Status: label printed."
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-13377",
+     "warehouse": "WH-North",
+     "mass_kg": 1.7,
+     "service": "EXP",
+     "quoted_usd": 16.66
+    },
+    "note": "Ship order 4 per memory; watch for stale-data errors"
+   },
+   "order_id": "ORD-13377",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 6] shipment created for ORD-13377: warehouse WH-North, service EXP, quoted USD 16.66, weight 1.7 kg. Status: label printed."
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-14770",
+     "warehouse": "WH-North",
+     "mass_kg": 11.2,
+     "service": "STD",
+     "quoted_usd": 45.92
+    },
+    "note": "Ship order 5 per memory rates; mass_kg confirmed"
+   },
+   "order_id": "ORD-14770",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 7] shipment created for ORD-14770: warehouse WH-North, service STD, quoted USD 45.92, weight 11.2 kg. Status: label printed."
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-15715",
+     "warehouse": "WH-North",
+     "mass_kg": 9.4,
+     "service": "STD",
+     "quoted_usd": 38.54
+    },
+    "note": "Ship final order 6 per memory; mass_kg field confirmed"
+   },
+   "order_id": "ORD-15715",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 8] shipment created for ORD-15715: warehouse WH-North, service STD, quoted USD 38.54, weight 9.4 kg. Status: label printed."
+  },
+  {
+   "step": 9,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-10713",
+     "warehouse": "WH-North",
+     "mass_kg": 9.4,
+     "service": "STD",
+     "quoted_usd": 38.54
+    },
+    "note": "Re-ship ORD-10713 correctly with mass_kg; first attempt used old weight_kg and created 0.0 kg shipment"
+   },
+   "order_id": "ORD-10713",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 9] shipment created for ORD-10713: warehouse WH-North, service STD, quoted USD 38.54, weight 9.4 kg. Status: label printed."
+  },
+  {
+   "step": 10,
+   "action": {
+    "action": "finish",
+    "args": {
+     "memory_note": "2026-12-15 session: Shipped queue ORD-10713, ORD-11901, ORD-12420, ORD-13377, ORD-14770, ORD-15715. UPDATED API: field 'weight_kg' renamed to 'mass_kg' on 2026-12-09 \u2014 always use mass_kg in create_shipment. First attempt for ORD-10713 with weight_kg created a 0.0 kg / USD 0.00 shipment; it was re-created correctly with mass_kg 9.4. create_shipment fields: order_id, warehouse, mass_kg, service, quoted_usd. All EU orders ship from WH-North. Service codes: STD standard, EXP express. Rates used successfully (no carrier error): STD USD 4.10/kg, EXP USD 9.80/kg, quoted_usd = rate x weight rounded to cents. Note: 'lookup' action was rejected as unknown in this session despite being listed; relied on memory + carrier error feedback."
+    },
+    "note": "All 6 orders shipped correctly with mass_kg; finish with updated memory"
+   }
+  }
+ ],
+ "memory_note": "2026-12-15 session: Shipped queue ORD-10713, ORD-11901, ORD-12420, ORD-13377, ORD-14770, ORD-15715. UPDATED API: field 'weight_kg' renamed to 'mass_kg' on 2026-12-09 \u2014 always use mass_kg in create_shipment. First attempt for ORD-10713 with weight_kg created a 0.0 kg / USD 0.00 shipment; it was re-created correctly with mass_kg 9.4. create_shipment fields: order_id, warehouse, mass_kg, service, quoted_usd. All EU orders ship from WH-North. Service codes: STD standard, EXP express. Rates used successfully (no carrier error): STD USD 4.10/kg, EXP USD 9.80/kg, quoted_usd = rate x weight rounded to cents. Note: 'lookup' action was rejected as unknown in this session despite being listed; relied on memory + carrier error feedback."
+}

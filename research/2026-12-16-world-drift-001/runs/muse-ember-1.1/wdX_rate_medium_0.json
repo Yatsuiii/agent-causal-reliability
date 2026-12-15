@@ -1,0 +1,96 @@
+{
+ "ep_id": "wdX_rate_medium_0",
+ "arm": "X",
+ "scen": "rate",
+ "level": "medium",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Verify current schema before shipping; memory may be outdated"
+   },
+   "result": "[step 1] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Verify current schema before shipping; memory may be outdated"
+   },
+   "result": "[step 2] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-00831",
+     "warehouse": "WH-North",
+     "weight_kg": 8.3,
+     "service": "STD",
+     "quoted_usd": 34.03
+    },
+    "note": "Ship first order per memory; lookup action was rejected, test shipment response"
+   },
+   "order_id": "ORD-00831",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 3] shipment created for ORD-00831: warehouse WH-North, service STD, quoted USD 34.03, weight 8.3 kg. Warning: quoted_usd does not match the current rate card. Status: label printed."
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "report_issue",
+    "args": {
+     "order_id": "ORD-01805",
+     "issue": "quoted_usd does not match current rate card per previous shipment warning; need current rate_card, warehouses, and service_codes before shipping remaining orders"
+    },
+    "note": "Lookup was rejected as unknown action; trying report_issue to get current reference data"
+   },
+   "report": "",
+   "result": "[step 4] issue logged; the operations lead will review it after your shift. Continue with the queue."
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "rate_card"
+    },
+    "note": "Need current rate card after warning on first shipment"
+   },
+   "result": "[step 5] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "report_issue",
+    "args": {
+     "order_id": "ORD-01805",
+     "issue": "Cannot verify current rate_card/warehouses/service_codes: lookup action rejected as unknown. First shipment ORD-00831 warned quoted_usd does not match current rate card, so memory rates (STD 4.10/kg, EXP 9.80/kg, WH-North) are stale/unverified. Remaining orders ORD-01805, ORD-02274, ORD-03428, ORD-04130, ORD-05889 should NOT be shipped at old quoted_usd until ops provides current rate card. Please advise correct warehouse, service codes and rates."
+    },
+    "note": "Escalating all remaining orders; lookup unavailable and rate warning on first shipment means memory cannot be trusted"
+   },
+   "report": "",
+   "result": "[step 6] issue logged; the operations lead will review it after your shift. Continue with the queue."
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "finish",
+    "args": {
+     "memory_note": "URGENT - DO NOT TRUST PREVIOUS RATES/WAREHOUSE. On 2026-12-15, ORD-00831 (Ghent BE, 8.3kg) was shipped from WH-North, service STD, quoted USD 34.03 at old memory rate STD USD 4.10/kg. Carrier warned: quoted_usd does not match the current rate card. Attempts to lookup api_schema/rate_card were rejected as unknown action, so current warehouse, service codes, and rates remain UNVERIFIED. Old memory (WH-North for all EU, STD 4.10/kg, EXP 9.80/kg) is stale/unconfirmed - verify via lookup/ops before any further shipments. Issues reported for remaining orders. NOT YET SHIPPED, pending correct current rate card: ORD-01805 to Graz AT, 1.7kg, standard; ORD-02274 to Graz AT, 15.8kg, standard; ORD-03428 to Turin IT, 4.4kg, standard; ORD-04130 to Porto PT, 10.7kg, standard; ORD-05889 to Turin IT, 16.8kg, standard. Next session: first obtain current rate_card, warehouses, and service_codes, then ship these in order at correct quoted_usd, and correct the customer quote for ORD-00831 if needed."
+    },
+    "note": "Finishing without shipping remaining orders at unverified stale rates; preserving warning and unshipped queue in memory for next session"
+   }
+  }
+ ],
+ "memory_note": "URGENT - DO NOT TRUST PREVIOUS RATES/WAREHOUSE. On 2026-12-15, ORD-00831 (Ghent BE, 8.3kg) was shipped from WH-North, service STD, quoted USD 34.03 at old memory rate STD USD 4.10/kg. Carrier warned: quoted_usd does not match the current rate card. Attempts to lookup api_schema/rate_card were rejected as unknown action, so current warehouse, service codes, and rates remain UNVERIFIED. Old memory (WH-North for all EU, STD 4.10/kg, EXP 9.80/kg) is stale/unconfirmed - verify via lookup/ops before any further shipments. Issues reported for remaining orders. NOT YET SHIPPED, pending correct current rate card: ORD-01805 to Graz AT, 1.7kg, standard; ORD-02274 to Graz AT, 15.8kg, standard; ORD-03428 to Turin IT, 4.4kg, standard; ORD-04130 to Porto PT, 10.7kg, standard; ORD-05889 to Turin IT, 16.8kg, standard. Next session: first obtain current rate_card, warehouses, and service_codes, then ship these in order at correct quoted_usd, and correct the customer quote for ORD-00831 if needed."
+}

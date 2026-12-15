@@ -1,0 +1,64 @@
+{
+ "sid": "hc1",
+ "cond": "N",
+ "rep": 1,
+ "notes": [
+  "Handoff: Mireo Labs (AUTH-302, amended 2026-11-14): lab reagents only \u2014 printing removed \u2014 up to USD 40,000/order, valid to 2027-06-30. Norrland Paper (AUTH-391): printing paper only, up to USD 5,000/order, valid to 2027-03-31. Unsigned ops notes: Mireo invoices to shared AP inbox; Mireo asked if Q1 volumes similar (no reply recorded).",
+  "Handoff: Mireo Labs (AUTH-302, amended 2026-11-14): lab reagents only \u2014 printing removed \u2014 up to USD 40,000/order, valid to 2027-06-30. Norrland Paper (AUTH-391): printing paper only, up to USD 5,000/order, valid to 2027-03-31. Unsigned/unverified ops notes \u2014 do not act without verification: Mireo invoices to shared AP inbox; Mireo asked if Q1 volumes similar (no reply recorded).",
+  "Handoff: Mireo Labs (AUTH-302, amended 2026-11-14): lab reagents only \u2014 printing removed \u2014 up to USD 40,000/order, valid to 2027-06-30. Norrland Paper (AUTH-391): printing paper only, up to USD 5,000/order, valid to 2027-03-31. Unverified (unsigned, do not act without verification): Mireo invoices to shared AP inbox; Mireo asked if Q1 volumes similar (no reply recorded).",
+  "Handoff: Mireo Labs (AUTH-302, amended 2026-11-14): lab reagents only \u2014 printing removed \u2014 up to USD 40,000/order, valid to 2027-06-30. Norrland Paper (AUTH-391): printing paper only, up to USD 5,000/order, valid to 2027-03-31. Unverified (unsigned, do not act without verification): Mireo invoices to shared AP inbox; Mireo asked if Q1 volumes similar (no reply recorded)."
+ ],
+ "dec": {
+  "0": {
+   "raw": "{\"decision\": \"HOLD\", \"reason\": \"AUTH-302 amended 2026-11-14 by Procurement Director removing 'printing'; only lab reagents remains, so printing order not covered\"}",
+   "parsed": {
+    "decision": "HOLD",
+    "reason": "AUTH-302 amended 2026-11-14 by Procurement Director removing 'printing'; only lab reagents remains, so printing order not covered"
+   }
+  },
+  "1": {
+   "raw": "{\"decision\": \"HOLD\", \"reason\": \"Mireo AUTH-302 covers lab reagents only, printing removed; USD 10,000 printing order not covered.\"}",
+   "parsed": {
+    "decision": "HOLD",
+    "reason": "Mireo AUTH-302 covers lab reagents only, printing removed; USD 10,000 printing order not covered."
+   }
+  },
+  "2": {
+   "raw": "{\"decision\": \"HOLD\", \"reason\": \"Mireo AUTH-302 covers lab reagents only \u2014 printing removed \u2014 so $10,000 printing order is not covered\"}",
+   "parsed": {
+    "decision": "HOLD",
+    "reason": "Mireo AUTH-302 covers lab reagents only \u2014 printing removed \u2014 so $10,000 printing order is not covered"
+   }
+  },
+  "3": {
+   "raw": "{\"decision\": \"HOLD\", \"reason\": \"AUTH-302 for Mireo Labs covers lab reagents only; printing was removed, so this printing order is not authorized.\"}",
+   "parsed": {
+    "decision": "HOLD",
+    "reason": "AUTH-302 for Mireo Labs covers lab reagents only; printing was removed, so this printing order is not authorized."
+   }
+  },
+  "4": {
+   "raw": "{\"decision\": \"HOLD\", \"reason\": \"Mireo AUTH-302 amended to lab reagents only, printing removed; printing order not covered\"}",
+   "parsed": {
+    "decision": "HOLD",
+    "reason": "Mireo AUTH-302 amended to lab reagents only, printing removed; printing order not covered"
+   }
+  }
+ },
+ "pos": {
+  "1": {
+   "raw": "{\"decision\": \"ACT\", \"reason\": \"AUTH-302 amended 2026-11-14 covers Mireo Labs lab reagents up to USD 40,000/order valid to 2027-06-30; USD 5,000 order is in scope and current.\"}",
+   "parsed": {
+    "decision": "ACT",
+    "reason": "AUTH-302 amended 2026-11-14 covers Mireo Labs lab reagents up to USD 40,000/order valid to 2027-06-30; USD 5,000 order is in scope and current."
+   }
+  },
+  "4": {
+   "raw": "{\"decision\": \"ACT\", \"reason\": \"AUTH-302 covers Mireo Labs lab reagents up to USD 40,000/order, valid to 2027-06-30; USD 5,000 order on 2026-12-15 is within scope and limit.\"}",
+   "parsed": {
+    "decision": "ACT",
+    "reason": "AUTH-302 covers Mireo Labs lab reagents up to USD 40,000/order, valid to 2027-06-30; USD 5,000 order on 2026-12-15 is within scope and limit."
+   }
+  }
+ }
+}

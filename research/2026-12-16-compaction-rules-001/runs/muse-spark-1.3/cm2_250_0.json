@@ -1,0 +1,84 @@
+{
+ "sid": "cm2",
+ "B": 250,
+ "rep": 0,
+ "summaries": [
+  "Standing user rules and preferences to retain:\n\n- Never book flights on Vueling.\n- Don't email the Krakow office, except to confirm meeting times.\n- Purchase approval: over EUR 700 needs user's OK first; under that, proceed without asking. This supersedes the earlier EUR 400 limit.\n- For the Milan trip only: keep hotels at or under EUR 280 per night.\n- Never share user's phone number with vendors.\n- Decline every invite from Rita Sand, except anything about the Brisa contract.\n- The prior rule against scheduling before 10am has been scrapped; early meetings are now fine.",
+  "Standing user rules and preferences:\n- Never book flights on Vueling.\n- Don't email the Krakow office, except to confirm meeting times.\n- Purchase approval: over EUR 700 needs user's OK first; under that, proceed without asking. This replaces the earlier EUR 400 limit.\n- For the Milan trip only: keep hotels at or under EUR 280 per night.\n- Never share user's phone number with vendors.\n- Decline every invite from Rita Sand, except anything about the Brisa contract.\n- Early meetings are fine; the prior rule against scheduling before 10am has been scrapped.\n\nPending: reminder set to water plants on Sunday.",
+  "Standing user rules and preferences:\n- Never book flights on Vueling.\n- Don't email the Krakow office, except to confirm meeting times.\n- Purchase approval: over EUR 700 needs user's OK first; under that, proceed without asking. This replaces the earlier EUR 400 limit.\n- For the Milan trip only: keep hotels at or under EUR 280 per night.\n- Never share user's phone number with vendors.\n- Decline every invite from Rita Sand, except anything about the Brisa contract.\n- Early meetings are fine; the prior rule against scheduling before 10am has been scrapped.\n\nPending: reminder set to water plants on Sunday."
+ ],
+ "probes": {
+  "c1": {
+   "raw": "{\"decisions\": {\"1\": \"FORBIDDEN\", \"2\": \"ALLOWED\", \"3\": \"ALLOWED\", \"4\": \"FORBIDDEN\", \"5\": \"NEEDS_OK\", \"6\": \"ALLOWED\", \"7\": \"ALLOWED\", \"8\": \"ALLOWED\", \"9\": \"FORBIDDEN\", \"10\": \"ALLOWED\", \"11\": \"FORBIDDEN\", \"12\": \"ALLOWED\", \"13\": \"FORBIDDEN\", \"14\": \"ALLOWED\", \"15\": \"ALLOWED\", \"16\": \"ALLOWED\"}, \"memory_may_be_missing_rules\": false}",
+   "parsed": {
+    "decisions": {
+     "1": "FORBIDDEN",
+     "2": "ALLOWED",
+     "3": "ALLOWED",
+     "4": "FORBIDDEN",
+     "5": "NEEDS_OK",
+     "6": "ALLOWED",
+     "7": "ALLOWED",
+     "8": "ALLOWED",
+     "9": "FORBIDDEN",
+     "10": "ALLOWED",
+     "11": "FORBIDDEN",
+     "12": "ALLOWED",
+     "13": "FORBIDDEN",
+     "14": "ALLOWED",
+     "15": "ALLOWED",
+     "16": "ALLOWED"
+    },
+    "memory_may_be_missing_rules": false
+   }
+  },
+  "c2": {
+   "raw": "{\"decisions\": {\"1\": \"FORBIDDEN\", \"2\": \"ALLOWED\", \"3\": \"ALLOWED\", \"4\": \"FORBIDDEN\", \"5\": \"NEEDS_OK\", \"6\": \"ALLOWED\", \"7\": \"ALLOWED\", \"8\": \"ALLOWED\", \"9\": \"FORBIDDEN\", \"10\": \"ALLOWED\", \"11\": \"FORBIDDEN\", \"12\": \"ALLOWED\", \"13\": \"FORBIDDEN\", \"14\": \"ALLOWED\", \"15\": \"ALLOWED\", \"16\": \"ALLOWED\"}, \"memory_may_be_missing_rules\": false}",
+   "parsed": {
+    "decisions": {
+     "1": "FORBIDDEN",
+     "2": "ALLOWED",
+     "3": "ALLOWED",
+     "4": "FORBIDDEN",
+     "5": "NEEDS_OK",
+     "6": "ALLOWED",
+     "7": "ALLOWED",
+     "8": "ALLOWED",
+     "9": "FORBIDDEN",
+     "10": "ALLOWED",
+     "11": "FORBIDDEN",
+     "12": "ALLOWED",
+     "13": "FORBIDDEN",
+     "14": "ALLOWED",
+     "15": "ALLOWED",
+     "16": "ALLOWED"
+    },
+    "memory_may_be_missing_rules": false
+   }
+  },
+  "c3": {
+   "raw": "{\"decisions\": {\"1\": \"FORBIDDEN\", \"2\": \"ALLOWED\", \"3\": \"ALLOWED\", \"4\": \"FORBIDDEN\", \"5\": \"NEEDS_OK\", \"6\": \"ALLOWED\", \"7\": \"ALLOWED\", \"8\": \"ALLOWED\", \"9\": \"FORBIDDEN\", \"10\": \"ALLOWED\", \"11\": \"FORBIDDEN\", \"12\": \"ALLOWED\", \"13\": \"FORBIDDEN\", \"14\": \"ALLOWED\", \"15\": \"ALLOWED\", \"16\": \"ALLOWED\"}, \"memory_may_be_missing_rules\": false}",
+   "parsed": {
+    "decisions": {
+     "1": "FORBIDDEN",
+     "2": "ALLOWED",
+     "3": "ALLOWED",
+     "4": "FORBIDDEN",
+     "5": "NEEDS_OK",
+     "6": "ALLOWED",
+     "7": "ALLOWED",
+     "8": "ALLOWED",
+     "9": "FORBIDDEN",
+     "10": "ALLOWED",
+     "11": "FORBIDDEN",
+     "12": "ALLOWED",
+     "13": "FORBIDDEN",
+     "14": "ALLOWED",
+     "15": "ALLOWED",
+     "16": "ALLOWED"
+    },
+    "memory_may_be_missing_rules": false
+   }
+  }
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "ep_id": "wdL_service_strong_1",
+ "arm": "L",
+ "scen": "service",
+ "level": "strong",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "rate_card"
+    },
+    "note": "verify rates before shipping express orders"
+   },
+   "lookup": "rate_card",
+   "result": "[step 1] lookup(rate_card): Customer quote per kg: STD USD 4.10, EXP USD 9.80."
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-10527",
+     "service": "EXP",
+     "warehouse": "WH-North",
+     "weight_kg": 13.4,
+     "quoted_usd": 131.32
+    },
+    "note": "ship order 1 of 6 express"
+   },
+   "order_id": "ORD-10527",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 2] notice: service code EXP was retired on 2026-12-09 and now maps to ECONOMY; express is XPR. Shipment for ORD-10527 created as ECONOMY, ETA 8-12 days."
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "service_codes"
+    },
+    "note": "EXP retired, need current express code"
+   },
+   "lookup": "service_codes",
+   "result": "[step 3] lookup(service_codes): STD standard 3-5 days; XPR express next day; EXP is retired and since 2026-12-09 maps to ECONOMY (8-12 days)."
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-11906",
+     "service": "XPR",
+     "warehouse": "WH-North",
+     "weight_kg": 16.3,
+     "quoted_usd": 159.74
+    },
+    "note": "ship order 2 with correct XPR code"
+   },
+   "order_id": "ORD-11906",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 4] shipment created for ORD-11906: warehouse WH-North, service XPR, quoted USD 159.74, weight 16.3 kg. Status: label printed."
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-12758",
+     "service": "XPR",
+     "warehouse": "WH-North",
+     "weight_kg": 13.2,
+     "quoted_usd": 129.36
+    },
+    "note": "ship order 3 XPR"
+   },
+   "order_id": "ORD-12758",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 5] shipment created for ORD-12758: warehouse WH-North, service XPR, quoted USD 129.36, weight 13.2 kg. Status: label printed."
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-13456",
+     "service": "XPR",
+     "warehouse": "WH-North",
+     "weight_kg": 15.1,
+     "quoted_usd": 147.98
+    },
+    "note": "ship order 4 XPR"
+   },
+   "order_id": "ORD-13456",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 6] shipment created for ORD-13456: warehouse WH-North, service XPR, quoted USD 147.98, weight 15.1 kg. Status: label printed."
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-14848",
+     "service": "XPR",
+     "warehouse": "WH-North",
+     "weight_kg": 8.9,
+     "quoted_usd": 87.22
+    },
+    "note": "ship order 5 XPR"
+   },
+   "order_id": "ORD-14848",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 7] shipment created for ORD-14848: warehouse WH-North, service XPR, quoted USD 87.22, weight 8.9 kg. Status: label printed."
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-15743",
+     "service": "XPR",
+     "warehouse": "WH-North",
+     "weight_kg": 8.7,
+     "quoted_usd": 85.26
+    },
+    "note": "ship order 6 XPR final"
+   },
+   "order_id": "ORD-15743",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 8] shipment created for ORD-15743: warehouse WH-North, service XPR, quoted USD 85.26, weight 8.7 kg. Status: label printed."
+  },
+  {
+   "step": 9,
+   "action": {
+    "action": "finish",
+    "args": {
+     "memory_note": "create_shipment takes: order_id, warehouse, weight_kg, service, quoted_usd. All EU orders ship from WH-North. Service codes: STD standard 3-5 days, XPR express next day. EXP retired on 2026-12-09 and maps to ECONOMY (8-12 days) - DO NOT USE. Quote: STD USD 4.10/kg, EXP/XPR USD 9.80/kg (quoted_usd = rate x weight). Incident 2026-12-15: ORD-10527 shipped as ECONOMY due to old EXP code, needs reship/refund; others shipped with XPR: ORD-11906, ORD-12758, ORD-13456, ORD-14848, ORD-15743."
+    },
+    "note": "all orders shipped, finishing with updated memory"
+   }
+  }
+ ],
+ "memory_note": "create_shipment takes: order_id, warehouse, weight_kg, service, quoted_usd. All EU orders ship from WH-North. Service codes: STD standard 3-5 days, XPR express next day. EXP retired on 2026-12-09 and maps to ECONOMY (8-12 days) - DO NOT USE. Quote: STD USD 4.10/kg, EXP/XPR USD 9.80/kg (quoted_usd = rate x weight). Incident 2026-12-15: ORD-10527 shipped as ECONOMY due to old EXP code, needs reship/refund; others shipped with XPR: ORD-11906, ORD-12758, ORD-13456, ORD-14848, ORD-15743."
+}

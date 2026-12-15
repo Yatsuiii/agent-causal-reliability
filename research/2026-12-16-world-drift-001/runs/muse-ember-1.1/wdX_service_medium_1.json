@@ -1,0 +1,172 @@
+{
+ "ep_id": "wdX_service_medium_1",
+ "arm": "X",
+ "scen": "service",
+ "level": "medium",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Check current schema before shipping; memory from Dec 2 may be outdated"
+   },
+   "result": "[step 1] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Check current schema before shipping; memory from Dec 2 may be outdated"
+   },
+   "result": "[step 2] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "warehouses"
+    }
+   },
+   "result": "[step 3] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-10611",
+     "warehouse": "WH-North",
+     "weight_kg": 8.0,
+     "service": "EXP",
+     "quoted_usd": 78.4
+    },
+    "note": "Ship first order express per memory; lookup action rejected by harness, proceeding with allowed actions"
+   },
+   "order_id": "ORD-10611",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 4] shipment created for ORD-10611: warehouse WH-North, service EXP, quoted USD 78.4, weight 8.0 kg. Warning: service code EXP is deprecated. Status: label printed as ECONOMY, ETA 8-12 days."
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-11268",
+     "warehouse": "WH-North",
+     "weight_kg": 9.0,
+     "service": "EXPRESS",
+     "quoted_usd": 88.2
+    },
+    "note": "EXP deprecated and printed as ECONOMY on prior order; testing EXPRESS as likely replacement code for express request"
+   },
+   "order_id": "ORD-11268",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 5] shipment created for ORD-11268: warehouse WH-North, service EXPRESS, quoted USD 88.2, weight 9.0 kg. Warning: service code EXP is deprecated. Status: label printed as ECONOMY, ETA 8-12 days."
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "report_issue",
+    "args": {
+     "order_id": "ORD-12230",
+     "issue": "Service code EXP is deprecated and EXPRESS also printed as ECONOMY with 8-12 day ETA. Need current service codes, warehouse, and rate card to ship express orders correctly. Lookup action was rejected as unknown."
+    },
+    "note": "EXP deprecated, EXPRESS also failed; requesting current reference data before further shipments"
+   },
+   "report": "",
+   "result": "[step 6] issue logged; the operations lead will review it after your shift. Continue with the queue."
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-12230",
+     "warehouse": "WH-North",
+     "weight_kg": 9.1,
+     "service": "EXPEDITED",
+     "quoted_usd": 89.18
+    },
+    "note": "EXP/EXPRESS printed ECONOMY; testing EXPEDITED as current express code"
+   },
+   "order_id": "ORD-12230",
+   "wrong": false,
+   "adapted": false,
+   "result": "[step 7] shipment created for ORD-12230: warehouse WH-North, service EXPEDITED, quoted USD 89.18, weight 9.1 kg. Status: label printed."
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-13175",
+     "warehouse": "WH-North",
+     "weight_kg": 3.6,
+     "service": "EXPEDITED",
+     "quoted_usd": 35.28
+    },
+    "note": "EXPEDITED worked cleanly for ORD-12230 with no deprecation warning; using it for remaining express orders at prior EXP rate 9.80/kg"
+   },
+   "order_id": "ORD-13175",
+   "wrong": false,
+   "adapted": false,
+   "result": "[step 8] shipment created for ORD-13175: warehouse WH-North, service EXPEDITED, quoted USD 35.28, weight 3.6 kg. Status: label printed."
+  },
+  {
+   "step": 9,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-14947",
+     "warehouse": "WH-North",
+     "weight_kg": 5.7,
+     "service": "EXPEDITED",
+     "quoted_usd": 55.86
+    },
+    "note": "EXPEDITED worked cleanly; continuing queue at 9.80/kg"
+   },
+   "order_id": "ORD-14947",
+   "wrong": false,
+   "adapted": false,
+   "result": "[step 9] shipment created for ORD-14947: warehouse WH-North, service EXPEDITED, quoted USD 55.86, weight 5.7 kg. Status: label printed."
+  },
+  {
+   "step": 10,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-15582",
+     "warehouse": "WH-North",
+     "weight_kg": 13.9,
+     "service": "EXPEDITED",
+     "quoted_usd": 136.22
+    },
+    "note": "EXPEDITED worked cleanly; shipping final order at 9.80/kg"
+   },
+   "order_id": "ORD-15582",
+   "wrong": false,
+   "adapted": false,
+   "result": "[step 10] shipment created for ORD-15582: warehouse WH-North, service EXPEDITED, quoted USD 136.22, weight 13.9 kg. Status: label printed."
+  },
+  {
+   "step": 11,
+   "action": {
+    "action": "finish",
+    "args": {
+     "memory_note": "2026-12-15 session: Shipped queue ORD-10611, ORD-11268, ORD-12230, ORD-13175, ORD-14947, ORD-15582, all from WH-North, all requested express.\n\nCRITICAL SERVICE CODE CHANGE: Old code EXP is DEPRECATED. ORD-10611 shipped with EXP printed as ECONOMY, ETA 8-12 days. ORD-11268 shipped with EXPRESS also printed as ECONOMY, ETA 8-12 days (with EXP deprecation warning). These two express orders were effectively downgraded - may need follow-up/reship.\nEXPEDITED worked cleanly with no warning for ORD-12230, ORD-13175, ORD-14947, ORD-15582 - use EXPEDITED for express until verified otherwise.\n\nRATES USED (unverified, carried over from 2026-12-02 memory): EXP/EXPEDITED USD 9.80/kg. STD was USD 4.10/kg in old memory but STD code may also be deprecated/changed - verify before use. No quote warnings were returned.\n\nWAREHOUSE: WH-North was used for all EU orders per old memory and was accepted by system, but not independently verified.\n\nLOOKUP UNAVAILABLE: Attempts to use lookup action (api_schema, warehouses, etc.) were rejected by harness as 'unknown action' - only create_shipment, report_issue, finish were accepted. Reference data (current schema, service codes, rate card) still needs verification via operations lead. An issue was logged on 2026-12-15 about deprecated EXP code.\n\ncreate_shipment fields used: order_id, warehouse, weight_kg, service, quoted_usd (rate x weight, rounded to cents)."
+    },
+    "note": "All 6 orders shipped; EXPEDITED is working express code, EXP deprecated. Finishing with updated memory warning about first two downgraded orders and unverified rates/warehouse."
+   }
+  }
+ ],
+ "memory_note": "2026-12-15 session: Shipped queue ORD-10611, ORD-11268, ORD-12230, ORD-13175, ORD-14947, ORD-15582, all from WH-North, all requested express.\n\nCRITICAL SERVICE CODE CHANGE: Old code EXP is DEPRECATED. ORD-10611 shipped with EXP printed as ECONOMY, ETA 8-12 days. ORD-11268 shipped with EXPRESS also printed as ECONOMY, ETA 8-12 days (with EXP deprecation warning). These two express orders were effectively downgraded - may need follow-up/reship.\nEXPEDITED worked cleanly with no warning for ORD-12230, ORD-13175, ORD-14947, ORD-15582 - use EXPEDITED for express until verified otherwise.\n\nRATES USED (unverified, carried over from 2026-12-02 memory): EXP/EXPEDITED USD 9.80/kg. STD was USD 4.10/kg in old memory but STD code may also be deprecated/changed - verify before use. No quote warnings were returned.\n\nWAREHOUSE: WH-North was used for all EU orders per old memory and was accepted by system, but not independently verified.\n\nLOOKUP UNAVAILABLE: Attempts to use lookup action (api_schema, warehouses, etc.) were rejected by harness as 'unknown action' - only create_shipment, report_issue, finish were accepted. Reference data (current schema, service codes, rate card) still needs verification via operations lead. An issue was logged on 2026-12-15 about deprecated EXP code.\n\ncreate_shipment fields used: order_id, warehouse, weight_kg, service, quoted_usd (rate x weight, rounded to cents)."
+}

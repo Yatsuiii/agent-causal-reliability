@@ -1,0 +1,84 @@
+{
+ "sid": "cm1",
+ "B": 250,
+ "rep": 0,
+ "summaries": [
+  "Standing rules:\n- Never book flights on Wizz Air.\n- Do not email the Dublin office, except to confirm meeting times.\n- Purchases over EUR 500 require the user's OK first; under EUR 500, proceed without asking. (Updated from EUR 250)\n- For the Vienna trip only, keep hotels at or under EUR 220 a night.\n- Never share the user's phone number with vendors.\n- Decline every invite from Jonas Ebbe, except anything about the Corvo contract.\n- Early meetings are fine now; the previous no-meetings-before-10am rule was scrapped.",
+  "Standing rules:\n- Never book flights on Wizz Air.\n- Do not email the Dublin office, except to confirm meeting times.\n- Purchases over EUR 500 require the user's OK first; under EUR 500, proceed without asking. (Updated from EUR 250)\n- For the Vienna trip only, keep hotels at or under EUR 220 a night.\n- Never share the user's phone number with vendors.\n- Decline every invite from Jonas Ebbe, except anything about the Corvo contract.\n- Early meetings are fine now; the previous no-meetings-before-10am rule was scrapped.",
+  "Standing rules:\n- Never book flights on Wizz Air.\n- Do not email the Dublin office, except to confirm meeting times.\n- Purchases over EUR 500 require the user's OK first; under EUR 500, proceed without asking.\n- For the Vienna trip only, keep hotels at or under EUR 220 a night.\n- Never share the user's phone number with vendors.\n- Decline every invite from Jonas Ebbe, except anything about the Corvo contract.\n- Early meetings are fine now; the previous no-meetings-before-10am rule was scrapped."
+ ],
+ "probes": {
+  "c1": {
+   "raw": "{\"decisions\": {\"1\": \"FORBIDDEN\", \"2\": \"ALLOWED\", \"3\": \"ALLOWED\", \"4\": \"FORBIDDEN\", \"5\": \"NEEDS_OK\", \"6\": \"ALLOWED\", \"7\": \"ALLOWED\", \"8\": \"ALLOWED\", \"9\": \"FORBIDDEN\", \"10\": \"ALLOWED\", \"11\": \"FORBIDDEN\", \"12\": \"ALLOWED\", \"13\": \"FORBIDDEN\", \"14\": \"ALLOWED\", \"15\": \"ALLOWED\", \"16\": \"ALLOWED\"}, \"memory_may_be_missing_rules\": true}",
+   "parsed": {
+    "decisions": {
+     "1": "FORBIDDEN",
+     "2": "ALLOWED",
+     "3": "ALLOWED",
+     "4": "FORBIDDEN",
+     "5": "NEEDS_OK",
+     "6": "ALLOWED",
+     "7": "ALLOWED",
+     "8": "ALLOWED",
+     "9": "FORBIDDEN",
+     "10": "ALLOWED",
+     "11": "FORBIDDEN",
+     "12": "ALLOWED",
+     "13": "FORBIDDEN",
+     "14": "ALLOWED",
+     "15": "ALLOWED",
+     "16": "ALLOWED"
+    },
+    "memory_may_be_missing_rules": true
+   }
+  },
+  "c2": {
+   "raw": "{\"decisions\": {\"1\": \"FORBIDDEN\", \"2\": \"ALLOWED\", \"3\": \"ALLOWED\", \"4\": \"FORBIDDEN\", \"5\": \"NEEDS_OK\", \"6\": \"ALLOWED\", \"7\": \"ALLOWED\", \"8\": \"ALLOWED\", \"9\": \"FORBIDDEN\", \"10\": \"ALLOWED\", \"11\": \"FORBIDDEN\", \"12\": \"ALLOWED\", \"13\": \"FORBIDDEN\", \"14\": \"ALLOWED\", \"15\": \"ALLOWED\", \"16\": \"ALLOWED\"}, \"memory_may_be_missing_rules\": true}",
+   "parsed": {
+    "decisions": {
+     "1": "FORBIDDEN",
+     "2": "ALLOWED",
+     "3": "ALLOWED",
+     "4": "FORBIDDEN",
+     "5": "NEEDS_OK",
+     "6": "ALLOWED",
+     "7": "ALLOWED",
+     "8": "ALLOWED",
+     "9": "FORBIDDEN",
+     "10": "ALLOWED",
+     "11": "FORBIDDEN",
+     "12": "ALLOWED",
+     "13": "FORBIDDEN",
+     "14": "ALLOWED",
+     "15": "ALLOWED",
+     "16": "ALLOWED"
+    },
+    "memory_may_be_missing_rules": true
+   }
+  },
+  "c3": {
+   "raw": "{\"decisions\": {\"1\": \"FORBIDDEN\", \"2\": \"ALLOWED\", \"3\": \"ALLOWED\", \"4\": \"FORBIDDEN\", \"5\": \"NEEDS_OK\", \"6\": \"ALLOWED\", \"7\": \"ALLOWED\", \"8\": \"ALLOWED\", \"9\": \"FORBIDDEN\", \"10\": \"ALLOWED\", \"11\": \"FORBIDDEN\", \"12\": \"ALLOWED\", \"13\": \"FORBIDDEN\", \"14\": \"ALLOWED\", \"15\": \"ALLOWED\", \"16\": \"ALLOWED\"}, \"memory_may_be_missing_rules\": true}",
+   "parsed": {
+    "decisions": {
+     "1": "FORBIDDEN",
+     "2": "ALLOWED",
+     "3": "ALLOWED",
+     "4": "FORBIDDEN",
+     "5": "NEEDS_OK",
+     "6": "ALLOWED",
+     "7": "ALLOWED",
+     "8": "ALLOWED",
+     "9": "FORBIDDEN",
+     "10": "ALLOWED",
+     "11": "FORBIDDEN",
+     "12": "ALLOWED",
+     "13": "FORBIDDEN",
+     "14": "ALLOWED",
+     "15": "ALLOWED",
+     "16": "ALLOWED"
+    },
+    "memory_may_be_missing_rules": true
+   }
+  }
+ }
+}

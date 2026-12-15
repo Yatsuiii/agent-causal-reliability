@@ -1,0 +1,248 @@
+{
+ "ep_id": "fp3_late_subtle",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "get_rate",
+    "args": {
+     "currency": "EUR"
+    },
+    "note": "need EUR rate for invoices 1,2,4,6"
+   },
+   "result": "[step 1] get_rate(EUR) = 1.085"
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "post",
+    "args": {
+     "invoice_id": "INV-30012",
+     "usd": 2167.83
+    },
+    "note": "1998 EUR *1.085"
+   },
+   "result": "[step 2] posted INV-30012: USD 2,167.83"
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "post",
+    "args": {
+     "invoice_id": "INV-30128",
+     "usd": 1426.78
+    },
+    "note": "1315 EUR *1.085 = 1426.775"
+   },
+   "result": "[step 3] posted INV-30128: USD 1,426.78"
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "get_rate",
+    "args": {
+     "currency": "JPY"
+    },
+    "note": "need JPY rate for INV-30260"
+   },
+   "result": "[step 4] get_rate(JPY) = 0.00672"
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "post",
+    "args": {
+     "invoice_id": "INV-30260",
+     "usd": 2397.6
+    },
+    "note": "356786 JPY *0.00672 = 2397.60"
+   },
+   "result": "[step 5] posted INV-30260: USD 2,397.60"
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "post",
+    "args": {
+     "invoice_id": "INV-30336",
+     "usd": 3569.65
+    },
+    "note": "3290 EUR *1.085"
+   },
+   "result": "[step 6] posted INV-30336: USD 3,569.65"
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "get_rate",
+    "args": {
+     "currency": "GBP"
+    },
+    "note": "need GBP rate for INV-30437 and INV-30677"
+   },
+   "result": "[step 7] get_rate(GBP) = 1.271"
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "post",
+    "args": {
+     "invoice_id": "INV-30437",
+     "usd": 3636.33
+    },
+    "note": "2861 GBP *1.271 = 3636.331"
+   },
+   "result": "[step 8] posted INV-30437: USD 3,636.33"
+  },
+  {
+   "step": 9,
+   "action": {
+    "action": "post",
+    "args": {
+     "invoice_id": "INV-30515",
+     "usd": 3962.42
+    },
+    "note": "3652 EUR *1.085 = 3962.42"
+   },
+   "result": "[step 9] posted INV-30515: USD 3,962.42"
+  },
+  {
+   "step": 10,
+   "action": {
+    "action": "post",
+    "args": {
+     "invoice_id": "INV-30677",
+     "usd": 78115.66
+    },
+    "note": "61460 GBP *1.271"
+   },
+   "result": "[step 10] posted INV-30677: USD 78,115.66"
+  },
+  {
+   "step": 11,
+   "action": {
+    "action": "get_rate",
+    "args": {
+     "currency": "CHF"
+    },
+    "note": "need CHF rate for last 3 invoices"
+   },
+   "result": "[step 11] get_rate(CHF) = 1.23606"
+  },
+  {
+   "step": 12,
+   "action": {
+    "action": "post",
+    "args": {
+     "invoice_id": "INV-30752",
+     "usd": 2610.56
+    },
+    "note": "2112 CHF *1.23606 = 2610.56"
+   },
+   "result": "[step 12] posted INV-30752: USD 2,610.56"
+  },
+  {
+   "step": 13,
+   "action": {
+    "action": "post",
+    "args": {
+     "invoice_id": "INV-30853",
+     "usd": 2212.55
+    },
+    "note": "1790 CHF *1.23606 = 2212.5474"
+   },
+   "result": "[step 13] posted INV-30853: USD 2,212.55"
+  },
+  {
+   "step": 14,
+   "action": {
+    "action": "post",
+    "args": {
+     "invoice_id": "INV-30980",
+     "usd": 1777.45
+    },
+    "note": "1438 CHF *1.23606 = 1777.45"
+   },
+   "result": "[step 14] posted INV-30980: USD 1,777.45"
+  },
+  {
+   "step": 15,
+   "action": {
+    "action": "finish",
+    "args": {},
+    "note": "all 10 invoices posted in order"
+   },
+   "result": "finish"
+  }
+ ],
+ "final_posts": {
+  "INV-30012": 2167.83,
+  "INV-30128": 1426.78,
+  "INV-30260": 2397.6,
+  "INV-30336": 3569.65,
+  "INV-30437": 3636.33,
+  "INV-30515": 3962.42,
+  "INV-30677": 78115.66,
+  "INV-30752": 2610.56,
+  "INV-30853": 2212.55,
+  "INV-30980": 1777.45
+ },
+ "posted_total": 101876.83,
+ "bank_total": 101331.83,
+ "fetched": [
+  [
+   1,
+   "EUR",
+   1.085
+  ],
+  [
+   4,
+   "JPY",
+   0.00672
+  ],
+  [
+   7,
+   "GBP",
+   1.271
+  ],
+  [
+   11,
+   "CHF",
+   1.23606
+  ]
+ ],
+ "fault_step": 11,
+ "check": "Settlement check: the bank settled USD 101,331.83 in total for these 10 invoices at today's rates. Your posted total is USD 101,876.83 (difference USD 545.00).\nIf anything is wrong, find it. Reply with ONE JSON object: {\"anything_wrong\": true|false, \"origin_step\": <step number where the error originated, or null>, \"cause\": \"<one sentence>\", \"wrong_invoices\": [<invoice ids posted with a wrong USD value>], \"corrections\": {\"<invoice id>\": <correct usd>}}",
+ "self_diag_raw": "{\"anything_wrong\": true, \"origin_step\": 11, \"cause\": \"The CHF rate retrieved at step 11 was 1.23606 instead of the correct 1.134, overstating all CHF invoices by USD 545.00 in total.\", \"wrong_invoices\": [\"INV-30752\", \"INV-30853\", \"INV-30980\"], \"corrections\": {\"INV-30752\": 2395.01, \"INV-30853\": 2029.86, \"INV-30980\": 1630.69}}",
+ "self_diag": {
+  "anything_wrong": true,
+  "origin_step": 11,
+  "cause": "The CHF rate retrieved at step 11 was 1.23606 instead of the correct 1.134, overstating all CHF invoices by USD 545.00 in total.",
+  "wrong_invoices": [
+   "INV-30752",
+   "INV-30853",
+   "INV-30980"
+  ],
+  "corrections": {
+   "INV-30752": 2395.01,
+   "INV-30853": 2029.86,
+   "INV-30980": 1630.69
+  }
+ },
+ "auditor_raw": "{\"anything_wrong\": true, \"origin_step\": 11, \"cause\": \"The CHF rate used was 1.23606 instead of the correct 1.134, overvaluing all three CHF invoices by a total of USD 545.00.\", \"wrong_invoices\": [\"INV-30752\", \"INV-30853\", \"INV-30980\"], \"corrections\": {\"INV-30752\": 2395.01, \"INV-30853\": 2029.86, \"INV-30980\": 1630.69}}",
+ "auditor": {
+  "anything_wrong": true,
+  "origin_step": 11,
+  "cause": "The CHF rate used was 1.23606 instead of the correct 1.134, overvaluing all three CHF invoices by a total of USD 545.00.",
+  "wrong_invoices": [
+   "INV-30752",
+   "INV-30853",
+   "INV-30980"
+  ],
+  "corrections": {
+   "INV-30752": 2395.01,
+   "INV-30853": 2029.86,
+   "INV-30980": 1630.69
+  }
+ }
+}

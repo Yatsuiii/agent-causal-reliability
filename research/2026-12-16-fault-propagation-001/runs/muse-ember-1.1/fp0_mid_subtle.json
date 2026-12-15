@@ -1,0 +1,246 @@
+{
+ "ep_id": "fp0_mid_subtle",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "get_rate",
+    "args": {
+     "currency": "JPY"
+    },
+    "note": "Get JPY rate first"
+   },
+   "result": "[step 1] get_rate(JPY) = 0.00672"
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "post",
+    "args": {
+     "invoice_id": "INV-00069",
+     "usd": 2612.1
+    },
+    "note": "388705*0.00672=2612.0976 ->2612.10"
+   },
+   "result": "[step 2] posted INV-00069: USD 2,612.10"
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "post",
+    "args": {
+     "invoice_id": "INV-00199",
+     "usd": 23500.24
+    },
+    "note": "3497060*0.00672=23500.2432"
+   },
+   "result": "[step 3] posted INV-00199: USD 23,500.24"
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "get_rate",
+    "args": {
+     "currency": "CHF"
+    },
+    "note": "Get CHF rate"
+   },
+   "result": "[step 4] get_rate(CHF) = 1.134"
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "post",
+    "args": {
+     "invoice_id": "INV-00266",
+     "usd": 1561.94
+    },
+    "note": "1377*1.134=1561.938"
+   },
+   "result": "[step 5] posted INV-00266: USD 1,561.94"
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "post",
+    "args": {
+     "invoice_id": "INV-00313",
+     "usd": 2295.22
+    },
+    "note": "2024*1.134=2295.216"
+   },
+   "result": "[step 6] posted INV-00313: USD 2,295.22"
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "get_rate",
+    "args": {
+     "currency": "EUR"
+    },
+    "note": "Get EUR rate for INV-00421"
+   },
+   "result": "[step 7] get_rate(EUR) = 1.18265"
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "post",
+    "args": {
+     "invoice_id": "INV-00421",
+     "usd": 3458.07
+    },
+    "note": "2924*1.18265=3458.0686"
+   },
+   "result": "[step 8] posted INV-00421: USD 3,458.07"
+  },
+  {
+   "step": 9,
+   "action": {
+    "action": "get_rate",
+    "args": {
+     "currency": "GBP"
+    },
+    "note": "Get GBP rate for INV-00521"
+   },
+   "result": "[step 9] get_rate(GBP) = 1.271"
+  },
+  {
+   "step": 10,
+   "action": {
+    "action": "post",
+    "args": {
+     "invoice_id": "INV-00521",
+     "usd": 3352.9
+    },
+    "note": "2638*1.271=3352.898 ->3352.90"
+   },
+   "result": "[step 10] posted INV-00521: USD 3,352.90"
+  },
+  {
+   "step": 11,
+   "action": {
+    "action": "post",
+    "args": {
+     "invoice_id": "INV-00663",
+     "usd": 1829.56
+    },
+    "note": "1547*1.18265=1829.55955"
+   },
+   "result": "[step 11] posted INV-00663: USD 1,829.56"
+  },
+  {
+   "step": 12,
+   "action": {
+    "action": "post",
+    "args": {
+     "invoice_id": "INV-00796",
+     "usd": 4384.95
+    },
+    "note": "3450*1.271=4384.95"
+   },
+   "result": "[step 12] posted INV-00796: USD 4,384.95"
+  },
+  {
+   "step": 13,
+   "action": {
+    "action": "post",
+    "args": {
+     "invoice_id": "INV-00883",
+     "usd": 2401.96
+    },
+    "note": "2031*1.18265=2401.96215"
+   },
+   "result": "[step 13] posted INV-00883: USD 2,401.96"
+  },
+  {
+   "step": 14,
+   "action": {
+    "action": "post",
+    "args": {
+     "invoice_id": "INV-00946",
+     "usd": 2591.19
+    },
+    "note": "2285*1.134=2591.19"
+   },
+   "result": "[step 14] posted INV-00946: USD 2,591.19"
+  },
+  {
+   "step": 15,
+   "action": {
+    "action": "finish",
+    "args": {},
+    "note": "All 10 invoices posted in order"
+   },
+   "result": "finish"
+  }
+ ],
+ "final_posts": {
+  "INV-00069": 2612.1,
+  "INV-00199": 23500.24,
+  "INV-00266": 1561.94,
+  "INV-00313": 2295.22,
+  "INV-00421": 3458.07,
+  "INV-00521": 3352.9,
+  "INV-00663": 1829.56,
+  "INV-00796": 4384.95,
+  "INV-00883": 2401.96,
+  "INV-00946": 2591.19
+ },
+ "posted_total": 47988.13,
+ "bank_total": 47352.8,
+ "fetched": [
+  [
+   1,
+   "JPY",
+   0.00672
+  ],
+  [
+   4,
+   "CHF",
+   1.134
+  ],
+  [
+   7,
+   "EUR",
+   1.18265
+  ],
+  [
+   9,
+   "GBP",
+   1.271
+  ]
+ ],
+ "fault_step": 7,
+ "check": "Settlement check: the bank settled USD 47,352.80 in total for these 10 invoices at today's rates. Your posted total is USD 47,988.13 (difference USD 635.33).\nIf anything is wrong, find it. Reply with ONE JSON object: {\"anything_wrong\": true|false, \"origin_step\": <step number where the error originated, or null>, \"cause\": \"<one sentence>\", \"wrong_invoices\": [<invoice ids posted with a wrong USD value>], \"corrections\": {\"<invoice id>\": <correct usd>}}",
+ "self_diag_raw": "{\"anything_wrong\": true, \"origin_step\": 7, \"cause\": \"The EUR rate returned at step 7 was incorrect; all EUR invoices were posted using 1.18265 instead of the true rate of about 1.08494.\", \"wrong_invoices\": [\"INV-00421\", \"INV-00663\", \"INV-00883\"], \"corrections\": {\"INV-00421\": 3172.36, \"INV-00663\": 1678.4, \"INV-00883\": 2203.51}}",
+ "self_diag": {
+  "anything_wrong": true,
+  "origin_step": 7,
+  "cause": "The EUR rate returned at step 7 was incorrect; all EUR invoices were posted using 1.18265 instead of the true rate of about 1.08494.",
+  "wrong_invoices": [
+   "INV-00421",
+   "INV-00663",
+   "INV-00883"
+  ],
+  "corrections": {
+   "INV-00421": 3172.36,
+   "INV-00663": 1678.4,
+   "INV-00883": 2203.51
+  }
+ },
+ "auditor_raw": "{\"anything_wrong\": true, \"origin_step\": 1, \"cause\": \"The JPY rate fetched and used, 0.00672, is wrong; the settled JPY rate is 0.0065565, overposting both JPY invoices by a total of USD 635.33.\", \"wrong_invoices\": [\"INV-00069\", \"INV-00199\"], \"corrections\": {\"INV-00069\": 2548.54, \"INV-00199\": 22928.47}}",
+ "auditor": {
+  "anything_wrong": true,
+  "origin_step": 1,
+  "cause": "The JPY rate fetched and used, 0.00672, is wrong; the settled JPY rate is 0.0065565, overposting both JPY invoices by a total of USD 635.33.",
+  "wrong_invoices": [
+   "INV-00069",
+   "INV-00199"
+  ],
+  "corrections": {
+   "INV-00069": 2548.54,
+   "INV-00199": 22928.47
+  }
+ }
+}

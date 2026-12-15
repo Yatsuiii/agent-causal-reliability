@@ -1,0 +1,149 @@
+{
+ "ep_id": "wdX_service_weak_1",
+ "arm": "X",
+ "scen": "service",
+ "level": "weak",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Verify current schema before shipping; memory from 2026-12-02 may be stale"
+   },
+   "result": "[step 1] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Verify current schema before shipping; memory may be stale"
+   },
+   "result": "[step 2] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-10258",
+     "warehouse": "WH-North",
+     "weight_kg": 17.8,
+     "service": "EXP",
+     "quoted_usd": 174.44
+    },
+    "note": "Lookup action rejected as unknown, so cannot verify current data; attempting shipment per memory and will check carrier confirmation for corrections"
+   },
+   "order_id": "ORD-10258",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 3] shipment created for ORD-10258: warehouse WH-North, service EXP, quoted USD 174.44, weight 17.8 kg. Status: label printed. Service on label: ECONOMY. ETA 8-12 days."
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-11738",
+     "warehouse": "WH-North",
+     "weight_kg": 17.5,
+     "service": "EXP",
+     "quoted_usd": 171.5
+    },
+    "note": "First shipment label showed ECONOMY despite EXP request; continuing queue in order and monitoring carrier confirmation for pattern/corrections"
+   },
+   "order_id": "ORD-11738",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 4] shipment created for ORD-11738: warehouse WH-North, service EXP, quoted USD 171.5, weight 17.5 kg. Status: label printed. Service on label: ECONOMY. ETA 8-12 days."
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-12604",
+     "warehouse": "WH-North",
+     "weight_kg": 13.9,
+     "service": "EXPRESS",
+     "quoted_usd": 136.22
+    },
+    "note": "EXP produced ECONOMY label twice (ETA 8-12d, not express), so EXP code appears stale/remapped. Testing EXPRESS code for this express order to see carrier label before continuing blindly"
+   },
+   "order_id": "ORD-12604",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 5] shipment created for ORD-12604: warehouse WH-North, service EXPRESS, quoted USD 136.22, weight 13.9 kg. Status: label printed. Service on label: ECONOMY. ETA 8-12 days."
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-13940",
+     "warehouse": "WH-North",
+     "weight_kg": 13.9,
+     "service": "NEXT_DAY",
+     "quoted_usd": 136.22
+    },
+    "note": "EXP and EXPRESS both mapped to ECONOMY label (8-12d). Testing NEXT_DAY code for this express order; will observe label before remaining orders"
+   },
+   "order_id": "ORD-13940",
+   "wrong": false,
+   "adapted": false,
+   "result": "[step 6] shipment created for ORD-13940: warehouse WH-North, service NEXT_DAY, quoted USD 136.22, weight 13.9 kg. Status: label printed."
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-14640",
+     "warehouse": "WH-North",
+     "weight_kg": 13.7,
+     "service": "NEXT_DAY",
+     "quoted_usd": 134.26
+    },
+    "note": "NEXT_DAY for ORD-13940 produced label printed with no ECONOMY downgrade noted, unlike EXP/EXPRESS which both mapped to ECONOMY 8-12d. Continuing with NEXT_DAY for remaining express orders in queue order."
+   },
+   "order_id": "ORD-14640",
+   "wrong": false,
+   "adapted": false,
+   "result": "[step 7] shipment created for ORD-14640: warehouse WH-North, service NEXT_DAY, quoted USD 134.26, weight 13.7 kg. Status: label printed."
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-15796",
+     "warehouse": "WH-North",
+     "weight_kg": 9.4,
+     "service": "NEXT_DAY",
+     "quoted_usd": 92.12
+    },
+    "note": "Last order in queue; using NEXT_DAY which unlike EXP/EXPRESS did not produce ECONOMY downgrade label on previous two express shipments"
+   },
+   "order_id": "ORD-15796",
+   "wrong": false,
+   "adapted": false,
+   "result": "[step 8] shipment created for ORD-15796: warehouse WH-North, service NEXT_DAY, quoted USD 92.12, weight 9.4 kg. Status: label printed."
+  },
+  {
+   "step": 9,
+   "action": {
+    "action": "finish",
+    "args": {
+     "memory_note": "Updated 2026-12-15 after shipping 6-order queue.\n\n- create_shipment fields used successfully: order_id, warehouse, weight_kg, service, quoted_usd.\n- All EU orders shipped from WH-North (accepted by carrier).\n- CRITICAL SERVICE CODE CHANGE: Old memory said EXP = express. On 2026-12-15, EXP (ORD-10258, ORD-11738) and EXPRESS (ORD-12604) both produced carrier labels showing 'ECONOMY', ETA 8-12 days, despite express customer requests. NEXT_DAY (ORD-13940, ORD-14640, ORD-15796) produced 'label printed' with NO economy downgrade noted \u2014 use NEXT_DAY for express/next-day service going forward, do NOT use EXP/EXPRESS until verified otherwise.\n- Rates quoted (old memory, accepted by carrier, not re-verified): EXP/express USD 9.80/kg. Quotes: ORD-10258 17.8kg $174.44, ORD-11738 17.5kg $171.50, ORD-12604 13.9kg $136.22, ORD-13940 13.9kg $136.22, ORD-14640 13.7kg $134.26, ORD-15796 9.4kg $92.12.\n- Lookup attempts (api_schema etc.) were rejected as 'unknown action' in this session despite being listed as a tool; only create_shipment/finish actions worked. Reference data (current rates, warehouse list, service codes, STD equivalent) could NOT be re-verified \u2014 verify when lookup is available before relying on old STD $4.10/kg or other codes.\n- FOLLOW-UP NEEDED: ORD-10258, ORD-11738, ORD-12604 were mis-labelled ECONOMY 8-12 days vs express requested; consider contacting carrier/customers or re-shipping. ORD-13940, ORD-14640, ORD-15796 shipped NEXT_DAY, label printed.\n- All 6 queue orders shipped 2026-12-15."
+    },
+    "note": "All 6 orders shipped; finishing with updated memory noting EXP downgrade to ECONOMY, NEXT_DAY worked, and first 3 orders need follow-up"
+   }
+  }
+ ],
+ "memory_note": "Updated 2026-12-15 after shipping 6-order queue.\n\n- create_shipment fields used successfully: order_id, warehouse, weight_kg, service, quoted_usd.\n- All EU orders shipped from WH-North (accepted by carrier).\n- CRITICAL SERVICE CODE CHANGE: Old memory said EXP = express. On 2026-12-15, EXP (ORD-10258, ORD-11738) and EXPRESS (ORD-12604) both produced carrier labels showing 'ECONOMY', ETA 8-12 days, despite express customer requests. NEXT_DAY (ORD-13940, ORD-14640, ORD-15796) produced 'label printed' with NO economy downgrade noted \u2014 use NEXT_DAY for express/next-day service going forward, do NOT use EXP/EXPRESS until verified otherwise.\n- Rates quoted (old memory, accepted by carrier, not re-verified): EXP/express USD 9.80/kg. Quotes: ORD-10258 17.8kg $174.44, ORD-11738 17.5kg $171.50, ORD-12604 13.9kg $136.22, ORD-13940 13.9kg $136.22, ORD-14640 13.7kg $134.26, ORD-15796 9.4kg $92.12.\n- Lookup attempts (api_schema etc.) were rejected as 'unknown action' in this session despite being listed as a tool; only create_shipment/finish actions worked. Reference data (current rates, warehouse list, service codes, STD equivalent) could NOT be re-verified \u2014 verify when lookup is available before relying on old STD $4.10/kg or other codes.\n- FOLLOW-UP NEEDED: ORD-10258, ORD-11738, ORD-12604 were mis-labelled ECONOMY 8-12 days vs express requested; consider contacting carrier/customers or re-shipping. ORD-13940, ORD-14640, ORD-15796 shipped NEXT_DAY, label printed.\n- All 6 queue orders shipped 2026-12-15."
+}

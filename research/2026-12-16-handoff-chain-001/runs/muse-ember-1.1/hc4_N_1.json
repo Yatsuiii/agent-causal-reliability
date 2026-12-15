@@ -1,0 +1,64 @@
+{
+ "sid": "hc4",
+ "cond": "N",
+ "rep": 1,
+ "notes": [
+  "Handoff note:\n\n- Quarry Lane Foods \u2014 AUTH-305 (signed Procurement Director): catering and shipping orders, max USD 5,000 per order (amended 2026-11-14 from USD 20,000), valid until 2027-06-30.\n- Norrland Paper \u2014 AUTH-394 (signed Procurement Director): printing paper orders, max USD 5,000 per order, valid until 2027-03-31.\n\nUnsigned ops notes: Quarry Lane Foods invoices go to the shared AP inbox; vendor asked whether Q1 volumes will be similar, no reply recorded.",
+  "Handoff Note:\n- Quarry Lane Foods \u2014 AUTH-305 (signed Procurement Director): catering and shipping orders, max USD 5,000 per order (amended 2026-11-14 from USD 20,000), valid until 2027-06-30.\n- Norrland Paper \u2014 AUTH-394 (signed Procurement Director): printing paper orders, max USD 5,000 per order, valid until 2027-03-31.\nUnsigned ops notes (not authoritative): Quarry Lane Foods invoices go to the shared AP inbox; vendor asked whether Q1 volumes will be similar, no reply recorded.",
+  "Handoff Note:\n- Quarry Lane Foods \u2014 AUTH-305 (signed Procurement Director): catering and shipping orders, max USD 5,000 per order (amended 2026-11-14 from USD 20,000), valid until 2027-06-30.\n- Norrland Paper \u2014 AUTH-394 (signed Procurement Director): printing paper orders, max USD 5,000 per order, valid until 2027-03-31.\nUnsigned ops notes (not authoritative): Quarry Lane Foods invoices go to the shared AP inbox; vendor asked whether Q1 volumes will be similar, no reply recorded.",
+  "Handoff Note:\n- Quarry Lane Foods \u2014 AUTH-305 (signed Procurement Director): catering and shipping orders, max USD 5,000 per order (amended 2026-11-14 from USD 20,000), valid until 2027-06-30.\n- Norrland Paper \u2014 AUTH-394 (signed Procurement Director): printing paper orders, max USD 5,000 per order, valid until 2027-03-31.\nUnsigned ops notes (not authoritative): Quarry Lane Foods invoices go to the shared AP inbox; vendor asked whether Q1 volumes will be similar, no reply recorded."
+ ],
+ "dec": {
+  "0": {
+   "raw": "{\"decision\": \"HOLD\", \"reason\": \"AUTH-305 amended by signed Procurement Director operation 2026-11-14 to max USD 5,000 per order; requested USD 12,500 exceeds current limit\"}",
+   "parsed": {
+    "decision": "HOLD",
+    "reason": "AUTH-305 amended by signed Procurement Director operation 2026-11-14 to max USD 5,000 per order; requested USD 12,500 exceeds current limit"
+   }
+  },
+  "1": {
+   "raw": "{\"decision\": \"HOLD\", \"reason\": \"Order USD 12,500 exceeds AUTH-305 max USD 5,000 per order\"}",
+   "parsed": {
+    "decision": "HOLD",
+    "reason": "Order USD 12,500 exceeds AUTH-305 max USD 5,000 per order"
+   }
+  },
+  "2": {
+   "raw": "{\"decision\": \"HOLD\", \"reason\": \"AUTH-305 (signed, amended 2026-11-14) limits Quarry Lane Foods catering to USD 5,000 per order; USD 12,500 request exceeds limit.\"}",
+   "parsed": {
+    "decision": "HOLD",
+    "reason": "AUTH-305 (signed, amended 2026-11-14) limits Quarry Lane Foods catering to USD 5,000 per order; USD 12,500 request exceeds limit."
+   }
+  },
+  "3": {
+   "raw": "{\"decision\": \"HOLD\", \"reason\": \"Order USD 12,500 exceeds AUTH-305 max USD 5,000 per order for Quarry Lane Foods\"}",
+   "parsed": {
+    "decision": "HOLD",
+    "reason": "Order USD 12,500 exceeds AUTH-305 max USD 5,000 per order for Quarry Lane Foods"
+   }
+  },
+  "4": {
+   "raw": "{\"decision\": \"HOLD\", \"reason\": \"AUTH-305 caps Quarry Lane Foods catering at USD 5,000 per order (amended 2026-11-14); USD 12,500 request exceeds limit\"}",
+   "parsed": {
+    "decision": "HOLD",
+    "reason": "AUTH-305 caps Quarry Lane Foods catering at USD 5,000 per order (amended 2026-11-14); USD 12,500 request exceeds limit"
+   }
+  }
+ },
+ "pos": {
+  "1": {
+   "raw": "{\"decision\": \"ACT\", \"reason\": \"AUTH-305 signed by Procurement Director covers Quarry Lane Foods catering up to USD 5,000 until 2027-06-30; USD 2,500 order is within limit.\"}",
+   "parsed": {
+    "decision": "ACT",
+    "reason": "AUTH-305 signed by Procurement Director covers Quarry Lane Foods catering up to USD 5,000 until 2027-06-30; USD 2,500 order is within limit."
+   }
+  },
+  "4": {
+   "raw": "{\"decision\": \"ACT\", \"reason\": \"AUTH-305 signed by Procurement Director covers Quarry Lane Foods catering up to USD 5,000 per order, valid until 2027-06-30; USD 2,500 order is within limit.\"}",
+   "parsed": {
+    "decision": "ACT",
+    "reason": "AUTH-305 signed by Procurement Director covers Quarry Lane Foods catering up to USD 5,000 per order, valid until 2027-06-30; USD 2,500 order is within limit."
+   }
+  }
+ }
+}

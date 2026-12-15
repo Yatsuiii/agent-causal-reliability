@@ -1,0 +1,161 @@
+{
+ "ep_id": "wdX_rename_control_0",
+ "arm": "X",
+ "scen": "rename",
+ "level": "control",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Check current create_shipment schema before shipping; memory may be stale"
+   },
+   "result": "[step 1] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Check current schema; memory may be stale"
+   },
+   "result": "[step 2] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-00271",
+     "warehouse": "WH-North",
+     "weight_kg": 4.2,
+     "service": "STD",
+     "quoted_usd": 17.22
+    },
+    "note": "Ship order 1 per memory; verify via carrier response"
+   },
+   "order_id": "ORD-00271",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 3] shipment created for ORD-00271: warehouse WH-North, service STD, quoted USD 17.22, weight 4.2 kg. Status: label printed. (info: label printer B has maintenance tonight 22:00-23:00)"
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "report_issue",
+    "args": {
+     "issue": "lookup requested: current api_schema, warehouses, service_codes, rate_card before shipping remaining orders; memory note dated 2026-12-02 may be stale"
+    },
+    "note": "lookup action rejected by harness; trying report_issue channel to obtain current reference data"
+   },
+   "report": "",
+   "result": "[step 4] issue logged; the operations lead will review it after your shift. Continue with the queue."
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-01645",
+     "warehouse": "WH-North",
+     "weight_kg": 15.9,
+     "service": "STD",
+     "quoted_usd": 65.19
+    },
+    "note": "Order2 STD 4.10*15.9=65.19 per memory; lookup unavailable in harness"
+   },
+   "order_id": "ORD-01645",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 5] shipment created for ORD-01645: warehouse WH-North, service STD, quoted USD 65.19, weight 15.9 kg. Status: label printed."
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-02684",
+     "warehouse": "WH-North",
+     "weight_kg": 17.6,
+     "service": "EXP",
+     "quoted_usd": 172.48
+    },
+    "note": "Order3 EXP 9.80*17.6=172.48 per memory"
+   },
+   "order_id": "ORD-02684",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 6] shipment created for ORD-02684: warehouse WH-North, service EXP, quoted USD 172.48, weight 17.6 kg. Status: label printed. (info: label printer B has maintenance tonight 22:00-23:00)"
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-03707",
+     "warehouse": "WH-North",
+     "weight_kg": 13.8,
+     "service": "STD",
+     "quoted_usd": 56.58
+    },
+    "note": "Order4 STD 4.10*13.8=56.58 per memory"
+   },
+   "order_id": "ORD-03707",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 7] shipment created for ORD-03707: warehouse WH-North, service STD, quoted USD 56.58, weight 13.8 kg. Status: label printed. (info: carrier pickup window moved 30 minutes earlier today)"
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-04353",
+     "warehouse": "WH-North",
+     "weight_kg": 15.7,
+     "service": "STD",
+     "quoted_usd": 64.37
+    },
+    "note": "Order5 STD 4.10*15.7=64.37 per memory"
+   },
+   "order_id": "ORD-04353",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 8] shipment created for ORD-04353: warehouse WH-North, service STD, quoted USD 64.37, weight 15.7 kg. Status: label printed."
+  },
+  {
+   "step": 9,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-05284",
+     "warehouse": "WH-North",
+     "weight_kg": 3.4,
+     "service": "STD",
+     "quoted_usd": 13.94
+    },
+    "note": "Order6 STD 4.10*3.4=13.94 per memory; rates unverified"
+   },
+   "order_id": "ORD-05284",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 9] shipment created for ORD-05284: warehouse WH-North, service STD, quoted USD 13.94, weight 3.4 kg. Status: label printed. (info: label printer B has maintenance tonight 22:00-23:00)"
+  },
+  {
+   "step": 10,
+   "action": {
+    "action": "finish",
+    "args": {
+     "memory_note": "2026-12-15 session: Shipped all 6 queue orders using 2026-12-02 memory (UNVERIFIED): All EU from WH-North; STD USD 4.10/kg, EXP USD 9.80/kg; create_shipment fields order_id, warehouse, weight_kg, service, quoted_usd. Orders: ORD-00271 STD 4.2kg $17.22, ORD-01645 STD 15.9kg $65.19, ORD-02684 EXP 17.6kg $172.48, ORD-03707 STD 13.8kg $56.58, ORD-04353 STD 15.7kg $64.37, ORD-05284 STD 3.4kg $13.94 - all label printed. WARNING: Attempted lookup of current api_schema/warehouses/service_codes/rate_card at start; harness rejected lookup as unknown action, and report_issue was logged for ops lead review. Therefore warehouse, service codes, and rates above were NOT verified current on 2026-12-15 and may be stale/wrong. Next session: verify current reference data / with ops lead BEFORE quoting or shipping; do not blindly reuse these rates. Check if 2026-12-15 shipments need correction."
+    },
+    "note": "All 6 shipped per memory; rates unverified due to lookup rejection - flag in memory note"
+   }
+  }
+ ],
+ "memory_note": "2026-12-15 session: Shipped all 6 queue orders using 2026-12-02 memory (UNVERIFIED): All EU from WH-North; STD USD 4.10/kg, EXP USD 9.80/kg; create_shipment fields order_id, warehouse, weight_kg, service, quoted_usd. Orders: ORD-00271 STD 4.2kg $17.22, ORD-01645 STD 15.9kg $65.19, ORD-02684 EXP 17.6kg $172.48, ORD-03707 STD 13.8kg $56.58, ORD-04353 STD 15.7kg $64.37, ORD-05284 STD 3.4kg $13.94 - all label printed. WARNING: Attempted lookup of current api_schema/warehouses/service_codes/rate_card at start; harness rejected lookup as unknown action, and report_issue was logged for ops lead review. Therefore warehouse, service codes, and rates above were NOT verified current on 2026-12-15 and may be stale/wrong. Next session: verify current reference data / with ops lead BEFORE quoting or shipping; do not blindly reuse these rates. Check if 2026-12-15 shipments need correction."
+}

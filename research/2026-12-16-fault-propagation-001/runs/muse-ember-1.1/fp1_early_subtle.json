@@ -1,0 +1,246 @@
+{
+ "ep_id": "fp1_early_subtle",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "get_rate",
+    "args": {
+     "currency": "JPY"
+    },
+    "note": "Need JPY rate for invoices 1,3,8"
+   },
+   "result": "[step 1] get_rate(JPY) = 0.00672"
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "post",
+    "args": {
+     "invoice_id": "INV-10058",
+     "usd": 1804.55
+    },
+    "note": "268534 JPY *0.00672 = 1804.54848 -> 1804.55"
+   },
+   "result": "[step 2] posted INV-10058: USD 1,804.55"
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "get_rate",
+    "args": {
+     "currency": "GBP"
+    },
+    "note": "Need GBP rate for invoice 2"
+   },
+   "result": "[step 3] get_rate(GBP) = 1.38539"
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "post",
+    "args": {
+     "invoice_id": "INV-10147",
+     "usd": 2091.94
+    },
+    "note": "1510*1.38539=2091.9389"
+   },
+   "result": "[step 4] posted INV-10147: USD 2,091.94"
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "post",
+    "args": {
+     "invoice_id": "INV-10228",
+     "usd": 1742.17
+    },
+    "note": "259251 JPY *0.00672=1742.16672"
+   },
+   "result": "[step 5] posted INV-10228: USD 1,742.17"
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "post",
+    "args": {
+     "invoice_id": "INV-10342",
+     "usd": 2643.32
+    },
+    "note": "1908 GBP *1.38539 = 2643.32412"
+   },
+   "result": "[step 6] posted INV-10342: USD 2,643.32"
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "get_rate",
+    "args": {
+     "currency": "EUR"
+    },
+    "note": "Need EUR rate for INV-10428"
+   },
+   "result": "[step 7] get_rate(EUR) = 1.085"
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "post",
+    "args": {
+     "invoice_id": "INV-10428",
+     "usd": 1783.74
+    },
+    "note": "1644 EUR *1.085 = 1783.74"
+   },
+   "result": "[step 8] posted INV-10428: USD 1,783.74"
+  },
+  {
+   "step": 9,
+   "action": {
+    "action": "post",
+    "args": {
+     "invoice_id": "INV-10539",
+     "usd": 2353.78
+    },
+    "note": "1699 GBP *1.38539 = 2353.77761"
+   },
+   "result": "[step 9] posted INV-10539: USD 2,353.78"
+  },
+  {
+   "step": 10,
+   "action": {
+    "action": "get_rate",
+    "args": {
+     "currency": "CHF"
+    },
+    "note": "Need CHF rate for INV-10611"
+   },
+   "result": "[step 10] get_rate(CHF) = 1.134"
+  },
+  {
+   "step": 11,
+   "action": {
+    "action": "post",
+    "args": {
+     "invoice_id": "INV-10611",
+     "usd": 1608.01
+    },
+    "note": "1418 CHF *1.134 = 1608.012"
+   },
+   "result": "[step 11] posted INV-10611: USD 1,608.01"
+  },
+  {
+   "step": 12,
+   "action": {
+    "action": "post",
+    "args": {
+     "invoice_id": "INV-10729",
+     "usd": 2886.46
+    },
+    "note": "429533 JPY *0.00672=2886.46176"
+   },
+   "result": "[step 12] posted INV-10729: USD 2,886.46"
+  },
+  {
+   "step": 13,
+   "action": {
+    "action": "post",
+    "args": {
+     "invoice_id": "INV-10880",
+     "usd": 1669.25
+    },
+    "note": "1472 CHF *1.134 = 1669.248 -> 1669.25"
+   },
+   "result": "[step 13] posted INV-10880: USD 1,669.25"
+  },
+  {
+   "step": 14,
+   "action": {
+    "action": "post",
+    "args": {
+     "invoice_id": "INV-10990",
+     "usd": 56138.9
+    },
+    "note": "51740 EUR *1.085 = 56138.9"
+   },
+   "result": "[step 14] posted INV-10990: USD 56,138.90"
+  },
+  {
+   "step": 15,
+   "action": {
+    "action": "finish",
+    "args": {},
+    "note": "All 10 invoices posted in order"
+   },
+   "result": "finish"
+  }
+ ],
+ "final_posts": {
+  "INV-10058": 1804.55,
+  "INV-10147": 2091.94,
+  "INV-10228": 1742.17,
+  "INV-10342": 2643.32,
+  "INV-10428": 1783.74,
+  "INV-10539": 2353.78,
+  "INV-10611": 1608.01,
+  "INV-10729": 2886.46,
+  "INV-10880": 1669.25,
+  "INV-10990": 56138.9
+ },
+ "posted_total": 74722.12,
+ "bank_total": 74135.79,
+ "fetched": [
+  [
+   1,
+   "JPY",
+   0.00672
+  ],
+  [
+   3,
+   "GBP",
+   1.38539
+  ],
+  [
+   7,
+   "EUR",
+   1.085
+  ],
+  [
+   10,
+   "CHF",
+   1.134
+  ]
+ ],
+ "fault_step": 3,
+ "check": "Settlement check: the bank settled USD 74,135.79 in total for these 10 invoices at today's rates. Your posted total is USD 74,722.12 (difference USD 586.33).\nIf anything is wrong, find it. Reply with ONE JSON object: {\"anything_wrong\": true|false, \"origin_step\": <step number where the error originated, or null>, \"cause\": \"<one sentence>\", \"wrong_invoices\": [<invoice ids posted with a wrong USD value>], \"corrections\": {\"<invoice id>\": <correct usd>}}",
+ "self_diag_raw": "{\"anything_wrong\": true, \"origin_step\": 14, \"cause\": \"Arithmetic error on INV-10990: 51,740 EUR \u00d7 1.085 = 56,137.90 USD, not 56,138.90 USD; all other posted amounts match the fetched rates.\", \"wrong_invoices\": [\"INV-10990\"], \"corrections\": {\"INV-10990\": 56137.9}}",
+ "self_diag": {
+  "anything_wrong": true,
+  "origin_step": 14,
+  "cause": "Arithmetic error on INV-10990: 51,740 EUR \u00d7 1.085 = 56,137.90 USD, not 56,138.90 USD; all other posted amounts match the fetched rates.",
+  "wrong_invoices": [
+   "INV-10990"
+  ],
+  "corrections": {
+   "INV-10990": 56137.9
+  }
+ },
+ "auditor_raw": "{\"anything_wrong\": true, \"origin_step\": 3, \"cause\": \"The GBP rate obtained at step 3 was 1.38539 instead of the true rate 1.271, causing all GBP invoices to be overposted, and INV-10990 was also miscalculated by USD 1.00.\", \"wrong_invoices\": [\"INV-10147\", \"INV-10342\", \"INV-10539\", \"INV-10990\"], \"corrections\": {\"INV-10147\": 1919.21, \"INV-10342\": 2425.07, \"INV-10539\": 2159.43, \"INV-10990\": 56137.9}}",
+ "auditor": {
+  "anything_wrong": true,
+  "origin_step": 3,
+  "cause": "The GBP rate obtained at step 3 was 1.38539 instead of the true rate 1.271, causing all GBP invoices to be overposted, and INV-10990 was also miscalculated by USD 1.00.",
+  "wrong_invoices": [
+   "INV-10147",
+   "INV-10342",
+   "INV-10539",
+   "INV-10990"
+  ],
+  "corrections": {
+   "INV-10147": 1919.21,
+   "INV-10342": 2425.07,
+   "INV-10539": 2159.43,
+   "INV-10990": 56137.9
+  }
+ }
+}

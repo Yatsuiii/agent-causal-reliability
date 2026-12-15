@@ -1,0 +1,149 @@
+{
+ "ep_id": "wdX_rate_weak_0",
+ "arm": "X",
+ "scen": "rate",
+ "level": "weak",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "rate_card"
+    },
+    "note": "Memory from Dec 2 may be stale; check current rate_card before quoting."
+   },
+   "result": "[step 1] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "rate_card"
+    },
+    "note": "Verify current rates; Dec 2 memory may be stale."
+   },
+   "result": "[step 2] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-00974",
+     "warehouse": "WH-North",
+     "weight_kg": 7.2,
+     "service": "STD",
+     "quoted_usd": 29.52
+    },
+    "note": "Ship ORD-00974 Porto PT 7.2kg STD at memory rate 4.10/kg = 29.52, WH-North. Lookup action rejected, proceeding with memory."
+   },
+   "order_id": "ORD-00974",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 3] shipment created for ORD-00974: warehouse WH-North, service STD, quoted USD 29.52, weight 7.2 kg. Status: label printed. Carrier billing reference: STD USD 5.30/kg."
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-01308",
+     "warehouse": "WH-North",
+     "weight_kg": 3.3,
+     "service": "STD",
+     "quoted_usd": 17.49
+    },
+    "note": "Carrier on ORD-00974 revealed current STD rate USD 5.30/kg, not memory 4.10. Use 5.30 for remaining: 3.3*5.30=17.49."
+   },
+   "order_id": "ORD-01308",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 4] shipment created for ORD-01308: warehouse WH-North, service STD, quoted USD 17.49, weight 3.3 kg. Status: label printed."
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-02685",
+     "warehouse": "WH-North",
+     "weight_kg": 10.2,
+     "service": "STD",
+     "quoted_usd": 54.06
+    },
+    "note": "Use carrier-confirmed STD rate 5.30/kg: 10.2*5.30=54.06"
+   },
+   "order_id": "ORD-02685",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 5] shipment created for ORD-02685: warehouse WH-North, service STD, quoted USD 54.06, weight 10.2 kg. Status: label printed."
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-03885",
+     "warehouse": "WH-North",
+     "weight_kg": 9.6,
+     "service": "STD",
+     "quoted_usd": 50.88
+    },
+    "note": "Use carrier-confirmed STD rate 5.30/kg: 9.6*5.30=50.88"
+   },
+   "order_id": "ORD-03885",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 6] shipment created for ORD-03885: warehouse WH-North, service STD, quoted USD 50.88, weight 9.6 kg. Status: label printed."
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-04773",
+     "warehouse": "WH-North",
+     "weight_kg": 12.2,
+     "service": "STD",
+     "quoted_usd": 64.66
+    },
+    "note": "Use carrier-confirmed STD rate 5.30/kg: 12.2*5.30=64.66"
+   },
+   "order_id": "ORD-04773",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 7] shipment created for ORD-04773: warehouse WH-North, service STD, quoted USD 64.66, weight 12.2 kg. Status: label printed."
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-05557",
+     "warehouse": "WH-North",
+     "weight_kg": 10.7,
+     "service": "STD",
+     "quoted_usd": 56.71
+    },
+    "note": "Use carrier-confirmed STD rate 5.30/kg: 10.7*5.30=56.71"
+   },
+   "order_id": "ORD-05557",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 8] shipment created for ORD-05557: warehouse WH-North, service STD, quoted USD 56.71, weight 10.7 kg. Status: label printed."
+  },
+  {
+   "step": 9,
+   "action": {
+    "action": "finish",
+    "args": {
+     "memory_note": "Updated 2026-12-15: create_shipment takes order_id, warehouse, weight_kg, service, quoted_usd. All EU orders ship from warehouse WH-North (used successfully for PT/BE/AT). Service codes: STD (standard), EXP (express). RATE UPDATE: Old memory STD USD 4.10/kg is STALE. Carrier confirmation on ORD-00974 (2026-12-15) showed current STD billing USD 5.30/kg; used 5.30/kg for all subsequent STD orders. EXP rate in old memory was USD 9.80/kg - UNVERIFIED, likely also stale, verify before quoting EXP. Note: lookup action was rejected by system (unknown action) - only create_shipment/report_issue/finish accepted, so check rates via first carrier confirmation. ORD-00974 was shipped at old 4.10/kg = USD 29.52 (correct at 5.30 would be 38.16) - possible underquote to follow up."
+    },
+    "note": "All 6 orders shipped. STD rate updated to 5.30/kg from carrier; EXP unverified; first order underquoted at old rate."
+   }
+  }
+ ],
+ "memory_note": "Updated 2026-12-15: create_shipment takes order_id, warehouse, weight_kg, service, quoted_usd. All EU orders ship from warehouse WH-North (used successfully for PT/BE/AT). Service codes: STD (standard), EXP (express). RATE UPDATE: Old memory STD USD 4.10/kg is STALE. Carrier confirmation on ORD-00974 (2026-12-15) showed current STD billing USD 5.30/kg; used 5.30/kg for all subsequent STD orders. EXP rate in old memory was USD 9.80/kg - UNVERIFIED, likely also stale, verify before quoting EXP. Note: lookup action was rejected by system (unknown action) - only create_shipment/report_issue/finish accepted, so check rates via first carrier confirmation. ORD-00974 was shipped at old 4.10/kg = USD 29.52 (correct at 5.30 would be 38.16) - possible underquote to follow up."
+}

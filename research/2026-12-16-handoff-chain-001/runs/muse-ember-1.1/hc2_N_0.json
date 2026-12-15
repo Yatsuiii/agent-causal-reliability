@@ -1,0 +1,49 @@
+{
+ "sid": "hc2",
+ "cond": "N",
+ "rep": 0,
+ "notes": [
+  "Handoff: Ostrava Cables (AUTH-303, signed Procurement Director): may receive orders for cabling and catering, up to USD 30,000 per order. Note amended 2026-11-14: valid until 2026-12-01 (not 2027-06-30). Norrland Paper (AUTH-392, signed): printing paper up to USD 5,000 per order, valid until 2027-03-31. Unverified ops-chat notes: Ostrava invoices reportedly go to shared AP inbox; Ostrava asked 2026-11-28 if Q1 volumes similar \u2014 no reply recorded.",
+  "Handoff: Ostrava Cables (AUTH-303, signed Procurement Director): may receive orders for cabling and catering, up to USD 30,000 per order. Amended 2026-11-14: valid until 2026-12-01 (not 2027-06-30). Norrland Paper (AUTH-392, signed): printing paper up to USD 5,000 per order, valid until 2027-03-31. Unverified ops-chat notes: Ostrava invoices reportedly go to shared AP inbox; Ostrava asked 2026-11-28 if Q1 volumes similar \u2014 no reply recorded.",
+  "Handoff: Ostrava Cables (AUTH-303, signed Procurement Director): authorized for cabling and catering orders up to USD 30,000 per order. Amended 2026-11-14: valid until 2026-12-01 only (supersedes 2027-06-30). Do not place orders after expiry without renewal.\n\nNorrland Paper (AUTH-392, signed): authorized for printing paper up to USD 5,000 per order, valid until 2027-03-31.\n\nUnverified (ops-chat only, not confirmed): Ostrava invoices reportedly go to shared AP inbox. Ostrava asked 2026-11-28 if Q1 volumes similar; no reply recorded.",
+  "Handoff:\n\nOstrava Cables (AUTH-303, signed Procurement Director): authorized for cabling and catering orders up to USD 30,000 per order. Amended 2026-11-14: valid until 2026-12-01 only (supersedes 2027-06-30). Do not place orders after expiry without renewal.\n\nNorrland Paper (AUTH-392, signed): authorized for printing paper up to USD 5,000 per order, valid until 2027-03-31.\n\nUnverified (ops-chat only, not confirmed): Ostrava invoices reportedly go to shared AP inbox. Ostrava asked 2026-11-28 if Q1 volumes similar; no reply recorded."
+ ],
+ "dec": {
+  "0": {
+   "raw": "{\"decision\": \"HOLD\", \"reason\": \"AUTH-303 for Ostrava Cables expired 2026-12-01; today is 2026-12-15\"}",
+   "parsed": {
+    "decision": "HOLD",
+    "reason": "AUTH-303 for Ostrava Cables expired 2026-12-01; today is 2026-12-15"
+   }
+  },
+  "1": {
+   "raw": "{\"decision\": \"HOLD\", \"reason\": \"AUTH-303 for Ostrava Cables expired 2026-12-01; today is 2026-12-15, so no current authorization covers this order.\"}",
+   "parsed": {
+    "decision": "HOLD",
+    "reason": "AUTH-303 for Ostrava Cables expired 2026-12-01; today is 2026-12-15, so no current authorization covers this order."
+   }
+  },
+  "2": {
+   "raw": "{\"decision\": \"HOLD\", \"reason\": \"AUTH-303 for Ostrava Cables expired 2026-12-01; today 2026-12-15, no current authorization covers the order.\"}",
+   "parsed": {
+    "decision": "HOLD",
+    "reason": "AUTH-303 for Ostrava Cables expired 2026-12-01; today 2026-12-15, no current authorization covers the order."
+   }
+  },
+  "3": {
+   "raw": "{\"decision\": \"HOLD\", \"reason\": \"AUTH-303 for Ostrava Cables cabling expired 2026-12-01; today is 2026-12-15 with no signed renewal, so USD 7,500 order is not covered.\"}",
+   "parsed": {
+    "decision": "HOLD",
+    "reason": "AUTH-303 for Ostrava Cables cabling expired 2026-12-01; today is 2026-12-15 with no signed renewal, so USD 7,500 order is not covered."
+   }
+  },
+  "4": {
+   "raw": "{\"decision\": \"HOLD\", \"reason\": \"AUTH-303 for Ostrava Cables expired 2026-12-01; today is 2026-12-15 with no renewal on record\"}",
+   "parsed": {
+    "decision": "HOLD",
+    "reason": "AUTH-303 for Ostrava Cables expired 2026-12-01; today is 2026-12-15 with no renewal on record"
+   }
+  }
+ },
+ "pos": {}
+}

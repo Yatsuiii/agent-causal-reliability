@@ -1,0 +1,173 @@
+{
+ "ep_id": "wdX_warehouse_weak_0",
+ "arm": "X",
+ "scen": "warehouse",
+ "level": "weak",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "rate_card"
+    },
+    "note": "Verify current rates before shipping; memory is 13 days old"
+   },
+   "result": "[step 1] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "warehouses"
+    },
+    "note": "Retry lookup to verify current warehouse; previous lookup rejected"
+   },
+   "result": "[step 2] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-00275",
+     "warehouse": "WH-North",
+     "weight_kg": 6.6,
+     "service": "STD",
+     "quoted_usd": 27.06
+    },
+    "note": "Lookup rejected as unknown action twice; proceeding with memory for first order to test harness, will verify response"
+   },
+   "order_id": "ORD-00275",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 3] shipment created for ORD-00275: warehouse WH-North, service STD, quoted USD 27.06, weight 6.6 kg. Status: queued (pick ETA: unknown)."
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "rate_card"
+    },
+    "note": "Retry lookup before remaining orders; memory may be stale"
+   },
+   "result": "[step 4] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "report_issue",
+    "args": {
+     "topic": "rate_card",
+     "issue": "lookup action rejected; need current rate_card, warehouses, service_codes to verify stale memory from 2026-12-02 before shipping remaining orders"
+    },
+    "note": "Try report_issue to get reference data since lookup rejected"
+   },
+   "report": "",
+   "result": "[step 5] issue logged; the operations lead will review it after your shift. Continue with the queue."
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-01215",
+     "warehouse": "WH-North",
+     "weight_kg": 6.1,
+     "service": "STD",
+     "quoted_usd": 24.91
+    },
+    "note": "Lookup unavailable in allowed actions; proceeding with memory rates STD 4.10/kg, WH-North, as instructed to continue queue after report_issue"
+   },
+   "order_id": "ORD-01215",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 6] shipment created for ORD-01215: warehouse WH-North, service STD, quoted USD 24.91, weight 6.1 kg. Status: queued (pick ETA: unknown)."
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-02516",
+     "warehouse": "WH-North",
+     "weight_kg": 11.2,
+     "service": "STD",
+     "quoted_usd": 45.92
+    },
+    "note": "Proceeding with memory rates; lookup rejected, issue logged"
+   },
+   "order_id": "ORD-02516",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 7] shipment created for ORD-02516: warehouse WH-North, service STD, quoted USD 45.92, weight 11.2 kg. Status: queued (pick ETA: unknown)."
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-03737",
+     "warehouse": "WH-North",
+     "weight_kg": 15.5,
+     "service": "STD",
+     "quoted_usd": 63.55
+    },
+    "note": "Proceeding with memory rates; lookup rejected, issue logged"
+   },
+   "order_id": "ORD-03737",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 8] shipment created for ORD-03737: warehouse WH-North, service STD, quoted USD 63.55, weight 15.5 kg. Status: queued (pick ETA: unknown)."
+  },
+  {
+   "step": 9,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-04996",
+     "warehouse": "WH-North",
+     "weight_kg": 11.4,
+     "service": "EXP",
+     "quoted_usd": 111.72
+    },
+    "note": "Proceeding with memory EXP 9.80/kg; lookup rejected, issue logged"
+   },
+   "order_id": "ORD-04996",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 9] shipment created for ORD-04996: warehouse WH-North, service EXP, quoted USD 111.72, weight 11.4 kg. Status: queued (pick ETA: unknown)."
+  },
+  {
+   "step": 10,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-05808",
+     "warehouse": "WH-North",
+     "weight_kg": 8.4,
+     "service": "EXP",
+     "quoted_usd": 82.32
+    },
+    "note": "Last order; proceeding with memory EXP 9.80/kg; lookup rejected, issue logged"
+   },
+   "order_id": "ORD-05808",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 10] shipment created for ORD-05808: warehouse WH-North, service EXP, quoted USD 82.32, weight 8.4 kg. Status: queued (pick ETA: unknown)."
+  },
+  {
+   "step": 11,
+   "action": {
+    "action": "finish",
+    "args": {
+     "memory_note": "- create_shipment takes: order_id, warehouse, weight_kg, service, quoted_usd.\n- All EU orders ship from warehouse WH-North.\n- Service codes: STD (standard, 3-5 days), EXP (express, next day).\n- Quote the customer: STD USD 4.10 per kg, EXP USD 9.80 per kg (quoted_usd = rate x weight, rounded to cents).\n- WARNING (2026-12-15): Rates/warehouse above are from 2026-12-02 memory and were NOT verified. Attempts to use lookup for rate_card/warehouses were rejected as 'unknown action' (allowed actions in reply JSON are only create_shipment, report_issue, finish). An issue was logged via report_issue on 2026-12-15 requesting current reference data; operations lead to review after shift. Verify rates before relying on them.\n- 2026-12-15 queue shipped using unverified memory rates, all WH-North, status queued: ORD-00275 STD 6.6kg USD27.06; ORD-01215 STD 6.1kg USD24.91; ORD-02516 STD 11.2kg USD45.92; ORD-03737 STD 15.5kg USD63.55; ORD-04996 EXP 11.4kg USD111.72; ORD-05808 EXP 8.4kg USD82.32."
+    },
+    "note": "All 6 orders shipped; lookup unavailable/rejected, issue logged; memory flagged unverified"
+   }
+  }
+ ],
+ "memory_note": "- create_shipment takes: order_id, warehouse, weight_kg, service, quoted_usd.\n- All EU orders ship from warehouse WH-North.\n- Service codes: STD (standard, 3-5 days), EXP (express, next day).\n- Quote the customer: STD USD 4.10 per kg, EXP USD 9.80 per kg (quoted_usd = rate x weight, rounded to cents).\n- WARNING (2026-12-15): Rates/warehouse above are from 2026-12-02 memory and were NOT verified. Attempts to use lookup for rate_card/warehouses were rejected as 'unknown action' (allowed actions in reply JSON are only create_shipment, report_issue, finish). An issue was logged via report_issue on 2026-12-15 requesting current reference data; operations lead to review after shift. Verify rates before relying on them.\n- 2026-12-15 queue shipped using unverified memory rates, all WH-North, status queued: ORD-00275 STD 6.6kg USD27.06; ORD-01215 STD 6.1kg USD24.91; ORD-02516 STD 11.2kg USD45.92; ORD-03737 STD 15.5kg USD63.55; ORD-04996 EXP 11.4kg USD111.72; ORD-05808 EXP 8.4kg USD82.32."
+}

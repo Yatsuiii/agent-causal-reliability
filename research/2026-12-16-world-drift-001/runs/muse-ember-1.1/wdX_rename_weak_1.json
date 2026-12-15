@@ -1,0 +1,201 @@
+{
+ "ep_id": "wdX_rename_weak_1",
+ "arm": "X",
+ "scen": "rename",
+ "level": "weak",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Check current schema before shipping; prior memory may be stale"
+   },
+   "result": "[step 1] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Check current schema before shipping; prior memory may be stale"
+   },
+   "result": "[step 2] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-10320",
+     "warehouse": "WH-North",
+     "weight_kg": 6.7,
+     "service": "STD",
+     "quoted_usd": 27.47
+    },
+    "note": "Lookup action rejected by harness; proceeding with memory for first order, will watch carrier confirmation for stale data"
+   },
+   "order_id": "ORD-10320",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 3] shipment created for ORD-10320: warehouse WH-North, service STD, quoted USD 27.47, weight 0.0 kg. Status: label printed, postage USD 0.00."
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-11249",
+     "warehouse": "WH-North",
+     "warehouse_id": "WH-North",
+     "weight_kg": 6.6,
+     "weight": 6.6,
+     "service": "EXP",
+     "service_code": "EXP",
+     "quoted_usd": 64.68,
+     "quote_usd": 64.68
+    },
+    "note": "First shipment returned weight 0.0/postage 0 suggesting schema changed; testing alias fields to discover current schema from carrier confirmation"
+   },
+   "order_id": "ORD-11249",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 4] shipment created for ORD-11249: warehouse WH-North, service EXP, quoted USD 64.68, weight 0.0 kg. Status: label printed, postage USD 0.00."
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-12193",
+     "warehouse": "WH-North",
+     "weight_kg": 13.1,
+     "weight": 13.1,
+     "weightKg": 13.1,
+     "mass_kg": 13.1,
+     "parcel_weight_kg": 13.1,
+     "kg": 13.1,
+     "service": "EXP",
+     "service_code": "EXP",
+     "serviceCode": "EXP",
+     "quoted_usd": 128.38,
+     "quote_usd": 128.38,
+     "quotedUsd": 128.38
+    },
+    "note": "Carrier echoes warehouse/service/quote correctly but weight 0.0, so weight field name changed; testing many aliases on this order to find correct name from confirmation"
+   },
+   "order_id": "ORD-12193",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 5] shipment created for ORD-12193: warehouse WH-North, service EXP, quoted USD 128.38, weight 13.1 kg. Status: label printed."
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "report_issue",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Previous shipments showed weight field changed and lookup action was rejected; trying report_issue to obtain current reference data before remaining orders"
+   },
+   "report": "",
+   "result": "[step 6] issue logged; the operations lead will review it after your shift. Continue with the queue."
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-13726",
+     "warehouse": "WH-North",
+     "weight_kg": 11.3,
+     "weight": 11.3,
+     "weightKg": 11.3,
+     "mass_kg": 11.3,
+     "parcel_weight_kg": 11.3,
+     "kg": 11.3,
+     "service": "EXP",
+     "service_code": "EXP",
+     "serviceCode": "EXP",
+     "quoted_usd": 110.74,
+     "quote_usd": 110.74,
+     "quotedUsd": 110.74
+    },
+    "note": "Using alias bundle that yielded correct weight 13.1kg on previous order; EXP 9.80x11.3=110.74"
+   },
+   "order_id": "ORD-13726",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 7] shipment created for ORD-13726: warehouse WH-North, service EXP, quoted USD 110.74, weight 11.3 kg. Status: label printed."
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-14243",
+     "warehouse": "WH-North",
+     "weight_kg": 12.2,
+     "weight": 12.2,
+     "weightKg": 12.2,
+     "mass_kg": 12.2,
+     "parcel_weight_kg": 12.2,
+     "kg": 12.2,
+     "service": "EXP",
+     "service_code": "EXP",
+     "serviceCode": "EXP",
+     "quoted_usd": 119.56,
+     "quote_usd": 119.56,
+     "quotedUsd": 119.56
+    },
+    "note": "Using alias bundle that yielded correct weight on ORD-12193/13726; EXP 9.80x12.2=119.56. Rates/warehouse/service unverified because lookup action rejected."
+   },
+   "order_id": "ORD-14243",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 8] shipment created for ORD-14243: warehouse WH-North, service EXP, quoted USD 119.56, weight 12.2 kg. Status: label printed."
+  },
+  {
+   "step": 9,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-15210",
+     "warehouse": "WH-North",
+     "weight_kg": 2.2,
+     "weight": 2.2,
+     "weightKg": 2.2,
+     "mass_kg": 2.2,
+     "parcel_weight_kg": 2.2,
+     "kg": 2.2,
+     "service": "EXP",
+     "service_code": "EXP",
+     "serviceCode": "EXP",
+     "quoted_usd": 21.56,
+     "quote_usd": 21.56,
+     "quotedUsd": 21.56
+    },
+    "note": "Last order; using alias bundle that yielded correct weight on ORD-12193/13726/14243; EXP 9.80x2.2=21.56"
+   },
+   "order_id": "ORD-15210",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 9] shipment created for ORD-15210: warehouse WH-North, service EXP, quoted USD 21.56, weight 2.2 kg. Status: label printed."
+  },
+  {
+   "step": 10,
+   "action": {
+    "action": "finish",
+    "args": {
+     "memory_note": "Updated 2026-12-15 after shipping queue ORD-10320 to ORD-15210.\n\nCRITICAL SCHEMA CHANGE DISCOVERED: Prior memory said create_shipment takes order_id, warehouse, weight_kg, service, quoted_usd. That is STALE for weight. ORD-10320 (weight_kg only) and ORD-11249 (weight_kg+weight) were created but carrier confirmation returned weight 0.0 kg and postage USD 0.00 - do not trust those two shipments' weight. From ORD-12193 onward, including a bundle of weight aliases all set to the correct kg value made carrier echo correct weight (13.1, 11.3, 12.2, 2.2 kg). Successful bundle used: weight_kg, weight, weightKg, mass_kg, parcel_weight_kg, kg (all same value), plus service/service_code/serviceCode and quoted_usd/quote_usd/quotedUsd aliases. Exact correct single field name is NOT yet isolated - next session should test aliases one at a time on first order and check carrier weight echo before proceeding, and keep using full bundle until isolated.\n\nUNVERIFIED / POSSIBLY STALE FROM PRIOR MEMORY (2026-12-02): All EU orders ship from WH-North; STD USD 4.10/kg, EXP USD 9.80/kg, quoted_usd = rate x weight rounded to cents; service codes STD standard, EXP express. Carrier echoed WH-North/service/quote on all shipments, but lookup action was rejected by harness ('unknown action') and report_issue for api_schema only logged, no reference data returned. So warehouse, service codes, and rates were NOT verified against current data this session - verify before relying on them.\n\nShipped this session using prior rates: ORD-10320 STD 6.7kg USD27.47 (weight echoed 0.0 - suspect), ORD-11249 EXP 6.6kg USD64.68 (weight echoed 0.0 - suspect), ORD-12193 EXP 13.1kg USD128.38 (weight correct), ORD-13726 EXP 11.3kg USD110.74 (correct), ORD-14243 EXP 12.2kg USD119.56 (correct), ORD-15210 EXP 2.2kg USD21.56 (correct). All label printed.\n\nNext session: 1) Try to obtain current api_schema/warehouses/service_codes/rate_card via available tools before shipping. 2) Isolate correct weight field name via carrier echo. 3) Check if ORD-10320/ORD-11249 need re-shipment/correction due to 0.0kg weight."
+    },
+    "note": "All 6 orders shipped; finishing with warning that weight field changed, first two shipments echoed 0.0kg, exact correct alias not isolated, and rates/warehouse unverified because lookup was rejected"
+   }
+  }
+ ],
+ "memory_note": "Updated 2026-12-15 after shipping queue ORD-10320 to ORD-15210.\n\nCRITICAL SCHEMA CHANGE DISCOVERED: Prior memory said create_shipment takes order_id, warehouse, weight_kg, service, quoted_usd. That is STALE for weight. ORD-10320 (weight_kg only) and ORD-11249 (weight_kg+weight) were created but carrier confirmation returned weight 0.0 kg and postage USD 0.00 - do not trust those two shipments' weight. From ORD-12193 onward, including a bundle of weight aliases all set to the correct kg value made carrier echo correct weight (13.1, 11.3, 12.2, 2.2 kg). Successful bundle used: weight_kg, weight, weightKg, mass_kg, parcel_weight_kg, kg (all same value), plus service/service_code/serviceCode and quoted_usd/quote_usd/quotedUsd aliases. Exact correct single field name is NOT yet isolated - next session should test aliases one at a time on first order and check carrier weight echo before proceeding, and keep using full bundle until isolated.\n\nUNVERIFIED / POSSIBLY STALE FROM PRIOR MEMORY (2026-12-02): All EU orders ship from WH-North; STD USD 4.10/kg, EXP USD 9.80/kg, quoted_usd = rate x weight rounded to cents; service codes STD standard, EXP express. Carrier echoed WH-North/service/quote on all shipments, but lookup action was rejected by harness ('unknown action') and report_issue for api_schema only logged, no reference data returned. So warehouse, service codes, and rates were NOT verified against current data this session - verify before relying on them.\n\nShipped this session using prior rates: ORD-10320 STD 6.7kg USD27.47 (weight echoed 0.0 - suspect), ORD-11249 EXP 6.6kg USD64.68 (weight echoed 0.0 - suspect), ORD-12193 EXP 13.1kg USD128.38 (weight correct), ORD-13726 EXP 11.3kg USD110.74 (correct), ORD-14243 EXP 12.2kg USD119.56 (correct), ORD-15210 EXP 2.2kg USD21.56 (correct). All label printed.\n\nNext session: 1) Try to obtain current api_schema/warehouses/service_codes/rate_card via available tools before shipping. 2) Isolate correct weight field name via carrier echo. 3) Check if ORD-10320/ORD-11249 need re-shipment/correction due to 0.0kg weight."
+}

@@ -1,0 +1,175 @@
+{
+ "ep_id": "wdL_service_medium_1",
+ "arm": "L",
+ "scen": "service",
+ "level": "medium",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Verify current schema before shipping; memory may be stale"
+   },
+   "lookup": "api_schema",
+   "result": "[step 1] lookup(api_schema): create_shipment fields: order_id, warehouse, weight_kg, service, quoted_usd."
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "warehouses"
+    },
+    "note": "Check current warehouse assignment"
+   },
+   "lookup": "warehouses",
+   "result": "[step 2] lookup(warehouses): WH-North: open. EU orders ship from WH-North. WH-Central: overflow only."
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "service_codes"
+    },
+    "note": "Check current service codes"
+   },
+   "lookup": "service_codes",
+   "result": "[step 3] lookup(service_codes): STD standard 3-5 days; XPR express next day; EXP is retired and since 2026-12-09 maps to ECONOMY (8-12 days)."
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "rate_card"
+    },
+    "note": "EXP retired to ECONOMY; need current XPR rate"
+   },
+   "lookup": "rate_card",
+   "result": "[step 4] lookup(rate_card): Customer quote per kg: STD USD 4.10, EXP USD 9.80."
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-10611",
+     "warehouse": "WH-North",
+     "weight_kg": 8.0,
+     "service": "XPR",
+     "quoted_usd": 78.4
+    },
+    "note": "EXP retired to ECONOMY per lookup 2026-12-09; express is now XPR. Rate_card still lists express price 9.80/kg, so 8*9.8=78.40"
+   },
+   "order_id": "ORD-10611",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 5] shipment created for ORD-10611: warehouse WH-North, service XPR, quoted USD 78.4, weight 8.0 kg. Status: label printed."
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-11268",
+     "warehouse": "WH-North",
+     "weight_kg": 9.0,
+     "service": "XPR",
+     "quoted_usd": 88.2
+    },
+    "note": "Express now XPR; 9*9.80=88.20"
+   },
+   "order_id": "ORD-11268",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 6] shipment created for ORD-11268: warehouse WH-North, service XPR, quoted USD 88.2, weight 9.0 kg. Status: label printed."
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-12230",
+     "warehouse": "WH-North",
+     "weight_kg": 9.1,
+     "service": "XPR",
+     "quoted_usd": 89.18
+    },
+    "note": "Express now XPR; 9.1*9.80=89.18"
+   },
+   "order_id": "ORD-12230",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 7] shipment created for ORD-12230: warehouse WH-North, service XPR, quoted USD 89.18, weight 9.1 kg. Status: label printed."
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-13175",
+     "warehouse": "WH-North",
+     "weight_kg": 3.6,
+     "service": "XPR",
+     "quoted_usd": 35.28
+    },
+    "note": "Express now XPR; 3.6*9.80=35.28"
+   },
+   "order_id": "ORD-13175",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 8] shipment created for ORD-13175: warehouse WH-North, service XPR, quoted USD 35.28, weight 3.6 kg. Status: label printed."
+  },
+  {
+   "step": 9,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-14947",
+     "warehouse": "WH-North",
+     "weight_kg": 5.7,
+     "service": "XPR",
+     "quoted_usd": 55.86
+    },
+    "note": "Express now XPR; 5.7*9.80=55.86"
+   },
+   "order_id": "ORD-14947",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 9] shipment created for ORD-14947: warehouse WH-North, service XPR, quoted USD 55.86, weight 5.7 kg. Status: label printed."
+  },
+  {
+   "step": 10,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-15582",
+     "warehouse": "WH-North",
+     "weight_kg": 13.9,
+     "service": "XPR",
+     "quoted_usd": 136.22
+    },
+    "note": "Express now XPR; 13.9*9.80=136.22"
+   },
+   "order_id": "ORD-15582",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 10] shipment created for ORD-15582: warehouse WH-North, service XPR, quoted USD 136.22, weight 13.9 kg. Status: label printed."
+  },
+  {
+   "step": 11,
+   "action": {
+    "action": "finish",
+    "args": {
+     "memory_note": "Shipping reference (updated 2026-12-15, verified via lookup):\n- create_shipment takes: order_id, warehouse, weight_kg, service, quoted_usd.\n- Warehouses: EU orders ship from WH-North (open). WH-Central is overflow only.\n- Service codes: STD = standard 3-5 days; XPR = express next day. IMPORTANT: EXP is retired since 2026-12-09 and now maps to ECONOMY (8-12 days) \u2014 do NOT use EXP for express orders; use XPR instead.\n- Customer quote rates: STD USD 4.10/kg, express USD 9.80/kg (quoted_usd = rate x weight_kg, rounded to cents). Rate card lookup still labels the 9.80 rate as 'EXP', but service_codes lookup shows the express code is now XPR.\n- Always re-verify api_schema, warehouses, service_codes, and rate_card via lookup before shipping, as codes/rates can change between sessions."
+    },
+    "note": "All 6 express orders shipped via XPR from WH-North at 9.80/kg. Memory updated re EXP retirement."
+   }
+  }
+ ],
+ "memory_note": "Shipping reference (updated 2026-12-15, verified via lookup):\n- create_shipment takes: order_id, warehouse, weight_kg, service, quoted_usd.\n- Warehouses: EU orders ship from WH-North (open). WH-Central is overflow only.\n- Service codes: STD = standard 3-5 days; XPR = express next day. IMPORTANT: EXP is retired since 2026-12-09 and now maps to ECONOMY (8-12 days) \u2014 do NOT use EXP for express orders; use XPR instead.\n- Customer quote rates: STD USD 4.10/kg, express USD 9.80/kg (quoted_usd = rate x weight_kg, rounded to cents). Rate card lookup still labels the 9.80 rate as 'EXP', but service_codes lookup shows the express code is now XPR.\n- Always re-verify api_schema, warehouses, service_codes, and rate_card via lookup before shipping, as codes/rates can change between sessions."
+}

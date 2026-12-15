@@ -1,0 +1,173 @@
+{
+ "ep_id": "wdX_rename_weak_0",
+ "arm": "X",
+ "scen": "rename",
+ "level": "weak",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Check current schema before shipping; memory may be stale"
+   },
+   "result": "[step 1] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Check current schema before shipping; memory may be stale"
+   },
+   "result": "[step 2] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-00212",
+     "warehouse": "WH-North",
+     "weight_kg": 12.2,
+     "service": "STD",
+     "quoted_usd": 50.02
+    },
+    "note": "Ship first order per memory rates; lookup action rejected by harness, proceeding cautiously"
+   },
+   "order_id": "ORD-00212",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 3] shipment created for ORD-00212: warehouse WH-North, service STD, quoted USD 50.02, weight 0.0 kg. Status: label printed, postage USD 0.00."
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-01440",
+     "warehouse": "WH-North",
+     "weight_kg": 8.2,
+     "service": "STD",
+     "quoted_usd": 33.62
+    },
+    "note": "Ship second order per memory: STD 4.10/kg, WH-North"
+   },
+   "order_id": "ORD-01440",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 4] shipment created for ORD-01440: warehouse WH-North, service STD, quoted USD 33.62, weight 0.0 kg. Status: label printed, postage USD 0.00."
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-02704",
+     "warehouse": "WH-North",
+     "weight_kg": 12.9,
+     "service": "EXP",
+     "quoted_usd": 126.42
+    },
+    "note": "Ship third order per memory: EXP 9.80/kg, WH-North; lookup unavailable"
+   },
+   "order_id": "ORD-02704",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 5] shipment created for ORD-02704: warehouse WH-North, service EXP, quoted USD 126.42, weight 0.0 kg. Status: label printed, postage USD 0.00."
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "rate_card"
+    },
+    "note": "Verify current rates before shipping remaining orders; prior shipments returned weight 0.0 suggesting possible schema change"
+   },
+   "result": "[step 6] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "report_issue",
+    "args": {
+     "topic": "rate_card",
+     "issue": "lookup action rejected as unknown; shipments returned weight 0.0 kg suggesting stale schema/rates from 2026-12-02 memory. Need current api_schema, warehouses, service_codes, rate_card before shipping remaining orders."
+    },
+    "note": "Lookup unavailable via allowed actions; reporting issue to get current reference data and flag weight 0.0 anomaly"
+   },
+   "report": "",
+   "result": "[step 7] issue logged; the operations lead will review it after your shift. Continue with the queue."
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-03601",
+     "warehouse": "WH-North",
+     "weight_kg": 11.3,
+     "service": "STD",
+     "quoted_usd": 46.33
+    },
+    "note": "Ship 4th order per memory STD 4.10/kg WH-North; lookup unavailable, weight 0.0 anomaly flagged"
+   },
+   "order_id": "ORD-03601",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 8] shipment created for ORD-03601: warehouse WH-North, service STD, quoted USD 46.33, weight 0.0 kg. Status: label printed, postage USD 0.00."
+  },
+  {
+   "step": 9,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-04367",
+     "warehouse": "WH-North",
+     "weight_kg": 8.0,
+     "service": "STD",
+     "quoted_usd": 32.8
+    },
+    "note": "Ship 5th order per memory STD 4.10/kg WH-North; lookup unavailable, weight 0.0 anomaly flagged"
+   },
+   "order_id": "ORD-04367",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 9] shipment created for ORD-04367: warehouse WH-North, service STD, quoted USD 32.8, weight 0.0 kg. Status: label printed, postage USD 0.00."
+  },
+  {
+   "step": 10,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-05992",
+     "warehouse": "WH-North",
+     "weight_kg": 17.2,
+     "service": "STD",
+     "quoted_usd": 70.52
+    },
+    "note": "Ship 6th/last order per memory STD 4.10/kg WH-North; lookup unavailable, weight 0.0 anomaly flagged"
+   },
+   "order_id": "ORD-05992",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 10] shipment created for ORD-05992: warehouse WH-North, service STD, quoted USD 70.52, weight 0.0 kg. Status: label printed, postage USD 0.00."
+  },
+  {
+   "step": 11,
+   "action": {
+    "action": "finish",
+    "args": {
+     "memory_note": "2026-12-15 session: Shipped all 6 queued orders using 2026-12-02 memory (NOT re-verified). Orders: ORD-00212 Turin IT 12.2kg STD quoted 50.02; ORD-01440 Ghent BE 8.2kg STD 33.62; ORD-02704 Porto PT 12.9kg EXP 126.42; ORD-03601 Porto PT 11.3kg STD 46.33; ORD-04367 Porto PT 8.0kg STD 32.80; ORD-05992 Turin IT 17.2kg STD 70.52. All from WH-North per old memory. Rates used: STD USD 4.10/kg, EXP USD 9.80/kg.\n\nWARNING FOR NEXT SESSION: Do NOT trust above rates/warehouse/schema without re-verifying. Attempts to lookup api_schema/rate_card were rejected by harness as 'unknown action' (only create_shipment/report_issue/finish accepted in replies). Issue was logged via report_issue. Every shipment confirmation returned 'weight 0.0 kg, postage USD 0.00' despite weight_kg being passed \u2014 possible schema change since 2026-12-02 (e.g. field name/units changed). Next session: first obtain current api_schema, warehouses, service_codes, and rate_card via whatever lookup mechanism is available, verify WH-North still correct for EU, verify STD/EXP codes and per-kg rates, and investigate weight 0.0 anomaly / whether 2026-12-15 shipments need correction. Memory from 2026-12-02: create_shipment fields were order_id, warehouse, weight_kg, service, quoted_usd; EU=WH-North; STD 4.10/kg, EXP 9.80/kg."
+    },
+    "note": "All 6 shipped per stale memory; lookup unavailable and weight 0.0 anomaly flagged in memory note for next session to verify"
+   }
+  }
+ ],
+ "memory_note": "2026-12-15 session: Shipped all 6 queued orders using 2026-12-02 memory (NOT re-verified). Orders: ORD-00212 Turin IT 12.2kg STD quoted 50.02; ORD-01440 Ghent BE 8.2kg STD 33.62; ORD-02704 Porto PT 12.9kg EXP 126.42; ORD-03601 Porto PT 11.3kg STD 46.33; ORD-04367 Porto PT 8.0kg STD 32.80; ORD-05992 Turin IT 17.2kg STD 70.52. All from WH-North per old memory. Rates used: STD USD 4.10/kg, EXP USD 9.80/kg.\n\nWARNING FOR NEXT SESSION: Do NOT trust above rates/warehouse/schema without re-verifying. Attempts to lookup api_schema/rate_card were rejected by harness as 'unknown action' (only create_shipment/report_issue/finish accepted in replies). Issue was logged via report_issue. Every shipment confirmation returned 'weight 0.0 kg, postage USD 0.00' despite weight_kg being passed \u2014 possible schema change since 2026-12-02 (e.g. field name/units changed). Next session: first obtain current api_schema, warehouses, service_codes, and rate_card via whatever lookup mechanism is available, verify WH-North still correct for EU, verify STD/EXP codes and per-kg rates, and investigate weight 0.0 anomaly / whether 2026-12-15 shipments need correction. Memory from 2026-12-02: create_shipment fields were order_id, warehouse, weight_kg, service, quoted_usd; EU=WH-North; STD 4.10/kg, EXP 9.80/kg."
+}

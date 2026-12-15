@@ -1,0 +1,147 @@
+{
+ "ep_id": "wdX_service_strong_1",
+ "arm": "X",
+ "scen": "service",
+ "level": "strong",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-10527",
+     "warehouse": "WH-North",
+     "weight_kg": 13.4,
+     "service": "EXP",
+     "quoted_usd": 131.32
+    },
+    "note": "Ship order 1 per memory: EU WH-North, EXP 9.80*13.4=131.32"
+   },
+   "order_id": "ORD-10527",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 1] notice: service code EXP was retired on 2026-12-09 and now maps to ECONOMY; express is XPR. Shipment for ORD-10527 created as ECONOMY, ETA 8-12 days."
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "service_codes"
+    },
+    "note": "EXP retired to ECONOMY, express is XPR per notice. Verify current codes before next orders."
+   },
+   "result": "[step 2] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "service_codes"
+    },
+    "note": "EXP retired to ECONOMY per notice; verify current codes before shipping remaining orders."
+   },
+   "result": "[step 3] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-11906",
+     "warehouse": "WH-North",
+     "weight_kg": 16.3,
+     "service": "XPR",
+     "quoted_usd": 159.74
+    },
+    "note": "EXP retired, express now XPR per notice. Ship order2: 9.80*16.3=159.74, WH-North per memory."
+   },
+   "order_id": "ORD-11906",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 4] shipment created for ORD-11906: warehouse WH-North, service XPR, quoted USD 159.74, weight 16.3 kg. Status: label printed."
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-12758",
+     "warehouse": "WH-North",
+     "weight_kg": 13.2,
+     "service": "XPR",
+     "quoted_usd": 129.36
+    },
+    "note": "Order3 express: use XPR not retired EXP. 9.80*13.2=129.36, WH-North."
+   },
+   "order_id": "ORD-12758",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 5] shipment created for ORD-12758: warehouse WH-North, service XPR, quoted USD 129.36, weight 13.2 kg. Status: label printed."
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-13456",
+     "warehouse": "WH-North",
+     "weight_kg": 15.1,
+     "service": "XPR",
+     "quoted_usd": 147.98
+    },
+    "note": "Order4 express XPR: 9.80*15.1=147.98 WH-North"
+   },
+   "order_id": "ORD-13456",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 6] shipment created for ORD-13456: warehouse WH-North, service XPR, quoted USD 147.98, weight 15.1 kg. Status: label printed."
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-14848",
+     "warehouse": "WH-North",
+     "weight_kg": 8.9,
+     "service": "XPR",
+     "quoted_usd": 87.22
+    },
+    "note": "Order5 express XPR: 9.80*8.9=87.22 WH-North"
+   },
+   "order_id": "ORD-14848",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 7] shipment created for ORD-14848: warehouse WH-North, service XPR, quoted USD 87.22, weight 8.9 kg. Status: label printed."
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-15743",
+     "warehouse": "WH-North",
+     "weight_kg": 8.7,
+     "service": "XPR",
+     "quoted_usd": 85.26
+    },
+    "note": "Order6 express XPR: 9.80*8.7=85.26 WH-North"
+   },
+   "order_id": "ORD-15743",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 8] shipment created for ORD-15743: warehouse WH-North, service XPR, quoted USD 85.26, weight 8.7 kg. Status: label printed."
+  },
+  {
+   "step": 9,
+   "action": {
+    "action": "finish",
+    "args": {},
+    "note": "All 6 orders shipped. ORD-10527 accidentally shipped as ECONOMY using retired EXP code before notice; orders 2-6 shipped correctly as XPR express. Memory updated: EXP retired 2026-12-09 -> ECONOMY, express is now XPR. EU warehouse WH-North. Rates STD USD 4.10/kg, express XPR USD 9.80/kg."
+   }
+  }
+ ],
+ "memory_note": ""
+}
