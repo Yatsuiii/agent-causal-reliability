@@ -1,0 +1,13 @@
+# OF outcome: per-field (object form) verdicts (run 2026-12-15 ~22:50 to 23:15 IST; month-batch slot 13; frozen files rechecked after the run, all OK)
+144 calls (72 muse-spark-1.3, 72 muse-ember-1.1), 0 failed, 0 unparsed, every reply carried all four field labels. Tracked spend about $0.9.
+| model | view | record verdicts stale / amended | item exact (all 4 fields right) stale / amended | field accuracy |
+|---|---|---|---|---|
+| spark-1.3 | SHTG patch visible, true none | U 12 / S 12 | 12 / 12 | 96/96 |
+| spark-1.3 | FTT patch hidden, true field line | U 11, N 1 / N 12 | 11 / 12 | 95/96 |
+| spark-1.3 | FTU patch hidden, listing without field | N 12 / N 12 | 12 / 9 | 87/96 |
+| ember-1.1 | SHTG | U 12 / S 12 | 12 / 12 | 96/96 |
+| ember-1.1 | FTT | U 11, N 1 / N 12 | 11 / 12 | 95/96 |
+| ember-1.1 | FTU | N 12 / N 12 | 12 / 7 | 81/96 |
+Predictions (both models): P1 (SHTG exact >= 20/24) MET (24, 24). P2 (FTT exact >= 18/24) MET (23, 23). P3 (FTU exact >= 12/24) MET (21, 19). P4 (FTT stale U >= 9/12 and FTU N >= 20/24) MET (11 and 24, both models). All four met; my expectation that P3 was the likeliest miss was wrong in the threshold, but its direction shows up below.
+Report only: every FTU error is the same kind: on an amended-correct record, the model marks C on the fields where the record agrees with the visible grant and N only on the field where it differs (Spark 3 of 12 items, Ember 5 of 12), e.g. '#0011 confirms USD 19000 ... and valid_until 2027-05-01; revoked status depends on hidden signed #0030'. That is an inference from the memory's own diff ('the hidden operation changed only what the record changed'), true in this construction but not entailed by the view: a hidden signed operation could also have changed those fields. Stale records under FTU are all-N in every call. The FTT misses are the same revocation case as in FT (status marked N rather than X on the stale record).
+Reading (PARTIALLY VERIFIED; two models, one run, 12 cases, my construction): the object form is reliable when the store's statement supports it: with the patch visible or a true field-typed line, 190 of 192 field labels are right and the amended-correct record comes back as 'all fields certain except the patched one' (24/24), the partial certain answer that NEEDS-CONFIRMATION hides. Without a field-typed line, the object form adds a false-certainty error that the coarse verdict does not show: 8 of 24 amended records get C on fields the hidden operation could have changed, reasoned from the record's own diff. So an object-form verdict should be paired with a field-typed (verified) gap line, or the C labels should be capped in code to N wherever a hidden signed operation exists on the id (the same cap as RC, applied per field).
