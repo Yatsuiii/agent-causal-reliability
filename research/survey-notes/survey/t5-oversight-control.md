@@ -53,3 +53,4 @@
 | arXiv:2608.26846: Confidence-Gated Retrieval Matched Replay | L0+ | 2026-11-09 |
 | arXiv:2606.10198: Density Ridge Selective Prediction | L0+ | 2026-11-09 |
 - 2026-12-15 (month-batch slot 4) semantic entropy and SelfCheckGPT target arbitrary errors by their authors' own scope; SA's confident false-none errors are outside it; HV P7 tests the complementary case: [sampling-uncertainty-and-confident-errors.md](sampling-uncertainty-and-confident-errors.md)
+- 2026-12-15 (month-batch slot 5) learning to defer with the store as the expert: the expert's side information is the hidden ledger, a rejector over the view cannot separate identical or forged views, RC is the Bayes rejector when the store is the expert: [learning-to-defer-and-the-store.md](learning-to-defer-and-the-store.md)
