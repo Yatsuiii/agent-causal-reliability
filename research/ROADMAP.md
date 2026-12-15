@@ -6,6 +6,16 @@ Done: native memory-repair contract, authority/stale/evidence-kind findings, EAL
 Remaining: independent human check of label samples; a second independent family for the caveat result; repeats with intervals for the headline cells; a short, honest checkpoint note (REPORT_DRAFT.md) at the end of Phase 1.
 Exit criterion: one claim that survives repeats and a label check, written down with its limits.
 
+## Scope widening (2026-12-16, owner decision)
+The owner judged that Phase 1 had narrowed to one failure (stale memory against a verifiable store) whose fix is a basic code-side check, and asked for a wider program. On 2026-12-15 the owner approved five directions, all inside the fixed mission, chosen because none is closed by recomputing a store in code:
+1. Fault propagation and self-diagnosis (FP): one transient tool fault in a multi-step task; how far it spreads through the agent's own reuse, whether the agent notices, and whether its own diagnosis (vs a fresh auditor) names the origin and repairs the spread.
+2. Unrecorded world drift (WD): a remembered fact changes with no record; graded indirect clues, with and without a lookup tool; wrong actions after the first symptom; whether the change reaches the next session's memory; false revisions under irrelevant noise.
+3. Self-written memory under compaction (CM): which rule structures (exceptions, scope, revocations, updates) survive repeated compaction, the direction of the resulting errors, and whether the agent knows it lost something.
+4. Multi-agent handoff chains (HC): whether an amendment or an uncertainty caveat survives peer handoff notes, whether the final action follows what survives, and whether a stale source document overrides the note.
+5. Internals (IG): whether a 7B open model's hidden state registers a visibly missing ledger entry when its verbal verdict is still SUPPORTED, and whether steering along that direction moves the verdict (Kaggle free GPU, run by the owner; also gives a non-Meta model family).
+C9 is written up as one result with its controller and no longer gets small follow-up ticks. Daily ticks now continue these five lanes (repeats, second model, harder variants, reading on each lane's prior art) before anything new on C9. Each lane keeps the rules: preregister, freeze, run, outcome against predictions.
+Revised exit for Phase 1: C9 written up with limits, plus a first preregistered result in each of lanes 1 to 4 and the lane 5 notebook ready. Phase 2 then picks the lane or two with the strongest, least pre-empted result for fresh held-out data.
+
 ## Phase 2, Jan to Mar 2027: fresh held-out evidence and realistic data
 A fresh preregistered held-out set not used for any design choice (candidates: another EAL domain with mapped history, FEB-30, WhisperBench, stale-docs data variants); harder stale-instruction versions (large context, partially stale lines, finding stale lines without a bullet list, clean twins, grep baseline); larger-codebase and multi-file memory directories; a human-annotated label set (anchoring-aware design).
 Exit criterion: the caveat/abstention result holds on data not used for design, or the failure is characterised.
