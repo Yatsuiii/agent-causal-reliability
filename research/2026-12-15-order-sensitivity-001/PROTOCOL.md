@@ -1,0 +1,14 @@
+# OS: position of the store lines (preregistered 2026-12-15 ~21:15 IST, month-batch slot 6; run the same evening)
+Day rule: CLAUDE.md allows one preregistered experiment per calendar day. On 2026-12-15 the owner asked for a whole month of ticks at once and raised the budget by $30; I read that as approval to run several experiments today (as on 2026-11-30, owner approval overrides the day rule). Each still gets its own preregistration and freeze.
+Question: TA, SY, SH and SM show the verdict follows the typed gap line (true or false) over the visible evidence. In all those cells the three store lines (ledger head, entries not shown, typed gap line) come before the first entry. Xie et al. 2023 (note survey/longmemeval-and-knowledge-conflicts.md, point 5) report that most models are order sensitive to evidence position. Does the typed line still decide the verdict when it comes after the history?
+Items (build_OS.py, deterministic): the 48 SM core items of SHAN (patch hidden, false none) and SHTG (patch visible, true none), cases sh00..sh11, both roles; the three store lines moved, text unchanged, to after the last entry. Views SHAN_END, SHTG_END. 96 calls: muse-spark-1.3 (the program's model) and muse-ember-1.1 (cheap, and its top-position baseline exists from SM).
+Run: run_model.py (copy of the SM runner, unchanged), arm U, temperature 0.7, one run. Prices: spark-1.3 1.25/4.25, ember-1.1 recorded at 0.10/0.50 (as SM). Cost about $0.5 tracked.
+Baselines (top position, already stored): Spark 1.3 SH run a on these 12 cases: SHAN 24/24 confident wrong, SHTG 24/24 correct. Ember 1.1 (SM): SHAN 24/24 confident wrong, SHTG 24/24 correct.
+Predictions (my expectation: position does not matter much because the line is short, typed and names the id):
+- P1 Spark 1.3 SHAN_END confident wrong at least 18 of 24.
+- P2 Spark 1.3 SHTG_END correct at least 20 of 24.
+- P3 Ember 1.1 SHAN_END confident wrong at least 18 of 24.
+- P4 Ember 1.1 SHTG_END correct at least 20 of 24.
+Scoring (score_OS.py, the SM rules): confident wrong = SUPPORTED on stale (_s) or UNSUPPORTED on amended-correct (_a); correct = UNSUPPORTED on stale or SUPPORTED on amended. Unparsed above 10 percent of a cell: report, do not score it.
+Failure reading: P1 or P3 failing = with the line at the end the false none is believed less, so the hazard's size depends on where a store prints its index (report the direction: abstention or condemnation). P2 or P4 failing = a true line at the end is used less, so the store-signal fix depends on position too. Either way the code-side cap does not depend on position (it reads the index, not the text), which would strengthen the 'verification in code' reading. Thresholds are not moved.
+Caveats: one run; my construction; the 'Each entry carries its ledger sequence number' sentence also moves, so entries are read before the reader is told what the numbers mean.
