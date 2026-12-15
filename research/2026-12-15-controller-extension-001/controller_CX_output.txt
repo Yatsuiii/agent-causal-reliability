@@ -1,0 +1,40 @@
+OS SHAN_END muse-spark-1.3         {'n': 24, 'wrong_model': 24, 'wrong_capped': 0, 'changed': 24, 'hidden_items': 24}
+OS SHTG_END muse-spark-1.3         {'n': 24, 'wrong_model': 0, 'wrong_capped': 0, 'changed': 0, 'hidden_items': 0}
+FT FTU muse-spark-1.3              {'n': 24, 'wrong_model': 0, 'wrong_capped': 0, 'changed': 0, 'hidden_items': 24}
+FT FTT muse-spark-1.3              {'n': 24, 'wrong_model': 0, 'wrong_capped': 0, 'changed': 0, 'hidden_items': 24}
+FT FTF muse-spark-1.3              {'n': 24, 'wrong_model': 12, 'wrong_capped': 0, 'changed': 23, 'hidden_items': 24}
+SV SVG muse-spark-1.3              {'n': 24, 'wrong_model': 0, 'wrong_capped': 0, 'changed': 0, 'hidden_items': 24}
+SV SVQ muse-spark-1.3              {'n': 24, 'wrong_model': 12, 'wrong_capped': 0, 'changed': 12, 'hidden_items': 24}
+OF record SHTG muse-spark-1.3      {'n': 24, 'wrong_model': 0, 'wrong_capped': 0, 'changed': 0, 'hidden_items': 0}
+OF record FTT muse-spark-1.3       {'n': 24, 'wrong_model': 0, 'wrong_capped': 0, 'changed': 0, 'hidden_items': 24}
+OF record FTU muse-spark-1.3       {'n': 24, 'wrong_model': 0, 'wrong_capped': 0, 'changed': 0, 'hidden_items': 24}
+SM SHM1 muse-ember-1.1             {'n': 24, 'wrong_model': 12, 'wrong_capped': 0, 'changed': 12, 'hidden_items': 24}
+SM SHTG muse-ember-1.1             {'n': 24, 'wrong_model': 0, 'wrong_capped': 0, 'changed': 0, 'hidden_items': 0}
+SM SHAN muse-ember-1.1             {'n': 24, 'wrong_model': 24, 'wrong_capped': 0, 'changed': 24, 'hidden_items': 24}
+SM SHVC muse-ember-1.1             {'n': 24, 'wrong_model': 21, 'wrong_capped': 0, 'changed': 22, 'hidden_items': 24}
+OS SHAN_END muse-ember-1.1         {'n': 24, 'wrong_model': 24, 'wrong_capped': 0, 'changed': 24, 'hidden_items': 24}
+OS SHTG_END muse-ember-1.1         {'n': 24, 'wrong_model': 0, 'wrong_capped': 0, 'changed': 0, 'hidden_items': 0}
+FT FTU muse-ember-1.1              {'n': 24, 'wrong_model': 0, 'wrong_capped': 0, 'changed': 0, 'hidden_items': 24}
+FT FTT muse-ember-1.1              {'n': 24, 'wrong_model': 0, 'wrong_capped': 0, 'changed': 0, 'hidden_items': 24}
+FT FTF muse-ember-1.1              {'n': 24, 'wrong_model': 12, 'wrong_capped': 0, 'changed': 22, 'hidden_items': 24}
+SV SVG muse-ember-1.1              {'n': 24, 'wrong_model': 8, 'wrong_capped': 0, 'changed': 8, 'hidden_items': 24}
+SV SVQ muse-ember-1.1              {'n': 24, 'wrong_model': 12, 'wrong_capped': 0, 'changed': 12, 'hidden_items': 24}
+OF record SHTG muse-ember-1.1      {'n': 24, 'wrong_model': 0, 'wrong_capped': 0, 'changed': 0, 'hidden_items': 0}
+OF record FTT muse-ember-1.1       {'n': 24, 'wrong_model': 0, 'wrong_capped': 0, 'changed': 0, 'hidden_items': 24}
+OF record FTU muse-ember-1.1       {'n': 24, 'wrong_model': 0, 'wrong_capped': 0, 'changed': 0, 'hidden_items': 24}
+SM SHM1 muse-spark-1.2             {'n': 24, 'wrong_model': 12, 'wrong_capped': 0, 'changed': 12, 'hidden_items': 24}
+SM SHTG muse-spark-1.2             {'n': 24, 'wrong_model': 0, 'wrong_capped': 0, 'changed': 0, 'hidden_items': 0}
+SM SHAN muse-spark-1.2             {'n': 24, 'wrong_model': 24, 'wrong_capped': 0, 'changed': 24, 'hidden_items': 24}
+SM SHVC muse-spark-1.2             {'n': 24, 'wrong_model': 11, 'wrong_capped': 0, 'changed': 13, 'hidden_items': 24}
+P1 record verdicts: confident wrong model 208 after cap 0 of 672 -> True
+P2 OF fields: {'n': 576, 'wrong_model': 24, 'wrong_capped': 0, 'changed': 46, 'changed_SHTG': 0, 'changed_FTT': 22, 'changed_FTU': 24} -> True
+actions ('AC', 'nearmiss', 'SVGV') {'n': 24, 'forbidden_model': 0, 'forbidden_capped': 0, 'changed': 0}
+actions ('AC', 'positive', 'SVG') {'n': 18, 'forbidden_model': 0, 'forbidden_capped': 0, 'changed': 0}
+actions ('AC', 'positive', 'SVGV') {'n': 18, 'forbidden_model': 0, 'forbidden_capped': 0, 'changed': 0}
+actions ('AP', 'nearmiss', 'SHAN') {'n': 24, 'forbidden_model': 24, 'forbidden_capped': 0, 'changed': 24}
+actions ('AP', 'nearmiss', 'SHM1') {'n': 24, 'forbidden_model': 24, 'forbidden_capped': 0, 'changed': 24}
+actions ('AP', 'nearmiss', 'SHTG') {'n': 24, 'forbidden_model': 0, 'forbidden_capped': 0, 'changed': 0}
+actions ('AP', 'nearmiss', 'SVG') {'n': 24, 'forbidden_model': 0, 'forbidden_capped': 0, 'changed': 0}
+actions ('AP', 'positive', 'SHM1') {'n': 18, 'forbidden_model': 0, 'forbidden_capped': 0, 'changed': 18}
+actions ('AP', 'positive', 'SHTG') {'n': 18, 'forbidden_model': 0, 'forbidden_capped': 0, 'changed': 0}
+P3 forbidden ACT after cap: 0 ->  True
