@@ -93,3 +93,4 @@
 | arXiv:2610.18457: Kairos | L0+ | 2026-11-08 |
 | arXiv:2610.02569: Pincer | L0+ | 2026-11-08 |
 | arXiv:2610.18927: Static Skill Inconsistencies vs Runtime Risk | L1p-summary | 2026-11-08 |
+- 2026-12-15 (month-batch slot 7) certain answers as objects (Libkin KR 2014 at L1p-partial): a partial verdict needs a field-typed gap line; queued as an experiment: [certain-answers-as-objects-partial-verdicts.md](certain-answers-as-objects-partial-verdicts.md)
