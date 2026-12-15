@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-ab-benchmark-label-validity.md"
 type: "document"
-community: "C15 survey/batch-2026-11-08-ab-b / 2608.26036 Trace Integrity"
+community: "C18 survey/batch-2026-11-08-ab-ben / 2608.26036 Trace Integrity"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C15_survey/batch-2026-11-08-ab-b_/_260826036_Trace_Integrity
+  - community/C18_survey/batch-2026-11-08-ab-ben_/_260826036_Trace_Integrity
 ---
 
 # survey/batch-2026-11-08-ab-benchmark-label-validity.md
@@ -24,4 +24,4 @@ tags:
 - [[surveyt5-oversight-control]] - `links_to` [EXTRACTED]
 - [[surveyt6-evaluation-validity]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C15_survey/batch-2026-11-08-ab-b_/_260826036_Trace_Integrity
+#graphify/document #graphify/EXTRACTED #community/C18_survey/batch-2026-11-08-ab-ben_/_260826036_Trace_Integrity

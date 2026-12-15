@@ -1,11 +1,11 @@
 ---
 source_file: "survey/overlap-and-positioning-2026-11-08.md"
 type: "document"
-community: "C9 survey/batch-2026-11-08-h-st / survey/overlap-and-positioni"
+community: "C9 survey/batch-2026-11-08-h-stal / survey/overlap-and-positioning"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C9_survey/batch-2026-11-08-h-st_/_survey/overlap-and-positioni
+  - community/C9_survey/batch-2026-11-08-h-stal_/_survey/overlap-and-positioning
 ---
 
 # survey/overlap-and-positioning-2026-11-08.md
@@ -23,4 +23,4 @@ tags:
 - [[2608.25553 When Stale Constraints Go Unchecked]] - `mentions` [EXTRACTED]
 - [[2610.05241 StateWise]] - `mentions` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C9_survey/batch-2026-11-08-h-st_/_survey/overlap-and-positioni
+#graphify/document #graphify/EXTRACTED #community/C9_survey/batch-2026-11-08-h-stal_/_survey/overlap-and-positioning

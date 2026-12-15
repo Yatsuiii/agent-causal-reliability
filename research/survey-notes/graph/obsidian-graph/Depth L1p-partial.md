@@ -1,16 +1,22 @@
 ---
 source_file: ""
 type: "document"
-community: "C2 survey/t7-governance-standar / Theme T7"
+community: "C11 Depth L1p-partial / survey/batch-2026-11-08-aa-sta"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C2_survey/t7-governance-standar_/_Theme_T7
+  - community/C11_Depth_L1p-partial_/_survey/batch-2026-11-08-aa-sta
 ---
 
 # Depth L1p-partial
 
 ## Connections
+- [[2006.01862 Mozannar and Sontag, Consistent Estimators for Learning to Defer to an Expert (]] - `read_depth` [EXTRACTED]
+- [[2302.09664 Kuhn, Gal and Farquhar, Semantic Uncertainty (ICLR 2023)]] - `read_depth` [EXTRACTED]
+- [[2303.08896 Manakul, Liusie and Gales, SelfCheckGPT (EMNLP 2023)]] - `read_depth` [EXTRACTED]
+- [[2305.13300 Xie et al., Adaptive Chameleon or Stubborn Sloth LLM Behavior in Knowledge Con]] - `read_depth` [EXTRACTED]
+- [[2307.03172 Liu et al., Lost in the Middle How Language Models Use Long Contexts (TACL 202]] - `read_depth` [EXTRACTED]
+- [[2404.13208 Wallace et al., The Instruction Hierarchy Training LLMs to Prioritize Privileg]] - `read_depth` [EXTRACTED]
 - [[2607.23929 MemTX]] - `read_depth` [EXTRACTED]
 - [[2608.01619 StateAuditor]] - `read_depth` [EXTRACTED]
 - [[2608.12476 Governed Persistent Memory]] - `read_depth` [EXTRACTED]
@@ -30,4 +36,4 @@ tags:
 - [[2610.30571 Stale Instruction Files Override the Code]] - `read_depth` [EXTRACTED]
 - [[2610.31130 Post-Audit Mirage]] - `read_depth` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C2_survey/t7-governance-standar_/_Theme_T7
+#graphify/document #graphify/EXTRACTED #community/C11_Depth_L1p-partial_/_survey/batch-2026-11-08-aa-sta

@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-ac-trace-integrity-and-audit-evidence.md"
 type: "document"
-community: "C2 survey/t7-governance-standar / Theme T7"
+community: "C6 survey/t7-governance-standards / Theme T7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C2_survey/t7-governance-standar_/_Theme_T7
+  - community/C6_survey/t7-governance-standards_/_Theme_T7
 ---
 
 # survey/batch-2026-11-08-ac-trace-integrity-and-audit-evidence.md
@@ -20,4 +20,4 @@ tags:
 - [[2610.18230 Verifiable Agent Insurance]] - `mentions` [EXTRACTED]
 - [[surveyt7-governance-standards]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C2_survey/t7-governance-standar_/_Theme_T7
+#graphify/document #graphify/EXTRACTED #community/C6_survey/t7-governance-standards_/_Theme_T7

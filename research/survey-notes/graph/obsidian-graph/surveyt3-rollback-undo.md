@@ -154,12 +154,14 @@ tags:
 - [[2610.28315 Disclosure Begets Disclosure]] - `mentions` [EXTRACTED]
 - [[2610.28987 PerMIT]] - `mentions` [EXTRACTED]
 - [[2610.30571 Stale Instruction Files Override the Code]] - `mentions` [EXTRACTED]
+- [[C9 (2026-11-08) prompt-level abstention is calibrated to visible context size, not to completene]] - `relates_to_claim` [INFERRED]
 - [[surveyREADME]] - `links_to` [EXTRACTED]
 - [[surveyagent-doc-behaviour-2608.20195]] - `links_to` [EXTRACTED]
 - [[surveybatch-2026-11-08-aa-stale-memory-detection]] - `links_to` [EXTRACTED]
 - [[surveybatch-2026-11-08-af-agent-instruction-files]] - `links_to` [EXTRACTED]
 - [[surveybatch-2026-11-08-ai-consistency-and-compensation]] - `links_to` [EXTRACTED]
 - [[surveybatch-2026-11-08-ak-program-repair-evidence]] - `links_to` [EXTRACTED]
+- [[surveynovelty-check-2026-12-12]] - `links_to` [EXTRACTED]
 - [[surveypacmi-and-reasoning-contraction]] - `links_to` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/C1_survey/t3-rollback-undomd_/_Theme_T3

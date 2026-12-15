@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-aa-stale-memory-detection.md"
 type: "document"
-community: "C1 survey/t3-rollback-undo.md / Theme T3"
+community: "C11 Depth L1p-partial / survey/batch-2026-11-08-aa-sta"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C1_survey/t3-rollback-undomd_/_Theme_T3
+  - community/C11_Depth_L1p-partial_/_survey/batch-2026-11-08-aa-sta
 ---
 
 # survey/batch-2026-11-08-aa-stale-memory-detection.md
@@ -21,4 +21,4 @@ tags:
 - [[2610.17544 Many Steps into One]] - `mentions` [EXTRACTED]
 - [[surveyt3-rollback-undo]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C1_survey/t3-rollback-undomd_/_Theme_T3
+#graphify/document #graphify/EXTRACTED #community/C11_Depth_L1p-partial_/_survey/batch-2026-11-08-aa-sta

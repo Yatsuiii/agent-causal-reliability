@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-u-deception-probes-monitors-reward-hacking.md"
 type: "document"
-community: "C8 Depth L0+ / survey/batch-2026-11-08-u-de"
+community: "C8 Depth L0+ / survey/batch-2026-11-08-u-dece"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C8_Depth_L0_/_survey/batch-2026-11-08-u-de
+  - community/C8_Depth_L0_/_survey/batch-2026-11-08-u-dece
 ---
 
 # survey/batch-2026-11-08-u-deception-probes-monitors-reward-hacking.md
@@ -30,4 +30,4 @@ tags:
 - [[2610.12822 Transmissible reward hacking]] - `mentions` [EXTRACTED]
 - [[2610.15924 Verifier hardening]] - `mentions` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C8_Depth_L0_/_survey/batch-2026-11-08-u-de
+#graphify/document #graphify/EXTRACTED #community/C8_Depth_L0_/_survey/batch-2026-11-08-u-dece

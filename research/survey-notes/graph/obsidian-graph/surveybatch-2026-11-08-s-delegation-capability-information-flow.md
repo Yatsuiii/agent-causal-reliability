@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-s-delegation-capability-information-flow.md"
 type: "document"
-community: "C0 survey/t2-authority-provenan / Theme T2"
+community: "C0 survey/t2-authority-provenance / Theme T2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C0_survey/t2-authority-provenan_/_Theme_T2
+  - community/C0_survey/t2-authority-provenance_/_Theme_T2
 ---
 
 # survey/batch-2026-11-08-s-delegation-capability-information-flow.md
@@ -23,4 +23,4 @@ tags:
 - [[2609.22944 NostrAgent]] - `mentions` [EXTRACTED]
 - [[2610.18508 Towards safe autonomy computer use]] - `mentions` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C0_survey/t2-authority-provenan_/_Theme_T2
+#graphify/document #graphify/EXTRACTED #community/C0_survey/t2-authority-provenance_/_Theme_T2

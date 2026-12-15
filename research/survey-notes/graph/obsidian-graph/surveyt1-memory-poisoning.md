@@ -1,11 +1,11 @@
 ---
 source_file: "survey/t1-memory-poisoning.md"
 type: "document"
-community: "C3 survey/t1-memory-poisoning.m / Theme T1"
+community: "C3 survey/t1-memory-poisoning.md / Theme T1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C3_survey/t1-memory-poisoningm_/_Theme_T1
+  - community/C3_survey/t1-memory-poisoningmd_/_Theme_T1
 ---
 
 # survey/t1-memory-poisoning.md
@@ -141,6 +141,7 @@ tags:
 - [[surveybatch-2026-11-08-ae-memory-conflict-and-drift]] - `links_to` [EXTRACTED]
 - [[surveybatch-2026-11-08-ag-safety-memory-channels]] - `links_to` [EXTRACTED]
 - [[surveycapture-2609.02265-and-tangle-2608.13921]] - `links_to` [EXTRACTED]
+- [[surveylongmemeval-and-knowledge-conflicts]] - `links_to` [EXTRACTED]
 - [[surveystegomemory-2610.04589-and-attnlocate-2608.24022]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C3_survey/t1-memory-poisoningm_/_Theme_T1
+#graphify/document #graphify/EXTRACTED #community/C3_survey/t1-memory-poisoningmd_/_Theme_T1

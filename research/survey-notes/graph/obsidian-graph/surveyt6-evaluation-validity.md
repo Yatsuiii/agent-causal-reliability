@@ -1,11 +1,11 @@
 ---
 source_file: "survey/t6-evaluation-validity.md"
 type: "document"
-community: "C4 survey/t6-evaluation-validit / Theme T6"
+community: "C4 survey/t6-evaluation-validity. / Theme T6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C4_survey/t6-evaluation-validit_/_Theme_T6
+  - community/C4_survey/t6-evaluation-validity_/_Theme_T6
 ---
 
 # survey/t6-evaluation-validity.md
@@ -30,6 +30,7 @@ tags:
 - [[2607.26637 Filesystem-based memory]] - `mentions` [EXTRACTED]
 - [[2607.27056 Setoka]] - `mentions` [EXTRACTED]
 - [[2608.00962 PMMC]] - `mentions` [EXTRACTED]
+- [[2608.04591 When Absence Is Evidence Completeness-Sensitive Negative Reasoning (CROWN-QA)]] - `mentions` [EXTRACTED]
 - [[2608.06329 Benchmarking the Benchmarks]] - `mentions` [EXTRACTED]
 - [[2608.08700 PluginEval]] - `mentions` [EXTRACTED]
 - [[2608.11434 MobileJudgeBench]] - `mentions` [EXTRACTED]
@@ -76,6 +77,15 @@ tags:
 - [[2610.28886 SANE]] - `mentions` [EXTRACTED]
 - [[2610.31130 Post-Audit Mirage]] - `mentions` [EXTRACTED]
 - [[2610.31657 Cost-Aware Abstention IT tickets]] - `mentions` [EXTRACTED]
+- [[2611.11840 Correct Answers from Insufficient Histories agent memory evaluation]] - `mentions` [EXTRACTED]
+- [[C9 (2026-11-08) prompt-level abstention is calibrated to visible context size, not to completene]] - `relates_to_claim` [INFERRED]
 - [[surveybatch-2026-11-08-ab-benchmark-label-validity]] - `links_to` [EXTRACTED]
+- [[surveycertain-answers-incomplete-databases]] - `links_to` [EXTRACTED]
+- [[surveycompleteness-statements-databases]] - `links_to` [EXTRACTED]
+- [[surveycrown-qa-2608.04591-and-insufficient-histories-2611.11840]] - `links_to` [EXTRACTED]
+- [[surveyinstruction-hierarchy-and-position]] - `links_to` [EXTRACTED]
+- [[surveylongmemeval-and-knowledge-conflicts]] - `links_to` [EXTRACTED]
+- [[surveynovelty-check-2026-12-12]] - `links_to` [EXTRACTED]
+- [[surveysampling-uncertainty-and-confident-errors]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C4_survey/t6-evaluation-validit_/_Theme_T6
+#graphify/document #graphify/EXTRACTED #community/C4_survey/t6-evaluation-validity_/_Theme_T6

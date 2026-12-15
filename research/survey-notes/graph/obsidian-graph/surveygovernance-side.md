@@ -1,11 +1,11 @@
 ---
 source_file: "survey/governance-side.md"
 type: "document"
-community: "C12 survey/governance-side.md / survey/governance-primary-so"
+community: "C14 survey/governance-side.md / survey/governance-primary-sour"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C12_survey/governance-sidemd_/_survey/governance-primary-so
+  - community/C14_survey/governance-sidemd_/_survey/governance-primary-sour
 ---
 
 # survey/governance-side.md
@@ -24,4 +24,4 @@ tags:
 - [[surveyai-safety-side]] - `links_to` [EXTRACTED]
 - [[surveysynthesis-authority-and-repair]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C12_survey/governance-sidemd_/_survey/governance-primary-so
+#graphify/document #graphify/EXTRACTED #community/C14_survey/governance-sidemd_/_survey/governance-primary-sour

@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-y-self-correction-and-oversight-capacity.md"
 type: "document"
-community: "C7 survey/t5-oversight-control. / Theme T5"
+community: "C5 survey/t5-oversight-control.md / Theme T5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C7_survey/t5-oversight-control_/_Theme_T5
+  - community/C5_survey/t5-oversight-controlmd_/_Theme_T5
 ---
 
 # survey/batch-2026-11-08-y-self-correction-and-oversight-capacity.md
@@ -30,4 +30,4 @@ tags:
 - [[2610.22987 From Approval to Abuse]] - `mentions` [EXTRACTED]
 - [[2610.24977]] - `mentions` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C7_survey/t5-oversight-control_/_Theme_T5
+#graphify/document #graphify/EXTRACTED #community/C5_survey/t5-oversight-controlmd_/_Theme_T5

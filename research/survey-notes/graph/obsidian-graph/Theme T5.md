@@ -1,16 +1,21 @@
 ---
 source_file: ""
 type: "document"
-community: "C7 survey/t5-oversight-control. / Theme T5"
+community: "C5 survey/t5-oversight-control.md / Theme T5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C7_survey/t5-oversight-control_/_Theme_T5
+  - community/C5_survey/t5-oversight-controlmd_/_Theme_T5
 ---
 
 # Theme T5
 
 ## Connections
+- [[2006.01862 Mozannar and Sontag, Consistent Estimators for Learning to Defer to an Expert (]] - `in_theme` [EXTRACTED]
+- [[2110.01052 Learn then Test Calibrating Predictive Algorithms to Achieve Risk Control]] - `in_theme` [EXTRACTED]
+- [[2208.02814 Conformal Risk Control (Theorem 1, TV bound under shift)]] - `in_theme` [EXTRACTED]
+- [[2302.09664 Kuhn, Gal and Farquhar, Semantic Uncertainty (ICLR 2023)]] - `in_theme` [EXTRACTED]
+- [[2303.08896 Manakul, Liusie and Gales, SelfCheckGPT (EMNLP 2023)]] - `in_theme` [EXTRACTED]
 - [[2312.06942 AI Control (Greenblatt et al.)]] - `in_theme` [EXTRACTED]
 - [[2512.15688 BashArena a control setting for highly privileged AI agents]] - `in_theme` [EXTRACTED]
 - [[2603.05786 Proof-of-Guardrail]] - `in_theme` [EXTRACTED]
@@ -49,4 +54,4 @@ tags:
 - [[2610.28303 Reward Misspecification Degrades CoT Monitorability]] - `in_theme` [EXTRACTED]
 - [[2610.31657 Cost-Aware Abstention IT tickets]] - `in_theme` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C7_survey/t5-oversight-control_/_Theme_T5
+#graphify/document #graphify/EXTRACTED #community/C5_survey/t5-oversight-controlmd_/_Theme_T5

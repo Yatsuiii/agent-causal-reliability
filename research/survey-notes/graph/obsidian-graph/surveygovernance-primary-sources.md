@@ -1,11 +1,11 @@
 ---
 source_file: "survey/governance-primary-sources.md"
 type: "document"
-community: "C12 survey/governance-side.md / survey/governance-primary-so"
+community: "C14 survey/governance-side.md / survey/governance-primary-sour"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C12_survey/governance-sidemd_/_survey/governance-primary-so
+  - community/C14_survey/governance-sidemd_/_survey/governance-primary-sour
 ---
 
 # survey/governance-primary-sources.md
@@ -15,4 +15,4 @@ tags:
 - [[2606.00518 Acting with AI interaction-based framework for agentic tort liability]] - `mentions` [EXTRACTED]
 - [[2607.00941]] - `mentions` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C12_survey/governance-sidemd_/_survey/governance-primary-so
+#graphify/document #graphify/EXTRACTED #community/C14_survey/governance-sidemd_/_survey/governance-primary-sour

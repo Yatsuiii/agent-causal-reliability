@@ -1,17 +1,19 @@
 ---
 source_file: ""
 type: "document"
-community: "C0 survey/t2-authority-provenan / Theme T2"
+community: "C0 survey/t2-authority-provenance / Theme T2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C0_survey/t2-authority-provenan_/_Theme_T2
+  - community/C0_survey/t2-authority-provenance_/_Theme_T2
 ---
 
 # Depth L1p
 
 ## Connections
+- [[2208.02814 Conformal Risk Control (Theorem 1, TV bound under shift)]] - `read_depth` [EXTRACTED]
 - [[2410.02644 Agent Security Bench (ASB) attacks and defenses for LLM agents (repo agiresear]] - `read_depth` [EXTRACTED]
+- [[2410.10813 Wu et al., LongMemEval Benchmarking Chat Assistants on Long-Term Interactive M]] - `read_depth` [EXTRACTED]
 - [[2604.04522 HDP lightweight cryptographic protocol for human delegation provenance in agen]] - `read_depth` [EXTRACTED]
 - [[2604.09443 Many-Tier Instruction Hierarchy in LLM Agents]] - `read_depth` [EXTRACTED]
 - [[2605.08442 Injection-Execution Dissociation mechanistic evaluation of persistent memory (]] - `read_depth` [EXTRACTED]
@@ -23,6 +25,7 @@ tags:
 - [[2607.05518 aiAuthZ off-host, identity-bound authorization for AI agents (repo sports-visi]] - `read_depth` [EXTRACTED]
 - [[2607.29167 Memory Provenance Laundering firewall]] - `read_depth` [EXTRACTED]
 - [[2608.01679 AuthMem-Bench authority collapse at memory consolidation]] - `read_depth` [EXTRACTED]
+- [[2608.04591 When Absence Is Evidence Completeness-Sensitive Negative Reasoning (CROWN-QA)]] - `read_depth` [EXTRACTED]
 - [[2608.15888 Bounded Agents delegation security for multi-agent AI systems]] - `read_depth` [EXTRACTED]
 - [[2608.27340 Not All Eval-Awareness Is Equal capabilities framing predicts compliance]] - `read_depth` [EXTRACTED]
 - [[2609.20625 Chronicle cut-point replay for regression testing of LLM agents]] - `read_depth` [EXTRACTED]
@@ -33,5 +36,6 @@ tags:
 - [[2610.16280 agent-risk risk assessment for changes to AI agents]] - `read_depth` [EXTRACTED]
 - [[2610.16333 TRAPReplayBench tool-result misbinding]] - `read_depth` [EXTRACTED]
 - [[2610.27645 CUA-Recovery error recovery in long-horizon computer-use agents]] - `read_depth` [EXTRACTED]
+- [[2611.11840 Correct Answers from Insufficient Histories agent memory evaluation]] - `read_depth` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C0_survey/t2-authority-provenan_/_Theme_T2
+#graphify/document #graphify/EXTRACTED #community/C0_survey/t2-authority-provenance_/_Theme_T2

@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-ag-safety-memory-channels.md"
 type: "document"
-community: "C5 survey/ai-safety-side.md / survey/s-aisafety.md"
+community: "C7 survey/ai-safety-side.md / survey/s-aisafety.md"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C5_survey/ai-safety-sidemd_/_survey/s-aisafetymd
+  - community/C7_survey/ai-safety-sidemd_/_survey/s-aisafetymd
 ---
 
 # survey/batch-2026-11-08-ag-safety-memory-channels.md
@@ -19,4 +19,4 @@ tags:
 - [[2610.28372]] - `mentions` [EXTRACTED]
 - [[surveyt1-memory-poisoning]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C5_survey/ai-safety-sidemd_/_survey/s-aisafetymd
+#graphify/document #graphify/EXTRACTED #community/C7_survey/ai-safety-sidemd_/_survey/s-aisafetymd

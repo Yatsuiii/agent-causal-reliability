@@ -1,11 +1,11 @@
 ---
 source_file: "survey/t4-attribution-replay.md"
 type: "document"
-community: "C6 survey/t4-attribution-replay / Theme T4"
+community: "C2 survey/t4-attribution-replay.m / Theme T4"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C6_survey/t4-attribution-replay_/_Theme_T4
+  - community/C2_survey/t4-attribution-replaym_/_Theme_T4
 ---
 
 # survey/t4-attribution-replay.md
@@ -40,4 +40,4 @@ tags:
 - [[2610.28303 Reward Misspecification Degrades CoT Monitorability]] - `mentions` [EXTRACTED]
 - [[surveyevidence-binding-2610.09581-and-claimreceipt-2609.01992]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C6_survey/t4-attribution-replay_/_Theme_T4
+#graphify/document #graphify/EXTRACTED #community/C2_survey/t4-attribution-replaym_/_Theme_T4

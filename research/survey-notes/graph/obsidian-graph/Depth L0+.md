@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "document"
-community: "C8 Depth L0+ / survey/batch-2026-11-08-u-de"
+community: "C8 Depth L0+ / survey/batch-2026-11-08-u-dece"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C8_Depth_L0_/_survey/batch-2026-11-08-u-de
+  - community/C8_Depth_L0_/_survey/batch-2026-11-08-u-dece
 ---
 
 # Depth L0+
 
 ## Connections
+- [[2110.01052 Learn then Test Calibrating Predictive Algorithms to Achieve Risk Control]] - `read_depth` [EXTRACTED]
+- [[2402.17753 Maharana et al., Evaluating Very Long-Term Conversational Memory of LLM Agents]] - `read_depth` [EXTRACTED]
 - [[2508.08127 BlindGuard]] - `read_depth` [EXTRACTED]
 - [[2512.16962 MemoryGraft]] - `read_depth` [EXTRACTED]
 - [[2601.14691 Gaming the Judge unfaithful CoT undermines agent evaluation]] - `read_depth` [EXTRACTED]
@@ -45,6 +47,7 @@ tags:
 - [[2606.00925 Skill ecosystem security benchmark]] - `read_depth` [EXTRACTED]
 - [[2606.05647 Coding with Enemy]] - `read_depth` [EXTRACTED]
 - [[2606.06240 TOKI]] - `read_depth` [EXTRACTED]
+- [[2606.07834 Cherry-pick Override LLM judges under-use non-directional verdicts]] - `read_depth` [EXTRACTED]
 - [[2606.08275 Causal Agent Replay]] - `read_depth` [EXTRACTED]
 - [[2606.08629 Sycophancy performative misalignment]] - `read_depth` [EXTRACTED]
 - [[2606.08919 Oversight Has a Capacity]] - `read_depth` [EXTRACTED]
@@ -270,6 +273,7 @@ tags:
 - [[2610.02702 Silent Dissent agents that yield still represent the original premise (J-lens)]] - `read_depth` [EXTRACTED]
 - [[2610.03020 DyadMem]] - `read_depth` [EXTRACTED]
 - [[2610.03213 SLM task-tool intent matching]] - `read_depth` [EXTRACTED]
+- [[2610.03902 When Evidence Changes memory repair and re-reading]] - `read_depth` [EXTRACTED]
 - [[2610.04083 Self-Propagating Misalignment]] - `read_depth` [EXTRACTED]
 - [[2610.04838 MemTrace]] - `read_depth` [EXTRACTED]
 - [[2610.05176 AECG]] - `read_depth` [EXTRACTED]
@@ -320,5 +324,8 @@ tags:
 - [[2610.28886 SANE]] - `read_depth` [EXTRACTED]
 - [[2610.28987 PerMIT]] - `read_depth` [EXTRACTED]
 - [[2610.30803 Partition theory of evaluation]] - `read_depth` [EXTRACTED]
+- [[2610.31446 AMV-Guard action-conditioned verification for long-lived agents]] - `read_depth` [EXTRACTED]
+- [[2611.19264 Read Boundaries in Agent Memory consistency, completeness, repair]] - `read_depth` [EXTRACTED]
+- [[2611.40585 Derivation-Certificate Memory under silent environment drift (StaleWorld)]] - `read_depth` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C8_Depth_L0_/_survey/batch-2026-11-08-u-de
+#graphify/document #graphify/EXTRACTED #community/C8_Depth_L0_/_survey/batch-2026-11-08-u-dece

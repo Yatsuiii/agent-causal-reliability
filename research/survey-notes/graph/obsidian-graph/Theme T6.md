@@ -1,17 +1,22 @@
 ---
 source_file: ""
 type: "document"
-community: "C4 survey/t6-evaluation-validit / Theme T6"
+community: "C4 survey/t6-evaluation-validity. / Theme T6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C4_survey/t6-evaluation-validit_/_Theme_T6
+  - community/C4_survey/t6-evaluation-validity_/_Theme_T6
 ---
 
 # Theme T6
 
 ## Connections
+- [[2110.01052 Learn then Test Calibrating Predictive Algorithms to Achieve Risk Control]] - `in_theme` [EXTRACTED]
+- [[2208.02814 Conformal Risk Control (Theorem 1, TV bound under shift)]] - `in_theme` [EXTRACTED]
+- [[2305.13300 Xie et al., Adaptive Chameleon or Stubborn Sloth LLM Behavior in Knowledge Con]] - `in_theme` [EXTRACTED]
+- [[2307.03172 Liu et al., Lost in the Middle How Language Models Use Long Contexts (TACL 202]] - `in_theme` [EXTRACTED]
 - [[2606.05647 Coding with Enemy]] - `in_theme` [EXTRACTED]
+- [[2606.07834 Cherry-pick Override LLM judges under-use non-directional verdicts]] - `in_theme` [EXTRACTED]
 - [[2606.08919 Oversight Has a Capacity]] - `in_theme` [EXTRACTED]
 - [[2606.09483 DCPM]] - `in_theme` [EXTRACTED]
 - [[2606.10198 Density Ridge Selective Prediction]] - `in_theme` [EXTRACTED]
@@ -30,6 +35,7 @@ tags:
 - [[2607.26637 Filesystem-based memory]] - `in_theme` [EXTRACTED]
 - [[2607.27056 Setoka]] - `in_theme` [EXTRACTED]
 - [[2608.00962 PMMC]] - `in_theme` [EXTRACTED]
+- [[2608.04591 When Absence Is Evidence Completeness-Sensitive Negative Reasoning (CROWN-QA)]] - `in_theme` [EXTRACTED]
 - [[2608.06329 Benchmarking the Benchmarks]] - `in_theme` [EXTRACTED]
 - [[2608.08700 PluginEval]] - `in_theme` [EXTRACTED]
 - [[2608.11434 MobileJudgeBench]] - `in_theme` [EXTRACTED]
@@ -74,5 +80,7 @@ tags:
 - [[2610.28886 SANE]] - `in_theme` [EXTRACTED]
 - [[2610.31130 Post-Audit Mirage]] - `in_theme` [EXTRACTED]
 - [[2610.31657 Cost-Aware Abstention IT tickets]] - `in_theme` [EXTRACTED]
+- [[2611.11840 Correct Answers from Insufficient Histories agent memory evaluation]] - `in_theme` [EXTRACTED]
+- [[2612.06967 EvidenceFlip counterfactual evidence audits for LLM judges]] - `in_theme` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C4_survey/t6-evaluation-validit_/_Theme_T6
+#graphify/document #graphify/EXTRACTED #community/C4_survey/t6-evaluation-validity_/_Theme_T6

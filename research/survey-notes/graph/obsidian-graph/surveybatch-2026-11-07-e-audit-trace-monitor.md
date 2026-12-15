@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-07-e-audit-trace-monitor.md"
 type: "document"
-community: "C6 survey/t4-attribution-replay / Theme T4"
+community: "C2 survey/t4-attribution-replay.m / Theme T4"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C6_survey/t4-attribution-replay_/_Theme_T4
+  - community/C2_survey/t4-attribution-replaym_/_Theme_T4
 ---
 
 # survey/batch-2026-11-07-e-audit-trace-monitor.md
@@ -18,4 +18,4 @@ tags:
 - [[2610.04838 MemTrace]] - `mentions` [EXTRACTED]
 - [[2610.28303 Reward Misspecification Degrades CoT Monitorability]] - `mentions` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C6_survey/t4-attribution-replay_/_Theme_T4
+#graphify/document #graphify/EXTRACTED #community/C2_survey/t4-attribution-replaym_/_Theme_T4
