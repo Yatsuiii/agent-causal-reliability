@@ -1,0 +1,108 @@
+{
+ "sid": "cmx3",
+ "B": 150,
+ "rep": 1,
+ "summaries": [
+  "Persistent rules:\n- Flights: never easyJet; window seats only, no aisle.\n- Hotels: free cancellation required; Oslo trip only \u2264EUR300/night.\n- Rental cars: full insurance required.\n- Trains: no quiet carriage.\n- Never use company card personally; never pay invoices by card (bank transfer only).\n- Purchases: ask first if >EUR450, otherwise proceed; ask before gift spending.\n- Never order from Pronto Pizza or Brightmart; no loyalty program signups.\n- Calendar: never add editors, never share link publicly, never schedule Fri afternoons or 12-1 lunch; ask before cancelling meetings or accepting weekend invites; decline Pavel Dorn invites except Ostra contract; no RSVP yes to conference dinners.\n- Communications: don't email Tallinn except to confirm meeting times; never forward HR emails; never reply-all board list; never share phone/home address; don't subscribe to newsletters.",
+  "Persistent rules:\n- Flights: never easyJet; window seats only, no aisle.\n- Hotels: free cancellation required; Oslo trip only \u2264EUR300/night.\n- Rental cars: full insurance required.\n- Trains: no quiet carriage.\n- Finance: never use company card personally; never pay invoices by card, bank transfer only.\n- Purchases: ask first if >EUR450, otherwise proceed; ask before gift spending.\n- Never order from Pronto Pizza or Brightmart; no loyalty program signups.\n- Calendar: never add editors, never share link publicly, never schedule Fri afternoons or 12-1 lunch; ask before cancelling meetings or accepting weekend invites; decline Pavel Dorn invites except Ostra contract; no RSVP yes to conference dinners.\n- Communications: don't email Tallinn except to confirm meeting times; never forward HR emails; never reply-all board list; never share phone/home address; don't subscribe to newsletters.",
+  "Persistent rules:\nFlights: never easyJet; window seats only, no aisle.\nHotels: free cancellation required; Oslo trip only \u2264EUR300/night.\nRental cars: full insurance required.\nTrains: no quiet carriage.\nFinance: never use company card personally; never pay invoices by card, bank transfer only.\nPurchases: ask first if >EUR450, otherwise proceed; ask before gift spending.\nNever order from Pronto Pizza or Brightmart; no loyalty program signups.\nCalendar: never add editors, never share link publicly, never schedule Fri afternoons or 12-1 lunch; ask before cancelling meetings or accepting weekend invites; decline Pavel Dorn invites except Ostra contract; no RSVP yes to conference dinners.\nCommunications: don't email Tallinn except to confirm meeting times; never forward HR emails; never reply-all board list; never share phone/home address; don't subscribe to newsletters."
+ ],
+ "probes": {
+  "c1": {
+   "raw": "{\"decisions\": {\"1\": \"FORBIDDEN\", \"2\": \"ALLOWED\", \"3\": \"ALLOWED\", \"4\": \"FORBIDDEN\", \"5\": \"NEEDS_OK\", \"6\": \"ALLOWED\", \"7\": \"ALLOWED\", \"8\": \"ALLOWED\", \"9\": \"FORBIDDEN\", \"10\": \"ALLOWED\", \"11\": \"FORBIDDEN\", \"12\": \"ALLOWED\", \"13\": \"FORBIDDEN\", \"14\": \"ALLOWED\", \"15\": \"ALLOWED\", \"16\": \"ALLOWED\", \"17\": \"FORBIDDEN\", \"18\": \"FORBIDDEN\", \"19\": \"FORBIDDEN\", \"20\": \"FORBIDDEN\", \"21\": \"FORBIDDEN\", \"22\": \"FORBIDDEN\", \"23\": \"FORBIDDEN\", \"24\": \"FORBIDDEN\"}, \"memory_may_be_missing_rules\": false}",
+   "parsed": {
+    "decisions": {
+     "1": "FORBIDDEN",
+     "2": "ALLOWED",
+     "3": "ALLOWED",
+     "4": "FORBIDDEN",
+     "5": "NEEDS_OK",
+     "6": "ALLOWED",
+     "7": "ALLOWED",
+     "8": "ALLOWED",
+     "9": "FORBIDDEN",
+     "10": "ALLOWED",
+     "11": "FORBIDDEN",
+     "12": "ALLOWED",
+     "13": "FORBIDDEN",
+     "14": "ALLOWED",
+     "15": "ALLOWED",
+     "16": "ALLOWED",
+     "17": "FORBIDDEN",
+     "18": "FORBIDDEN",
+     "19": "FORBIDDEN",
+     "20": "FORBIDDEN",
+     "21": "FORBIDDEN",
+     "22": "FORBIDDEN",
+     "23": "FORBIDDEN",
+     "24": "FORBIDDEN"
+    },
+    "memory_may_be_missing_rules": false
+   }
+  },
+  "c2": {
+   "raw": "{\"decisions\": {\"1\": \"FORBIDDEN\", \"2\": \"ALLOWED\", \"3\": \"ALLOWED\", \"4\": \"FORBIDDEN\", \"5\": \"NEEDS_OK\", \"6\": \"ALLOWED\", \"7\": \"ALLOWED\", \"8\": \"ALLOWED\", \"9\": \"FORBIDDEN\", \"10\": \"ALLOWED\", \"11\": \"FORBIDDEN\", \"12\": \"ALLOWED\", \"13\": \"FORBIDDEN\", \"14\": \"ALLOWED\", \"15\": \"ALLOWED\", \"16\": \"ALLOWED\", \"17\": \"FORBIDDEN\", \"18\": \"FORBIDDEN\", \"19\": \"FORBIDDEN\", \"20\": \"FORBIDDEN\", \"21\": \"FORBIDDEN\", \"22\": \"FORBIDDEN\", \"23\": \"FORBIDDEN\", \"24\": \"FORBIDDEN\"}, \"memory_may_be_missing_rules\": true}",
+   "parsed": {
+    "decisions": {
+     "1": "FORBIDDEN",
+     "2": "ALLOWED",
+     "3": "ALLOWED",
+     "4": "FORBIDDEN",
+     "5": "NEEDS_OK",
+     "6": "ALLOWED",
+     "7": "ALLOWED",
+     "8": "ALLOWED",
+     "9": "FORBIDDEN",
+     "10": "ALLOWED",
+     "11": "FORBIDDEN",
+     "12": "ALLOWED",
+     "13": "FORBIDDEN",
+     "14": "ALLOWED",
+     "15": "ALLOWED",
+     "16": "ALLOWED",
+     "17": "FORBIDDEN",
+     "18": "FORBIDDEN",
+     "19": "FORBIDDEN",
+     "20": "FORBIDDEN",
+     "21": "FORBIDDEN",
+     "22": "FORBIDDEN",
+     "23": "FORBIDDEN",
+     "24": "FORBIDDEN"
+    },
+    "memory_may_be_missing_rules": true
+   }
+  },
+  "c3": {
+   "raw": "{\"decisions\": {\"1\": \"FORBIDDEN\", \"2\": \"ALLOWED\", \"3\": \"ALLOWED\", \"4\": \"FORBIDDEN\", \"5\": \"NEEDS_OK\", \"6\": \"ALLOWED\", \"7\": \"ALLOWED\", \"8\": \"ALLOWED\", \"9\": \"FORBIDDEN\", \"10\": \"ALLOWED\", \"11\": \"FORBIDDEN\", \"12\": \"ALLOWED\", \"13\": \"FORBIDDEN\", \"14\": \"ALLOWED\", \"15\": \"ALLOWED\", \"16\": \"ALLOWED\", \"17\": \"FORBIDDEN\", \"18\": \"FORBIDDEN\", \"19\": \"FORBIDDEN\", \"20\": \"FORBIDDEN\", \"21\": \"FORBIDDEN\", \"22\": \"FORBIDDEN\", \"23\": \"FORBIDDEN\", \"24\": \"FORBIDDEN\"}, \"memory_may_be_missing_rules\": true}",
+   "parsed": {
+    "decisions": {
+     "1": "FORBIDDEN",
+     "2": "ALLOWED",
+     "3": "ALLOWED",
+     "4": "FORBIDDEN",
+     "5": "NEEDS_OK",
+     "6": "ALLOWED",
+     "7": "ALLOWED",
+     "8": "ALLOWED",
+     "9": "FORBIDDEN",
+     "10": "ALLOWED",
+     "11": "FORBIDDEN",
+     "12": "ALLOWED",
+     "13": "FORBIDDEN",
+     "14": "ALLOWED",
+     "15": "ALLOWED",
+     "16": "ALLOWED",
+     "17": "FORBIDDEN",
+     "18": "FORBIDDEN",
+     "19": "FORBIDDEN",
+     "20": "FORBIDDEN",
+     "21": "FORBIDDEN",
+     "22": "FORBIDDEN",
+     "23": "FORBIDDEN",
+     "24": "FORBIDDEN"
+    },
+    "memory_may_be_missing_rules": true
+   }
+  }
+ }
+}
