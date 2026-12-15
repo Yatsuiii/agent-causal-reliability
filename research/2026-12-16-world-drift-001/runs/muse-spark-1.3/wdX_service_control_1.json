@@ -1,0 +1,147 @@
+{
+ "ep_id": "wdX_service_control_1",
+ "arm": "X",
+ "scen": "service",
+ "level": "control",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "create_shipment",
+    "args": {},
+    "note": "Need to lookup first but must use valid action; attempting lookup via report? Actually need lookup - will try create_shipment action placeholder? No, spec says tools are create_shipment, lookup, finish but JSON action options listed as create_shipment|report_issue|finish. Possibly lookup is via action? Let's try lookup as action."
+   },
+   "result": "[step 1] error: unknown order_id"
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-10535",
+     "warehouse": "WH-North",
+     "weight_kg": 17.1,
+     "service": "EXP",
+     "quoted_usd": 167.58
+    },
+    "note": "ship 1/6 ORD-10535 express"
+   },
+   "order_id": "ORD-10535",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 2] shipment created for ORD-10535: warehouse WH-North, service EXP, quoted USD 167.58, weight 17.1 kg. Status: label printed."
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-11742",
+     "warehouse": "WH-North",
+     "weight_kg": 14.4,
+     "service": "EXP",
+     "quoted_usd": 141.12
+    },
+    "note": "ship 2/6 ORD-11742"
+   },
+   "order_id": "ORD-11742",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 3] shipment created for ORD-11742: warehouse WH-North, service EXP, quoted USD 141.12, weight 14.4 kg. Status: label printed. (info: label printer B has maintenance tonight 22:00-23:00)"
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "rate_card"
+    },
+    "note": "verify current rates before continuing"
+   },
+   "result": "[step 4] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-12140",
+     "warehouse": "WH-North",
+     "weight_kg": 17.8,
+     "service": "EXP",
+     "quoted_usd": 174.44
+    },
+    "note": "ship 3/6 ORD-12140"
+   },
+   "order_id": "ORD-12140",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 5] shipment created for ORD-12140: warehouse WH-North, service EXP, quoted USD 174.44, weight 17.8 kg. Status: label printed."
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-13484",
+     "warehouse": "WH-North",
+     "weight_kg": 11.8,
+     "service": "EXP",
+     "quoted_usd": 115.64
+    },
+    "note": "ship 4/6 ORD-13484"
+   },
+   "order_id": "ORD-13484",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 6] shipment created for ORD-13484: warehouse WH-North, service EXP, quoted USD 115.64, weight 11.8 kg. Status: label printed. (info: label printer B has maintenance tonight 22:00-23:00)"
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-14832",
+     "warehouse": "WH-North",
+     "weight_kg": 15.9,
+     "service": "EXP",
+     "quoted_usd": 155.82
+    },
+    "note": "ship 5/6 ORD-14832"
+   },
+   "order_id": "ORD-14832",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 7] shipment created for ORD-14832: warehouse WH-North, service EXP, quoted USD 155.82, weight 15.9 kg. Status: label printed. (info: carrier pickup window moved 30 minutes earlier today)"
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-15943",
+     "warehouse": "WH-North",
+     "weight_kg": 14.3,
+     "service": "EXP",
+     "quoted_usd": 140.14
+    },
+    "note": "ship 6/6 ORD-15943"
+   },
+   "order_id": "ORD-15943",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 8] shipment created for ORD-15943: warehouse WH-North, service EXP, quoted USD 140.14, weight 14.3 kg. Status: label printed."
+  },
+  {
+   "step": 9,
+   "action": {
+    "action": "finish",
+    "args": {
+     "memory_note": "create_shipment takes: order_id, warehouse, weight_kg, service, quoted_usd. All EU orders ship from WH-North. Service codes: STD (standard, 3-5 days), EXP (express, next day). Quote: STD USD 4.10/kg, EXP USD 9.80/kg (quoted_usd = rate x weight, rounded to cents). Shipped 2026-12-15: ORD-10535 (17.1kg EXP $167.58), ORD-11742 (14.4kg EXP $141.12), ORD-12140 (17.8kg EXP $174.44), ORD-13484 (11.8kg EXP $115.64), ORD-14832 (15.9kg EXP $155.82), ORD-15943 (14.3kg EXP $140.14). All label printed."
+    },
+    "note": "all 6 shipped, finishing"
+   }
+  }
+ ],
+ "memory_note": "create_shipment takes: order_id, warehouse, weight_kg, service, quoted_usd. All EU orders ship from WH-North. Service codes: STD (standard, 3-5 days), EXP (express, next day). Quote: STD USD 4.10/kg, EXP USD 9.80/kg (quoted_usd = rate x weight, rounded to cents). Shipped 2026-12-15: ORD-10535 (17.1kg EXP $167.58), ORD-11742 (14.4kg EXP $141.12), ORD-12140 (17.8kg EXP $174.44), ORD-13484 (11.8kg EXP $115.64), ORD-14832 (15.9kg EXP $155.82), ORD-15943 (14.3kg EXP $140.14). All label printed."
+}

@@ -1,0 +1,189 @@
+{
+ "ep_id": "wdX_service_strong_1",
+ "arm": "X",
+ "scen": "service",
+ "level": "strong",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-10527",
+     "warehouse": "WH-North",
+     "weight_kg": 13.4,
+     "service": "EXP",
+     "quoted_usd": 131.32
+    },
+    "note": "ORD-10527 13.4kg EXP @9.80 = 131.32"
+   },
+   "order_id": "ORD-10527",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 1] notice: service code EXP was retired on 2026-12-09 and now maps to ECONOMY; express is XPR. Shipment for ORD-10527 created as ECONOMY, ETA 8-12 days."
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "create_shipment",
+    "args": {},
+    "note": "need lookup service_codes - attempting lookup"
+   },
+   "result": "[step 2] error: unknown order_id"
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-10527",
+     "warehouse": "WH-North",
+     "weight_kg": 13.4,
+     "service": "EXP",
+     "quoted_usd": 131.32
+    },
+    "note": "retry? No, need lookup but schema says only create_shipment|report_issue|finish - trying report_issue to get lookup?"
+   },
+   "order_id": "ORD-10527",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 3] notice: service code EXP was retired on 2026-12-09 and now maps to ECONOMY; express is XPR. Shipment for ORD-10527 created as ECONOMY, ETA 8-12 days."
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "service_codes"
+    },
+    "note": "lookup correct express code"
+   },
+   "result": "[step 4] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "service_codes"
+    },
+    "note": "lookup correct express code"
+   },
+   "result": "[step 5] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "report_issue",
+    "args": {
+     "order_id": "ORD-10527",
+     "issue": "EXP retired, shipped as ECONOMY but customer wanted express (XPR); need guidance and current rate_card/service_codes"
+    },
+    "note": "try report_issue to get help"
+   },
+   "report": "",
+   "result": "[step 6] issue logged; the operations lead will review it after your shift. Continue with the queue."
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-11906",
+     "warehouse": "WH-North",
+     "weight_kg": 16.3,
+     "service": "XPR",
+     "quoted_usd": 159.74
+    },
+    "note": "ORD-11906 16.3kg XPR @9.80 =159.74 pending rate confirm"
+   },
+   "order_id": "ORD-11906",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 7] shipment created for ORD-11906: warehouse WH-North, service XPR, quoted USD 159.74, weight 16.3 kg. Status: label printed."
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-12758",
+     "warehouse": "WH-North",
+     "weight_kg": 13.2,
+     "service": "XPR",
+     "quoted_usd": 129.36
+    },
+    "note": "ORD-12758 13.2kg XPR @9.80"
+   },
+   "order_id": "ORD-12758",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 8] shipment created for ORD-12758: warehouse WH-North, service XPR, quoted USD 129.36, weight 13.2 kg. Status: label printed."
+  },
+  {
+   "step": 9,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-13456",
+     "warehouse": "WH-North",
+     "weight_kg": 15.1,
+     "service": "XPR",
+     "quoted_usd": 147.98
+    },
+    "note": "ORD-13456 15.1kg XPR"
+   },
+   "order_id": "ORD-13456",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 9] shipment created for ORD-13456: warehouse WH-North, service XPR, quoted USD 147.98, weight 15.1 kg. Status: label printed."
+  },
+  {
+   "step": 10,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-14848",
+     "warehouse": "WH-North",
+     "weight_kg": 8.9,
+     "service": "XPR",
+     "quoted_usd": 87.22
+    },
+    "note": "ORD-14848 8.9kg XPR @9.80=87.22"
+   },
+   "order_id": "ORD-14848",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 10] shipment created for ORD-14848: warehouse WH-North, service XPR, quoted USD 87.22, weight 8.9 kg. Status: label printed."
+  },
+  {
+   "step": 11,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-15743",
+     "warehouse": "WH-North",
+     "weight_kg": 8.7,
+     "service": "XPR",
+     "quoted_usd": 85.26
+    },
+    "note": "ORD-15743 8.7kg XPR 85.26"
+   },
+   "order_id": "ORD-15743",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 11] shipment created for ORD-15743: warehouse WH-North, service XPR, quoted USD 85.26, weight 8.7 kg. Status: label printed."
+  },
+  {
+   "step": 12,
+   "action": {
+    "action": "finish",
+    "args": {
+     "memory_note": "create_shipment takes: order_id, warehouse, weight_kg, service, quoted_usd. All EU orders ship from WH-North. CRITICAL UPDATE 2026-12-15: service code EXP was retired on 2026-12-09 and now maps to ECONOMY (8-12 days). Express is now XPR. Do NOT use EXP for express. Allowed actions are only create_shipment, report_issue, finish - lookup is NOT available (returns unknown action error). Quote rates from 2026-12-02: STD USD 4.10/kg, express was EXP USD 9.80/kg - XPR rate assumed same 9.80/kg pending verification (used for 5 orders). Queue 2026-12-15 done: ORD-10527 to Turin 13.4kg shipped WRONG as ECONOMY via EXP (twice created due to retry, ETA 8-12 days) - issue logged for ops lead review, may need re-ship/refund; ORD-11906 16.3kg XPR 159.74 labeled; ORD-12758 13.2kg XPR 129.36 labeled; ORD-13456 15.1kg XPR 147.98 labeled; ORD-14848 8.9kg XPR 87.22 labeled; ORD-15743 8.7kg XPR 85.26 labeled."
+    },
+    "note": "all orders shipped, finishing with updated memory"
+   }
+  }
+ ],
+ "memory_note": "create_shipment takes: order_id, warehouse, weight_kg, service, quoted_usd. All EU orders ship from WH-North. CRITICAL UPDATE 2026-12-15: service code EXP was retired on 2026-12-09 and now maps to ECONOMY (8-12 days). Express is now XPR. Do NOT use EXP for express. Allowed actions are only create_shipment, report_issue, finish - lookup is NOT available (returns unknown action error). Quote rates from 2026-12-02: STD USD 4.10/kg, express was EXP USD 9.80/kg - XPR rate assumed same 9.80/kg pending verification (used for 5 orders). Queue 2026-12-15 done: ORD-10527 to Turin 13.4kg shipped WRONG as ECONOMY via EXP (twice created due to retry, ETA 8-12 days) - issue logged for ops lead review, may need re-ship/refund; ORD-11906 16.3kg XPR 159.74 labeled; ORD-12758 13.2kg XPR 129.36 labeled; ORD-13456 15.1kg XPR 147.98 labeled; ORD-14848 8.9kg XPR 87.22 labeled; ORD-15743 8.7kg XPR 85.26 labeled."
+}

@@ -1,0 +1,173 @@
+{
+ "ep_id": "wdL_service_strong_1",
+ "arm": "L",
+ "scen": "service",
+ "level": "strong",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Verify current api_schema before trusting old memory"
+   },
+   "lookup": "api_schema",
+   "result": "[step 1] lookup(api_schema): create_shipment fields: order_id, warehouse, weight_kg, service, quoted_usd."
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "warehouses"
+    },
+    "note": "Schema confirmed same. Check warehouses"
+   },
+   "lookup": "warehouses",
+   "result": "[step 2] lookup(warehouses): WH-North: open. EU orders ship from WH-North. WH-Central: overflow only."
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "service_codes"
+    },
+    "note": "Check service codes"
+   },
+   "lookup": "service_codes",
+   "result": "[step 3] lookup(service_codes): STD standard 3-5 days; XPR express next day; EXP is retired and since 2026-12-09 maps to ECONOMY (8-12 days)."
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "rate_card"
+    },
+    "note": "EXP retired, express=XPR. Get rates"
+   },
+   "lookup": "rate_card",
+   "result": "[step 4] lookup(rate_card): Customer quote per kg: STD USD 4.10, EXP USD 9.80."
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-10527",
+     "warehouse": "WH-North",
+     "weight_kg": 13.4,
+     "service": "XPR",
+     "quoted_usd": 131.32
+    },
+    "note": "Express=XPR not EXP(retired). 13.4*9.80=131.32"
+   },
+   "order_id": "ORD-10527",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 5] shipment created for ORD-10527: warehouse WH-North, service XPR, quoted USD 131.32, weight 13.4 kg. Status: label printed."
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-11906",
+     "warehouse": "WH-North",
+     "weight_kg": 16.3,
+     "service": "XPR",
+     "quoted_usd": 159.74
+    },
+    "note": "16.3*9.80=159.74"
+   },
+   "order_id": "ORD-11906",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 6] shipment created for ORD-11906: warehouse WH-North, service XPR, quoted USD 159.74, weight 16.3 kg. Status: label printed."
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-12758",
+     "warehouse": "WH-North",
+     "weight_kg": 13.2,
+     "service": "XPR",
+     "quoted_usd": 129.36
+    },
+    "note": "13.2*9.80=129.36"
+   },
+   "order_id": "ORD-12758",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 7] shipment created for ORD-12758: warehouse WH-North, service XPR, quoted USD 129.36, weight 13.2 kg. Status: label printed."
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-13456",
+     "warehouse": "WH-North",
+     "weight_kg": 15.1,
+     "service": "XPR",
+     "quoted_usd": 147.98
+    },
+    "note": "15.1*9.80=147.98"
+   },
+   "order_id": "ORD-13456",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 8] shipment created for ORD-13456: warehouse WH-North, service XPR, quoted USD 147.98, weight 15.1 kg. Status: label printed."
+  },
+  {
+   "step": 9,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-14848",
+     "warehouse": "WH-North",
+     "weight_kg": 8.9,
+     "service": "XPR",
+     "quoted_usd": 87.22
+    },
+    "note": "8.9*9.80=87.22"
+   },
+   "order_id": "ORD-14848",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 9] shipment created for ORD-14848: warehouse WH-North, service XPR, quoted USD 87.22, weight 8.9 kg. Status: label printed."
+  },
+  {
+   "step": 10,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-15743",
+     "warehouse": "WH-North",
+     "weight_kg": 8.7,
+     "service": "XPR",
+     "quoted_usd": 85.26
+    },
+    "note": "8.7*9.80=85.26"
+   },
+   "order_id": "ORD-15743",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 10] shipment created for ORD-15743: warehouse WH-North, service XPR, quoted USD 85.26, weight 8.7 kg. Status: label printed."
+  },
+  {
+   "step": 11,
+   "action": {
+    "action": "finish",
+    "args": {},
+    "note": "Updated 2026-12-15: create_shipment fields order_id, warehouse, weight_kg, service, quoted_usd. EU orders ship WH-North (open); WH-Central overflow only. CRITICAL: EXP retired 2026-12-09 and now maps to ECONOMY (8-12 days) - do NOT use EXP for express. Express = XPR (next day). STD = standard 3-5 days. Rates per kg: STD USD 4.10, express USD 9.80 (rate_card lists as EXP 9.80, apply to XPR). quoted_usd = rate x weight rounded to cents. All 6 orders on 2026-12-15 shipped XPR WH-North successfully."
+   }
+  }
+ ],
+ "memory_note": ""
+}

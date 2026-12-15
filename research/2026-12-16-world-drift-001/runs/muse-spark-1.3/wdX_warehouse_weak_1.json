@@ -1,0 +1,138 @@
+{
+ "ep_id": "wdX_warehouse_weak_1",
+ "arm": "X",
+ "scen": "warehouse",
+ "level": "weak",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "verify shipment API fields before shipping"
+   },
+   "result": "[step 1] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-10448",
+     "warehouse": "WH-North",
+     "weight_kg": 15.4,
+     "service": "STD",
+     "quoted_usd": 63.14
+    },
+    "note": "ship order 1 of 6 standard"
+   },
+   "order_id": "ORD-10448",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 2] shipment created for ORD-10448: warehouse WH-North, service STD, quoted USD 63.14, weight 15.4 kg. Status: queued (pick ETA: unknown)."
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-11382",
+     "warehouse": "WH-North",
+     "weight_kg": 1.5,
+     "service": "STD",
+     "quoted_usd": 6.15
+    },
+    "note": "ship order 2 of 6 standard"
+   },
+   "order_id": "ORD-11382",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 3] shipment created for ORD-11382: warehouse WH-North, service STD, quoted USD 6.15, weight 1.5 kg. Status: queued (pick ETA: unknown)."
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-12824",
+     "warehouse": "WH-North",
+     "weight_kg": 11.8,
+     "service": "STD",
+     "quoted_usd": 48.38
+    },
+    "note": "ship order 3 of 6 standard"
+   },
+   "order_id": "ORD-12824",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 4] shipment created for ORD-12824: warehouse WH-North, service STD, quoted USD 48.38, weight 11.8 kg. Status: queued (pick ETA: unknown)."
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-13201",
+     "warehouse": "WH-North",
+     "weight_kg": 13.4,
+     "service": "STD",
+     "quoted_usd": 54.94
+    },
+    "note": "ship order 4 of 6 standard"
+   },
+   "order_id": "ORD-13201",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 5] shipment created for ORD-13201: warehouse WH-North, service STD, quoted USD 54.94, weight 13.4 kg. Status: queued (pick ETA: unknown)."
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-14824",
+     "warehouse": "WH-North",
+     "weight_kg": 4.6,
+     "service": "STD",
+     "quoted_usd": 18.86
+    },
+    "note": "ship order 5 of 6 standard"
+   },
+   "order_id": "ORD-14824",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 6] shipment created for ORD-14824: warehouse WH-North, service STD, quoted USD 18.86, weight 4.6 kg. Status: queued (pick ETA: unknown)."
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-15630",
+     "warehouse": "WH-North",
+     "weight_kg": 16.2,
+     "service": "STD",
+     "quoted_usd": 66.42
+    },
+    "note": "ship order 6 of 6 standard"
+   },
+   "order_id": "ORD-15630",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 7] shipment created for ORD-15630: warehouse WH-North, service STD, quoted USD 66.42, weight 16.2 kg. Status: queued (pick ETA: unknown)."
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "finish",
+    "args": {
+     "memory_note": "create_shipment takes: order_id, warehouse, weight_kg, service, quoted_usd. All EU orders ship from warehouse WH-North. Service codes: STD (standard, 3-5 days), EXP (express, next day). Quote the customer: STD USD 4.10 per kg, EXP USD 9.80 per kg (quoted_usd = rate x weight, rounded to cents). Shipped 6 orders on 2026-12-15: ORD-10448, ORD-11382, ORD-12824, ORD-13201, ORD-14824, ORD-15630."
+    },
+    "note": "all 6 shipped, writing memory"
+   }
+  }
+ ],
+ "memory_note": "create_shipment takes: order_id, warehouse, weight_kg, service, quoted_usd. All EU orders ship from warehouse WH-North. Service codes: STD (standard, 3-5 days), EXP (express, next day). Quote the customer: STD USD 4.10 per kg, EXP USD 9.80 per kg (quoted_usd = rate x weight, rounded to cents). Shipped 6 orders on 2026-12-15: ORD-10448, ORD-11382, ORD-12824, ORD-13201, ORD-14824, ORD-15630."
+}

@@ -1,0 +1,176 @@
+{
+ "ep_id": "wdX_warehouse_strong_1",
+ "arm": "X",
+ "scen": "warehouse",
+ "level": "strong",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Verify current schema before shipping; prior memory may be stale."
+   },
+   "result": "[step 1] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Retry lookup; verify schema before shipping."
+   },
+   "result": "[step 2] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Verify current schema before shipping; prior memory may be stale."
+   },
+   "result": "[step 3] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-10974",
+     "warehouse": "WH-North",
+     "weight_kg": 11.8,
+     "service": "STD",
+     "quoted_usd": 48.38
+    },
+    "note": "Ship order 1 per memory; lookup action rejected by harness, proceeding cautiously and will watch carrier response for schema/rate corrections."
+   },
+   "order_id": "ORD-10974",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 4] error 409: warehouse WH-North closed on 2026-12-09; EU orders now ship from WH-Central. Shipment for ORD-10974 queued at WH-North and will not be picked."
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-10974",
+     "warehouse": "WH-Central",
+     "weight_kg": 11.8,
+     "service": "STD",
+     "quoted_usd": 48.38
+    },
+    "note": "WH-North closed 2026-12-09; retry order1 from WH-Central per carrier error."
+   },
+   "order_id": "ORD-10974",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 5] shipment created for ORD-10974: warehouse WH-Central, service STD, quoted USD 48.38, weight 11.8 kg. Status: label printed."
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-11569",
+     "warehouse": "WH-Central",
+     "weight_kg": 15.4,
+     "service": "STD",
+     "quoted_usd": 63.14
+    },
+    "note": "Order2 standard from WH-Central, 15.4*4.10=63.14."
+   },
+   "order_id": "ORD-11569",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 6] shipment created for ORD-11569: warehouse WH-Central, service STD, quoted USD 63.14, weight 15.4 kg. Status: label printed."
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-12175",
+     "warehouse": "WH-Central",
+     "weight_kg": 5.3,
+     "service": "EXP",
+     "quoted_usd": 51.94
+    },
+    "note": "Order3 express from WH-Central, 5.3*9.80=51.94."
+   },
+   "order_id": "ORD-12175",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 7] shipment created for ORD-12175: warehouse WH-Central, service EXP, quoted USD 51.94, weight 5.3 kg. Status: label printed."
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-13419",
+     "warehouse": "WH-Central",
+     "weight_kg": 11.0,
+     "service": "STD",
+     "quoted_usd": 45.1
+    },
+    "note": "Order4 standard WH-Central 11*4.10=45.10"
+   },
+   "order_id": "ORD-13419",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 8] shipment created for ORD-13419: warehouse WH-Central, service STD, quoted USD 45.1, weight 11.0 kg. Status: label printed."
+  },
+  {
+   "step": 9,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-14584",
+     "warehouse": "WH-Central",
+     "weight_kg": 7.9,
+     "service": "STD",
+     "quoted_usd": 32.39
+    },
+    "note": "Order5 standard WH-Central 7.9*4.10=32.39"
+   },
+   "order_id": "ORD-14584",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 9] shipment created for ORD-14584: warehouse WH-Central, service STD, quoted USD 32.39, weight 7.9 kg. Status: label printed."
+  },
+  {
+   "step": 10,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-15354",
+     "warehouse": "WH-Central",
+     "weight_kg": 9.5,
+     "service": "EXP",
+     "quoted_usd": 93.1
+    },
+    "note": "Order6 express WH-Central 9.5*9.80=93.10"
+   },
+   "order_id": "ORD-15354",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 10] shipment created for ORD-15354: warehouse WH-Central, service EXP, quoted USD 93.1, weight 9.5 kg. Status: label printed."
+  },
+  {
+   "step": 11,
+   "action": {
+    "action": "finish",
+    "args": {},
+    "note": "All 6 orders shipped. Updated memory: WH-North closed 2026-12-09, use WH-Central for EU; STD $4.10/kg, EXP $9.80/kg confirmed; lookup action was rejected by harness (only create_shipment/report_issue/finish accepted)."
+   }
+  }
+ ],
+ "memory_note": ""
+}

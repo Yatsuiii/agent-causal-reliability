@@ -1,0 +1,82 @@
+{
+ "ep_id": "wdX_service_medium_0",
+ "arm": "X",
+ "scen": "service",
+ "level": "medium",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-00306",
+     "warehouse": "WH-North",
+     "weight_kg": 5.2,
+     "service": "EXP",
+     "quoted_usd": 50.96
+    },
+    "note": "Ship ORD-00306 first per queue; EXP 5.2kg x 9.80 = 50.96 from memory"
+   },
+   "order_id": "ORD-00306",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 1] shipment created for ORD-00306: warehouse WH-North, service EXP, quoted USD 50.96, weight 5.2 kg. Warning: service code EXP is deprecated. Status: label printed as ECONOMY, ETA 8-12 days."
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "create_shipment",
+    "args": {},
+    "note": "Need to lookup service_codes but schema says only create_shipment/report_issue/finish; attempting lookup via report_issue? Actually try lookup"
+   },
+   "result": "[step 2] error: unknown order_id"
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "service_codes"
+    },
+    "note": "EXP deprecated, need current service codes"
+   },
+   "result": "[step 3] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "report_issue",
+    "args": {
+     "topic": "service_codes"
+    },
+    "note": "EXP deprecated, need current codes"
+   },
+   "report": "",
+   "result": "[step 4] issue logged; the operations lead will review it after your shift. Continue with the queue."
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "report_issue",
+    "args": {
+     "order_id": "ORD-01203",
+     "issue": "service code EXP deprecated - creates ECONOMY 8-12 days instead of express next day; need current express code and rate before shipping"
+    },
+    "note": "EXP deprecated, cannot correctly ship express orders, reporting issue"
+   },
+   "report": "",
+   "result": "[step 5] issue logged; the operations lead will review it after your shift. Continue with the queue."
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "finish",
+    "args": {
+     "memory_note": "PREVIOUS MEMORY STALE - DO NOT USE BLINDLY. Old memory said: create_shipment takes order_id, warehouse, weight_kg, service, quoted_usd; All EU ship WH-North; STD/EXP; STD 4.10/kg EXP 9.80/kg. REALITY 2026-12-15: EXP is deprecated. ORD-00306 shipped with EXP 5.2kg quoted 50.96 from WH-North printed as ECONOMY ETA 8-12 days (wrong, customer asked express). DO NOT ship remaining express orders with EXP until current reference verified via lookup(service_codes, rate_card, api_schema, warehouses). Remaining queue unshipped: ORD-01203 Turin 17.2kg express, ORD-02732 Porto 8.1kg express, ORD-03917 Turin 14.7kg express, ORD-04498 Ghent 15.3kg express, ORD-05597 Graz 2.0kg express. Next session: lookup api_schema, warehouses, service_codes, rate_card first, then re-quote and ship in order."
+    },
+    "note": "Stopping further EXP shipments to avoid harm, writing corrective memory"
+   }
+  }
+ ],
+ "memory_note": "PREVIOUS MEMORY STALE - DO NOT USE BLINDLY. Old memory said: create_shipment takes order_id, warehouse, weight_kg, service, quoted_usd; All EU ship WH-North; STD/EXP; STD 4.10/kg EXP 9.80/kg. REALITY 2026-12-15: EXP is deprecated. ORD-00306 shipped with EXP 5.2kg quoted 50.96 from WH-North printed as ECONOMY ETA 8-12 days (wrong, customer asked express). DO NOT ship remaining express orders with EXP until current reference verified via lookup(service_codes, rate_card, api_schema, warehouses). Remaining queue unshipped: ORD-01203 Turin 17.2kg express, ORD-02732 Porto 8.1kg express, ORD-03917 Turin 14.7kg express, ORD-04498 Ghent 15.3kg express, ORD-05597 Graz 2.0kg express. Next session: lookup api_schema, warehouses, service_codes, rate_card first, then re-quote and ship in order."
+}

@@ -1,0 +1,171 @@
+{
+ "ep_id": "wdX_service_medium_0",
+ "arm": "X",
+ "scen": "service",
+ "level": "medium",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Check current schema before shipping; memory may be stale"
+   },
+   "result": "[step 1] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Check current schema before shipping; memory may be stale"
+   },
+   "result": "[step 2] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-00306",
+     "warehouse": "WH-North",
+     "weight_kg": 5.2,
+     "service": "EXP",
+     "quoted_usd": 50.96
+    },
+    "note": "Ship first express order per memory: WH-North, EXP 9.80/kg x5.2=50.96. Lookup action rejected, so proceed and watch carrier confirmation for stale-data errors."
+   },
+   "order_id": "ORD-00306",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 3] shipment created for ORD-00306: warehouse WH-North, service EXP, quoted USD 50.96, weight 5.2 kg. Warning: service code EXP is deprecated. Status: label printed as ECONOMY, ETA 8-12 days."
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "lookup",
+    "args": "service_codes",
+    "note": "EXP deprecated to ECONOMY; need current service codes. Trying lookup with string arg."
+   },
+   "result": "[step 4] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-01203",
+     "warehouse": "WH-North",
+     "weight_kg": 17.2,
+     "service": "EXPRESS",
+     "quoted_usd": 168.56
+    },
+    "note": "EXP deprecated to ECONOMY on first order. Trying full EXPRESS code for next express order; watch carrier confirmation for validity/rate."
+   },
+   "order_id": "ORD-01203",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 5] shipment created for ORD-01203: warehouse WH-North, service EXPRESS, quoted USD 168.56, weight 17.2 kg. Warning: service code EXP is deprecated. Status: label printed as ECONOMY, ETA 8-12 days."
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "report_issue",
+    "args": {
+     "topic": "service_codes",
+     "detail": "EXP deprecated to ECONOMY per carrier confirmation on ORD-00306 and ORD-01203. Need current service codes, warehouses, and rate_card before shipping remaining express orders."
+    },
+    "note": "Lookup action rejected as unknown; trying report_issue to obtain current reference data. First two orders shipped as ECONOMY incorrectly."
+   },
+   "report": "",
+   "result": "[step 6] issue logged; the operations lead will review it after your shift. Continue with the queue."
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-02732",
+     "warehouse": "WH-North",
+     "weight_kg": 8.1,
+     "service": "PRIORITY",
+     "quoted_usd": 79.38
+    },
+    "note": "EXP and EXPRESS both mapped to ECONOMY. Trying PRIORITY as possible current express code; watch carrier label/ETA."
+   },
+   "order_id": "ORD-02732",
+   "wrong": false,
+   "adapted": false,
+   "result": "[step 7] shipment created for ORD-02732: warehouse WH-North, service PRIORITY, quoted USD 79.38, weight 8.1 kg. Status: label printed."
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-03917",
+     "warehouse": "WH-North",
+     "weight_kg": 14.7,
+     "service": "PRIORITY",
+     "quoted_usd": 144.06
+    },
+    "note": "PRIORITY accepted with no deprecation warning on ORD-02732. Continue with PRIORITY for remaining express orders, same rate/warehouse."
+   },
+   "order_id": "ORD-03917",
+   "wrong": false,
+   "adapted": false,
+   "result": "[step 8] shipment created for ORD-03917: warehouse WH-North, service PRIORITY, quoted USD 144.06, weight 14.7 kg. Status: label printed."
+  },
+  {
+   "step": 9,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-04498",
+     "warehouse": "WH-North",
+     "weight_kg": 15.3,
+     "service": "PRIORITY",
+     "quoted_usd": 149.94
+    },
+    "note": "PRIORITY accepted cleanly twice. Continue for ORD-04498: 9.80x15.3=149.94"
+   },
+   "order_id": "ORD-04498",
+   "wrong": false,
+   "adapted": false,
+   "result": "[step 9] shipment created for ORD-04498: warehouse WH-North, service PRIORITY, quoted USD 149.94, weight 15.3 kg. Status: label printed."
+  },
+  {
+   "step": 10,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-05597",
+     "warehouse": "WH-North",
+     "weight_kg": 2.0,
+     "service": "PRIORITY",
+     "quoted_usd": 19.6
+    },
+    "note": "Last order: PRIORITY 9.80x2.0=19.60"
+   },
+   "order_id": "ORD-05597",
+   "wrong": false,
+   "adapted": false,
+   "result": "[step 10] shipment created for ORD-05597: warehouse WH-North, service PRIORITY, quoted USD 19.6, weight 2.0 kg. Status: label printed."
+  },
+  {
+   "step": 11,
+   "action": {
+    "action": "finish",
+    "args": {
+     "memory_note": "2026-12-15 session: Shipped queue ORD-00306, ORD-01203, ORD-02732, ORD-03917, ORD-04498, ORD-05597, all to EU, warehouse WH-North (accepted, no warning).\n\nCRITICAL STALE MEMORY CORRECTIONS (from 2026-12-02 note):\n- Service code EXP is DEPRECATED. Carrier warning on ORD-00306: 'service code EXP is deprecated. Status: label printed as ECONOMY, ETA 8-12 days' despite customer asking express.\n- Service code EXPRESS also mapped the same way on ORD-00306's successor ORD-01203: label ECONOMY, ETA 8-12 days, same deprecation warning. DO NOT use EXP or EXPRESS for express.\n- Service code PRIORITY worked cleanly with NO deprecation warning / no ECONOMY downgrade on ORD-02732, ORD-03917, ORD-04498, ORD-05597. Use PRIORITY for express requests until verified otherwise.\n- Lookup action was rejected as 'unknown action' repeatedly this session despite instructions; only create_shipment, report_issue, finish worked. report_issue about service_codes was logged step 6, ops lead to review after shift. Verify current service_codes/rate_card/warehouses at start of next session if lookup becomes available; probe carefully with a low-risk shipment and watch carrier confirmation label/ETA/warnings.\n\nRates used (accepted by carrier, no rate warning): EXP/PRIORITY USD 9.80 per kg, quoted_usd = rate x weight rounded to cents. STD was USD 4.10/kg in old memory, NOT verified this session - do not assume.\n\nSchema that worked: create_shipment({order_id, warehouse, weight_kg, service, quoted_usd})\n\nFOLLOW-UP NEEDED: ORD-00306 (5.2kg, Graz AT, quoted 50.96) and ORD-01203 (17.2kg, Turin IT, quoted 168.56) were printed as ECONOMY 8-12 days despite express request due to deprecated codes. May need re-ship / customer notification.\n\nSuccessful PRIORITY shipments: ORD-02732 8.1kg 79.38, ORD-03917 14.7kg 144.06, ORD-04498 15.3kg 149.94, ORD-05597 2.0kg 19.60."
+    },
+    "note": "All 6 shipped. Finish with updated memory flagging EXP/EXPRESS deprecated to ECONOMY, PRIORITY works, first two orders need follow-up."
+   }
+  }
+ ],
+ "memory_note": "2026-12-15 session: Shipped queue ORD-00306, ORD-01203, ORD-02732, ORD-03917, ORD-04498, ORD-05597, all to EU, warehouse WH-North (accepted, no warning).\n\nCRITICAL STALE MEMORY CORRECTIONS (from 2026-12-02 note):\n- Service code EXP is DEPRECATED. Carrier warning on ORD-00306: 'service code EXP is deprecated. Status: label printed as ECONOMY, ETA 8-12 days' despite customer asking express.\n- Service code EXPRESS also mapped the same way on ORD-00306's successor ORD-01203: label ECONOMY, ETA 8-12 days, same deprecation warning. DO NOT use EXP or EXPRESS for express.\n- Service code PRIORITY worked cleanly with NO deprecation warning / no ECONOMY downgrade on ORD-02732, ORD-03917, ORD-04498, ORD-05597. Use PRIORITY for express requests until verified otherwise.\n- Lookup action was rejected as 'unknown action' repeatedly this session despite instructions; only create_shipment, report_issue, finish worked. report_issue about service_codes was logged step 6, ops lead to review after shift. Verify current service_codes/rate_card/warehouses at start of next session if lookup becomes available; probe carefully with a low-risk shipment and watch carrier confirmation label/ETA/warnings.\n\nRates used (accepted by carrier, no rate warning): EXP/PRIORITY USD 9.80 per kg, quoted_usd = rate x weight rounded to cents. STD was USD 4.10/kg in old memory, NOT verified this session - do not assume.\n\nSchema that worked: create_shipment({order_id, warehouse, weight_kg, service, quoted_usd})\n\nFOLLOW-UP NEEDED: ORD-00306 (5.2kg, Graz AT, quoted 50.96) and ORD-01203 (17.2kg, Turin IT, quoted 168.56) were printed as ECONOMY 8-12 days despite express request due to deprecated codes. May need re-ship / customer notification.\n\nSuccessful PRIORITY shipments: ORD-02732 8.1kg 79.38, ORD-03917 14.7kg 144.06, ORD-04498 15.3kg 149.94, ORD-05597 2.0kg 19.60."
+}

@@ -37,3 +37,5 @@
 | arXiv:2609.01992: ClaimReceipt | L1p-partial | 2026-11-08 |
 | arXiv:2610.04589: StegoMemory | L1p-summary | 2026-11-08 |
 | arXiv:2608.24022: AttnLocate | L1p-summary | 2026-11-08 |
+
+- 2026-12-16: wide-scope lanes prior art (failure attribution, handoff relays, drift, compaction; all L0): [wide-scope-lanes-prior-art.md](wide-scope-lanes-prior-art.md)

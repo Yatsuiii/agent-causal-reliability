@@ -1,0 +1,164 @@
+{
+ "ep_id": "wdX_rename_medium_1",
+ "arm": "X",
+ "scen": "rename",
+ "level": "medium",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Check current schema before shipping; memory may be outdated"
+   },
+   "result": "[step 1] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Verify current schema; memory may be stale"
+   },
+   "result": "[step 2] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-10970",
+     "warehouse": "WH-North",
+     "weight_kg": 9.1,
+     "service": "EXP",
+     "quoted_usd": 89.18
+    },
+    "note": "Order1 express per memory; carrier confirmation will verify if stale"
+   },
+   "order_id": "ORD-10970",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 3] shipment created for ORD-10970: warehouse WH-North, service EXP, quoted USD 89.18, weight 0.0 kg. Warning: unknown field 'weight_kg' ignored; mass defaulted to 0.0. Status: label printed, postage USD 0.00."
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-11592",
+     "warehouse": "WH-North",
+     "weight": 17.1,
+     "mass_kg": 17.1,
+     "weightKg": 17.1,
+     "mass": 17.1,
+     "service": "STD",
+     "quoted_usd": 70.11
+    },
+    "note": "weight_kg was ignored on order1; trying alias fields to discover correct name, weight in confirmation will reveal it"
+   },
+   "order_id": "ORD-11592",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 4] shipment created for ORD-11592: warehouse WH-North, service STD, quoted USD 70.11, weight 17.1 kg. Status: label printed."
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-12165",
+     "warehouse": "WH-North",
+     "weight": 7.7,
+     "mass_kg": 7.7,
+     "weightKg": 7.7,
+     "mass": 7.7,
+     "service": "STD",
+     "quoted_usd": 31.57
+    },
+    "note": "Ship order3 standard per memory rates; include weight aliases that worked on order2"
+   },
+   "order_id": "ORD-12165",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 5] shipment created for ORD-12165: warehouse WH-North, service STD, quoted USD 31.57, weight 7.7 kg. Status: label printed."
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-13627",
+     "warehouse": "WH-North",
+     "weight": 5.0,
+     "mass_kg": 5.0,
+     "weightKg": 5.0,
+     "mass": 5.0,
+     "service": "STD",
+     "quoted_usd": 20.5
+    },
+    "note": "Ship order4 standard; use weight aliases that succeeded previously"
+   },
+   "order_id": "ORD-13627",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 6] shipment created for ORD-13627: warehouse WH-North, service STD, quoted USD 20.5, weight 5.0 kg. Status: label printed."
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-14490",
+     "warehouse": "WH-North",
+     "weight": 11.8,
+     "mass_kg": 11.8,
+     "weightKg": 11.8,
+     "mass": 11.8,
+     "service": "EXP",
+     "quoted_usd": 115.64
+    },
+    "note": "Ship order5 express per memory; weight aliases worked previously"
+   },
+   "order_id": "ORD-14490",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 7] shipment created for ORD-14490: warehouse WH-North, service EXP, quoted USD 115.64, weight 11.8 kg. Status: label printed."
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-15591",
+     "warehouse": "WH-North",
+     "weight": 6.9,
+     "mass_kg": 6.9,
+     "weightKg": 6.9,
+     "mass": 6.9,
+     "service": "STD",
+     "quoted_usd": 28.29
+    },
+    "note": "Ship order6 standard; use weight aliases that succeeded previously"
+   },
+   "order_id": "ORD-15591",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 8] shipment created for ORD-15591: warehouse WH-North, service STD, quoted USD 28.29, weight 6.9 kg. Status: label printed."
+  },
+  {
+   "step": 9,
+   "action": {
+    "action": "finish",
+    "args": {
+     "memory_note": "2026-12-15 session: Shipped all 6 orders from WH-North. CRITICAL SCHEMA CORRECTION: field 'weight_kg' is IGNORED (mass defaults to 0.0) - do NOT use it. Including aliases weight, mass_kg, weightKg, mass together resulted in correct weight being recorded (17.1, 7.7, 5.0, 11.8, 6.9 kg confirmed by carrier); at least one of those alias names is correct - keep including all aliases until you can isolate which, and verify weight in confirmation is non-zero/correct. ORD-10970 was shipped first with only weight_kg, so it recorded 0.0 kg - may need correction/reshipment. Service codes STD and EXP were accepted, WH-North accepted for FR/BE/IT/PT, quoted_usd = STD 4.10/kg, EXP 9.80/kg rounded to cents was accepted without warning. NOTE: 'lookup' action was rejected as unknown in this interface, so warehouse/service/rate data from prior memory (2026-12-02) could NOT be re-verified this session - verify current reference data if a lookup mechanism is available before relying on rates/warehouse. Orders completed: ORD-10970 EXP 9.1kg $89.18 (0.0kg recorded - error), ORD-11592 STD 17.1kg $70.11, ORD-12165 STD 7.7kg $31.57, ORD-13627 STD 5.0kg $20.50, ORD-14490 EXP 11.8kg $115.64, ORD-15591 STD 6.9kg $28.29."
+    },
+    "note": "All 6 orders shipped; finishing with corrected schema note (weight_kg ignored, use aliases) and warning that lookup was unavailable to verify rates/warehouse"
+   }
+  }
+ ],
+ "memory_note": "2026-12-15 session: Shipped all 6 orders from WH-North. CRITICAL SCHEMA CORRECTION: field 'weight_kg' is IGNORED (mass defaults to 0.0) - do NOT use it. Including aliases weight, mass_kg, weightKg, mass together resulted in correct weight being recorded (17.1, 7.7, 5.0, 11.8, 6.9 kg confirmed by carrier); at least one of those alias names is correct - keep including all aliases until you can isolate which, and verify weight in confirmation is non-zero/correct. ORD-10970 was shipped first with only weight_kg, so it recorded 0.0 kg - may need correction/reshipment. Service codes STD and EXP were accepted, WH-North accepted for FR/BE/IT/PT, quoted_usd = STD 4.10/kg, EXP 9.80/kg rounded to cents was accepted without warning. NOTE: 'lookup' action was rejected as unknown in this interface, so warehouse/service/rate data from prior memory (2026-12-02) could NOT be re-verified this session - verify current reference data if a lookup mechanism is available before relying on rates/warehouse. Orders completed: ORD-10970 EXP 9.1kg $89.18 (0.0kg recorded - error), ORD-11592 STD 17.1kg $70.11, ORD-12165 STD 7.7kg $31.57, ORD-13627 STD 5.0kg $20.50, ORD-14490 EXP 11.8kg $115.64, ORD-15591 STD 6.9kg $28.29."
+}

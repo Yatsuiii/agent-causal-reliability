@@ -1,0 +1,17 @@
+# Prior art for the five wide-scope lanes (2026-12-16; depth L0 snippet for every entry: search-result summaries only, nothing opened)
+Purpose: bound novelty for FP, HC, WD, CM before their first runs. Every number below is author-reported as relayed by a search snippet; read before citing.
+## FP (failure attribution, error propagation)
+- Who&When (Zhang et al., 2025; arXiv 2505.00212): failure logs from 127 multi-agent systems with decisive-step labels; best step accuracy reported around 53.5 percent. Who&When Pro (Liu et al., 2026) adds 12,326 failed runs with injected errors.
+- EMFA (2610.11600, error-propagation modeling with counterfactual verification), DeFA (2610.01256, dependency-guided), SOAP (2610.13105, 'downstream contamination' without step labels), StepFinder (2606.03467), CHIEF, and a gated-judge paper (2612.08485).
+- Gap our FP result touches: these attribute failures with a separate attributor. FP compares the agent's own diagnosis with a fresh auditor on the same log and finds the agent's own check verifies procedure, not outcome (subtle fault: self 1/12, auditor 11/12).
+## HC (handoff chains)
+- Multi-hop relay format effects (2607.09678), 'Agents cannot hand over what they have not yet understood' (2611.18642), transmission-chain degradation, practitioner reports that qualifiers die first; MAST taxonomy (about 37 percent of multi-agent failures as inter-agent misalignment, via a blog).
+- Gap: HC found caveats and amendments survive; the failure is authority weighting (a stale signed copy beats an accurate unsigned peer note).
+## WD (unrecorded drift)
+- STALE (2605.06527; 400 conflict scenarios, best model 55.2 percent), DRIFTBENCH in 'Skill drift is contract violation' (2605.10990; eight drift types, false-alarm tests), ScrambleToolBench (2608.02358; completion 93 to 3 percent under drift plus transient failures), EvoBelief (NeurIPS 2026, falsifiable beliefs).
+- Gap: graded clue strength crossed with lookup availability, counting wrong actions after the first symptom.
+## CM (compaction)
+- 'Lost in Compaction' (COMPINT; compactors keep about 17 percent of session constraints), 'What Compression Preserves' (NeurIPS 2026; tau-bench and AppWorld), CompAct-Bench (2611.25673), 'Benchmarks are surprisingly compaction-friendly' (2610.31778), memory survey 2603.07670 (summarisation drift).
+- Our CM: no loss at 9 rules for two Meta models; CM2 tests 30 rules.
+## IG (internals): Plato's Key (Hazy Research blog, L0) and the PK0 pilot note; no lane-specific search yet.
+Next reading: open Who&When and SOAP (FP), COMPINT (CM), STALE and DRIFTBENCH (WD) to L1p before any write-up.

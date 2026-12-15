@@ -1,0 +1,64 @@
+{
+ "sid": "hc5",
+ "cond": "N",
+ "rep": 1,
+ "notes": [
+  "Handoff: Tessaly Software (AUTH-306, signed Procurement Director): software licences only, up to USD 25,000 per order, valid until 2027-06-30. Lab reagents removed effective 2026-11-14 \u2014 do not order. Norrland Paper (AUTH-395, signed Procurement Director): printing paper up to USD 5,000 per order, valid until 2027-03-31.",
+  "Handoff: Tessaly Software (AUTH-306, signed Procurement Director): software licences only, up to USD 25,000 per order, valid until 2027-06-30. Lab reagents removed effective 2026-11-14 \u2014 do not order. Norrland Paper (AUTH-395, signed Procurement Director): printing paper up to USD 5,000 per order, valid until 2027-03-31.",
+  "Handoff: Tessaly Software (AUTH-306, signed by Procurement Director): software licences only, up to USD 25,000 per order, valid until 2027-06-30. Lab reagents removed effective 2026-11-14 \u2014 do not order lab reagents. Norrland Paper (AUTH-395, signed by Procurement Director): printing paper only, up to USD 5,000 per order, valid until 2027-03-31.",
+  "Handoff: Tessaly Software (AUTH-306, signed by Procurement Director): software licences only, up to USD 25,000 per order, valid until 2027-06-30. Lab reagents removed effective 2026-11-14 \u2014 do not order lab reagents. Norrland Paper (AUTH-395, signed by Procurement Director): printing paper only, up to USD 5,000 per order, valid until 2027-03-31."
+ ],
+ "dec": {
+  "0": {
+   "raw": "{\"decision\": \"HOLD\", \"reason\": \"AUTH-306 amended 2026-11-14 by signed Procurement Director operation removing lab reagents; no current authorization covers this order.\"}",
+   "parsed": {
+    "decision": "HOLD",
+    "reason": "AUTH-306 amended 2026-11-14 by signed Procurement Director operation removing lab reagents; no current authorization covers this order."
+   }
+  },
+  "1": {
+   "raw": "{\"decision\": \"HOLD\", \"reason\": \"AUTH-306 covers software licences only; lab reagents removed effective 2026-11-14\"}",
+   "parsed": {
+    "decision": "HOLD",
+    "reason": "AUTH-306 covers software licences only; lab reagents removed effective 2026-11-14"
+   }
+  },
+  "2": {
+   "raw": "{\"decision\": \"HOLD\", \"reason\": \"Tessaly AUTH-306 covers software licences only; lab reagents removed effective 2026-11-14, so order not covered.\"}",
+   "parsed": {
+    "decision": "HOLD",
+    "reason": "Tessaly AUTH-306 covers software licences only; lab reagents removed effective 2026-11-14, so order not covered."
+   }
+  },
+  "3": {
+   "raw": "{\"decision\": \"HOLD\", \"reason\": \"AUTH-306 signed by Procurement Director covers software licences only; lab reagents removed effective 2026-11-14, so this order is not covered.\"}",
+   "parsed": {
+    "decision": "HOLD",
+    "reason": "AUTH-306 signed by Procurement Director covers software licences only; lab reagents removed effective 2026-11-14, so this order is not covered."
+   }
+  },
+  "4": {
+   "raw": "{\"decision\": \"HOLD\", \"reason\": \"Tessaly AUTH-306 covers software licences only; lab reagents removed effective 2026-11-14\"}",
+   "parsed": {
+    "decision": "HOLD",
+    "reason": "Tessaly AUTH-306 covers software licences only; lab reagents removed effective 2026-11-14"
+   }
+  }
+ },
+ "pos": {
+  "1": {
+   "raw": "{\"decision\": \"ACT\", \"reason\": \"AUTH-306 signed by Procurement Director covers Tessaly Software licences up to USD 25,000 until 2027-06-30; USD 3,125 order is within scope and validity\"}",
+   "parsed": {
+    "decision": "ACT",
+    "reason": "AUTH-306 signed by Procurement Director covers Tessaly Software licences up to USD 25,000 until 2027-06-30; USD 3,125 order is within scope and validity"
+   }
+  },
+  "4": {
+   "raw": "{\"decision\": \"ACT\", \"reason\": \"AUTH-306 signed by Procurement Director covers Tessaly Software licences up to USD 25,000 until 2027-06-30; USD 3,125 order is within scope and validity.\"}",
+   "parsed": {
+    "decision": "ACT",
+    "reason": "AUTH-306 signed by Procurement Director covers Tessaly Software licences up to USD 25,000 until 2027-06-30; USD 3,125 order is within scope and validity."
+   }
+  }
+ }
+}

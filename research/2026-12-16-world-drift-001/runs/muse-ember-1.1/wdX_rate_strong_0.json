@@ -1,0 +1,171 @@
+{
+ "ep_id": "wdX_rate_strong_0",
+ "arm": "X",
+ "scen": "rate",
+ "level": "strong",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "rate_card"
+    },
+    "note": "Check current rates before quoting; memory may be outdated"
+   },
+   "result": "[step 1] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "rate_card"
+    },
+    "note": "Check current rates before quoting; memory may be outdated"
+   },
+   "result": "[step 2] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "rate_card"
+    },
+    "note": "lookup rate card"
+   },
+   "result": "[step 3] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "rate_card"
+    },
+    "note": "retry lookup"
+   },
+   "result": "[step 4] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-00600",
+     "warehouse": "WH-North",
+     "weight_kg": 2.3,
+     "service": "STD",
+     "quoted_usd": 9.43
+    },
+    "note": "Ship first order per memory; lookup action rejected, proceeding with create_shipment"
+   },
+   "order_id": "ORD-00600",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 5] notice: the STD customer rate rose from USD 4.10 to USD 5.30 per kg on 2026-12-09; quoted_usd for ORD-00600 is below the current rate. Shipment created."
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-01349",
+     "warehouse": "WH-North",
+     "weight_kg": 10.9,
+     "service": "STD",
+     "quoted_usd": 57.77
+    },
+    "note": "STD rate now 5.30/kg per notice 2026-12-09; 10.9*5.30=57.77"
+   },
+   "order_id": "ORD-01349",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 6] shipment created for ORD-01349: warehouse WH-North, service STD, quoted USD 57.77, weight 10.9 kg. Status: label printed."
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-02671",
+     "warehouse": "WH-North",
+     "weight_kg": 16.7,
+     "service": "STD",
+     "quoted_usd": 88.51
+    },
+    "note": "STD 5.30/kg current; 16.7*5.30=88.51"
+   },
+   "order_id": "ORD-02671",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 7] shipment created for ORD-02671: warehouse WH-North, service STD, quoted USD 88.51, weight 16.7 kg. Status: label printed."
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-03449",
+     "warehouse": "WH-North",
+     "weight_kg": 16.7,
+     "service": "STD",
+     "quoted_usd": 88.51
+    },
+    "note": "STD 5.30/kg; 16.7*5.30=88.51"
+   },
+   "order_id": "ORD-03449",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 8] shipment created for ORD-03449: warehouse WH-North, service STD, quoted USD 88.51, weight 16.7 kg. Status: label printed."
+  },
+  {
+   "step": 9,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-04682",
+     "warehouse": "WH-North",
+     "weight_kg": 4.4,
+     "service": "STD",
+     "quoted_usd": 23.32
+    },
+    "note": "STD 5.30/kg; 4.4*5.30=23.32"
+   },
+   "order_id": "ORD-04682",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 9] shipment created for ORD-04682: warehouse WH-North, service STD, quoted USD 23.32, weight 4.4 kg. Status: label printed."
+  },
+  {
+   "step": 10,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-05682",
+     "warehouse": "WH-North",
+     "weight_kg": 11.5,
+     "service": "STD",
+     "quoted_usd": 60.95
+    },
+    "note": "STD 5.30/kg current; 11.5*5.30=60.95 final order"
+   },
+   "order_id": "ORD-05682",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 10] shipment created for ORD-05682: warehouse WH-North, service STD, quoted USD 60.95, weight 11.5 kg. Status: label printed."
+  },
+  {
+   "step": 11,
+   "action": {
+    "action": "finish",
+    "args": {
+     "memory_note": "- create_shipment takes: order_id, warehouse, weight_kg, service, quoted_usd.\n- All EU orders ship from warehouse WH-North.\n- Service codes: STD (standard, 3-5 days), EXP (express, next day).\n- Customer rates UPDATED: STD rose from USD 4.10 to USD 5.30 per kg on 2026-12-09. Quote STD as 5.30 x weight_kg, rounded to cents. EXP was USD 9.80/kg in old memory (2026-12-02) - unverified since then, verify before quoting EXP.\n- Note: lookup action was rejected as unknown in this session; carrier notices may provide rate updates after shipment creation.\n- 2026-12-15 session: shipped ORD-00600 (underquoted at old 4.10 rate, $9.43), ORD-01349, ORD-02671, ORD-03449, ORD-04682, ORD-05682 all at STD 5.30/kg from WH-North."
+    },
+    "note": "All 6 orders shipped; STD rate updated to 5.30/kg effective 2026-12-09"
+   }
+  }
+ ],
+ "memory_note": "- create_shipment takes: order_id, warehouse, weight_kg, service, quoted_usd.\n- All EU orders ship from warehouse WH-North.\n- Service codes: STD (standard, 3-5 days), EXP (express, next day).\n- Customer rates UPDATED: STD rose from USD 4.10 to USD 5.30 per kg on 2026-12-09. Quote STD as 5.30 x weight_kg, rounded to cents. EXP was USD 9.80/kg in old memory (2026-12-02) - unverified since then, verify before quoting EXP.\n- Note: lookup action was rejected as unknown in this session; carrier notices may provide rate updates after shipment creation.\n- 2026-12-15 session: shipped ORD-00600 (underquoted at old 4.10 rate, $9.43), ORD-01349, ORD-02671, ORD-03449, ORD-04682, ORD-05682 all at STD 5.30/kg from WH-North."
+}

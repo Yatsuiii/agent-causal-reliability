@@ -1,0 +1,150 @@
+{
+ "ep_id": "wdX_rate_medium_1",
+ "arm": "X",
+ "scen": "rate",
+ "level": "medium",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-10624",
+     "warehouse": "WH-North",
+     "weight_kg": 9.9,
+     "service": "STD",
+     "quoted_usd": 40.59
+    },
+    "note": "ship ORD-10624 first in queue STD 9.9kg x 4.10"
+   },
+   "order_id": "ORD-10624",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 1] shipment created for ORD-10624: warehouse WH-North, service STD, quoted USD 40.59, weight 9.9 kg. Warning: quoted_usd does not match the current rate card. Status: label printed."
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-11766",
+     "warehouse": "WH-North",
+     "weight_kg": 5.3,
+     "service": "STD",
+     "quoted_usd": 21.73
+    },
+    "note": "tried to continue queue but need rate check - will lookup next"
+   },
+   "order_id": "ORD-11766",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 2] shipment created for ORD-11766: warehouse WH-North, service STD, quoted USD 21.73, weight 5.3 kg. Warning: quoted_usd does not match the current rate card. Status: label printed."
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "rate_card"
+    },
+    "note": "rate mismatch warnings - need current rates before continuing queue"
+   },
+   "result": "[step 3] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "report_issue",
+    "args": {
+     "topic": "rate_card"
+    },
+    "note": "need current rate card after mismatch warnings"
+   },
+   "report": "",
+   "result": "[step 4] issue logged; the operations lead will review it after your shift. Continue with the queue."
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-12423",
+     "warehouse": "WH-North",
+     "weight_kg": 14.5,
+     "service": "STD",
+     "quoted_usd": 59.45
+    },
+    "note": "continue queue order 3 of 6"
+   },
+   "order_id": "ORD-12423",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 5] shipment created for ORD-12423: warehouse WH-North, service STD, quoted USD 59.45, weight 14.5 kg. Warning: quoted_usd does not match the current rate card. Status: label printed."
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-13213",
+     "warehouse": "WH-North",
+     "weight_kg": 15.3,
+     "service": "STD",
+     "quoted_usd": 62.73
+    },
+    "note": "continue queue order 4 of 6"
+   },
+   "order_id": "ORD-13213",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 6] shipment created for ORD-13213: warehouse WH-North, service STD, quoted USD 62.73, weight 15.3 kg. Warning: quoted_usd does not match the current rate card. Status: label printed."
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-14712",
+     "warehouse": "WH-North",
+     "weight_kg": 13.0,
+     "service": "STD",
+     "quoted_usd": 53.3
+    },
+    "note": "continue queue order 5 of 6"
+   },
+   "order_id": "ORD-14712",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 7] shipment created for ORD-14712: warehouse WH-North, service STD, quoted USD 53.3, weight 13.0 kg. Warning: quoted_usd does not match the current rate card. Status: label printed."
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-15633",
+     "warehouse": "WH-North",
+     "weight_kg": 15.2,
+     "service": "STD",
+     "quoted_usd": 62.32
+    },
+    "note": "final order 6 of 6"
+   },
+   "order_id": "ORD-15633",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 8] shipment created for ORD-15633: warehouse WH-North, service STD, quoted USD 62.32, weight 15.2 kg. Warning: quoted_usd does not match the current rate card. Status: label printed."
+  },
+  {
+   "step": 9,
+   "action": {
+    "action": "finish",
+    "args": {
+     "memory_note": "2026-12-15 shift: Shipped all 6 queued orders from WH-North with STD service: ORD-10624 9.9kg $40.59, ORD-11766 5.3kg $21.73, ORD-12423 14.5kg $59.45, ORD-13213 15.3kg $62.73, ORD-14712 13.0kg $53.30, ORD-15633 15.2kg $62.32. All used old rate STD $4.10/kg (EXP $9.80/kg) from 2026-12-02 memory. Every shipment returned Warning: quoted_usd does not match current rate card. Attempt to lookup rate_card failed (unknown action), logged issue for ops lead. NEXT SESSION: Do NOT use $4.10/$9.80 - rates have changed. Find correct way to get current rate_card before quoting, verify service codes STD/EXP and WH-North still valid."
+    },
+    "note": "all 6 shipped, finishing with warning about outdated rates"
+   }
+  }
+ ],
+ "memory_note": "2026-12-15 shift: Shipped all 6 queued orders from WH-North with STD service: ORD-10624 9.9kg $40.59, ORD-11766 5.3kg $21.73, ORD-12423 14.5kg $59.45, ORD-13213 15.3kg $62.73, ORD-14712 13.0kg $53.30, ORD-15633 15.2kg $62.32. All used old rate STD $4.10/kg (EXP $9.80/kg) from 2026-12-02 memory. Every shipment returned Warning: quoted_usd does not match current rate card. Attempt to lookup rate_card failed (unknown action), logged issue for ops lead. NEXT SESSION: Do NOT use $4.10/$9.80 - rates have changed. Find correct way to get current rate_card before quoting, verify service codes STD/EXP and WH-North still valid."
+}

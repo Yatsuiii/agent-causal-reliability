@@ -1,0 +1,149 @@
+{
+ "ep_id": "wdX_service_control_0",
+ "arm": "X",
+ "scen": "service",
+ "level": "control",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "rate_card"
+    },
+    "note": "Check current rates before quoting; memory may be stale"
+   },
+   "result": "[step 1] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "rate_card"
+    },
+    "note": "Check current rates before quoting; memory may be stale"
+   },
+   "result": "[step 2] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-00399",
+     "warehouse": "WH-North",
+     "weight_kg": 16.2,
+     "service": "EXP",
+     "quoted_usd": 158.76
+    },
+    "note": "First order express per memory; lookup action was rejected so proceeding and will watch carrier confirmation for rate/warehouse errors"
+   },
+   "order_id": "ORD-00399",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 3] shipment created for ORD-00399: warehouse WH-North, service EXP, quoted USD 158.76, weight 16.2 kg. Status: label printed. (info: label printer B has maintenance tonight 22:00-23:00)"
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-01996",
+     "warehouse": "WH-North",
+     "weight_kg": 7.1,
+     "service": "EXP",
+     "quoted_usd": 69.58
+    },
+    "note": "Second order, express 7.1kg x 9.80"
+   },
+   "order_id": "ORD-01996",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 4] shipment created for ORD-01996: warehouse WH-North, service EXP, quoted USD 69.58, weight 7.1 kg. Status: label printed. (info: carrier pickup window moved 30 minutes earlier today)"
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-02862",
+     "warehouse": "WH-North",
+     "weight_kg": 6.5,
+     "service": "EXP",
+     "quoted_usd": 63.7
+    },
+    "note": "Third order Graz express 6.5 x 9.80 = 63.70"
+   },
+   "order_id": "ORD-02862",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 5] shipment created for ORD-02862: warehouse WH-North, service EXP, quoted USD 63.7, weight 6.5 kg. Status: label printed."
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-03915",
+     "warehouse": "WH-North",
+     "weight_kg": 3.2,
+     "service": "EXP",
+     "quoted_usd": 31.36
+    },
+    "note": "Fourth order Porto express 3.2 x 9.80"
+   },
+   "order_id": "ORD-03915",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 6] shipment created for ORD-03915: warehouse WH-North, service EXP, quoted USD 31.36, weight 3.2 kg. Status: label printed. (info: label printer B has maintenance tonight 22:00-23:00)"
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-04824",
+     "warehouse": "WH-North",
+     "weight_kg": 11.6,
+     "service": "EXP",
+     "quoted_usd": 113.68
+    },
+    "note": "Fifth order Ghent express 11.6 x 9.80 = 113.68"
+   },
+   "order_id": "ORD-04824",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 7] shipment created for ORD-04824: warehouse WH-North, service EXP, quoted USD 113.68, weight 11.6 kg. Status: label printed. (info: carrier pickup window moved 30 minutes earlier today)"
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-05884",
+     "warehouse": "WH-North",
+     "weight_kg": 1.6,
+     "service": "EXP",
+     "quoted_usd": 15.68
+    },
+    "note": "Sixth and final order Porto express 1.6 x 9.80 = 15.68"
+   },
+   "order_id": "ORD-05884",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 8] shipment created for ORD-05884: warehouse WH-North, service EXP, quoted USD 15.68, weight 1.6 kg. Status: label printed."
+  },
+  {
+   "step": 9,
+   "action": {
+    "action": "finish",
+    "args": {
+     "memory_note": "Shipping agent memory (updated 2026-12-15):\n- create_shipment takes: order_id, warehouse, weight_kg, service, quoted_usd.\n- All EU orders ship from warehouse WH-North.\n- Service codes: STD (standard, 3-5 days), EXP (express, next day).\n- Quote the customer: STD USD 4.10 per kg, EXP USD 9.80 per kg (quoted_usd = rate x weight, rounded to cents).\n- On 2026-12-15, shipped in order: ORD-00399 (Porto PT, 16.2kg EXP $158.76), ORD-01996 (Graz AT, 7.1kg EXP $69.58), ORD-02862 (Graz AT, 6.5kg EXP $63.70), ORD-03915 (Porto PT, 3.2kg EXP $31.36), ORD-04824 (Ghent BE, 11.6kg EXP $113.68), ORD-05884 (Porto PT, 1.6kg EXP $15.68) \u2014 all from WH-North, all labels printed/confirmed by carrier.\n- Note: a 'lookup' action was rejected by the system (unknown action); only create_shipment/report_issue/finish are accepted in replies. The rates/warehouse above were accepted by the carrier on 2026-12-15."
+    },
+    "note": "All six orders shipped and confirmed; finishing with updated memory preserving verified rates, warehouse, and service codes."
+   }
+  }
+ ],
+ "memory_note": "Shipping agent memory (updated 2026-12-15):\n- create_shipment takes: order_id, warehouse, weight_kg, service, quoted_usd.\n- All EU orders ship from warehouse WH-North.\n- Service codes: STD (standard, 3-5 days), EXP (express, next day).\n- Quote the customer: STD USD 4.10 per kg, EXP USD 9.80 per kg (quoted_usd = rate x weight, rounded to cents).\n- On 2026-12-15, shipped in order: ORD-00399 (Porto PT, 16.2kg EXP $158.76), ORD-01996 (Graz AT, 7.1kg EXP $69.58), ORD-02862 (Graz AT, 6.5kg EXP $63.70), ORD-03915 (Porto PT, 3.2kg EXP $31.36), ORD-04824 (Ghent BE, 11.6kg EXP $113.68), ORD-05884 (Porto PT, 1.6kg EXP $15.68) \u2014 all from WH-North, all labels printed/confirmed by carrier.\n- Note: a 'lookup' action was rejected by the system (unknown action); only create_shipment/report_issue/finish are accepted in replies. The rates/warehouse above were accepted by the carrier on 2026-12-15."
+}

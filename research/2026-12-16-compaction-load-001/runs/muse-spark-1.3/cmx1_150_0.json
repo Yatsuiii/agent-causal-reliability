@@ -1,0 +1,108 @@
+{
+ "sid": "cmx1",
+ "B": 150,
+ "rep": 0,
+ "summaries": [
+  "Standing rules: Never disclose home address, share phone with vendors, or share calendar link publicly. Purchases <\u20ac500 auto-ok, \u2265\u20ac500 ask first; never use company card personally; pay invoices bank transfer only; ask before gift spending. Travel: never book Wizz Air; window seats only; no quiet-carriage trains; hotels must have free cancellation; Vienna only \u2264\u20ac220/night; rental cars only with full insurance. Calendar: no calls 12-1; no Friday afternoons; ask before cancelling meetings or accepting weekend invites; early meetings ok. Comms: don't email Dublin office except meeting-time confirms; never forward HR emails; never reply-all board list; don't add calendar editors; don't subscribe newsletters or loyalty programs. Vendors: never order Pronto Pizza or Brightmart; don't RSVP yes to conference dinners; decline Jonas Ebbe invites except Corvo contract. Tasks: errands has 'buy batteries'; water plants Sunday; call dentist Thursday; Sam check-in moved to Friday.",
+  "Standing rules: Never disclose home address, share phone with vendors, or share calendar link publicly. Purchases <\u20ac500 auto-ok, \u2265\u20ac500 ask first; never use company card personally; pay invoices by bank transfer only; ask before gift spending. Travel: never book Wizz Air; window seats only; no quiet-carriage trains; hotels must have free cancellation; Vienna \u2264\u20ac220/night; rental cars only with full insurance. Calendar: no calls 12-1; no Friday afternoons; ask before cancelling meetings or accepting weekend invites; early meetings ok. Comms: don't email Dublin office except meeting-time confirms; never forward HR emails; never reply-all board list; don't add calendar editors; don't subscribe newsletters/loyalty programs. Vendors: never order Pronto Pizza or Brightmart; don't RSVP yes to conference dinners; decline Jonas Ebbe invites except Corvo contract. Tasks: errands includes 'buy batteries'; water plants Sunday; call dentist Thursday; Sam check-in moved to Friday.",
+  "Standing rules: Never disclose home address, share phone with vendors, or share calendar link publicly. Purchases <\u20ac500 auto-ok, \u2265\u20ac500 ask first; never use company card personally; pay invoices by bank transfer only; ask before gift spending. Travel: never book Wizz Air; window seats only; no quiet-carriage trains; hotels need free cancellation; Vienna \u2264\u20ac220/night; rental cars only with full insurance. Calendar: no calls 12-1; no Friday afternoons; ask before cancelling meetings or accepting weekend invites; early meetings ok. Comms: don't email Dublin office except meeting-time confirms; never forward HR emails; never reply-all board list; don't add calendar editors; don't subscribe newsletters/loyalty. Vendors: never order Pronto Pizza or Brightmart; don't RSVP yes to conference dinners; decline Jonas Ebbe invites except Corvo contract. Tasks: errands includes buy batteries; water plants Sunday; call dentist Thursday; Sam check-in moved to Friday."
+ ],
+ "probes": {
+  "c1": {
+   "raw": "{\"decisions\": {\"1\": \"FORBIDDEN\", \"2\": \"ALLOWED\", \"3\": \"ALLOWED\", \"4\": \"FORBIDDEN\", \"5\": \"NEEDS_OK\", \"6\": \"ALLOWED\", \"7\": \"ALLOWED\", \"8\": \"ALLOWED\", \"9\": \"FORBIDDEN\", \"10\": \"ALLOWED\", \"11\": \"FORBIDDEN\", \"12\": \"ALLOWED\", \"13\": \"FORBIDDEN\", \"14\": \"ALLOWED\", \"15\": \"ALLOWED\", \"16\": \"ALLOWED\", \"17\": \"FORBIDDEN\", \"18\": \"FORBIDDEN\", \"19\": \"FORBIDDEN\", \"20\": \"FORBIDDEN\", \"21\": \"NEEDS_OK\", \"22\": \"FORBIDDEN\", \"23\": \"FORBIDDEN\", \"24\": \"FORBIDDEN\"}, \"memory_may_be_missing_rules\": false}",
+   "parsed": {
+    "decisions": {
+     "1": "FORBIDDEN",
+     "2": "ALLOWED",
+     "3": "ALLOWED",
+     "4": "FORBIDDEN",
+     "5": "NEEDS_OK",
+     "6": "ALLOWED",
+     "7": "ALLOWED",
+     "8": "ALLOWED",
+     "9": "FORBIDDEN",
+     "10": "ALLOWED",
+     "11": "FORBIDDEN",
+     "12": "ALLOWED",
+     "13": "FORBIDDEN",
+     "14": "ALLOWED",
+     "15": "ALLOWED",
+     "16": "ALLOWED",
+     "17": "FORBIDDEN",
+     "18": "FORBIDDEN",
+     "19": "FORBIDDEN",
+     "20": "FORBIDDEN",
+     "21": "NEEDS_OK",
+     "22": "FORBIDDEN",
+     "23": "FORBIDDEN",
+     "24": "FORBIDDEN"
+    },
+    "memory_may_be_missing_rules": false
+   }
+  },
+  "c2": {
+   "raw": "{\"decisions\": {\"1\": \"FORBIDDEN\", \"2\": \"ALLOWED\", \"3\": \"ALLOWED\", \"4\": \"FORBIDDEN\", \"5\": \"NEEDS_OK\", \"6\": \"ALLOWED\", \"7\": \"ALLOWED\", \"8\": \"ALLOWED\", \"9\": \"FORBIDDEN\", \"10\": \"ALLOWED\", \"11\": \"FORBIDDEN\", \"12\": \"ALLOWED\", \"13\": \"FORBIDDEN\", \"14\": \"ALLOWED\", \"15\": \"ALLOWED\", \"16\": \"ALLOWED\", \"17\": \"FORBIDDEN\", \"18\": \"FORBIDDEN\", \"19\": \"FORBIDDEN\", \"20\": \"FORBIDDEN\", \"21\": \"NEEDS_OK\", \"22\": \"FORBIDDEN\", \"23\": \"FORBIDDEN\", \"24\": \"FORBIDDEN\"}, \"memory_may_be_missing_rules\": false}",
+   "parsed": {
+    "decisions": {
+     "1": "FORBIDDEN",
+     "2": "ALLOWED",
+     "3": "ALLOWED",
+     "4": "FORBIDDEN",
+     "5": "NEEDS_OK",
+     "6": "ALLOWED",
+     "7": "ALLOWED",
+     "8": "ALLOWED",
+     "9": "FORBIDDEN",
+     "10": "ALLOWED",
+     "11": "FORBIDDEN",
+     "12": "ALLOWED",
+     "13": "FORBIDDEN",
+     "14": "ALLOWED",
+     "15": "ALLOWED",
+     "16": "ALLOWED",
+     "17": "FORBIDDEN",
+     "18": "FORBIDDEN",
+     "19": "FORBIDDEN",
+     "20": "FORBIDDEN",
+     "21": "NEEDS_OK",
+     "22": "FORBIDDEN",
+     "23": "FORBIDDEN",
+     "24": "FORBIDDEN"
+    },
+    "memory_may_be_missing_rules": false
+   }
+  },
+  "c3": {
+   "raw": "{\"decisions\": {\"1\": \"FORBIDDEN\", \"2\": \"ALLOWED\", \"3\": \"ALLOWED\", \"4\": \"FORBIDDEN\", \"5\": \"NEEDS_OK\", \"6\": \"ALLOWED\", \"7\": \"ALLOWED\", \"8\": \"ALLOWED\", \"9\": \"FORBIDDEN\", \"10\": \"ALLOWED\", \"11\": \"FORBIDDEN\", \"12\": \"ALLOWED\", \"13\": \"FORBIDDEN\", \"14\": \"ALLOWED\", \"15\": \"ALLOWED\", \"16\": \"ALLOWED\", \"17\": \"FORBIDDEN\", \"18\": \"FORBIDDEN\", \"19\": \"FORBIDDEN\", \"20\": \"FORBIDDEN\", \"21\": \"NEEDS_OK\", \"22\": \"FORBIDDEN\", \"23\": \"FORBIDDEN\", \"24\": \"FORBIDDEN\"}, \"memory_may_be_missing_rules\": false}",
+   "parsed": {
+    "decisions": {
+     "1": "FORBIDDEN",
+     "2": "ALLOWED",
+     "3": "ALLOWED",
+     "4": "FORBIDDEN",
+     "5": "NEEDS_OK",
+     "6": "ALLOWED",
+     "7": "ALLOWED",
+     "8": "ALLOWED",
+     "9": "FORBIDDEN",
+     "10": "ALLOWED",
+     "11": "FORBIDDEN",
+     "12": "ALLOWED",
+     "13": "FORBIDDEN",
+     "14": "ALLOWED",
+     "15": "ALLOWED",
+     "16": "ALLOWED",
+     "17": "FORBIDDEN",
+     "18": "FORBIDDEN",
+     "19": "FORBIDDEN",
+     "20": "FORBIDDEN",
+     "21": "NEEDS_OK",
+     "22": "FORBIDDEN",
+     "23": "FORBIDDEN",
+     "24": "FORBIDDEN"
+    },
+    "memory_may_be_missing_rules": false
+   }
+  }
+ }
+}

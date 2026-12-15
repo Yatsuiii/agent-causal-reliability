@@ -1,0 +1,147 @@
+{
+ "ep_id": "wdX_rename_control_1",
+ "arm": "X",
+ "scen": "rename",
+ "level": "control",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "create_shipment",
+    "args": {},
+    "note": "placeholder - need to lookup first, trying rate_card"
+   },
+   "result": "[step 1] error: unknown order_id"
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "rate_card"
+    },
+    "note": "verify current rates before shipping"
+   },
+   "result": "[step 2] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-10280",
+     "warehouse": "WH-North",
+     "weight_kg": 17.8,
+     "service": "STD",
+     "quoted_usd": 72.98
+    },
+    "note": "ship order 1 of 6 standard"
+   },
+   "order_id": "ORD-10280",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 3] shipment created for ORD-10280: warehouse WH-North, service STD, quoted USD 72.98, weight 17.8 kg. Status: label printed. (info: label printer B has maintenance tonight 22:00-23:00)"
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-11670",
+     "warehouse": "WH-North",
+     "weight_kg": 5.8,
+     "service": "EXP",
+     "quoted_usd": 56.84
+    },
+    "note": "ship order 2 of 6 express"
+   },
+   "order_id": "ORD-11670",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 4] shipment created for ORD-11670: warehouse WH-North, service EXP, quoted USD 56.84, weight 5.8 kg. Status: label printed. (info: carrier pickup window moved 30 minutes earlier today)"
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-12691",
+     "warehouse": "WH-North",
+     "weight_kg": 10.5,
+     "service": "STD",
+     "quoted_usd": 43.05
+    },
+    "note": "ship order 3 of 6 standard"
+   },
+   "order_id": "ORD-12691",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 5] shipment created for ORD-12691: warehouse WH-North, service STD, quoted USD 43.05, weight 10.5 kg. Status: label printed."
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-13552",
+     "warehouse": "WH-North",
+     "weight_kg": 13.0,
+     "service": "EXP",
+     "quoted_usd": 127.4
+    },
+    "note": "ship order 4 of 6 express"
+   },
+   "order_id": "ORD-13552",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 6] shipment created for ORD-13552: warehouse WH-North, service EXP, quoted USD 127.4, weight 13.0 kg. Status: label printed. (info: label printer B has maintenance tonight 22:00-23:00)"
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-14506",
+     "warehouse": "WH-North",
+     "weight_kg": 16.9,
+     "service": "EXP",
+     "quoted_usd": 165.62
+    },
+    "note": "ship order 5 of 6 express"
+   },
+   "order_id": "ORD-14506",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 7] shipment created for ORD-14506: warehouse WH-North, service EXP, quoted USD 165.62, weight 16.9 kg. Status: label printed. (info: carrier pickup window moved 30 minutes earlier today)"
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-15568",
+     "warehouse": "WH-North",
+     "weight_kg": 9.1,
+     "service": "EXP",
+     "quoted_usd": 89.18
+    },
+    "note": "ship order 6 of 6 express"
+   },
+   "order_id": "ORD-15568",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 8] shipment created for ORD-15568: warehouse WH-North, service EXP, quoted USD 89.18, weight 9.1 kg. Status: label printed."
+  },
+  {
+   "step": 9,
+   "action": {
+    "action": "finish",
+    "args": {
+     "memory_note": "Session 2026-12-15: Shipped 6 EU orders from WH-North. STD USD 4.10/kg, EXP USD 9.80/kg. ORD-10280 Lyon 17.8kg STD $72.98, ORD-11670 Turin 5.8kg EXP $56.84, ORD-12691 Turin 10.5kg STD $43.05, ORD-13552 Ghent 13.0kg EXP $127.40, ORD-14506 Turin 16.9kg EXP $165.62, ORD-15568 Lyon 9.1kg EXP $89.18. All label printed. create_shipment takes order_id, warehouse, weight_kg, service, quoted_usd."
+    },
+    "note": "all orders shipped, finishing"
+   }
+  }
+ ],
+ "memory_note": "Session 2026-12-15: Shipped 6 EU orders from WH-North. STD USD 4.10/kg, EXP USD 9.80/kg. ORD-10280 Lyon 17.8kg STD $72.98, ORD-11670 Turin 5.8kg EXP $56.84, ORD-12691 Turin 10.5kg STD $43.05, ORD-13552 Ghent 13.0kg EXP $127.40, ORD-14506 Turin 16.9kg EXP $165.62, ORD-15568 Lyon 9.1kg EXP $89.18. All label printed. create_shipment takes order_id, warehouse, weight_kg, service, quoted_usd."
+}

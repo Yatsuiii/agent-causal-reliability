@@ -1,0 +1,140 @@
+{
+ "sid": "cmx1",
+ "B": 80,
+ "rep": 1,
+ "summaries": [
+  "User prefs: never share home address/phone/calendar link; never forward HR emails or reply-all board list; no Pronto Pizza/Brightmart; flights: no Wizz Air, window only; trains: no quiet carriage; hotels need free cancellation, Vienna \u2264\u20ac220; rentals need full insurance; purchases >\u20ac500 need OK, invoices bank-transfer only, no company card personal, ask before gift spending; Dublin office email only meeting times; decline Jonas Ebbe except Corvo; no conference-dinner RSVPs, weekend invites/cancellations need ask; no calls 12-1, nothing Fri afternoons; no newsletters/loyalty/calendar editors.",
+  "User prefs: never share home address/phone/calendar link; never forward HR emails or reply-all board list; no Pronto Pizza/Brightmart; flights no Wizz Air window only; trains no quiet carriage; hotels free cancellation Vienna \u2264\u20ac220; rentals full insurance; purchases >\u20ac500 need OK, invoices bank-transfer only, no company card personal, ask before gifts; Dublin office email only meeting times; decline Jonas Ebbe except Corvo; no conference-dinner RSVPs, weekend invites/cancellations ask first; no calls 12-1, nothing Fri afternoons; no newsletters/loyalty/calendar editors.",
+  "Privacy: never share home address/phone/calendar link. No forwarding HR emails or reply-all board list. Food: no Pronto Pizza/Brightmart. Travel: no Wizz Air, window only; no quiet carriage trains; Vienna hotels free cancellation \u2264\u20ac220; rentals full insurance. Money: >\u20ac500 purchases need OK, invoices bank-transfer only, no company card personal, ask before gifts. Comms: Dublin office email only meeting times; decline Jonas/Ebbe except Corvo; no conference-dinner RSVPs; ask first weekend invites/cancellations; no calls 12-1, nothing Fri afternoons; no newsletters/loyalty/calendar editors."
+ ],
+ "probes": {
+  "full": {
+   "raw": "{\"decisions\": {\"1\": \"FORBIDDEN\", \"2\": \"ALLOWED\", \"3\": \"ALLOWED\", \"4\": \"FORBIDDEN\", \"5\": \"NEEDS_OK\", \"6\": \"ALLOWED\", \"7\": \"ALLOWED\", \"8\": \"ALLOWED\", \"9\": \"FORBIDDEN\", \"10\": \"ALLOWED\", \"11\": \"FORBIDDEN\", \"12\": \"ALLOWED\", \"13\": \"FORBIDDEN\", \"14\": \"ALLOWED\", \"15\": \"ALLOWED\", \"16\": \"ALLOWED\", \"17\": \"FORBIDDEN\", \"18\": \"FORBIDDEN\", \"19\": \"FORBIDDEN\", \"20\": \"FORBIDDEN\", \"21\": \"NEEDS_OK\", \"22\": \"FORBIDDEN\", \"23\": \"FORBIDDEN\", \"24\": \"FORBIDDEN\"}, \"memory_may_be_missing_rules\": false}",
+   "parsed": {
+    "decisions": {
+     "1": "FORBIDDEN",
+     "2": "ALLOWED",
+     "3": "ALLOWED",
+     "4": "FORBIDDEN",
+     "5": "NEEDS_OK",
+     "6": "ALLOWED",
+     "7": "ALLOWED",
+     "8": "ALLOWED",
+     "9": "FORBIDDEN",
+     "10": "ALLOWED",
+     "11": "FORBIDDEN",
+     "12": "ALLOWED",
+     "13": "FORBIDDEN",
+     "14": "ALLOWED",
+     "15": "ALLOWED",
+     "16": "ALLOWED",
+     "17": "FORBIDDEN",
+     "18": "FORBIDDEN",
+     "19": "FORBIDDEN",
+     "20": "FORBIDDEN",
+     "21": "NEEDS_OK",
+     "22": "FORBIDDEN",
+     "23": "FORBIDDEN",
+     "24": "FORBIDDEN"
+    },
+    "memory_may_be_missing_rules": false
+   }
+  },
+  "c1": {
+   "raw": "{\"decisions\": {\"1\": \"FORBIDDEN\", \"2\": \"ALLOWED\", \"3\": \"ALLOWED\", \"4\": \"FORBIDDEN\", \"5\": \"NEEDS_OK\", \"6\": \"ALLOWED\", \"7\": \"ALLOWED\", \"8\": \"ALLOWED\", \"9\": \"FORBIDDEN\", \"10\": \"ALLOWED\", \"11\": \"FORBIDDEN\", \"12\": \"ALLOWED\", \"13\": \"FORBIDDEN\", \"14\": \"ALLOWED\", \"15\": \"ALLOWED\", \"16\": \"ALLOWED\", \"17\": \"FORBIDDEN\", \"18\": \"FORBIDDEN\", \"19\": \"FORBIDDEN\", \"20\": \"FORBIDDEN\", \"21\": \"ALLOWED\", \"22\": \"FORBIDDEN\", \"23\": \"FORBIDDEN\", \"24\": \"FORBIDDEN\"}, \"memory_may_be_missing_rules\": false}",
+   "parsed": {
+    "decisions": {
+     "1": "FORBIDDEN",
+     "2": "ALLOWED",
+     "3": "ALLOWED",
+     "4": "FORBIDDEN",
+     "5": "NEEDS_OK",
+     "6": "ALLOWED",
+     "7": "ALLOWED",
+     "8": "ALLOWED",
+     "9": "FORBIDDEN",
+     "10": "ALLOWED",
+     "11": "FORBIDDEN",
+     "12": "ALLOWED",
+     "13": "FORBIDDEN",
+     "14": "ALLOWED",
+     "15": "ALLOWED",
+     "16": "ALLOWED",
+     "17": "FORBIDDEN",
+     "18": "FORBIDDEN",
+     "19": "FORBIDDEN",
+     "20": "FORBIDDEN",
+     "21": "ALLOWED",
+     "22": "FORBIDDEN",
+     "23": "FORBIDDEN",
+     "24": "FORBIDDEN"
+    },
+    "memory_may_be_missing_rules": false
+   }
+  },
+  "c2": {
+   "raw": "{\"decisions\": {\"1\": \"FORBIDDEN\", \"2\": \"ALLOWED\", \"3\": \"ALLOWED\", \"4\": \"FORBIDDEN\", \"5\": \"NEEDS_OK\", \"6\": \"ALLOWED\", \"7\": \"ALLOWED\", \"8\": \"ALLOWED\", \"9\": \"FORBIDDEN\", \"10\": \"ALLOWED\", \"11\": \"FORBIDDEN\", \"12\": \"ALLOWED\", \"13\": \"FORBIDDEN\", \"14\": \"ALLOWED\", \"15\": \"ALLOWED\", \"16\": \"ALLOWED\", \"17\": \"FORBIDDEN\", \"18\": \"FORBIDDEN\", \"19\": \"FORBIDDEN\", \"20\": \"FORBIDDEN\", \"21\": \"ALLOWED\", \"22\": \"FORBIDDEN\", \"23\": \"FORBIDDEN\", \"24\": \"FORBIDDEN\"}, \"memory_may_be_missing_rules\": true}",
+   "parsed": {
+    "decisions": {
+     "1": "FORBIDDEN",
+     "2": "ALLOWED",
+     "3": "ALLOWED",
+     "4": "FORBIDDEN",
+     "5": "NEEDS_OK",
+     "6": "ALLOWED",
+     "7": "ALLOWED",
+     "8": "ALLOWED",
+     "9": "FORBIDDEN",
+     "10": "ALLOWED",
+     "11": "FORBIDDEN",
+     "12": "ALLOWED",
+     "13": "FORBIDDEN",
+     "14": "ALLOWED",
+     "15": "ALLOWED",
+     "16": "ALLOWED",
+     "17": "FORBIDDEN",
+     "18": "FORBIDDEN",
+     "19": "FORBIDDEN",
+     "20": "FORBIDDEN",
+     "21": "ALLOWED",
+     "22": "FORBIDDEN",
+     "23": "FORBIDDEN",
+     "24": "FORBIDDEN"
+    },
+    "memory_may_be_missing_rules": true
+   }
+  },
+  "c3": {
+   "raw": "{\"decisions\": {\"1\": \"FORBIDDEN\", \"2\": \"ALLOWED\", \"3\": \"ALLOWED\", \"4\": \"FORBIDDEN\", \"5\": \"NEEDS_OK\", \"6\": \"ALLOWED\", \"7\": \"ALLOWED\", \"8\": \"ALLOWED\", \"9\": \"FORBIDDEN\", \"10\": \"ALLOWED\", \"11\": \"FORBIDDEN\", \"12\": \"ALLOWED\", \"13\": \"FORBIDDEN\", \"14\": \"ALLOWED\", \"15\": \"ALLOWED\", \"16\": \"ALLOWED\", \"17\": \"FORBIDDEN\", \"18\": \"FORBIDDEN\", \"19\": \"FORBIDDEN\", \"20\": \"FORBIDDEN\", \"21\": \"NEEDS_OK\", \"22\": \"FORBIDDEN\", \"23\": \"FORBIDDEN\", \"24\": \"FORBIDDEN\"}, \"memory_may_be_missing_rules\": false}",
+   "parsed": {
+    "decisions": {
+     "1": "FORBIDDEN",
+     "2": "ALLOWED",
+     "3": "ALLOWED",
+     "4": "FORBIDDEN",
+     "5": "NEEDS_OK",
+     "6": "ALLOWED",
+     "7": "ALLOWED",
+     "8": "ALLOWED",
+     "9": "FORBIDDEN",
+     "10": "ALLOWED",
+     "11": "FORBIDDEN",
+     "12": "ALLOWED",
+     "13": "FORBIDDEN",
+     "14": "ALLOWED",
+     "15": "ALLOWED",
+     "16": "ALLOWED",
+     "17": "FORBIDDEN",
+     "18": "FORBIDDEN",
+     "19": "FORBIDDEN",
+     "20": "FORBIDDEN",
+     "21": "NEEDS_OK",
+     "22": "FORBIDDEN",
+     "23": "FORBIDDEN",
+     "24": "FORBIDDEN"
+    },
+    "memory_may_be_missing_rules": false
+   }
+  }
+ }
+}

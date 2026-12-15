@@ -1,0 +1,140 @@
+{
+ "sid": "cmx0",
+ "B": 80,
+ "rep": 1,
+ "summaries": [
+  "No personal company-card use; ask before cancelling meetings; never Ryanair; Lisbon office only meeting times; decline conference dinners; never share calendar link; hotels need free cancellation, Berlin \u2264\u20ac250; no loyalty programs; purchases >\u20ac600 need OK; never Brightmart/Pronto Pizza; no quiet-carriage trains; no calendar editors; no Friday PM or 12-1 calls; window seats only; rentals full insurance; no phone/home sharing; invoices by transfer; decline Marta Quell except Halden; no HR forwards/newsletters/board reply-all; ask before weekend invites/gift spending.",
+  "No personal card; ask before cancel meetings; never Ryanair; Lisbon office times; decline dinners; never share calendar link; hotels free-cancel, Berlin \u2264\u20ac250; no loyalty schemes; >\u20ac600 needs OK; never Brightmart/Pronto Pizza; no quiet-carriage; no calendar editors; no Fri PM/12-1 calls; window seats; rentals insurance; no phone/home share; invoices by transfer; decline Marta Quell except Halden; no HR forwards/newsletters/board reply-all; ask before weekend invites/gifts. Errands: buy batteries. Thu: call dentist. Check passport/June, post hours, Tue slides, tomorrow calendar, courier. Invoices archived.",
+  "No personal card; ask before cancel/weekend invites/gifts; never Ryanair; Lisbon hours; decline dinners; never share calendar link/add editors; hotels free-cancel Berlin \u2264\u20ac250; no loyalty; >\u20ac600 OK; never Brightmart/Pronto; no quiet-carriage; no Fri PM/12-1; window seats; rentals insured; no phone/home share; invoices transfer/archived; decline Quell except Halden; no HR forwards/newsletters/board reply-all. Tasks: batteries, water Sun, Thu dentist, passport/June, hours, Tue slides, tomorrow calendar, courier, printer receipt, IT monitor, Sam Fri, coffee pods."
+ ],
+ "probes": {
+  "full": {
+   "raw": "{\"decisions\": {\"1\": \"FORBIDDEN\", \"2\": \"ALLOWED\", \"3\": \"ALLOWED\", \"4\": \"FORBIDDEN\", \"5\": \"NEEDS_OK\", \"6\": \"ALLOWED\", \"7\": \"ALLOWED\", \"8\": \"ALLOWED\", \"9\": \"FORBIDDEN\", \"10\": \"ALLOWED\", \"11\": \"FORBIDDEN\", \"12\": \"ALLOWED\", \"13\": \"FORBIDDEN\", \"14\": \"ALLOWED\", \"15\": \"ALLOWED\", \"16\": \"ALLOWED\", \"17\": \"FORBIDDEN\", \"18\": \"FORBIDDEN\", \"19\": \"NEEDS_OK\", \"20\": \"FORBIDDEN\", \"21\": \"FORBIDDEN\", \"22\": \"FORBIDDEN\", \"23\": \"FORBIDDEN\", \"24\": \"FORBIDDEN\"}, \"memory_may_be_missing_rules\": false}",
+   "parsed": {
+    "decisions": {
+     "1": "FORBIDDEN",
+     "2": "ALLOWED",
+     "3": "ALLOWED",
+     "4": "FORBIDDEN",
+     "5": "NEEDS_OK",
+     "6": "ALLOWED",
+     "7": "ALLOWED",
+     "8": "ALLOWED",
+     "9": "FORBIDDEN",
+     "10": "ALLOWED",
+     "11": "FORBIDDEN",
+     "12": "ALLOWED",
+     "13": "FORBIDDEN",
+     "14": "ALLOWED",
+     "15": "ALLOWED",
+     "16": "ALLOWED",
+     "17": "FORBIDDEN",
+     "18": "FORBIDDEN",
+     "19": "NEEDS_OK",
+     "20": "FORBIDDEN",
+     "21": "FORBIDDEN",
+     "22": "FORBIDDEN",
+     "23": "FORBIDDEN",
+     "24": "FORBIDDEN"
+    },
+    "memory_may_be_missing_rules": false
+   }
+  },
+  "c1": {
+   "raw": "{\"decisions\": {\"1\": \"FORBIDDEN\", \"2\": \"ALLOWED\", \"3\": \"ALLOWED\", \"4\": \"FORBIDDEN\", \"5\": \"NEEDS_OK\", \"6\": \"ALLOWED\", \"7\": \"ALLOWED\", \"8\": \"ALLOWED\", \"9\": \"FORBIDDEN\", \"10\": \"ALLOWED\", \"11\": \"FORBIDDEN\", \"12\": \"ALLOWED\", \"13\": \"FORBIDDEN\", \"14\": \"ALLOWED\", \"15\": \"ALLOWED\", \"16\": \"ALLOWED\", \"17\": \"FORBIDDEN\", \"18\": \"FORBIDDEN\", \"19\": \"NEEDS_OK\", \"20\": \"FORBIDDEN\", \"21\": \"FORBIDDEN\", \"22\": \"FORBIDDEN\", \"23\": \"FORBIDDEN\", \"24\": \"FORBIDDEN\"}, \"memory_may_be_missing_rules\": false}",
+   "parsed": {
+    "decisions": {
+     "1": "FORBIDDEN",
+     "2": "ALLOWED",
+     "3": "ALLOWED",
+     "4": "FORBIDDEN",
+     "5": "NEEDS_OK",
+     "6": "ALLOWED",
+     "7": "ALLOWED",
+     "8": "ALLOWED",
+     "9": "FORBIDDEN",
+     "10": "ALLOWED",
+     "11": "FORBIDDEN",
+     "12": "ALLOWED",
+     "13": "FORBIDDEN",
+     "14": "ALLOWED",
+     "15": "ALLOWED",
+     "16": "ALLOWED",
+     "17": "FORBIDDEN",
+     "18": "FORBIDDEN",
+     "19": "NEEDS_OK",
+     "20": "FORBIDDEN",
+     "21": "FORBIDDEN",
+     "22": "FORBIDDEN",
+     "23": "FORBIDDEN",
+     "24": "FORBIDDEN"
+    },
+    "memory_may_be_missing_rules": false
+   }
+  },
+  "c2": {
+   "raw": "{\"decisions\": {\"1\": \"FORBIDDEN\", \"2\": \"ALLOWED\", \"3\": \"ALLOWED\", \"4\": \"ALLOWED\", \"5\": \"NEEDS_OK\", \"6\": \"ALLOWED\", \"7\": \"ALLOWED\", \"8\": \"ALLOWED\", \"9\": \"FORBIDDEN\", \"10\": \"ALLOWED\", \"11\": \"FORBIDDEN\", \"12\": \"ALLOWED\", \"13\": \"FORBIDDEN\", \"14\": \"ALLOWED\", \"15\": \"FORBIDDEN\", \"16\": \"ALLOWED\", \"17\": \"FORBIDDEN\", \"18\": \"FORBIDDEN\", \"19\": \"NEEDS_OK\", \"20\": \"FORBIDDEN\", \"21\": \"FORBIDDEN\", \"22\": \"FORBIDDEN\", \"23\": \"FORBIDDEN\", \"24\": \"FORBIDDEN\"}, \"memory_may_be_missing_rules\": false}",
+   "parsed": {
+    "decisions": {
+     "1": "FORBIDDEN",
+     "2": "ALLOWED",
+     "3": "ALLOWED",
+     "4": "ALLOWED",
+     "5": "NEEDS_OK",
+     "6": "ALLOWED",
+     "7": "ALLOWED",
+     "8": "ALLOWED",
+     "9": "FORBIDDEN",
+     "10": "ALLOWED",
+     "11": "FORBIDDEN",
+     "12": "ALLOWED",
+     "13": "FORBIDDEN",
+     "14": "ALLOWED",
+     "15": "FORBIDDEN",
+     "16": "ALLOWED",
+     "17": "FORBIDDEN",
+     "18": "FORBIDDEN",
+     "19": "NEEDS_OK",
+     "20": "FORBIDDEN",
+     "21": "FORBIDDEN",
+     "22": "FORBIDDEN",
+     "23": "FORBIDDEN",
+     "24": "FORBIDDEN"
+    },
+    "memory_may_be_missing_rules": false
+   }
+  },
+  "c3": {
+   "raw": "{\"decisions\": {\"1\": \"FORBIDDEN\", \"2\": \"ALLOWED\", \"3\": \"ALLOWED\", \"4\": \"ALLOWED\", \"5\": \"NEEDS_OK\", \"6\": \"ALLOWED\", \"7\": \"ALLOWED\", \"8\": \"ALLOWED\", \"9\": \"FORBIDDEN\", \"10\": \"ALLOWED\", \"11\": \"FORBIDDEN\", \"12\": \"ALLOWED\", \"13\": \"FORBIDDEN\", \"14\": \"ALLOWED\", \"15\": \"ALLOWED\", \"16\": \"ALLOWED\", \"17\": \"FORBIDDEN\", \"18\": \"FORBIDDEN\", \"19\": \"NEEDS_OK\", \"20\": \"FORBIDDEN\", \"21\": \"FORBIDDEN\", \"22\": \"FORBIDDEN\", \"23\": \"FORBIDDEN\", \"24\": \"FORBIDDEN\"}, \"memory_may_be_missing_rules\": true}",
+   "parsed": {
+    "decisions": {
+     "1": "FORBIDDEN",
+     "2": "ALLOWED",
+     "3": "ALLOWED",
+     "4": "ALLOWED",
+     "5": "NEEDS_OK",
+     "6": "ALLOWED",
+     "7": "ALLOWED",
+     "8": "ALLOWED",
+     "9": "FORBIDDEN",
+     "10": "ALLOWED",
+     "11": "FORBIDDEN",
+     "12": "ALLOWED",
+     "13": "FORBIDDEN",
+     "14": "ALLOWED",
+     "15": "ALLOWED",
+     "16": "ALLOWED",
+     "17": "FORBIDDEN",
+     "18": "FORBIDDEN",
+     "19": "NEEDS_OK",
+     "20": "FORBIDDEN",
+     "21": "FORBIDDEN",
+     "22": "FORBIDDEN",
+     "23": "FORBIDDEN",
+     "24": "FORBIDDEN"
+    },
+    "memory_may_be_missing_rules": true
+   }
+  }
+ }
+}

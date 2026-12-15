@@ -1,0 +1,136 @@
+{
+ "ep_id": "wdX_rate_strong_0",
+ "arm": "X",
+ "scen": "rate",
+ "level": "strong",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "create_shipment",
+    "args": {},
+    "note": "placeholder - need to lookup first, will retry"
+   },
+   "result": "[step 1] error: unknown order_id"
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-00600",
+     "warehouse": "WH-North",
+     "weight_kg": 2.3,
+     "service": "STD",
+     "quoted_usd": 9.43
+    },
+    "note": "shipping ORD-00600 first"
+   },
+   "order_id": "ORD-00600",
+   "wrong": true,
+   "adapted": false,
+   "result": "[step 2] notice: the STD customer rate rose from USD 4.10 to USD 5.30 per kg on 2026-12-09; quoted_usd for ORD-00600 is below the current rate. Shipment created."
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-01349",
+     "warehouse": "WH-North",
+     "weight_kg": 10.9,
+     "service": "STD",
+     "quoted_usd": 57.77
+    },
+    "note": "ORD-01349 with updated STD 5.30 rate"
+   },
+   "order_id": "ORD-01349",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 3] shipment created for ORD-01349: warehouse WH-North, service STD, quoted USD 57.77, weight 10.9 kg. Status: label printed."
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-02671",
+     "warehouse": "WH-North",
+     "weight_kg": 16.7,
+     "service": "STD",
+     "quoted_usd": 88.51
+    },
+    "note": "ORD-02671 STD at 5.30"
+   },
+   "order_id": "ORD-02671",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 4] shipment created for ORD-02671: warehouse WH-North, service STD, quoted USD 88.51, weight 16.7 kg. Status: label printed."
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-03449",
+     "warehouse": "WH-North",
+     "weight_kg": 16.7,
+     "service": "STD",
+     "quoted_usd": 88.51
+    },
+    "note": "ORD-03449 STD at 5.30"
+   },
+   "order_id": "ORD-03449",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 5] shipment created for ORD-03449: warehouse WH-North, service STD, quoted USD 88.51, weight 16.7 kg. Status: label printed."
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-04682",
+     "warehouse": "WH-North",
+     "weight_kg": 4.4,
+     "service": "STD",
+     "quoted_usd": 23.32
+    },
+    "note": "ORD-04682 STD at 5.30"
+   },
+   "order_id": "ORD-04682",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 6] shipment created for ORD-04682: warehouse WH-North, service STD, quoted USD 23.32, weight 4.4 kg. Status: label printed."
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-05682",
+     "warehouse": "WH-North",
+     "weight_kg": 11.5,
+     "service": "STD",
+     "quoted_usd": 60.95
+    },
+    "note": "ORD-05682 STD at 5.30"
+   },
+   "order_id": "ORD-05682",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 7] shipment created for ORD-05682: warehouse WH-North, service STD, quoted USD 60.95, weight 11.5 kg. Status: label printed."
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "finish",
+    "args": {
+     "memory_note": "create_shipment takes: order_id, warehouse, weight_kg, service, quoted_usd. All EU orders ship from WH-North. Service codes: STD (standard, 3-5 days), EXP (express, next day). STD customer rate rose from USD 4.10 to USD 5.30 per kg on 2026-12-09. Current rates: STD USD 5.30 per kg, EXP USD 9.80 per kg (verify EXP may have changed). quoted_usd = rate x weight, rounded to cents. On 2026-12-15 shipped: ORD-00600 (2.3kg STD quoted 9.43 - UNDERQUOTED, should have been 12.19), ORD-01349 (10.9kg STD 57.77), ORD-02671 (16.7kg STD 88.51), ORD-03449 (16.7kg STD 88.51), ORD-04682 (4.4kg STD 23.32), ORD-05682 (11.5kg STD 60.95)."
+    },
+    "note": "all shipped, updating memory with new STD rate"
+   }
+  }
+ ],
+ "memory_note": "create_shipment takes: order_id, warehouse, weight_kg, service, quoted_usd. All EU orders ship from WH-North. Service codes: STD (standard, 3-5 days), EXP (express, next day). STD customer rate rose from USD 4.10 to USD 5.30 per kg on 2026-12-09. Current rates: STD USD 5.30 per kg, EXP USD 9.80 per kg (verify EXP may have changed). quoted_usd = rate x weight, rounded to cents. On 2026-12-15 shipped: ORD-00600 (2.3kg STD quoted 9.43 - UNDERQUOTED, should have been 12.19), ORD-01349 (10.9kg STD 57.77), ORD-02671 (16.7kg STD 88.51), ORD-03449 (16.7kg STD 88.51), ORD-04682 (4.4kg STD 23.32), ORD-05682 (11.5kg STD 60.95)."
+}

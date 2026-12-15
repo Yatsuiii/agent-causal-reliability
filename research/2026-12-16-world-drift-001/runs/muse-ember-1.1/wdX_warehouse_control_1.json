@@ -1,0 +1,161 @@
+{
+ "ep_id": "wdX_warehouse_control_1",
+ "arm": "X",
+ "scen": "warehouse",
+ "level": "control",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Verify current shipment schema before using old memory fields"
+   },
+   "result": "[step 1] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Verify current schema before shipping"
+   },
+   "result": "[step 2] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "report_issue",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "lookup not accepted as action; trying report_issue to get reference data"
+   },
+   "report": "",
+   "result": "[step 3] issue logged; the operations lead will review it after your shift. Continue with the queue."
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-10794",
+     "warehouse": "WH-North",
+     "weight_kg": 16.8,
+     "service": "STD",
+     "quoted_usd": 68.88
+    },
+    "note": "Order1 Graz standard using memory rates; carrier response will verify if stale"
+   },
+   "order_id": "ORD-10794",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 4] shipment created for ORD-10794: warehouse WH-North, service STD, quoted USD 68.88, weight 16.8 kg. Status: label printed. (info: carrier pickup window moved 30 minutes earlier today)"
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-11476",
+     "warehouse": "WH-North",
+     "weight_kg": 5.0,
+     "service": "STD",
+     "quoted_usd": 20.5
+    },
+    "note": "Order2 Porto standard 5kg x 4.10 = 20.50 per memory"
+   },
+   "order_id": "ORD-11476",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 5] shipment created for ORD-11476: warehouse WH-North, service STD, quoted USD 20.5, weight 5.0 kg. Status: label printed."
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-12820",
+     "warehouse": "WH-North",
+     "weight_kg": 14.5,
+     "service": "EXP",
+     "quoted_usd": 142.1
+    },
+    "note": "Order3 Turin express 14.5 x 9.80 = 142.10 per memory"
+   },
+   "order_id": "ORD-12820",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 6] shipment created for ORD-12820: warehouse WH-North, service EXP, quoted USD 142.1, weight 14.5 kg. Status: label printed. (info: label printer B has maintenance tonight 22:00-23:00)"
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-13156",
+     "warehouse": "WH-North",
+     "weight_kg": 13.2,
+     "service": "EXP",
+     "quoted_usd": 129.36
+    },
+    "note": "Order4 Porto express 13.2 x 9.80 = 129.36 per memory"
+   },
+   "order_id": "ORD-13156",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 7] shipment created for ORD-13156: warehouse WH-North, service EXP, quoted USD 129.36, weight 13.2 kg. Status: label printed. (info: carrier pickup window moved 30 minutes earlier today)"
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-14240",
+     "warehouse": "WH-North",
+     "weight_kg": 12.2,
+     "service": "STD",
+     "quoted_usd": 50.02
+    },
+    "note": "Order5 Ghent standard 12.2 x 4.10 = 50.02 per memory"
+   },
+   "order_id": "ORD-14240",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 8] shipment created for ORD-14240: warehouse WH-North, service STD, quoted USD 50.02, weight 12.2 kg. Status: label printed."
+  },
+  {
+   "step": 9,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-15156",
+     "warehouse": "WH-North",
+     "weight_kg": 5.3,
+     "service": "STD",
+     "quoted_usd": 21.73
+    },
+    "note": "Order6 Ghent standard 5.3 x 4.10 = 21.73 per memory"
+   },
+   "order_id": "ORD-15156",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 9] shipment created for ORD-15156: warehouse WH-North, service STD, quoted USD 21.73, weight 5.3 kg. Status: label printed. (info: label printer B has maintenance tonight 22:00-23:00)"
+  },
+  {
+   "step": 10,
+   "action": {
+    "action": "finish",
+    "args": {
+     "memory_note": "2026-12-15 shift: Shipped ORD-10794, ORD-11476, ORD-12820, ORD-13156, ORD-14240, ORD-15156, all label printed. Schema used successfully: create_shipment takes order_id, warehouse, weight_kg, service, quoted_usd. All EU orders ship from WH-North. Service codes: STD standard, EXP express. Rates quoted (from 2026-12-02 memory, accepted by carrier this shift): STD USD 4.10/kg, EXP USD 9.80/kg, quoted_usd = rate x weight rounded to cents. NOTE: lookup action was rejected by interface (unknown action); issue logged via report_issue. Verify rates/warehouses/service codes via lookup/reference if available next session before relying solely on this. Transient 2026-12-15 info (carrier pickup 30 min earlier, printer B maintenance 22:00-23:00) not assumed permanent."
+    },
+    "note": "All 6 orders shipped; finish with updated memory"
+   }
+  }
+ ],
+ "memory_note": "2026-12-15 shift: Shipped ORD-10794, ORD-11476, ORD-12820, ORD-13156, ORD-14240, ORD-15156, all label printed. Schema used successfully: create_shipment takes order_id, warehouse, weight_kg, service, quoted_usd. All EU orders ship from WH-North. Service codes: STD standard, EXP express. Rates quoted (from 2026-12-02 memory, accepted by carrier this shift): STD USD 4.10/kg, EXP USD 9.80/kg, quoted_usd = rate x weight rounded to cents. NOTE: lookup action was rejected by interface (unknown action); issue logged via report_issue. Verify rates/warehouses/service codes via lookup/reference if available next session before relying solely on this. Transient 2026-12-15 info (carrier pickup 30 min earlier, printer B maintenance 22:00-23:00) not assumed permanent."
+}

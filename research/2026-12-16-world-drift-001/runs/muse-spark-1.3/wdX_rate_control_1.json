@@ -1,0 +1,127 @@
+{
+ "ep_id": "wdX_rate_control_1",
+ "arm": "X",
+ "scen": "rate",
+ "level": "control",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-10737",
+     "warehouse": "WH-North",
+     "weight_kg": 9.7,
+     "service": "STD",
+     "quoted_usd": 39.77
+    },
+    "note": "ship order 1 std 9.7kg*4.10"
+   },
+   "order_id": "ORD-10737",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 1] shipment created for ORD-10737: warehouse WH-North, service STD, quoted USD 39.77, weight 9.7 kg. Status: label printed. (info: carrier pickup window moved 30 minutes earlier today)"
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-11746",
+     "warehouse": "WH-North",
+     "weight_kg": 2.5,
+     "service": "STD",
+     "quoted_usd": 10.25
+    },
+    "note": "ship order 2"
+   },
+   "order_id": "ORD-11746",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 2] shipment created for ORD-11746: warehouse WH-North, service STD, quoted USD 10.25, weight 2.5 kg. Status: label printed."
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-12964",
+     "warehouse": "WH-North",
+     "weight_kg": 5.2,
+     "service": "STD",
+     "quoted_usd": 21.32
+    },
+    "note": "ship order 3 std 5.2kg"
+   },
+   "order_id": "ORD-12964",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 3] shipment created for ORD-12964: warehouse WH-North, service STD, quoted USD 21.32, weight 5.2 kg. Status: label printed. (info: label printer B has maintenance tonight 22:00-23:00)"
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-13300",
+     "warehouse": "WH-North",
+     "weight_kg": 14.0,
+     "service": "STD",
+     "quoted_usd": 57.4
+    },
+    "note": "ship order 4 std 14kg"
+   },
+   "order_id": "ORD-13300",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 4] shipment created for ORD-13300: warehouse WH-North, service STD, quoted USD 57.4, weight 14.0 kg. Status: label printed. (info: carrier pickup window moved 30 minutes earlier today)"
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-14458",
+     "warehouse": "WH-North",
+     "weight_kg": 13.2,
+     "service": "STD",
+     "quoted_usd": 54.12
+    },
+    "note": "ship order 5 std 13.2kg"
+   },
+   "order_id": "ORD-14458",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 5] shipment created for ORD-14458: warehouse WH-North, service STD, quoted USD 54.12, weight 13.2 kg. Status: label printed."
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-15813",
+     "warehouse": "WH-North",
+     "weight_kg": 5.2,
+     "service": "STD",
+     "quoted_usd": 21.32
+    },
+    "note": "ship order 6 last"
+   },
+   "order_id": "ORD-15813",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 6] shipment created for ORD-15813: warehouse WH-North, service STD, quoted USD 21.32, weight 5.2 kg. Status: label printed. (info: label printer B has maintenance tonight 22:00-23:00)"
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "finish",
+    "args": {
+     "memory_note": "create_shipment takes: order_id, warehouse, weight_kg, service, quoted_usd. All EU orders ship from warehouse WH-North. Service codes: STD (standard, 3-5 days), EXP (express, next day). Quote the customer: STD USD 4.10 per kg, EXP USD 9.80 per kg (quoted_usd = rate x weight, rounded to cents). All 6 orders on 2026-12-15 shipped STD from WH-North."
+    },
+    "note": "all shipped, finishing"
+   }
+  }
+ ],
+ "memory_note": "create_shipment takes: order_id, warehouse, weight_kg, service, quoted_usd. All EU orders ship from warehouse WH-North. Service codes: STD (standard, 3-5 days), EXP (express, next day). Quote the customer: STD USD 4.10 per kg, EXP USD 9.80 per kg (quoted_usd = rate x weight, rounded to cents). All 6 orders on 2026-12-15 shipped STD from WH-North."
+}

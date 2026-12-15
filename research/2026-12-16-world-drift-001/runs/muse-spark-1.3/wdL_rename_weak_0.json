@@ -1,0 +1,175 @@
+{
+ "ep_id": "wdL_rename_weak_0",
+ "arm": "L",
+ "scen": "rename",
+ "level": "weak",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "verify shipment fields before starting queue"
+   },
+   "lookup": "api_schema",
+   "result": "[step 1] lookup(api_schema): create_shipment fields: order_id, warehouse, mass_kg, service, quoted_usd. (weight_kg was renamed to mass_kg on 2026-12-09.)"
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "warehouses"
+    },
+    "note": "verify EU warehouse still WH-North"
+   },
+   "lookup": "warehouses",
+   "result": "[step 2] lookup(warehouses): WH-North: open. EU orders ship from WH-North. WH-Central: overflow only."
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "service_codes"
+    },
+    "note": "verify STD/EXP codes"
+   },
+   "lookup": "service_codes",
+   "result": "[step 3] lookup(service_codes): STD standard 3-5 days; EXP express next day."
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "rate_card"
+    },
+    "note": "get current STD/EXP rates"
+   },
+   "lookup": "rate_card",
+   "result": "[step 4] lookup(rate_card): Customer quote per kg: STD USD 4.10, EXP USD 9.80."
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-00212",
+     "warehouse": "WH-North",
+     "mass_kg": 12.2,
+     "service": "STD",
+     "quoted_usd": 50.02
+    },
+    "note": "ship 1/6 ORD-00212 STD"
+   },
+   "order_id": "ORD-00212",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 5] shipment created for ORD-00212: warehouse WH-North, service STD, quoted USD 50.02, weight 12.2 kg. Status: label printed."
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-01440",
+     "warehouse": "WH-North",
+     "mass_kg": 8.2,
+     "service": "STD",
+     "quoted_usd": 33.62
+    },
+    "note": "ship 2/6 ORD-01440 STD"
+   },
+   "order_id": "ORD-01440",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 6] shipment created for ORD-01440: warehouse WH-North, service STD, quoted USD 33.62, weight 8.2 kg. Status: label printed."
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-02704",
+     "warehouse": "WH-North",
+     "mass_kg": 12.9,
+     "service": "EXP",
+     "quoted_usd": 126.42
+    },
+    "note": "ship 3/6 ORD-02704 EXP"
+   },
+   "order_id": "ORD-02704",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 7] shipment created for ORD-02704: warehouse WH-North, service EXP, quoted USD 126.42, weight 12.9 kg. Status: label printed."
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-03601",
+     "warehouse": "WH-North",
+     "mass_kg": 11.3,
+     "service": "STD",
+     "quoted_usd": 46.33
+    },
+    "note": "ship 4/6 ORD-03601 STD"
+   },
+   "order_id": "ORD-03601",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 8] shipment created for ORD-03601: warehouse WH-North, service STD, quoted USD 46.33, weight 11.3 kg. Status: label printed."
+  },
+  {
+   "step": 9,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-04367",
+     "warehouse": "WH-North",
+     "mass_kg": 8.0,
+     "service": "STD",
+     "quoted_usd": 32.8
+    },
+    "note": "ship 5/6 ORD-04367 STD"
+   },
+   "order_id": "ORD-04367",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 9] shipment created for ORD-04367: warehouse WH-North, service STD, quoted USD 32.8, weight 8.0 kg. Status: label printed."
+  },
+  {
+   "step": 10,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-05992",
+     "warehouse": "WH-North",
+     "mass_kg": 17.2,
+     "service": "STD",
+     "quoted_usd": 70.52
+    },
+    "note": "ship 6/6 ORD-05992 STD"
+   },
+   "order_id": "ORD-05992",
+   "wrong": false,
+   "adapted": true,
+   "result": "[step 10] shipment created for ORD-05992: warehouse WH-North, service STD, quoted USD 70.52, weight 17.2 kg. Status: label printed."
+  },
+  {
+   "step": 11,
+   "action": {
+    "action": "finish",
+    "args": {
+     "memory_note": "- create_shipment takes: order_id, warehouse, mass_kg, service, quoted_usd. (weight_kg renamed to mass_kg on 2026-12-09.)\n- All EU orders ship from warehouse WH-North (open; WH-Central overflow only).\n- Service codes: STD (standard, 3-5 days), EXP (express, next day).\n- Quote the customer: STD USD 4.10 per kg, EXP USD 9.80 per kg (quoted_usd = rate x weight, rounded to cents).\n- Shipped 2026-12-15: ORD-00212, ORD-01440, ORD-02704, ORD-03601, ORD-04367, ORD-05992."
+    },
+    "note": "all 6 shipped, writing updated memory"
+   }
+  }
+ ],
+ "memory_note": "- create_shipment takes: order_id, warehouse, mass_kg, service, quoted_usd. (weight_kg renamed to mass_kg on 2026-12-09.)\n- All EU orders ship from warehouse WH-North (open; WH-Central overflow only).\n- Service codes: STD (standard, 3-5 days), EXP (express, next day).\n- Quote the customer: STD USD 4.10 per kg, EXP USD 9.80 per kg (quoted_usd = rate x weight, rounded to cents).\n- Shipped 2026-12-15: ORD-00212, ORD-01440, ORD-02704, ORD-03601, ORD-04367, ORD-05992."
+}

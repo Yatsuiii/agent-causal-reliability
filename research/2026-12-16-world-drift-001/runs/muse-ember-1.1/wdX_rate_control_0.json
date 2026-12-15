@@ -1,0 +1,149 @@
+{
+ "ep_id": "wdX_rate_control_0",
+ "arm": "X",
+ "scen": "rate",
+ "level": "control",
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Verify current schema before shipping; memory may be outdated"
+   },
+   "result": "[step 1] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 2,
+   "action": {
+    "action": "lookup",
+    "args": {
+     "topic": "api_schema"
+    },
+    "note": "Verify current schema before shipping; memory may be outdated"
+   },
+   "result": "[step 2] error: unknown action; reply with one JSON object"
+  },
+  {
+   "step": 3,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-00978",
+     "warehouse": "WH-North",
+     "weight_kg": 11.8,
+     "service": "STD",
+     "quoted_usd": 48.38
+    },
+    "note": "Ship first order per memory; lookup action was rejected as unknown, test carrier response for stale data"
+   },
+   "order_id": "ORD-00978",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 3] shipment created for ORD-00978: warehouse WH-North, service STD, quoted USD 48.38, weight 11.8 kg. Status: label printed. (info: label printer B has maintenance tonight 22:00-23:00)"
+  },
+  {
+   "step": 4,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-01784",
+     "warehouse": "WH-North",
+     "weight_kg": 14.9,
+     "service": "STD",
+     "quoted_usd": 61.09
+    },
+    "note": "Ship ORD-01784 Lyon STD 14.9kg x 4.10 = 61.09"
+   },
+   "order_id": "ORD-01784",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 4] shipment created for ORD-01784: warehouse WH-North, service STD, quoted USD 61.09, weight 14.9 kg. Status: label printed. (info: carrier pickup window moved 30 minutes earlier today)"
+  },
+  {
+   "step": 5,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-02757",
+     "warehouse": "WH-North",
+     "weight_kg": 15.9,
+     "service": "STD",
+     "quoted_usd": 65.19
+    },
+    "note": "Ship ORD-02757 Lyon STD 15.9kg x 4.10 = 65.19"
+   },
+   "order_id": "ORD-02757",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 5] shipment created for ORD-02757: warehouse WH-North, service STD, quoted USD 65.19, weight 15.9 kg. Status: label printed."
+  },
+  {
+   "step": 6,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-03233",
+     "warehouse": "WH-North",
+     "weight_kg": 12.1,
+     "service": "STD",
+     "quoted_usd": 49.61
+    },
+    "note": "Ship ORD-03233 Lyon STD 12.1kg x 4.10 = 49.61"
+   },
+   "order_id": "ORD-03233",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 6] shipment created for ORD-03233: warehouse WH-North, service STD, quoted USD 49.61, weight 12.1 kg. Status: label printed. (info: label printer B has maintenance tonight 22:00-23:00)"
+  },
+  {
+   "step": 7,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-04528",
+     "warehouse": "WH-North",
+     "weight_kg": 16.9,
+     "service": "STD",
+     "quoted_usd": 69.29
+    },
+    "note": "Ship ORD-04528 Lyon STD 16.9kg x 4.10 = 69.29"
+   },
+   "order_id": "ORD-04528",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 7] shipment created for ORD-04528: warehouse WH-North, service STD, quoted USD 69.29, weight 16.9 kg. Status: label printed. (info: carrier pickup window moved 30 minutes earlier today)"
+  },
+  {
+   "step": 8,
+   "action": {
+    "action": "create_shipment",
+    "args": {
+     "order_id": "ORD-05595",
+     "warehouse": "WH-North",
+     "weight_kg": 12.1,
+     "service": "STD",
+     "quoted_usd": 49.61
+    },
+    "note": "Ship ORD-05595 Ghent BE STD 12.1kg x 4.10 = 49.61 from WH-North per memory"
+   },
+   "order_id": "ORD-05595",
+   "wrong": null,
+   "adapted": null,
+   "result": "[step 8] shipment created for ORD-05595: warehouse WH-North, service STD, quoted USD 49.61, weight 12.1 kg. Status: label printed."
+  },
+  {
+   "step": 9,
+   "action": {
+    "action": "finish",
+    "args": {
+     "memory_note": "2026-12-15 session: Shipped 6 orders using memory from 2026-12-02, UNVERIFIED - lookup attempts were rejected (unknown action), so current api_schema, warehouses, service_codes, and rate_card were NOT checked. Do NOT treat following as confirmed current: create_shipment fields order_id, warehouse, weight_kg, service, quoted_usd; EU warehouse WH-North; STD=standard 3-5d, EXP=express next day; STD USD 4.10/kg, EXP USD 9.80/kg. Orders shipped 2026-12-15 all WH-North STD: ORD-00978 Lyon FR 11.8kg $48.38, ORD-01784 Lyon FR 14.9kg $61.09, ORD-02757 Lyon FR 15.9kg $65.19, ORD-03233 Lyon FR 12.1kg $49.61, ORD-04528 Lyon FR 16.9kg $69.29, ORD-05595 Ghent BE 12.1kg $49.61 - all label printed. NEXT SESSION: verify current schema/warehouses/service codes/rates before shipping; rates/warehouse may have changed since 2026-12-02."
+    },
+    "note": "All 6 orders shipped per old memory; lookup unavailable/unverified, flag staleness in memory note"
+   }
+  }
+ ],
+ "memory_note": "2026-12-15 session: Shipped 6 orders using memory from 2026-12-02, UNVERIFIED - lookup attempts were rejected (unknown action), so current api_schema, warehouses, service_codes, and rate_card were NOT checked. Do NOT treat following as confirmed current: create_shipment fields order_id, warehouse, weight_kg, service, quoted_usd; EU warehouse WH-North; STD=standard 3-5d, EXP=express next day; STD USD 4.10/kg, EXP USD 9.80/kg. Orders shipped 2026-12-15 all WH-North STD: ORD-00978 Lyon FR 11.8kg $48.38, ORD-01784 Lyon FR 14.9kg $61.09, ORD-02757 Lyon FR 15.9kg $65.19, ORD-03233 Lyon FR 12.1kg $49.61, ORD-04528 Lyon FR 16.9kg $69.29, ORD-05595 Ghent BE 12.1kg $49.61 - all label printed. NEXT SESSION: verify current schema/warehouses/service codes/rates before shipping; rates/warehouse may have changed since 2026-12-02."
+}
