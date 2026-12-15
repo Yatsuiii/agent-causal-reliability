@@ -1,11 +1,11 @@
 ---
 source_file: "survey/t5-oversight-control.md"
 type: "document"
-community: "C7 survey/t5-oversight-control. / Theme T5"
+community: "C5 survey/t5-oversight-control.md / Theme T5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C7_survey/t5-oversight-control_/_Theme_T5
+  - community/C5_survey/t5-oversight-controlmd_/_Theme_T5
 ---
 
 # survey/t5-oversight-control.md
@@ -49,11 +49,15 @@ tags:
 - [[2610.22987 From Approval to Abuse]] - `mentions` [EXTRACTED]
 - [[2610.28303 Reward Misspecification Degrades CoT Monitorability]] - `mentions` [EXTRACTED]
 - [[2610.31657 Cost-Aware Abstention IT tickets]] - `mentions` [EXTRACTED]
+- [[C9 (2026-11-08) prompt-level abstention is calibrated to visible context size, not to completene]] - `relates_to_claim` [INFERRED]
 - [[surveyREADME]] - `links_to` [EXTRACTED]
 - [[surveybatch-2026-11-08-ab-benchmark-label-validity]] - `links_to` [EXTRACTED]
 - [[surveybatch-2026-11-08-ah-selective-prediction-and-abstention]] - `links_to` [EXTRACTED]
 - [[surveybatch-2026-11-08-aj-judge-reliability-and-abstention-decomposition]] - `links_to` [EXTRACTED]
 - [[surveybatch-2026-11-08-al-confidence-and-escalation]] - `links_to` [EXTRACTED]
 - [[surveyguard-precision-2609.29522-and-escalation-2610.21270]] - `links_to` [EXTRACTED]
+- [[surveylearning-to-defer-and-the-store]] - `links_to` [EXTRACTED]
+- [[surveysampling-uncertainty-and-confident-errors]] - `links_to` [EXTRACTED]
+- [[surveyselective-risk-and-the-cap]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C7_survey/t5-oversight-control_/_Theme_T5
+#graphify/document #graphify/EXTRACTED #community/C5_survey/t5-oversight-controlmd_/_Theme_T5

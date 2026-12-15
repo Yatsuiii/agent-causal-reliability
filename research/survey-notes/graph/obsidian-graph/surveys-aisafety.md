@@ -1,11 +1,11 @@
 ---
 source_file: "survey/s-aisafety.md"
 type: "document"
-community: "C5 survey/ai-safety-side.md / survey/s-aisafety.md"
+community: "C7 survey/ai-safety-side.md / survey/s-aisafety.md"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C5_survey/ai-safety-sidemd_/_survey/s-aisafetymd
+  - community/C7_survey/ai-safety-sidemd_/_survey/s-aisafetymd
 ---
 
 # survey/s-aisafety.md
@@ -29,4 +29,4 @@ tags:
 - [[2610.18127 Monitoring latent reasoning in looped language models]] - `mentions` [EXTRACTED]
 - [[2610.28187 Foreword J-lens pre-generation prediction of LLM test failures]] - `mentions` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C5_survey/ai-safety-sidemd_/_survey/s-aisafetymd
+#graphify/document #graphify/EXTRACTED #community/C7_survey/ai-safety-sidemd_/_survey/s-aisafetymd

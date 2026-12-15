@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "document"
-community: "C0 survey/t2-authority-provenan / Theme T2"
+community: "C0 survey/t2-authority-provenance / Theme T2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C0_survey/t2-authority-provenan_/_Theme_T2
+  - community/C0_survey/t2-authority-provenance_/_Theme_T2
 ---
 
 # Theme T2
 
 ## Connections
+- [[2404.13208 Wallace et al., The Instruction Hierarchy Training LLMs to Prioritize Privileg]] - `in_theme` [EXTRACTED]
 - [[2508.08127 BlindGuard]] - `in_theme` [EXTRACTED]
 - [[2512.16962 MemoryGraft]] - `in_theme` [EXTRACTED]
 - [[2603.02240 SuperLocalMemory Bayesian trust]] - `in_theme` [EXTRACTED]
@@ -19,9 +20,11 @@ tags:
 - [[2604.04522 HDP lightweight cryptographic protocol for human delegation provenance in agen]] - `in_theme` [EXTRACTED]
 - [[2604.14228 Dive into Claude Code]] - `in_theme` [EXTRACTED]
 - [[2605.09934 TRACER]] - `in_theme` [EXTRACTED]
+- [[2605.11032 Portable Agent Memory provenance-verified memory transfer]] - `in_theme` [EXTRACTED]
 - [[2605.13471 Sleeper channels and provenance gates persistent prompt injection in always-on]] - `in_theme` [EXTRACTED]
 - [[2605.14421 MemLineage lineage-guided enforcement]] - `in_theme` [EXTRACTED]
 - [[2605.22842 The Misattribution Gap  Semantic Norm Drift (same paper)]] - `in_theme` [EXTRACTED]
+- [[2605.25002 MemMark state-evolution attribution watermarking for agent memory]] - `in_theme` [EXTRACTED]
 - [[2605.31042 ClawTrojan  DASGuard]] - `in_theme` [EXTRACTED]
 - [[2606.03895 Agent libOS capability-controlled self-evolving agents]] - `in_theme` [EXTRACTED]
 - [[2606.06240 TOKI]] - `in_theme` [EXTRACTED]
@@ -90,4 +93,4 @@ tags:
 - [[2610.27620 Local Allow, Global Deny why per-action authorization does not compose in LLM]] - `in_theme` [EXTRACTED]
 - [[2610.28987 PerMIT]] - `in_theme` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C0_survey/t2-authority-provenan_/_Theme_T2
+#graphify/document #graphify/EXTRACTED #community/C0_survey/t2-authority-provenance_/_Theme_T2

@@ -1,11 +1,11 @@
 ---
 source_file: "knowledge/threat-authority-model.md"
 type: "document"
-community: "C2 survey/t7-governance-standar / Theme T7"
+community: "C2 survey/t4-attribution-replay.m / Theme T4"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/C2_survey/t7-governance-standar_/_Theme_T7
+  - community/C2_survey/t4-attribution-replaym_/_Theme_T4
 ---
 
 # knowledge/threat-authority-model.md
@@ -15,4 +15,4 @@ tags:
 - [[C4. Stale faults are an evidence-kind problem a later real user turn is the contradicting eviden]] - `relates_to_claim` [INFERRED]
 - [[C8 (2026-11-07) history is the evidence kind for stale typed authority (EAL-Bench finance, explo]] - `relates_to_claim` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/C2_survey/t7-governance-standar_/_Theme_T7
+#graphify/document #graphify/INFERRED #community/C2_survey/t4-attribution-replaym_/_Theme_T4

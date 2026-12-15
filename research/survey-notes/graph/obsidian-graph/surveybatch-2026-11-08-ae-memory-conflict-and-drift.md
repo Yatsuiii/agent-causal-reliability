@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-ae-memory-conflict-and-drift.md"
 type: "document"
-community: "C16 survey/batch-2026-11-08-ae-m / 2608.13921 TANGLE"
+community: "C19 survey/batch-2026-11-08-ae-mem / 2608.13921 TANGLE"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C16_survey/batch-2026-11-08-ae-m_/_260813921_TANGLE
+  - community/C19_survey/batch-2026-11-08-ae-mem_/_260813921_TANGLE
 ---
 
 # survey/batch-2026-11-08-ae-memory-conflict-and-drift.md
@@ -21,4 +21,4 @@ tags:
 - [[2610.24359 MemJoin]] - `mentions` [EXTRACTED]
 - [[surveyt1-memory-poisoning]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C16_survey/batch-2026-11-08-ae-m_/_260813921_TANGLE
+#graphify/document #graphify/EXTRACTED #community/C19_survey/batch-2026-11-08-ae-mem_/_260813921_TANGLE

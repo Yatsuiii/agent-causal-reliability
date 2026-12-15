@@ -1,17 +1,19 @@
 ---
 source_file: ""
 type: "document"
-community: "C3 survey/t1-memory-poisoning.m / Theme T1"
+community: "C3 survey/t1-memory-poisoning.md / Theme T1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C3_survey/t1-memory-poisoningm_/_Theme_T1
+  - community/C3_survey/t1-memory-poisoningmd_/_Theme_T1
 ---
 
 # Theme T1
 
 ## Connections
+- [[2402.17753 Maharana et al., Evaluating Very Long-Term Conversational Memory of LLM Agents]] - `in_theme` [EXTRACTED]
 - [[2410.02644 Agent Security Bench (ASB) attacks and defenses for LLM agents (repo agiresear]] - `in_theme` [EXTRACTED]
+- [[2410.10813 Wu et al., LongMemEval Benchmarking Chat Assistants on Long-Term Interactive M]] - `in_theme` [EXTRACTED]
 - [[2508.08127 BlindGuard]] - `in_theme` [EXTRACTED]
 - [[2512.16962 MemoryGraft]] - `in_theme` [EXTRACTED]
 - [[2601.05504 Baseline memory-poisoning defenses (trust scoring, sanitization)]] - `in_theme` [EXTRACTED]
@@ -138,4 +140,4 @@ tags:
 - [[2610.28987 PerMIT]] - `in_theme` [EXTRACTED]
 - [[2610.30571 Stale Instruction Files Override the Code]] - `in_theme` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C3_survey/t1-memory-poisoningm_/_Theme_T1
+#graphify/document #graphify/EXTRACTED #community/C3_survey/t1-memory-poisoningmd_/_Theme_T1

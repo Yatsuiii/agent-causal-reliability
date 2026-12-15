@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-l-memory-poisoning-attacks-defenses.md"
 type: "document"
-community: "C3 survey/t1-memory-poisoning.m / Theme T1"
+community: "C3 survey/t1-memory-poisoning.md / Theme T1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C3_survey/t1-memory-poisoningm_/_Theme_T1
+  - community/C3_survey/t1-memory-poisoningmd_/_Theme_T1
 ---
 
 # survey/batch-2026-11-08-l-memory-poisoning-attacks-defenses.md
@@ -24,4 +24,4 @@ tags:
 - [[2609.37468 Backdoor in the Loop]] - `mentions` [EXTRACTED]
 - [[2610.04083 Self-Propagating Misalignment]] - `mentions` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C3_survey/t1-memory-poisoningm_/_Theme_T1
+#graphify/document #graphify/EXTRACTED #community/C3_survey/t1-memory-poisoningmd_/_Theme_T1

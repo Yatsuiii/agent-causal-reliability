@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "document"
-community: "C6 survey/t4-attribution-replay / Theme T4"
+community: "C2 survey/t4-attribution-replay.m / Theme T4"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C6_survey/t4-attribution-replay_/_Theme_T4
+  - community/C2_survey/t4-attribution-replaym_/_Theme_T4
 ---
 
 # Theme T4
@@ -27,6 +27,7 @@ tags:
 - [[2608.24022 AttnLocate]] - `in_theme` [EXTRACTED]
 - [[2608.25920 Repair or Resample  SymTrace]] - `in_theme` [EXTRACTED]
 - [[2608.29646 Cascade Failure Attribution]] - `in_theme` [EXTRACTED]
+- [[2609.01931 Agent Flight Recorder tamper-evident audit trails]] - `in_theme` [EXTRACTED]
 - [[2609.01992 ClaimReceipt]] - `in_theme` [EXTRACTED]
 - [[2609.13463 RCA as search problem]] - `in_theme` [EXTRACTED]
 - [[2609.20625 Chronicle cut-point replay for regression testing of LLM agents]] - `in_theme` [EXTRACTED]
@@ -39,4 +40,4 @@ tags:
 - [[2610.25776 TRACE-FIX LongH-Debug]] - `in_theme` [EXTRACTED]
 - [[2610.28303 Reward Misspecification Degrades CoT Monitorability]] - `in_theme` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C6_survey/t4-attribution-replay_/_Theme_T4
+#graphify/document #graphify/EXTRACTED #community/C2_survey/t4-attribution-replaym_/_Theme_T4

@@ -1,11 +1,11 @@
 ---
 source_file: "survey/ai-safety-side.md"
 type: "document"
-community: "C5 survey/ai-safety-side.md / survey/s-aisafety.md"
+community: "C7 survey/ai-safety-side.md / survey/s-aisafety.md"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C5_survey/ai-safety-sidemd_/_survey/s-aisafetymd
+  - community/C7_survey/ai-safety-sidemd_/_survey/s-aisafetymd
 ---
 
 # survey/ai-safety-side.md
@@ -29,4 +29,4 @@ tags:
 - [[surveyinterpretability-and-latent-reasoning]] - `links_to` [EXTRACTED]
 - [[surveysynthesis-authority-and-repair]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C5_survey/ai-safety-sidemd_/_survey/s-aisafetymd
+#graphify/document #graphify/EXTRACTED #community/C7_survey/ai-safety-sidemd_/_survey/s-aisafetymd

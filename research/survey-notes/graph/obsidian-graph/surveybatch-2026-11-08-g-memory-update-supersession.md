@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-g-memory-update-supersession.md"
 type: "document"
-community: "C22 2606.09900 Engram / 2606.27472 Supersede"
+community: "C3 survey/t1-memory-poisoning.md / Theme T1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C22_260609900_Engram_/_260627472_Supersede
+  - community/C3_survey/t1-memory-poisoningmd_/_Theme_T1
 ---
 
 # survey/batch-2026-11-08-g-memory-update-supersession.md
@@ -16,4 +16,4 @@ tags:
 - [[2610.02002 Mem++]] - `mentions` [EXTRACTED]
 - [[C4. Stale faults are an evidence-kind problem a later real user turn is the contradicting eviden]] - `relates_to_claim` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/C22_260609900_Engram_/_260627472_Supersede
+#graphify/document #graphify/EXTRACTED #community/C3_survey/t1-memory-poisoningmd_/_Theme_T1

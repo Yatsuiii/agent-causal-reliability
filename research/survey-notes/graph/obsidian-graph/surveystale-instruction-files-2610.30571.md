@@ -1,11 +1,11 @@
 ---
 source_file: "survey/stale-instruction-files-2610.30571.md"
 type: "document"
-community: "C1 survey/t3-rollback-undo.md / Theme T3"
+community: "C21 survey/stale-instruction-files / 2606.09090 Context Rot"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C1_survey/t3-rollback-undomd_/_Theme_T3
+  - community/C21_survey/stale-instruction-files_/_260609090_Context_Rot
 ---
 
 # survey/stale-instruction-files-2610.30571.md
@@ -21,4 +21,4 @@ tags:
 - [[2610.11007 Curating always-loaded context]] - `mentions` [EXTRACTED]
 - [[2610.30571 Stale Instruction Files Override the Code]] - `mentions` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C1_survey/t3-rollback-undomd_/_Theme_T3
+#graphify/document #graphify/EXTRACTED #community/C21_survey/stale-instruction-files_/_260609090_Context_Rot

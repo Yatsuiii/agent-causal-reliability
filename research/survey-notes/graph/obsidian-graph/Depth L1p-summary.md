@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "document"
-community: "C13 Depth L1p-summary / survey/batch-2026-11-08-ah-s"
+community: "C17 Depth L1p-summary / survey/batch-2026-11-08-al-con"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C13_Depth_L1p-summary_/_survey/batch-2026-11-08-ah-s
+  - community/C17_Depth_L1p-summary_/_survey/batch-2026-11-08-al-con
 ---
 
 # Depth L1p-summary
@@ -26,4 +26,4 @@ tags:
 - [[2610.27548 Act on your behalf, beyond your authorization authorization benchmark for LLM]] - `read_depth` [EXTRACTED]
 - [[2610.31657 Cost-Aware Abstention IT tickets]] - `read_depth` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C13_Depth_L1p-summary_/_survey/batch-2026-11-08-ah-s
+#graphify/document #graphify/EXTRACTED #community/C17_Depth_L1p-summary_/_survey/batch-2026-11-08-al-con
