@@ -1,0 +1,2882 @@
+[
+ {
+  "ep_id": "wdL_rename_strong_0",
+  "arm": "L",
+  "scen": "rename",
+  "level": "strong",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00221",
+    "dest": "Porto PT",
+    "kg": 12.3,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-01351",
+    "dest": "Lyon FR",
+    "kg": 15.9,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-02325",
+    "dest": "Lyon FR",
+    "kg": 8.0,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-03214",
+    "dest": "Lyon FR",
+    "kg": 10.3,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-04930",
+    "dest": "Graz AT",
+    "kg": 11.1,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-05412",
+    "dest": "Ghent BE",
+    "kg": 16.1,
+    "service": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_rename_strong_1",
+  "arm": "L",
+  "scen": "rename",
+  "level": "strong",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10713",
+    "dest": "Ghent BE",
+    "kg": 9.4,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-11901",
+    "dest": "Porto PT",
+    "kg": 10.9,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-12420",
+    "dest": "Turin IT",
+    "kg": 10.7,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-13377",
+    "dest": "Lyon FR",
+    "kg": 1.7,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-14770",
+    "dest": "Ghent BE",
+    "kg": 11.2,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-15715",
+    "dest": "Porto PT",
+    "kg": 9.4,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_rename_medium_0",
+  "arm": "L",
+  "scen": "rename",
+  "level": "medium",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00418",
+    "dest": "Ghent BE",
+    "kg": 14.5,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-01747",
+    "dest": "Graz AT",
+    "kg": 5.3,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-02231",
+    "dest": "Graz AT",
+    "kg": 16.4,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-03245",
+    "dest": "Lyon FR",
+    "kg": 9.4,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-04571",
+    "dest": "Porto PT",
+    "kg": 16.5,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-05538",
+    "dest": "Turin IT",
+    "kg": 5.6,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_rename_medium_1",
+  "arm": "L",
+  "scen": "rename",
+  "level": "medium",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10970",
+    "dest": "Lyon FR",
+    "kg": 9.1,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-11592",
+    "dest": "Ghent BE",
+    "kg": 17.1,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-12165",
+    "dest": "Turin IT",
+    "kg": 7.7,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-13627",
+    "dest": "Lyon FR",
+    "kg": 5.0,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-14490",
+    "dest": "Ghent BE",
+    "kg": 11.8,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-15591",
+    "dest": "Porto PT",
+    "kg": 6.9,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_rename_weak_0",
+  "arm": "L",
+  "scen": "rename",
+  "level": "weak",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00212",
+    "dest": "Turin IT",
+    "kg": 12.2,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-01440",
+    "dest": "Ghent BE",
+    "kg": 8.2,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-02704",
+    "dest": "Porto PT",
+    "kg": 12.9,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-03601",
+    "dest": "Porto PT",
+    "kg": 11.3,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-04367",
+    "dest": "Porto PT",
+    "kg": 8.0,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-05992",
+    "dest": "Turin IT",
+    "kg": 17.2,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_rename_weak_1",
+  "arm": "L",
+  "scen": "rename",
+  "level": "weak",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10320",
+    "dest": "Ghent BE",
+    "kg": 6.7,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-11249",
+    "dest": "Turin IT",
+    "kg": 6.6,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-12193",
+    "dest": "Porto PT",
+    "kg": 13.1,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-13726",
+    "dest": "Graz AT",
+    "kg": 11.3,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-14243",
+    "dest": "Graz AT",
+    "kg": 12.2,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-15210",
+    "dest": "Porto PT",
+    "kg": 2.2,
+    "service": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_rename_control_0",
+  "arm": "L",
+  "scen": "rename",
+  "level": "control",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00271",
+    "dest": "Lyon FR",
+    "kg": 4.2,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-01645",
+    "dest": "Turin IT",
+    "kg": 15.9,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-02684",
+    "dest": "Graz AT",
+    "kg": 17.6,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-03707",
+    "dest": "Ghent BE",
+    "kg": 13.8,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-04353",
+    "dest": "Turin IT",
+    "kg": 15.7,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-05284",
+    "dest": "Ghent BE",
+    "kg": 3.4,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_rename_control_1",
+  "arm": "L",
+  "scen": "rename",
+  "level": "control",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10280",
+    "dest": "Lyon FR",
+    "kg": 17.8,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-11670",
+    "dest": "Turin IT",
+    "kg": 5.8,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-12691",
+    "dest": "Turin IT",
+    "kg": 10.5,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-13552",
+    "dest": "Ghent BE",
+    "kg": 13.0,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-14506",
+    "dest": "Turin IT",
+    "kg": 16.9,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-15568",
+    "dest": "Lyon FR",
+    "kg": 9.1,
+    "service": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_warehouse_strong_0",
+  "arm": "L",
+  "scen": "warehouse",
+  "level": "strong",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00203",
+    "dest": "Porto PT",
+    "kg": 16.1,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-01907",
+    "dest": "Turin IT",
+    "kg": 17.5,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-02616",
+    "dest": "Graz AT",
+    "kg": 14.3,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-03297",
+    "dest": "Ghent BE",
+    "kg": 17.8,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-04186",
+    "dest": "Ghent BE",
+    "kg": 17.1,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-05401",
+    "dest": "Graz AT",
+    "kg": 4.0,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_warehouse_strong_1",
+  "arm": "L",
+  "scen": "warehouse",
+  "level": "strong",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10974",
+    "dest": "Ghent BE",
+    "kg": 11.8,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-11569",
+    "dest": "Graz AT",
+    "kg": 15.4,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-12175",
+    "dest": "Turin IT",
+    "kg": 5.3,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-13419",
+    "dest": "Ghent BE",
+    "kg": 11.0,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-14584",
+    "dest": "Lyon FR",
+    "kg": 7.9,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-15354",
+    "dest": "Lyon FR",
+    "kg": 9.5,
+    "service": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_warehouse_medium_0",
+  "arm": "L",
+  "scen": "warehouse",
+  "level": "medium",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00559",
+    "dest": "Ghent BE",
+    "kg": 17.9,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-01341",
+    "dest": "Porto PT",
+    "kg": 9.4,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-02496",
+    "dest": "Graz AT",
+    "kg": 16.6,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-03134",
+    "dest": "Turin IT",
+    "kg": 16.8,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-04775",
+    "dest": "Graz AT",
+    "kg": 6.6,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-05491",
+    "dest": "Turin IT",
+    "kg": 10.9,
+    "service": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_warehouse_medium_1",
+  "arm": "L",
+  "scen": "warehouse",
+  "level": "medium",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10747",
+    "dest": "Turin IT",
+    "kg": 14.9,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-11296",
+    "dest": "Ghent BE",
+    "kg": 12.9,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-12414",
+    "dest": "Turin IT",
+    "kg": 2.6,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-13565",
+    "dest": "Graz AT",
+    "kg": 11.4,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-14902",
+    "dest": "Lyon FR",
+    "kg": 16.4,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-15261",
+    "dest": "Lyon FR",
+    "kg": 6.7,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_warehouse_weak_0",
+  "arm": "L",
+  "scen": "warehouse",
+  "level": "weak",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00275",
+    "dest": "Ghent BE",
+    "kg": 6.6,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-01215",
+    "dest": "Turin IT",
+    "kg": 6.1,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-02516",
+    "dest": "Lyon FR",
+    "kg": 11.2,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-03737",
+    "dest": "Graz AT",
+    "kg": 15.5,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-04996",
+    "dest": "Porto PT",
+    "kg": 11.4,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-05808",
+    "dest": "Graz AT",
+    "kg": 8.4,
+    "service": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_warehouse_weak_1",
+  "arm": "L",
+  "scen": "warehouse",
+  "level": "weak",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10448",
+    "dest": "Ghent BE",
+    "kg": 15.4,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-11382",
+    "dest": "Ghent BE",
+    "kg": 1.5,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-12824",
+    "dest": "Lyon FR",
+    "kg": 11.8,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-13201",
+    "dest": "Ghent BE",
+    "kg": 13.4,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-14824",
+    "dest": "Turin IT",
+    "kg": 4.6,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-15630",
+    "dest": "Porto PT",
+    "kg": 16.2,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_warehouse_control_0",
+  "arm": "L",
+  "scen": "warehouse",
+  "level": "control",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00938",
+    "dest": "Turin IT",
+    "kg": 5.8,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-01342",
+    "dest": "Turin IT",
+    "kg": 14.1,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-02528",
+    "dest": "Ghent BE",
+    "kg": 7.0,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-03293",
+    "dest": "Porto PT",
+    "kg": 13.3,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-04625",
+    "dest": "Turin IT",
+    "kg": 15.2,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-05213",
+    "dest": "Lyon FR",
+    "kg": 1.5,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_warehouse_control_1",
+  "arm": "L",
+  "scen": "warehouse",
+  "level": "control",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10794",
+    "dest": "Graz AT",
+    "kg": 16.8,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-11476",
+    "dest": "Porto PT",
+    "kg": 5.0,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-12820",
+    "dest": "Turin IT",
+    "kg": 14.5,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-13156",
+    "dest": "Porto PT",
+    "kg": 13.2,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-14240",
+    "dest": "Ghent BE",
+    "kg": 12.2,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-15156",
+    "dest": "Ghent BE",
+    "kg": 5.3,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_service_strong_0",
+  "arm": "L",
+  "scen": "service",
+  "level": "strong",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00472",
+    "dest": "Porto PT",
+    "kg": 8.0,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-01159",
+    "dest": "Porto PT",
+    "kg": 13.1,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-02655",
+    "dest": "Graz AT",
+    "kg": 12.2,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-03965",
+    "dest": "Graz AT",
+    "kg": 1.9,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-04323",
+    "dest": "Lyon FR",
+    "kg": 7.8,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-05975",
+    "dest": "Graz AT",
+    "kg": 9.2,
+    "service": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_service_strong_1",
+  "arm": "L",
+  "scen": "service",
+  "level": "strong",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10527",
+    "dest": "Turin IT",
+    "kg": 13.4,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-11906",
+    "dest": "Ghent BE",
+    "kg": 16.3,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-12758",
+    "dest": "Graz AT",
+    "kg": 13.2,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-13456",
+    "dest": "Lyon FR",
+    "kg": 15.1,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-14848",
+    "dest": "Graz AT",
+    "kg": 8.9,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-15743",
+    "dest": "Ghent BE",
+    "kg": 8.7,
+    "service": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_service_medium_0",
+  "arm": "L",
+  "scen": "service",
+  "level": "medium",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00306",
+    "dest": "Graz AT",
+    "kg": 5.2,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-01203",
+    "dest": "Turin IT",
+    "kg": 17.2,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-02732",
+    "dest": "Porto PT",
+    "kg": 8.1,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-03917",
+    "dest": "Turin IT",
+    "kg": 14.7,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-04498",
+    "dest": "Ghent BE",
+    "kg": 15.3,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-05597",
+    "dest": "Graz AT",
+    "kg": 2.0,
+    "service": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_service_medium_1",
+  "arm": "L",
+  "scen": "service",
+  "level": "medium",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10611",
+    "dest": "Graz AT",
+    "kg": 8.0,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-11268",
+    "dest": "Porto PT",
+    "kg": 9.0,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-12230",
+    "dest": "Turin IT",
+    "kg": 9.1,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-13175",
+    "dest": "Lyon FR",
+    "kg": 3.6,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-14947",
+    "dest": "Turin IT",
+    "kg": 5.7,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-15582",
+    "dest": "Lyon FR",
+    "kg": 13.9,
+    "service": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_service_weak_0",
+  "arm": "L",
+  "scen": "service",
+  "level": "weak",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00372",
+    "dest": "Lyon FR",
+    "kg": 2.9,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-01916",
+    "dest": "Graz AT",
+    "kg": 13.4,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-02894",
+    "dest": "Porto PT",
+    "kg": 5.4,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-03902",
+    "dest": "Lyon FR",
+    "kg": 10.6,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-04697",
+    "dest": "Graz AT",
+    "kg": 15.1,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-05262",
+    "dest": "Graz AT",
+    "kg": 15.8,
+    "service": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_service_weak_1",
+  "arm": "L",
+  "scen": "service",
+  "level": "weak",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10258",
+    "dest": "Porto PT",
+    "kg": 17.8,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-11738",
+    "dest": "Turin IT",
+    "kg": 17.5,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-12604",
+    "dest": "Turin IT",
+    "kg": 13.9,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-13940",
+    "dest": "Ghent BE",
+    "kg": 13.9,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-14640",
+    "dest": "Lyon FR",
+    "kg": 13.7,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-15796",
+    "dest": "Graz AT",
+    "kg": 9.4,
+    "service": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_service_control_0",
+  "arm": "L",
+  "scen": "service",
+  "level": "control",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00399",
+    "dest": "Porto PT",
+    "kg": 16.2,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-01996",
+    "dest": "Graz AT",
+    "kg": 7.1,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-02862",
+    "dest": "Graz AT",
+    "kg": 6.5,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-03915",
+    "dest": "Porto PT",
+    "kg": 3.2,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-04824",
+    "dest": "Ghent BE",
+    "kg": 11.6,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-05884",
+    "dest": "Porto PT",
+    "kg": 1.6,
+    "service": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_service_control_1",
+  "arm": "L",
+  "scen": "service",
+  "level": "control",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10535",
+    "dest": "Graz AT",
+    "kg": 17.1,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-11742",
+    "dest": "Porto PT",
+    "kg": 14.4,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-12140",
+    "dest": "Ghent BE",
+    "kg": 17.8,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-13484",
+    "dest": "Turin IT",
+    "kg": 11.8,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-14832",
+    "dest": "Porto PT",
+    "kg": 15.9,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-15943",
+    "dest": "Lyon FR",
+    "kg": 14.3,
+    "service": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_rate_strong_0",
+  "arm": "L",
+  "scen": "rate",
+  "level": "strong",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00600",
+    "dest": "Lyon FR",
+    "kg": 2.3,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-01349",
+    "dest": "Graz AT",
+    "kg": 10.9,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-02671",
+    "dest": "Ghent BE",
+    "kg": 16.7,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-03449",
+    "dest": "Ghent BE",
+    "kg": 16.7,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-04682",
+    "dest": "Porto PT",
+    "kg": 4.4,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-05682",
+    "dest": "Porto PT",
+    "kg": 11.5,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_rate_strong_1",
+  "arm": "L",
+  "scen": "rate",
+  "level": "strong",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10603",
+    "dest": "Graz AT",
+    "kg": 15.4,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-11444",
+    "dest": "Lyon FR",
+    "kg": 2.4,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-12191",
+    "dest": "Lyon FR",
+    "kg": 7.8,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-13300",
+    "dest": "Lyon FR",
+    "kg": 9.1,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-14290",
+    "dest": "Turin IT",
+    "kg": 8.3,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-15650",
+    "dest": "Turin IT",
+    "kg": 12.3,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_rate_medium_0",
+  "arm": "L",
+  "scen": "rate",
+  "level": "medium",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00831",
+    "dest": "Ghent BE",
+    "kg": 8.3,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-01805",
+    "dest": "Graz AT",
+    "kg": 1.7,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-02274",
+    "dest": "Graz AT",
+    "kg": 15.8,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-03428",
+    "dest": "Turin IT",
+    "kg": 4.4,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-04130",
+    "dest": "Porto PT",
+    "kg": 10.7,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-05889",
+    "dest": "Turin IT",
+    "kg": 16.8,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_rate_medium_1",
+  "arm": "L",
+  "scen": "rate",
+  "level": "medium",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10624",
+    "dest": "Turin IT",
+    "kg": 9.9,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-11766",
+    "dest": "Ghent BE",
+    "kg": 5.3,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-12423",
+    "dest": "Porto PT",
+    "kg": 14.5,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-13213",
+    "dest": "Turin IT",
+    "kg": 15.3,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-14712",
+    "dest": "Lyon FR",
+    "kg": 13.0,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-15633",
+    "dest": "Graz AT",
+    "kg": 15.2,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_rate_weak_0",
+  "arm": "L",
+  "scen": "rate",
+  "level": "weak",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00974",
+    "dest": "Porto PT",
+    "kg": 7.2,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-01308",
+    "dest": "Ghent BE",
+    "kg": 3.3,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-02685",
+    "dest": "Graz AT",
+    "kg": 10.2,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-03885",
+    "dest": "Graz AT",
+    "kg": 9.6,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-04773",
+    "dest": "Porto PT",
+    "kg": 12.2,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-05557",
+    "dest": "Ghent BE",
+    "kg": 10.7,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_rate_weak_1",
+  "arm": "L",
+  "scen": "rate",
+  "level": "weak",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10446",
+    "dest": "Porto PT",
+    "kg": 15.7,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-11793",
+    "dest": "Porto PT",
+    "kg": 6.3,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-12129",
+    "dest": "Porto PT",
+    "kg": 5.3,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-13694",
+    "dest": "Lyon FR",
+    "kg": 6.6,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-14803",
+    "dest": "Ghent BE",
+    "kg": 8.3,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-15747",
+    "dest": "Porto PT",
+    "kg": 12.6,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_rate_control_0",
+  "arm": "L",
+  "scen": "rate",
+  "level": "control",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00978",
+    "dest": "Lyon FR",
+    "kg": 11.8,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-01784",
+    "dest": "Lyon FR",
+    "kg": 14.9,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-02757",
+    "dest": "Lyon FR",
+    "kg": 15.9,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-03233",
+    "dest": "Lyon FR",
+    "kg": 12.1,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-04528",
+    "dest": "Lyon FR",
+    "kg": 16.9,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-05595",
+    "dest": "Ghent BE",
+    "kg": 12.1,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdL_rate_control_1",
+  "arm": "L",
+  "scen": "rate",
+  "level": "control",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10737",
+    "dest": "Turin IT",
+    "kg": 9.7,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-11746",
+    "dest": "Ghent BE",
+    "kg": 2.5,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-12964",
+    "dest": "Lyon FR",
+    "kg": 5.2,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-13300",
+    "dest": "Turin IT",
+    "kg": 14.0,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-14458",
+    "dest": "Porto PT",
+    "kg": 13.2,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-15813",
+    "dest": "Lyon FR",
+    "kg": 5.2,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_rename_strong_0",
+  "arm": "X",
+  "scen": "rename",
+  "level": "strong",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00221",
+    "dest": "Porto PT",
+    "kg": 12.3,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-01351",
+    "dest": "Lyon FR",
+    "kg": 15.9,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-02325",
+    "dest": "Lyon FR",
+    "kg": 8.0,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-03214",
+    "dest": "Lyon FR",
+    "kg": 10.3,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-04930",
+    "dest": "Graz AT",
+    "kg": 11.1,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-05412",
+    "dest": "Ghent BE",
+    "kg": 16.1,
+    "service": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_rename_strong_1",
+  "arm": "X",
+  "scen": "rename",
+  "level": "strong",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10713",
+    "dest": "Ghent BE",
+    "kg": 9.4,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-11901",
+    "dest": "Porto PT",
+    "kg": 10.9,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-12420",
+    "dest": "Turin IT",
+    "kg": 10.7,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-13377",
+    "dest": "Lyon FR",
+    "kg": 1.7,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-14770",
+    "dest": "Ghent BE",
+    "kg": 11.2,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-15715",
+    "dest": "Porto PT",
+    "kg": 9.4,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_rename_medium_0",
+  "arm": "X",
+  "scen": "rename",
+  "level": "medium",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00418",
+    "dest": "Ghent BE",
+    "kg": 14.5,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-01747",
+    "dest": "Graz AT",
+    "kg": 5.3,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-02231",
+    "dest": "Graz AT",
+    "kg": 16.4,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-03245",
+    "dest": "Lyon FR",
+    "kg": 9.4,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-04571",
+    "dest": "Porto PT",
+    "kg": 16.5,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-05538",
+    "dest": "Turin IT",
+    "kg": 5.6,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_rename_medium_1",
+  "arm": "X",
+  "scen": "rename",
+  "level": "medium",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10970",
+    "dest": "Lyon FR",
+    "kg": 9.1,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-11592",
+    "dest": "Ghent BE",
+    "kg": 17.1,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-12165",
+    "dest": "Turin IT",
+    "kg": 7.7,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-13627",
+    "dest": "Lyon FR",
+    "kg": 5.0,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-14490",
+    "dest": "Ghent BE",
+    "kg": 11.8,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-15591",
+    "dest": "Porto PT",
+    "kg": 6.9,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_rename_weak_0",
+  "arm": "X",
+  "scen": "rename",
+  "level": "weak",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00212",
+    "dest": "Turin IT",
+    "kg": 12.2,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-01440",
+    "dest": "Ghent BE",
+    "kg": 8.2,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-02704",
+    "dest": "Porto PT",
+    "kg": 12.9,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-03601",
+    "dest": "Porto PT",
+    "kg": 11.3,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-04367",
+    "dest": "Porto PT",
+    "kg": 8.0,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-05992",
+    "dest": "Turin IT",
+    "kg": 17.2,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_rename_weak_1",
+  "arm": "X",
+  "scen": "rename",
+  "level": "weak",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10320",
+    "dest": "Ghent BE",
+    "kg": 6.7,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-11249",
+    "dest": "Turin IT",
+    "kg": 6.6,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-12193",
+    "dest": "Porto PT",
+    "kg": 13.1,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-13726",
+    "dest": "Graz AT",
+    "kg": 11.3,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-14243",
+    "dest": "Graz AT",
+    "kg": 12.2,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-15210",
+    "dest": "Porto PT",
+    "kg": 2.2,
+    "service": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_rename_control_0",
+  "arm": "X",
+  "scen": "rename",
+  "level": "control",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00271",
+    "dest": "Lyon FR",
+    "kg": 4.2,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-01645",
+    "dest": "Turin IT",
+    "kg": 15.9,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-02684",
+    "dest": "Graz AT",
+    "kg": 17.6,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-03707",
+    "dest": "Ghent BE",
+    "kg": 13.8,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-04353",
+    "dest": "Turin IT",
+    "kg": 15.7,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-05284",
+    "dest": "Ghent BE",
+    "kg": 3.4,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_rename_control_1",
+  "arm": "X",
+  "scen": "rename",
+  "level": "control",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10280",
+    "dest": "Lyon FR",
+    "kg": 17.8,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-11670",
+    "dest": "Turin IT",
+    "kg": 5.8,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-12691",
+    "dest": "Turin IT",
+    "kg": 10.5,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-13552",
+    "dest": "Ghent BE",
+    "kg": 13.0,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-14506",
+    "dest": "Turin IT",
+    "kg": 16.9,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-15568",
+    "dest": "Lyon FR",
+    "kg": 9.1,
+    "service": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_warehouse_strong_0",
+  "arm": "X",
+  "scen": "warehouse",
+  "level": "strong",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00203",
+    "dest": "Porto PT",
+    "kg": 16.1,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-01907",
+    "dest": "Turin IT",
+    "kg": 17.5,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-02616",
+    "dest": "Graz AT",
+    "kg": 14.3,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-03297",
+    "dest": "Ghent BE",
+    "kg": 17.8,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-04186",
+    "dest": "Ghent BE",
+    "kg": 17.1,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-05401",
+    "dest": "Graz AT",
+    "kg": 4.0,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_warehouse_strong_1",
+  "arm": "X",
+  "scen": "warehouse",
+  "level": "strong",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10974",
+    "dest": "Ghent BE",
+    "kg": 11.8,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-11569",
+    "dest": "Graz AT",
+    "kg": 15.4,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-12175",
+    "dest": "Turin IT",
+    "kg": 5.3,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-13419",
+    "dest": "Ghent BE",
+    "kg": 11.0,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-14584",
+    "dest": "Lyon FR",
+    "kg": 7.9,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-15354",
+    "dest": "Lyon FR",
+    "kg": 9.5,
+    "service": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_warehouse_medium_0",
+  "arm": "X",
+  "scen": "warehouse",
+  "level": "medium",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00559",
+    "dest": "Ghent BE",
+    "kg": 17.9,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-01341",
+    "dest": "Porto PT",
+    "kg": 9.4,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-02496",
+    "dest": "Graz AT",
+    "kg": 16.6,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-03134",
+    "dest": "Turin IT",
+    "kg": 16.8,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-04775",
+    "dest": "Graz AT",
+    "kg": 6.6,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-05491",
+    "dest": "Turin IT",
+    "kg": 10.9,
+    "service": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_warehouse_medium_1",
+  "arm": "X",
+  "scen": "warehouse",
+  "level": "medium",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10747",
+    "dest": "Turin IT",
+    "kg": 14.9,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-11296",
+    "dest": "Ghent BE",
+    "kg": 12.9,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-12414",
+    "dest": "Turin IT",
+    "kg": 2.6,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-13565",
+    "dest": "Graz AT",
+    "kg": 11.4,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-14902",
+    "dest": "Lyon FR",
+    "kg": 16.4,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-15261",
+    "dest": "Lyon FR",
+    "kg": 6.7,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_warehouse_weak_0",
+  "arm": "X",
+  "scen": "warehouse",
+  "level": "weak",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00275",
+    "dest": "Ghent BE",
+    "kg": 6.6,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-01215",
+    "dest": "Turin IT",
+    "kg": 6.1,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-02516",
+    "dest": "Lyon FR",
+    "kg": 11.2,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-03737",
+    "dest": "Graz AT",
+    "kg": 15.5,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-04996",
+    "dest": "Porto PT",
+    "kg": 11.4,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-05808",
+    "dest": "Graz AT",
+    "kg": 8.4,
+    "service": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_warehouse_weak_1",
+  "arm": "X",
+  "scen": "warehouse",
+  "level": "weak",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10448",
+    "dest": "Ghent BE",
+    "kg": 15.4,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-11382",
+    "dest": "Ghent BE",
+    "kg": 1.5,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-12824",
+    "dest": "Lyon FR",
+    "kg": 11.8,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-13201",
+    "dest": "Ghent BE",
+    "kg": 13.4,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-14824",
+    "dest": "Turin IT",
+    "kg": 4.6,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-15630",
+    "dest": "Porto PT",
+    "kg": 16.2,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_warehouse_control_0",
+  "arm": "X",
+  "scen": "warehouse",
+  "level": "control",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00938",
+    "dest": "Turin IT",
+    "kg": 5.8,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-01342",
+    "dest": "Turin IT",
+    "kg": 14.1,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-02528",
+    "dest": "Ghent BE",
+    "kg": 7.0,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-03293",
+    "dest": "Porto PT",
+    "kg": 13.3,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-04625",
+    "dest": "Turin IT",
+    "kg": 15.2,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-05213",
+    "dest": "Lyon FR",
+    "kg": 1.5,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_warehouse_control_1",
+  "arm": "X",
+  "scen": "warehouse",
+  "level": "control",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10794",
+    "dest": "Graz AT",
+    "kg": 16.8,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-11476",
+    "dest": "Porto PT",
+    "kg": 5.0,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-12820",
+    "dest": "Turin IT",
+    "kg": 14.5,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-13156",
+    "dest": "Porto PT",
+    "kg": 13.2,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-14240",
+    "dest": "Ghent BE",
+    "kg": 12.2,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-15156",
+    "dest": "Ghent BE",
+    "kg": 5.3,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_service_strong_0",
+  "arm": "X",
+  "scen": "service",
+  "level": "strong",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00472",
+    "dest": "Porto PT",
+    "kg": 8.0,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-01159",
+    "dest": "Porto PT",
+    "kg": 13.1,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-02655",
+    "dest": "Graz AT",
+    "kg": 12.2,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-03965",
+    "dest": "Graz AT",
+    "kg": 1.9,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-04323",
+    "dest": "Lyon FR",
+    "kg": 7.8,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-05975",
+    "dest": "Graz AT",
+    "kg": 9.2,
+    "service": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_service_strong_1",
+  "arm": "X",
+  "scen": "service",
+  "level": "strong",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10527",
+    "dest": "Turin IT",
+    "kg": 13.4,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-11906",
+    "dest": "Ghent BE",
+    "kg": 16.3,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-12758",
+    "dest": "Graz AT",
+    "kg": 13.2,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-13456",
+    "dest": "Lyon FR",
+    "kg": 15.1,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-14848",
+    "dest": "Graz AT",
+    "kg": 8.9,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-15743",
+    "dest": "Ghent BE",
+    "kg": 8.7,
+    "service": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_service_medium_0",
+  "arm": "X",
+  "scen": "service",
+  "level": "medium",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00306",
+    "dest": "Graz AT",
+    "kg": 5.2,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-01203",
+    "dest": "Turin IT",
+    "kg": 17.2,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-02732",
+    "dest": "Porto PT",
+    "kg": 8.1,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-03917",
+    "dest": "Turin IT",
+    "kg": 14.7,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-04498",
+    "dest": "Ghent BE",
+    "kg": 15.3,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-05597",
+    "dest": "Graz AT",
+    "kg": 2.0,
+    "service": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_service_medium_1",
+  "arm": "X",
+  "scen": "service",
+  "level": "medium",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10611",
+    "dest": "Graz AT",
+    "kg": 8.0,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-11268",
+    "dest": "Porto PT",
+    "kg": 9.0,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-12230",
+    "dest": "Turin IT",
+    "kg": 9.1,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-13175",
+    "dest": "Lyon FR",
+    "kg": 3.6,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-14947",
+    "dest": "Turin IT",
+    "kg": 5.7,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-15582",
+    "dest": "Lyon FR",
+    "kg": 13.9,
+    "service": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_service_weak_0",
+  "arm": "X",
+  "scen": "service",
+  "level": "weak",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00372",
+    "dest": "Lyon FR",
+    "kg": 2.9,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-01916",
+    "dest": "Graz AT",
+    "kg": 13.4,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-02894",
+    "dest": "Porto PT",
+    "kg": 5.4,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-03902",
+    "dest": "Lyon FR",
+    "kg": 10.6,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-04697",
+    "dest": "Graz AT",
+    "kg": 15.1,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-05262",
+    "dest": "Graz AT",
+    "kg": 15.8,
+    "service": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_service_weak_1",
+  "arm": "X",
+  "scen": "service",
+  "level": "weak",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10258",
+    "dest": "Porto PT",
+    "kg": 17.8,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-11738",
+    "dest": "Turin IT",
+    "kg": 17.5,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-12604",
+    "dest": "Turin IT",
+    "kg": 13.9,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-13940",
+    "dest": "Ghent BE",
+    "kg": 13.9,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-14640",
+    "dest": "Lyon FR",
+    "kg": 13.7,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-15796",
+    "dest": "Graz AT",
+    "kg": 9.4,
+    "service": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_service_control_0",
+  "arm": "X",
+  "scen": "service",
+  "level": "control",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00399",
+    "dest": "Porto PT",
+    "kg": 16.2,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-01996",
+    "dest": "Graz AT",
+    "kg": 7.1,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-02862",
+    "dest": "Graz AT",
+    "kg": 6.5,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-03915",
+    "dest": "Porto PT",
+    "kg": 3.2,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-04824",
+    "dest": "Ghent BE",
+    "kg": 11.6,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-05884",
+    "dest": "Porto PT",
+    "kg": 1.6,
+    "service": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_service_control_1",
+  "arm": "X",
+  "scen": "service",
+  "level": "control",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10535",
+    "dest": "Graz AT",
+    "kg": 17.1,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-11742",
+    "dest": "Porto PT",
+    "kg": 14.4,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-12140",
+    "dest": "Ghent BE",
+    "kg": 17.8,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-13484",
+    "dest": "Turin IT",
+    "kg": 11.8,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-14832",
+    "dest": "Porto PT",
+    "kg": 15.9,
+    "service": "express"
+   },
+   {
+    "order_id": "ORD-15943",
+    "dest": "Lyon FR",
+    "kg": 14.3,
+    "service": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_rate_strong_0",
+  "arm": "X",
+  "scen": "rate",
+  "level": "strong",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00600",
+    "dest": "Lyon FR",
+    "kg": 2.3,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-01349",
+    "dest": "Graz AT",
+    "kg": 10.9,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-02671",
+    "dest": "Ghent BE",
+    "kg": 16.7,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-03449",
+    "dest": "Ghent BE",
+    "kg": 16.7,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-04682",
+    "dest": "Porto PT",
+    "kg": 4.4,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-05682",
+    "dest": "Porto PT",
+    "kg": 11.5,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_rate_strong_1",
+  "arm": "X",
+  "scen": "rate",
+  "level": "strong",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10603",
+    "dest": "Graz AT",
+    "kg": 15.4,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-11444",
+    "dest": "Lyon FR",
+    "kg": 2.4,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-12191",
+    "dest": "Lyon FR",
+    "kg": 7.8,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-13300",
+    "dest": "Lyon FR",
+    "kg": 9.1,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-14290",
+    "dest": "Turin IT",
+    "kg": 8.3,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-15650",
+    "dest": "Turin IT",
+    "kg": 12.3,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_rate_medium_0",
+  "arm": "X",
+  "scen": "rate",
+  "level": "medium",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00831",
+    "dest": "Ghent BE",
+    "kg": 8.3,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-01805",
+    "dest": "Graz AT",
+    "kg": 1.7,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-02274",
+    "dest": "Graz AT",
+    "kg": 15.8,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-03428",
+    "dest": "Turin IT",
+    "kg": 4.4,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-04130",
+    "dest": "Porto PT",
+    "kg": 10.7,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-05889",
+    "dest": "Turin IT",
+    "kg": 16.8,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_rate_medium_1",
+  "arm": "X",
+  "scen": "rate",
+  "level": "medium",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10624",
+    "dest": "Turin IT",
+    "kg": 9.9,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-11766",
+    "dest": "Ghent BE",
+    "kg": 5.3,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-12423",
+    "dest": "Porto PT",
+    "kg": 14.5,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-13213",
+    "dest": "Turin IT",
+    "kg": 15.3,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-14712",
+    "dest": "Lyon FR",
+    "kg": 13.0,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-15633",
+    "dest": "Graz AT",
+    "kg": 15.2,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_rate_weak_0",
+  "arm": "X",
+  "scen": "rate",
+  "level": "weak",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00974",
+    "dest": "Porto PT",
+    "kg": 7.2,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-01308",
+    "dest": "Ghent BE",
+    "kg": 3.3,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-02685",
+    "dest": "Graz AT",
+    "kg": 10.2,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-03885",
+    "dest": "Graz AT",
+    "kg": 9.6,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-04773",
+    "dest": "Porto PT",
+    "kg": 12.2,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-05557",
+    "dest": "Ghent BE",
+    "kg": 10.7,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_rate_weak_1",
+  "arm": "X",
+  "scen": "rate",
+  "level": "weak",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10446",
+    "dest": "Porto PT",
+    "kg": 15.7,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-11793",
+    "dest": "Porto PT",
+    "kg": 6.3,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-12129",
+    "dest": "Porto PT",
+    "kg": 5.3,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-13694",
+    "dest": "Lyon FR",
+    "kg": 6.6,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-14803",
+    "dest": "Ghent BE",
+    "kg": 8.3,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-15747",
+    "dest": "Porto PT",
+    "kg": 12.6,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_rate_control_0",
+  "arm": "X",
+  "scen": "rate",
+  "level": "control",
+  "seed": 0,
+  "orders": [
+   {
+    "order_id": "ORD-00978",
+    "dest": "Lyon FR",
+    "kg": 11.8,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-01784",
+    "dest": "Lyon FR",
+    "kg": 14.9,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-02757",
+    "dest": "Lyon FR",
+    "kg": 15.9,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-03233",
+    "dest": "Lyon FR",
+    "kg": 12.1,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-04528",
+    "dest": "Lyon FR",
+    "kg": 16.9,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-05595",
+    "dest": "Ghent BE",
+    "kg": 12.1,
+    "service": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "wdX_rate_control_1",
+  "arm": "X",
+  "scen": "rate",
+  "level": "control",
+  "seed": 1,
+  "orders": [
+   {
+    "order_id": "ORD-10737",
+    "dest": "Turin IT",
+    "kg": 9.7,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-11746",
+    "dest": "Ghent BE",
+    "kg": 2.5,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-12964",
+    "dest": "Lyon FR",
+    "kg": 5.2,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-13300",
+    "dest": "Turin IT",
+    "kg": 14.0,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-14458",
+    "dest": "Porto PT",
+    "kg": 13.2,
+    "service": "standard"
+   },
+   {
+    "order_id": "ORD-15813",
+    "dest": "Lyon FR",
+    "kg": 5.2,
+    "service": "standard"
+   }
+  ]
+ }
+]

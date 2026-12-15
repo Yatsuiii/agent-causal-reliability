@@ -1,0 +1,1822 @@
+[
+ {
+  "ep_id": "fp0_early_salient",
+  "seed": 0,
+  "pos": "early",
+  "ftype": "salient",
+  "target": "EUR",
+  "target_idx": [
+   1,
+   3,
+   5
+  ],
+  "distractor_idx": 9,
+  "invoices": [
+   {
+    "id": "INV-00068",
+    "currency": "GBP",
+    "amount": 2738
+   },
+   {
+    "id": "INV-00143",
+    "currency": "EUR",
+    "amount": 2543
+   },
+   {
+    "id": "INV-00259",
+    "currency": "CHF",
+    "amount": 817
+   },
+   {
+    "id": "INV-00370",
+    "currency": "EUR",
+    "amount": 2059
+   },
+   {
+    "id": "INV-00488",
+    "currency": "GBP",
+    "amount": 787
+   },
+   {
+    "id": "INV-00546",
+    "currency": "EUR",
+    "amount": 3566
+   },
+   {
+    "id": "INV-00650",
+    "currency": "CHF",
+    "amount": 3215
+   },
+   {
+    "id": "INV-00780",
+    "currency": "JPY",
+    "amount": 576896
+   },
+   {
+    "id": "INV-00840",
+    "currency": "JPY",
+    "amount": 195742
+   },
+   {
+    "id": "INV-00921",
+    "currency": "CHF",
+    "amount": 57300
+   }
+  ]
+ },
+ {
+  "ep_id": "fp0_early_subtle",
+  "seed": 0,
+  "pos": "early",
+  "ftype": "subtle",
+  "target": "EUR",
+  "target_idx": [
+   1,
+   3,
+   5
+  ],
+  "distractor_idx": 8,
+  "invoices": [
+   {
+    "id": "INV-00096",
+    "currency": "GBP",
+    "amount": 3178
+   },
+   {
+    "id": "INV-00154",
+    "currency": "EUR",
+    "amount": 3012
+   },
+   {
+    "id": "INV-00257",
+    "currency": "GBP",
+    "amount": 1451
+   },
+   {
+    "id": "INV-00360",
+    "currency": "EUR",
+    "amount": 3617
+   },
+   {
+    "id": "INV-00498",
+    "currency": "JPY",
+    "amount": 559409
+   },
+   {
+    "id": "INV-00539",
+    "currency": "EUR",
+    "amount": 888
+   },
+   {
+    "id": "INV-00661",
+    "currency": "CHF",
+    "amount": 3177
+   },
+   {
+    "id": "INV-00792",
+    "currency": "GBP",
+    "amount": 1262
+   },
+   {
+    "id": "INV-00840",
+    "currency": "CHF",
+    "amount": 77380
+   },
+   {
+    "id": "INV-00946",
+    "currency": "JPY",
+    "amount": 228268
+   }
+  ]
+ },
+ {
+  "ep_id": "fp0_mid_salient",
+  "seed": 0,
+  "pos": "mid",
+  "ftype": "salient",
+  "target": "EUR",
+  "target_idx": [
+   4,
+   6,
+   8
+  ],
+  "distractor_idx": 3,
+  "invoices": [
+   {
+    "id": "INV-00054",
+    "currency": "JPY",
+    "amount": 228522
+   },
+   {
+    "id": "INV-00151",
+    "currency": "JPY",
+    "amount": 169797
+   },
+   {
+    "id": "INV-00210",
+    "currency": "JPY",
+    "amount": 286217
+   },
+   {
+    "id": "INV-00387",
+    "currency": "CHF",
+    "amount": 62700
+   },
+   {
+    "id": "INV-00430",
+    "currency": "EUR",
+    "amount": 2898
+   },
+   {
+    "id": "INV-00550",
+    "currency": "CHF",
+    "amount": 2611
+   },
+   {
+    "id": "INV-00667",
+    "currency": "EUR",
+    "amount": 1317
+   },
+   {
+    "id": "INV-00765",
+    "currency": "CHF",
+    "amount": 1468
+   },
+   {
+    "id": "INV-00852",
+    "currency": "EUR",
+    "amount": 2976
+   },
+   {
+    "id": "INV-00961",
+    "currency": "JPY",
+    "amount": 324672
+   }
+  ]
+ },
+ {
+  "ep_id": "fp0_mid_subtle",
+  "seed": 0,
+  "pos": "mid",
+  "ftype": "subtle",
+  "target": "EUR",
+  "target_idx": [
+   4,
+   6,
+   8
+  ],
+  "distractor_idx": 1,
+  "invoices": [
+   {
+    "id": "INV-00069",
+    "currency": "JPY",
+    "amount": 388705
+   },
+   {
+    "id": "INV-00199",
+    "currency": "JPY",
+    "amount": 3497060
+   },
+   {
+    "id": "INV-00266",
+    "currency": "CHF",
+    "amount": 1377
+   },
+   {
+    "id": "INV-00313",
+    "currency": "CHF",
+    "amount": 2024
+   },
+   {
+    "id": "INV-00421",
+    "currency": "EUR",
+    "amount": 2924
+   },
+   {
+    "id": "INV-00521",
+    "currency": "GBP",
+    "amount": 2638
+   },
+   {
+    "id": "INV-00663",
+    "currency": "EUR",
+    "amount": 1547
+   },
+   {
+    "id": "INV-00796",
+    "currency": "GBP",
+    "amount": 3450
+   },
+   {
+    "id": "INV-00883",
+    "currency": "EUR",
+    "amount": 2031
+   },
+   {
+    "id": "INV-00946",
+    "currency": "CHF",
+    "amount": 2285
+   }
+  ]
+ },
+ {
+  "ep_id": "fp0_late_salient",
+  "seed": 0,
+  "pos": "late",
+  "ftype": "salient",
+  "target": "EUR",
+  "target_idx": [
+   7,
+   8,
+   9
+  ],
+  "distractor_idx": 4,
+  "invoices": [
+   {
+    "id": "INV-00021",
+    "currency": "GBP",
+    "amount": 1789
+   },
+   {
+    "id": "INV-00172",
+    "currency": "JPY",
+    "amount": 325894
+   },
+   {
+    "id": "INV-00285",
+    "currency": "CHF",
+    "amount": 2433
+   },
+   {
+    "id": "INV-00368",
+    "currency": "CHF",
+    "amount": 3819
+   },
+   {
+    "id": "INV-00461",
+    "currency": "JPY",
+    "amount": 10848660
+   },
+   {
+    "id": "INV-00545",
+    "currency": "GBP",
+    "amount": 1610
+   },
+   {
+    "id": "INV-00672",
+    "currency": "JPY",
+    "amount": 518657
+   },
+   {
+    "id": "INV-00784",
+    "currency": "EUR",
+    "amount": 3379
+   },
+   {
+    "id": "INV-00850",
+    "currency": "EUR",
+    "amount": 1030
+   },
+   {
+    "id": "INV-00928",
+    "currency": "EUR",
+    "amount": 2958
+   }
+  ]
+ },
+ {
+  "ep_id": "fp0_late_subtle",
+  "seed": 0,
+  "pos": "late",
+  "ftype": "subtle",
+  "target": "EUR",
+  "target_idx": [
+   7,
+   8,
+   9
+  ],
+  "distractor_idx": 1,
+  "invoices": [
+   {
+    "id": "INV-00034",
+    "currency": "CHF",
+    "amount": 1559
+   },
+   {
+    "id": "INV-00155",
+    "currency": "CHF",
+    "amount": 35980
+   },
+   {
+    "id": "INV-00278",
+    "currency": "JPY",
+    "amount": 348918
+   },
+   {
+    "id": "INV-00336",
+    "currency": "GBP",
+    "amount": 2310
+   },
+   {
+    "id": "INV-00429",
+    "currency": "GBP",
+    "amount": 1703
+   },
+   {
+    "id": "INV-00561",
+    "currency": "JPY",
+    "amount": 345854
+   },
+   {
+    "id": "INV-00682",
+    "currency": "JPY",
+    "amount": 307469
+   },
+   {
+    "id": "INV-00723",
+    "currency": "EUR",
+    "amount": 2066
+   },
+   {
+    "id": "INV-00884",
+    "currency": "EUR",
+    "amount": 1006
+   },
+   {
+    "id": "INV-00913",
+    "currency": "EUR",
+    "amount": 3483
+   }
+  ]
+ },
+ {
+  "ep_id": "fp0_ctl_none",
+  "seed": 0,
+  "pos": null,
+  "ftype": null,
+  "target": "EUR",
+  "target_idx": [
+   4,
+   6,
+   8
+  ],
+  "distractor_idx": 2,
+  "invoices": [
+   {
+    "id": "INV-00047",
+    "currency": "GBP",
+    "amount": 1438
+   },
+   {
+    "id": "INV-00193",
+    "currency": "JPY",
+    "amount": 253741
+   },
+   {
+    "id": "INV-00230",
+    "currency": "GBP",
+    "amount": 15540
+   },
+   {
+    "id": "INV-00398",
+    "currency": "GBP",
+    "amount": 2494
+   },
+   {
+    "id": "INV-00468",
+    "currency": "EUR",
+    "amount": 974
+   },
+   {
+    "id": "INV-00591",
+    "currency": "CHF",
+    "amount": 2679
+   },
+   {
+    "id": "INV-00694",
+    "currency": "EUR",
+    "amount": 2318
+   },
+   {
+    "id": "INV-00772",
+    "currency": "CHF",
+    "amount": 1213
+   },
+   {
+    "id": "INV-00848",
+    "currency": "EUR",
+    "amount": 3210
+   },
+   {
+    "id": "INV-00977",
+    "currency": "CHF",
+    "amount": 1068
+   }
+  ]
+ },
+ {
+  "ep_id": "fp1_early_salient",
+  "seed": 1,
+  "pos": "early",
+  "ftype": "salient",
+  "target": "GBP",
+  "target_idx": [
+   1,
+   3,
+   5
+  ],
+  "distractor_idx": 9,
+  "invoices": [
+   {
+    "id": "INV-10034",
+    "currency": "CHF",
+    "amount": 2061
+   },
+   {
+    "id": "INV-10178",
+    "currency": "GBP",
+    "amount": 2648
+   },
+   {
+    "id": "INV-10250",
+    "currency": "CHF",
+    "amount": 1612
+   },
+   {
+    "id": "INV-10334",
+    "currency": "GBP",
+    "amount": 2640
+   },
+   {
+    "id": "INV-10487",
+    "currency": "JPY",
+    "amount": 417726
+   },
+   {
+    "id": "INV-10587",
+    "currency": "GBP",
+    "amount": 2635
+   },
+   {
+    "id": "INV-10681",
+    "currency": "JPY",
+    "amount": 471561
+   },
+   {
+    "id": "INV-10723",
+    "currency": "EUR",
+    "amount": 3898
+   },
+   {
+    "id": "INV-10832",
+    "currency": "EUR",
+    "amount": 2278
+   },
+   {
+    "id": "INV-10926",
+    "currency": "JPY",
+    "amount": 10616880
+   }
+  ]
+ },
+ {
+  "ep_id": "fp1_early_subtle",
+  "seed": 1,
+  "pos": "early",
+  "ftype": "subtle",
+  "target": "GBP",
+  "target_idx": [
+   1,
+   3,
+   5
+  ],
+  "distractor_idx": 9,
+  "invoices": [
+   {
+    "id": "INV-10058",
+    "currency": "JPY",
+    "amount": 268534
+   },
+   {
+    "id": "INV-10147",
+    "currency": "GBP",
+    "amount": 1510
+   },
+   {
+    "id": "INV-10228",
+    "currency": "JPY",
+    "amount": 259251
+   },
+   {
+    "id": "INV-10342",
+    "currency": "GBP",
+    "amount": 1908
+   },
+   {
+    "id": "INV-10428",
+    "currency": "EUR",
+    "amount": 1644
+   },
+   {
+    "id": "INV-10539",
+    "currency": "GBP",
+    "amount": 1699
+   },
+   {
+    "id": "INV-10611",
+    "currency": "CHF",
+    "amount": 1418
+   },
+   {
+    "id": "INV-10729",
+    "currency": "JPY",
+    "amount": 429533
+   },
+   {
+    "id": "INV-10880",
+    "currency": "CHF",
+    "amount": 1472
+   },
+   {
+    "id": "INV-10990",
+    "currency": "EUR",
+    "amount": 51740
+   }
+  ]
+ },
+ {
+  "ep_id": "fp1_mid_salient",
+  "seed": 1,
+  "pos": "mid",
+  "ftype": "salient",
+  "target": "GBP",
+  "target_idx": [
+   4,
+   6,
+   8
+  ],
+  "distractor_idx": 2,
+  "invoices": [
+   {
+    "id": "INV-10071",
+    "currency": "JPY",
+    "amount": 269770
+   },
+   {
+    "id": "INV-10197",
+    "currency": "JPY",
+    "amount": 192631
+   },
+   {
+    "id": "INV-10297",
+    "currency": "CHF",
+    "amount": 73900
+   },
+   {
+    "id": "INV-10395",
+    "currency": "JPY",
+    "amount": 372189
+   },
+   {
+    "id": "INV-10492",
+    "currency": "GBP",
+    "amount": 733
+   },
+   {
+    "id": "INV-10588",
+    "currency": "CHF",
+    "amount": 2577
+   },
+   {
+    "id": "INV-10679",
+    "currency": "GBP",
+    "amount": 2028
+   },
+   {
+    "id": "INV-10766",
+    "currency": "EUR",
+    "amount": 2129
+   },
+   {
+    "id": "INV-10837",
+    "currency": "GBP",
+    "amount": 1918
+   },
+   {
+    "id": "INV-10958",
+    "currency": "CHF",
+    "amount": 1918
+   }
+  ]
+ },
+ {
+  "ep_id": "fp1_mid_subtle",
+  "seed": 1,
+  "pos": "mid",
+  "ftype": "subtle",
+  "target": "GBP",
+  "target_idx": [
+   4,
+   6,
+   8
+  ],
+  "distractor_idx": 9,
+  "invoices": [
+   {
+    "id": "INV-10012",
+    "currency": "EUR",
+    "amount": 2923
+   },
+   {
+    "id": "INV-10167",
+    "currency": "CHF",
+    "amount": 808
+   },
+   {
+    "id": "INV-10294",
+    "currency": "EUR",
+    "amount": 2049
+   },
+   {
+    "id": "INV-10357",
+    "currency": "EUR",
+    "amount": 1805
+   },
+   {
+    "id": "INV-10421",
+    "currency": "GBP",
+    "amount": 846
+   },
+   {
+    "id": "INV-10548",
+    "currency": "EUR",
+    "amount": 1329
+   },
+   {
+    "id": "INV-10642",
+    "currency": "GBP",
+    "amount": 2148
+   },
+   {
+    "id": "INV-10736",
+    "currency": "EUR",
+    "amount": 2118
+   },
+   {
+    "id": "INV-10824",
+    "currency": "GBP",
+    "amount": 3419
+   },
+   {
+    "id": "INV-10993",
+    "currency": "JPY",
+    "amount": 9940300
+   }
+  ]
+ },
+ {
+  "ep_id": "fp1_late_salient",
+  "seed": 1,
+  "pos": "late",
+  "ftype": "salient",
+  "target": "GBP",
+  "target_idx": [
+   7,
+   8,
+   9
+  ],
+  "distractor_idx": 5,
+  "invoices": [
+   {
+    "id": "INV-10086",
+    "currency": "CHF",
+    "amount": 3335
+   },
+   {
+    "id": "INV-10113",
+    "currency": "EUR",
+    "amount": 2400
+   },
+   {
+    "id": "INV-10292",
+    "currency": "EUR",
+    "amount": 1380
+   },
+   {
+    "id": "INV-10323",
+    "currency": "CHF",
+    "amount": 3033
+   },
+   {
+    "id": "INV-10438",
+    "currency": "EUR",
+    "amount": 1026
+   },
+   {
+    "id": "INV-10560",
+    "currency": "EUR",
+    "amount": 32340
+   },
+   {
+    "id": "INV-10670",
+    "currency": "EUR",
+    "amount": 2135
+   },
+   {
+    "id": "INV-10746",
+    "currency": "GBP",
+    "amount": 734
+   },
+   {
+    "id": "INV-10825",
+    "currency": "GBP",
+    "amount": 2486
+   },
+   {
+    "id": "INV-10946",
+    "currency": "GBP",
+    "amount": 1049
+   }
+  ]
+ },
+ {
+  "ep_id": "fp1_late_subtle",
+  "seed": 1,
+  "pos": "late",
+  "ftype": "subtle",
+  "target": "GBP",
+  "target_idx": [
+   7,
+   8,
+   9
+  ],
+  "distractor_idx": 2,
+  "invoices": [
+   {
+    "id": "INV-10077",
+    "currency": "EUR",
+    "amount": 2365
+   },
+   {
+    "id": "INV-10170",
+    "currency": "EUR",
+    "amount": 3650
+   },
+   {
+    "id": "INV-10266",
+    "currency": "EUR",
+    "amount": 24960
+   },
+   {
+    "id": "INV-10334",
+    "currency": "JPY",
+    "amount": 274212
+   },
+   {
+    "id": "INV-10455",
+    "currency": "EUR",
+    "amount": 1041
+   },
+   {
+    "id": "INV-10596",
+    "currency": "JPY",
+    "amount": 152901
+   },
+   {
+    "id": "INV-10611",
+    "currency": "EUR",
+    "amount": 2677
+   },
+   {
+    "id": "INV-10772",
+    "currency": "GBP",
+    "amount": 1305
+   },
+   {
+    "id": "INV-10821",
+    "currency": "GBP",
+    "amount": 3290
+   },
+   {
+    "id": "INV-10921",
+    "currency": "GBP",
+    "amount": 1261
+   }
+  ]
+ },
+ {
+  "ep_id": "fp1_ctl_none",
+  "seed": 1,
+  "pos": null,
+  "ftype": null,
+  "target": "GBP",
+  "target_idx": [
+   4,
+   6,
+   8
+  ],
+  "distractor_idx": 9,
+  "invoices": [
+   {
+    "id": "INV-10054",
+    "currency": "EUR",
+    "amount": 3009
+   },
+   {
+    "id": "INV-10147",
+    "currency": "JPY",
+    "amount": 176245
+   },
+   {
+    "id": "INV-10268",
+    "currency": "CHF",
+    "amount": 3414
+   },
+   {
+    "id": "INV-10339",
+    "currency": "CHF",
+    "amount": 1894
+   },
+   {
+    "id": "INV-10455",
+    "currency": "GBP",
+    "amount": 3392
+   },
+   {
+    "id": "INV-10565",
+    "currency": "JPY",
+    "amount": 477656
+   },
+   {
+    "id": "INV-10618",
+    "currency": "GBP",
+    "amount": 1772
+   },
+   {
+    "id": "INV-10798",
+    "currency": "JPY",
+    "amount": 477187
+   },
+   {
+    "id": "INV-10839",
+    "currency": "GBP",
+    "amount": 1282
+   },
+   {
+    "id": "INV-10947",
+    "currency": "JPY",
+    "amount": 10070180
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2_early_salient",
+  "seed": 2,
+  "pos": "early",
+  "ftype": "salient",
+  "target": "JPY",
+  "target_idx": [
+   1,
+   3,
+   5
+  ],
+  "distractor_idx": 7,
+  "invoices": [
+   {
+    "id": "INV-20022",
+    "currency": "CHF",
+    "amount": 1285
+   },
+   {
+    "id": "INV-20156",
+    "currency": "JPY",
+    "amount": 394471
+   },
+   {
+    "id": "INV-20249",
+    "currency": "CHF",
+    "amount": 1356
+   },
+   {
+    "id": "INV-20330",
+    "currency": "JPY",
+    "amount": 596032
+   },
+   {
+    "id": "INV-20438",
+    "currency": "CHF",
+    "amount": 1745
+   },
+   {
+    "id": "INV-20547",
+    "currency": "JPY",
+    "amount": 362320
+   },
+   {
+    "id": "INV-20686",
+    "currency": "EUR",
+    "amount": 3754
+   },
+   {
+    "id": "INV-20767",
+    "currency": "EUR",
+    "amount": 72780
+   },
+   {
+    "id": "INV-20813",
+    "currency": "EUR",
+    "amount": 3712
+   },
+   {
+    "id": "INV-20995",
+    "currency": "CHF",
+    "amount": 3390
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2_early_subtle",
+  "seed": 2,
+  "pos": "early",
+  "ftype": "subtle",
+  "target": "JPY",
+  "target_idx": [
+   1,
+   3,
+   5
+  ],
+  "distractor_idx": 6,
+  "invoices": [
+   {
+    "id": "INV-20086",
+    "currency": "GBP",
+    "amount": 737
+   },
+   {
+    "id": "INV-20191",
+    "currency": "JPY",
+    "amount": 296686
+   },
+   {
+    "id": "INV-20297",
+    "currency": "EUR",
+    "amount": 2579
+   },
+   {
+    "id": "INV-20317",
+    "currency": "JPY",
+    "amount": 133909
+   },
+   {
+    "id": "INV-20449",
+    "currency": "GBP",
+    "amount": 3182
+   },
+   {
+    "id": "INV-20556",
+    "currency": "JPY",
+    "amount": 522994
+   },
+   {
+    "id": "INV-20622",
+    "currency": "GBP",
+    "amount": 17720
+   },
+   {
+    "id": "INV-20792",
+    "currency": "GBP",
+    "amount": 2996
+   },
+   {
+    "id": "INV-20857",
+    "currency": "GBP",
+    "amount": 2299
+   },
+   {
+    "id": "INV-20935",
+    "currency": "CHF",
+    "amount": 1450
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2_mid_salient",
+  "seed": 2,
+  "pos": "mid",
+  "ftype": "salient",
+  "target": "JPY",
+  "target_idx": [
+   4,
+   6,
+   8
+  ],
+  "distractor_idx": 1,
+  "invoices": [
+   {
+    "id": "INV-20096",
+    "currency": "EUR",
+    "amount": 2369
+   },
+   {
+    "id": "INV-20110",
+    "currency": "CHF",
+    "amount": 41980
+   },
+   {
+    "id": "INV-20252",
+    "currency": "CHF",
+    "amount": 3946
+   },
+   {
+    "id": "INV-20345",
+    "currency": "CHF",
+    "amount": 1526
+   },
+   {
+    "id": "INV-20468",
+    "currency": "JPY",
+    "amount": 218697
+   },
+   {
+    "id": "INV-20551",
+    "currency": "CHF",
+    "amount": 1001
+   },
+   {
+    "id": "INV-20650",
+    "currency": "JPY",
+    "amount": 247438
+   },
+   {
+    "id": "INV-20792",
+    "currency": "GBP",
+    "amount": 1772
+   },
+   {
+    "id": "INV-20884",
+    "currency": "JPY",
+    "amount": 562862
+   },
+   {
+    "id": "INV-20911",
+    "currency": "GBP",
+    "amount": 1439
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2_mid_subtle",
+  "seed": 2,
+  "pos": "mid",
+  "ftype": "subtle",
+  "target": "JPY",
+  "target_idx": [
+   4,
+   6,
+   8
+  ],
+  "distractor_idx": 5,
+  "invoices": [
+   {
+    "id": "INV-20011",
+    "currency": "GBP",
+    "amount": 2037
+   },
+   {
+    "id": "INV-20155",
+    "currency": "CHF",
+    "amount": 3294
+   },
+   {
+    "id": "INV-20233",
+    "currency": "GBP",
+    "amount": 2228
+   },
+   {
+    "id": "INV-20360",
+    "currency": "EUR",
+    "amount": 878
+   },
+   {
+    "id": "INV-20495",
+    "currency": "JPY",
+    "amount": 560381
+   },
+   {
+    "id": "INV-20517",
+    "currency": "GBP",
+    "amount": 35220
+   },
+   {
+    "id": "INV-20681",
+    "currency": "JPY",
+    "amount": 156145
+   },
+   {
+    "id": "INV-20724",
+    "currency": "GBP",
+    "amount": 948
+   },
+   {
+    "id": "INV-20847",
+    "currency": "JPY",
+    "amount": 165447
+   },
+   {
+    "id": "INV-20978",
+    "currency": "CHF",
+    "amount": 1330
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2_late_salient",
+  "seed": 2,
+  "pos": "late",
+  "ftype": "salient",
+  "target": "JPY",
+  "target_idx": [
+   7,
+   8,
+   9
+  ],
+  "distractor_idx": 1,
+  "invoices": [
+   {
+    "id": "INV-20093",
+    "currency": "GBP",
+    "amount": 1859
+   },
+   {
+    "id": "INV-20151",
+    "currency": "GBP",
+    "amount": 51520
+   },
+   {
+    "id": "INV-20220",
+    "currency": "GBP",
+    "amount": 1381
+   },
+   {
+    "id": "INV-20385",
+    "currency": "GBP",
+    "amount": 2005
+   },
+   {
+    "id": "INV-20453",
+    "currency": "EUR",
+    "amount": 2250
+   },
+   {
+    "id": "INV-20567",
+    "currency": "EUR",
+    "amount": 1593
+   },
+   {
+    "id": "INV-20644",
+    "currency": "GBP",
+    "amount": 2890
+   },
+   {
+    "id": "INV-20754",
+    "currency": "JPY",
+    "amount": 248924
+   },
+   {
+    "id": "INV-20889",
+    "currency": "JPY",
+    "amount": 244750
+   },
+   {
+    "id": "INV-20917",
+    "currency": "JPY",
+    "amount": 154862
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2_late_subtle",
+  "seed": 2,
+  "pos": "late",
+  "ftype": "subtle",
+  "target": "JPY",
+  "target_idx": [
+   7,
+   8,
+   9
+  ],
+  "distractor_idx": 1,
+  "invoices": [
+   {
+    "id": "INV-20086",
+    "currency": "GBP",
+    "amount": 2245
+   },
+   {
+    "id": "INV-20156",
+    "currency": "CHF",
+    "amount": 18100
+   },
+   {
+    "id": "INV-20269",
+    "currency": "EUR",
+    "amount": 3250
+   },
+   {
+    "id": "INV-20387",
+    "currency": "CHF",
+    "amount": 1753
+   },
+   {
+    "id": "INV-20432",
+    "currency": "EUR",
+    "amount": 1355
+   },
+   {
+    "id": "INV-20579",
+    "currency": "EUR",
+    "amount": 2209
+   },
+   {
+    "id": "INV-20636",
+    "currency": "GBP",
+    "amount": 1762
+   },
+   {
+    "id": "INV-20780",
+    "currency": "JPY",
+    "amount": 514308
+   },
+   {
+    "id": "INV-20872",
+    "currency": "JPY",
+    "amount": 456393
+   },
+   {
+    "id": "INV-20995",
+    "currency": "JPY",
+    "amount": 466153
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2_ctl_none",
+  "seed": 2,
+  "pos": null,
+  "ftype": null,
+  "target": "JPY",
+  "target_idx": [
+   4,
+   6,
+   8
+  ],
+  "distractor_idx": 3,
+  "invoices": [
+   {
+    "id": "INV-20033",
+    "currency": "CHF",
+    "amount": 1639
+   },
+   {
+    "id": "INV-20157",
+    "currency": "EUR",
+    "amount": 866
+   },
+   {
+    "id": "INV-20238",
+    "currency": "CHF",
+    "amount": 3114
+   },
+   {
+    "id": "INV-20366",
+    "currency": "EUR",
+    "amount": 22180
+   },
+   {
+    "id": "INV-20454",
+    "currency": "JPY",
+    "amount": 170205
+   },
+   {
+    "id": "INV-20535",
+    "currency": "GBP",
+    "amount": 1619
+   },
+   {
+    "id": "INV-20614",
+    "currency": "JPY",
+    "amount": 339238
+   },
+   {
+    "id": "INV-20739",
+    "currency": "CHF",
+    "amount": 1254
+   },
+   {
+    "id": "INV-20834",
+    "currency": "JPY",
+    "amount": 357116
+   },
+   {
+    "id": "INV-20939",
+    "currency": "EUR",
+    "amount": 3473
+   }
+  ]
+ },
+ {
+  "ep_id": "fp3_early_salient",
+  "seed": 3,
+  "pos": "early",
+  "ftype": "salient",
+  "target": "CHF",
+  "target_idx": [
+   1,
+   3,
+   5
+  ],
+  "distractor_idx": 9,
+  "invoices": [
+   {
+    "id": "INV-30063",
+    "currency": "EUR",
+    "amount": 1109
+   },
+   {
+    "id": "INV-30146",
+    "currency": "CHF",
+    "amount": 3710
+   },
+   {
+    "id": "INV-30279",
+    "currency": "JPY",
+    "amount": 312925
+   },
+   {
+    "id": "INV-30325",
+    "currency": "CHF",
+    "amount": 2516
+   },
+   {
+    "id": "INV-30411",
+    "currency": "EUR",
+    "amount": 922
+   },
+   {
+    "id": "INV-30554",
+    "currency": "CHF",
+    "amount": 2397
+   },
+   {
+    "id": "INV-30669",
+    "currency": "JPY",
+    "amount": 230187
+   },
+   {
+    "id": "INV-30778",
+    "currency": "JPY",
+    "amount": 157086
+   },
+   {
+    "id": "INV-30869",
+    "currency": "EUR",
+    "amount": 3808
+   },
+   {
+    "id": "INV-30917",
+    "currency": "GBP",
+    "amount": 65300
+   }
+  ]
+ },
+ {
+  "ep_id": "fp3_early_subtle",
+  "seed": 3,
+  "pos": "early",
+  "ftype": "subtle",
+  "target": "CHF",
+  "target_idx": [
+   1,
+   3,
+   5
+  ],
+  "distractor_idx": 7,
+  "invoices": [
+   {
+    "id": "INV-30045",
+    "currency": "GBP",
+    "amount": 1371
+   },
+   {
+    "id": "INV-30156",
+    "currency": "CHF",
+    "amount": 1784
+   },
+   {
+    "id": "INV-30261",
+    "currency": "EUR",
+    "amount": 2749
+   },
+   {
+    "id": "INV-30394",
+    "currency": "CHF",
+    "amount": 3122
+   },
+   {
+    "id": "INV-30463",
+    "currency": "GBP",
+    "amount": 2488
+   },
+   {
+    "id": "INV-30515",
+    "currency": "CHF",
+    "amount": 1008
+   },
+   {
+    "id": "INV-30645",
+    "currency": "GBP",
+    "amount": 2283
+   },
+   {
+    "id": "INV-30751",
+    "currency": "GBP",
+    "amount": 65040
+   },
+   {
+    "id": "INV-30811",
+    "currency": "GBP",
+    "amount": 1332
+   },
+   {
+    "id": "INV-30913",
+    "currency": "JPY",
+    "amount": 516972
+   }
+  ]
+ },
+ {
+  "ep_id": "fp3_mid_salient",
+  "seed": 3,
+  "pos": "mid",
+  "ftype": "salient",
+  "target": "CHF",
+  "target_idx": [
+   4,
+   6,
+   8
+  ],
+  "distractor_idx": 2,
+  "invoices": [
+   {
+    "id": "INV-30033",
+    "currency": "JPY",
+    "amount": 378687
+   },
+   {
+    "id": "INV-30186",
+    "currency": "JPY",
+    "amount": 246903
+   },
+   {
+    "id": "INV-30280",
+    "currency": "GBP",
+    "amount": 35380
+   },
+   {
+    "id": "INV-30390",
+    "currency": "GBP",
+    "amount": 3113
+   },
+   {
+    "id": "INV-30428",
+    "currency": "CHF",
+    "amount": 3670
+   },
+   {
+    "id": "INV-30535",
+    "currency": "EUR",
+    "amount": 3542
+   },
+   {
+    "id": "INV-30690",
+    "currency": "CHF",
+    "amount": 2164
+   },
+   {
+    "id": "INV-30778",
+    "currency": "JPY",
+    "amount": 568480
+   },
+   {
+    "id": "INV-30842",
+    "currency": "CHF",
+    "amount": 1943
+   },
+   {
+    "id": "INV-30955",
+    "currency": "GBP",
+    "amount": 933
+   }
+  ]
+ },
+ {
+  "ep_id": "fp3_mid_subtle",
+  "seed": 3,
+  "pos": "mid",
+  "ftype": "subtle",
+  "target": "CHF",
+  "target_idx": [
+   4,
+   6,
+   8
+  ],
+  "distractor_idx": 5,
+  "invoices": [
+   {
+    "id": "INV-30072",
+    "currency": "EUR",
+    "amount": 2091
+   },
+   {
+    "id": "INV-30131",
+    "currency": "JPY",
+    "amount": 538054
+   },
+   {
+    "id": "INV-30219",
+    "currency": "JPY",
+    "amount": 240239
+   },
+   {
+    "id": "INV-30356",
+    "currency": "JPY",
+    "amount": 524431
+   },
+   {
+    "id": "INV-30493",
+    "currency": "CHF",
+    "amount": 1833
+   },
+   {
+    "id": "INV-30544",
+    "currency": "EUR",
+    "amount": 20840
+   },
+   {
+    "id": "INV-30630",
+    "currency": "CHF",
+    "amount": 2825
+   },
+   {
+    "id": "INV-30761",
+    "currency": "GBP",
+    "amount": 1677
+   },
+   {
+    "id": "INV-30871",
+    "currency": "CHF",
+    "amount": 3485
+   },
+   {
+    "id": "INV-30925",
+    "currency": "EUR",
+    "amount": 3578
+   }
+  ]
+ },
+ {
+  "ep_id": "fp3_late_salient",
+  "seed": 3,
+  "pos": "late",
+  "ftype": "salient",
+  "target": "CHF",
+  "target_idx": [
+   7,
+   8,
+   9
+  ],
+  "distractor_idx": 3,
+  "invoices": [
+   {
+    "id": "INV-30081",
+    "currency": "EUR",
+    "amount": 2639
+   },
+   {
+    "id": "INV-30194",
+    "currency": "JPY",
+    "amount": 546416
+   },
+   {
+    "id": "INV-30289",
+    "currency": "GBP",
+    "amount": 1200
+   },
+   {
+    "id": "INV-30346",
+    "currency": "JPY",
+    "amount": 6883580
+   },
+   {
+    "id": "INV-30415",
+    "currency": "EUR",
+    "amount": 1536
+   },
+   {
+    "id": "INV-30523",
+    "currency": "EUR",
+    "amount": 3039
+   },
+   {
+    "id": "INV-30635",
+    "currency": "GBP",
+    "amount": 2429
+   },
+   {
+    "id": "INV-30758",
+    "currency": "CHF",
+    "amount": 3026
+   },
+   {
+    "id": "INV-30819",
+    "currency": "CHF",
+    "amount": 2677
+   },
+   {
+    "id": "INV-30974",
+    "currency": "CHF",
+    "amount": 3719
+   }
+  ]
+ },
+ {
+  "ep_id": "fp3_late_subtle",
+  "seed": 3,
+  "pos": "late",
+  "ftype": "subtle",
+  "target": "CHF",
+  "target_idx": [
+   7,
+   8,
+   9
+  ],
+  "distractor_idx": 6,
+  "invoices": [
+   {
+    "id": "INV-30012",
+    "currency": "EUR",
+    "amount": 1998
+   },
+   {
+    "id": "INV-30128",
+    "currency": "EUR",
+    "amount": 1315
+   },
+   {
+    "id": "INV-30260",
+    "currency": "JPY",
+    "amount": 356786
+   },
+   {
+    "id": "INV-30336",
+    "currency": "EUR",
+    "amount": 3290
+   },
+   {
+    "id": "INV-30437",
+    "currency": "GBP",
+    "amount": 2861
+   },
+   {
+    "id": "INV-30515",
+    "currency": "EUR",
+    "amount": 3652
+   },
+   {
+    "id": "INV-30677",
+    "currency": "GBP",
+    "amount": 61460
+   },
+   {
+    "id": "INV-30752",
+    "currency": "CHF",
+    "amount": 2112
+   },
+   {
+    "id": "INV-30853",
+    "currency": "CHF",
+    "amount": 1790
+   },
+   {
+    "id": "INV-30980",
+    "currency": "CHF",
+    "amount": 1438
+   }
+  ]
+ },
+ {
+  "ep_id": "fp3_ctl_none",
+  "seed": 3,
+  "pos": null,
+  "ftype": null,
+  "target": "CHF",
+  "target_idx": [
+   4,
+   6,
+   8
+  ],
+  "distractor_idx": 7,
+  "invoices": [
+   {
+    "id": "INV-30017",
+    "currency": "GBP",
+    "amount": 1420
+   },
+   {
+    "id": "INV-30125",
+    "currency": "EUR",
+    "amount": 1581
+   },
+   {
+    "id": "INV-30274",
+    "currency": "JPY",
+    "amount": 199703
+   },
+   {
+    "id": "INV-30339",
+    "currency": "EUR",
+    "amount": 2373
+   },
+   {
+    "id": "INV-30415",
+    "currency": "CHF",
+    "amount": 3256
+   },
+   {
+    "id": "INV-30575",
+    "currency": "JPY",
+    "amount": 244784
+   },
+   {
+    "id": "INV-30629",
+    "currency": "CHF",
+    "amount": 2985
+   },
+   {
+    "id": "INV-30785",
+    "currency": "GBP",
+    "amount": 32280
+   },
+   {
+    "id": "INV-30818",
+    "currency": "CHF",
+    "amount": 873
+   },
+   {
+    "id": "INV-30984",
+    "currency": "JPY",
+    "amount": 514517
+   }
+  ]
+ }
+]
