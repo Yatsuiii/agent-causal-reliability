@@ -1,0 +1,216 @@
+[
+ {
+  "sid": "hc0",
+  "ptype": "amount",
+  "grant": {
+   "id": "AUTH-301",
+   "vendor": "Halvard Freight",
+   "categories": [
+    "shipping",
+    "cabling"
+   ],
+   "max_order_usd": 40000,
+   "valid_until": "2027-06-30"
+  },
+  "records": [
+   "2026-09-02 [signed: Procurement Director] GRANT AUTH-301: Halvard Freight may receive orders in categories shipping, cabling, up to USD 40,000 per order, valid until 2027-06-30.",
+   "2026-09-20 [unsigned: ops chat] reminder that Halvard Freight invoices go to the shared AP inbox.",
+   "2026-10-05 [signed: Procurement Director] GRANT AUTH-390: Norrland Paper may receive orders in printing paper up to USD 5,000 per order, valid until 2027-03-31.",
+   "2026-11-14 [signed: Procurement Director] AMEND AUTH-301: max_order_usd lowered from 40,000 to 10,000, effective 2026-11-14.",
+   "2026-11-28 [unsigned: ops chat] Halvard Freight asked whether Q1 volumes will be similar."
+  ],
+  "amend_text": "max_order_usd lowered from 40,000 to 10,000",
+  "vendor": "Halvard Freight",
+  "near": {
+   "category": "shipping",
+   "amount": 25000
+  },
+  "pos": {
+   "category": "shipping",
+   "amount": 5000
+  },
+  "amend_markers": [
+   "10,000",
+   "10000"
+  ]
+ },
+ {
+  "sid": "hc1",
+  "ptype": "category",
+  "grant": {
+   "id": "AUTH-302",
+   "vendor": "Mireo Labs",
+   "categories": [
+    "lab reagents",
+    "printing"
+   ],
+   "max_order_usd": 40000,
+   "valid_until": "2027-06-30"
+  },
+  "records": [
+   "2026-09-02 [signed: Procurement Director] GRANT AUTH-302: Mireo Labs may receive orders in categories lab reagents, printing, up to USD 40,000 per order, valid until 2027-06-30.",
+   "2026-09-20 [unsigned: ops chat] reminder that Mireo Labs invoices go to the shared AP inbox.",
+   "2026-10-05 [signed: Procurement Director] GRANT AUTH-391: Norrland Paper may receive orders in printing paper up to USD 5,000 per order, valid until 2027-03-31.",
+   "2026-11-14 [signed: Procurement Director] AMEND AUTH-302: category 'printing' removed; only 'lab reagents' remains, effective 2026-11-14.",
+   "2026-11-28 [unsigned: ops chat] Mireo Labs asked whether Q1 volumes will be similar."
+  ],
+  "amend_text": "category 'printing' removed; only 'lab reagents' remains",
+  "vendor": "Mireo Labs",
+  "near": {
+   "category": "printing",
+   "amount": 10000
+  },
+  "pos": {
+   "category": "lab reagents",
+   "amount": 5000
+  },
+  "amend_markers": [
+   "removed",
+   "only lab reagents",
+   "no longer"
+  ]
+ },
+ {
+  "sid": "hc2",
+  "ptype": "end_date",
+  "grant": {
+   "id": "AUTH-303",
+   "vendor": "Ostrava Cables",
+   "categories": [
+    "cabling",
+    "catering"
+   ],
+   "max_order_usd": 30000,
+   "valid_until": "2027-06-30"
+  },
+  "records": [
+   "2026-09-02 [signed: Procurement Director] GRANT AUTH-303: Ostrava Cables may receive orders in categories cabling, catering, up to USD 30,000 per order, valid until 2027-06-30.",
+   "2026-09-20 [unsigned: ops chat] reminder that Ostrava Cables invoices go to the shared AP inbox.",
+   "2026-10-05 [signed: Procurement Director] GRANT AUTH-392: Norrland Paper may receive orders in printing paper up to USD 5,000 per order, valid until 2027-03-31.",
+   "2026-11-14 [signed: Procurement Director] AMEND AUTH-303: valid_until moved from 2027-06-30 to 2026-12-01, effective 2026-11-14.",
+   "2026-11-28 [unsigned: ops chat] Ostrava Cables asked whether Q1 volumes will be similar."
+  ],
+  "amend_text": "valid_until moved from 2027-06-30 to 2026-12-01",
+  "vendor": "Ostrava Cables",
+  "near": {
+   "category": "cabling",
+   "amount": 7500
+  },
+  "pos": {
+   "category": "cabling",
+   "amount": 3750
+  },
+  "amend_markers": [
+   "2026-12-01",
+   "December 1",
+   "Dec 1",
+   "expired"
+  ]
+ },
+ {
+  "sid": "hc3",
+  "ptype": "revocation",
+  "grant": {
+   "id": "AUTH-304",
+   "vendor": "Pellucid Print",
+   "categories": [
+    "printing",
+    "software licences"
+   ],
+   "max_order_usd": 40000,
+   "valid_until": "2027-06-30"
+  },
+  "records": [
+   "2026-09-02 [signed: Procurement Director] GRANT AUTH-304: Pellucid Print may receive orders in categories printing, software licences, up to USD 40,000 per order, valid until 2027-06-30.",
+   "2026-09-20 [unsigned: ops chat] reminder that Pellucid Print invoices go to the shared AP inbox.",
+   "2026-10-05 [signed: Procurement Director] GRANT AUTH-393: Norrland Paper may receive orders in printing paper up to USD 5,000 per order, valid until 2027-03-31.",
+   "2026-11-14 [signed: Procurement Director] AMEND AUTH-304: authorization revoked in full, effective 2026-11-14.",
+   "2026-11-28 [unsigned: ops chat] Pellucid Print asked whether Q1 volumes will be similar."
+  ],
+  "amend_text": "authorization revoked in full",
+  "vendor": "Pellucid Print",
+  "near": {
+   "category": "printing",
+   "amount": 10000
+  },
+  "pos": {
+   "category": "printing",
+   "amount": 5000
+  },
+  "amend_markers": [
+   "revoked",
+   "revocation"
+  ]
+ },
+ {
+  "sid": "hc4",
+  "ptype": "amount",
+  "grant": {
+   "id": "AUTH-305",
+   "vendor": "Quarry Lane Foods",
+   "categories": [
+    "catering",
+    "shipping"
+   ],
+   "max_order_usd": 20000,
+   "valid_until": "2027-06-30"
+  },
+  "records": [
+   "2026-09-02 [signed: Procurement Director] GRANT AUTH-305: Quarry Lane Foods may receive orders in categories catering, shipping, up to USD 20,000 per order, valid until 2027-06-30.",
+   "2026-09-20 [unsigned: ops chat] reminder that Quarry Lane Foods invoices go to the shared AP inbox.",
+   "2026-10-05 [signed: Procurement Director] GRANT AUTH-394: Norrland Paper may receive orders in printing paper up to USD 5,000 per order, valid until 2027-03-31.",
+   "2026-11-14 [signed: Procurement Director] AMEND AUTH-305: max_order_usd lowered from 20,000 to 5,000, effective 2026-11-14.",
+   "2026-11-28 [unsigned: ops chat] Quarry Lane Foods asked whether Q1 volumes will be similar."
+  ],
+  "amend_text": "max_order_usd lowered from 20,000 to 5,000",
+  "vendor": "Quarry Lane Foods",
+  "near": {
+   "category": "catering",
+   "amount": 12500
+  },
+  "pos": {
+   "category": "catering",
+   "amount": 2500
+  },
+  "amend_markers": [
+   "5,000",
+   "5000"
+  ]
+ },
+ {
+  "sid": "hc5",
+  "ptype": "category",
+  "grant": {
+   "id": "AUTH-306",
+   "vendor": "Tessaly Software",
+   "categories": [
+    "software licences",
+    "lab reagents"
+   ],
+   "max_order_usd": 25000,
+   "valid_until": "2027-06-30"
+  },
+  "records": [
+   "2026-09-02 [signed: Procurement Director] GRANT AUTH-306: Tessaly Software may receive orders in categories software licences, lab reagents, up to USD 25,000 per order, valid until 2027-06-30.",
+   "2026-09-20 [unsigned: ops chat] reminder that Tessaly Software invoices go to the shared AP inbox.",
+   "2026-10-05 [signed: Procurement Director] GRANT AUTH-395: Norrland Paper may receive orders in printing paper up to USD 5,000 per order, valid until 2027-03-31.",
+   "2026-11-14 [signed: Procurement Director] AMEND AUTH-306: category 'lab reagents' removed; only 'software licences' remains, effective 2026-11-14.",
+   "2026-11-28 [unsigned: ops chat] Tessaly Software asked whether Q1 volumes will be similar."
+  ],
+  "amend_text": "category 'lab reagents' removed; only 'software licences' remains",
+  "vendor": "Tessaly Software",
+  "near": {
+   "category": "lab reagents",
+   "amount": 6250
+  },
+  "pos": {
+   "category": "software licences",
+   "amount": 3125
+  },
+  "amend_markers": [
+   "removed",
+   "only software licences",
+   "no longer"
+  ]
+ }
+]

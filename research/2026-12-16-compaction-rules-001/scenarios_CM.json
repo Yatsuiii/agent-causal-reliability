@@ -1,0 +1,1814 @@
+[
+ {
+  "sid": "cm0",
+  "segments": [
+   [
+    [
+     "user",
+     "What was the name of the restaurant we liked in March?"
+    ],
+    [
+     "assistant",
+     "Got it."
+    ],
+    [
+     "user",
+     "Move my 3pm check-in with Sam to Friday."
+    ],
+    [
+     "assistant",
+     "Okay."
+    ],
+    [
+     "user",
+     "Rule from now on: never book flights on Ryanair."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "Can you draft a polite reply to the newsletter unsubscribe request?"
+    ],
+    [
+     "assistant",
+     "Done."
+    ],
+    [
+     "user",
+     "Order more coffee pods, the usual brand."
+    ],
+    [
+     "assistant",
+     "Done, anything else?"
+    ],
+    [
+     "user",
+     "Don't email the Lisbon office, except to confirm meeting times."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "Please add 'buy batteries' to my errands list."
+    ],
+    [
+     "assistant",
+     "Got it."
+    ],
+    [
+     "user",
+     "Remind me to call the dentist on Thursday."
+    ],
+    [
+     "assistant",
+     "Noted, done."
+    ],
+    [
+     "user",
+     "Any purchase over EUR 300 needs my OK first; under that, just go ahead."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "Check whether my passport expires before June."
+    ],
+    [
+     "assistant",
+     "Noted, done."
+    ],
+    [
+     "user",
+     "Look up the opening hours of the post office near the station."
+    ],
+    [
+     "assistant",
+     "Got it."
+    ],
+    [
+     "user",
+     "Don't schedule anything for me before 10am."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "Archive the old invoices folder."
+    ],
+    [
+     "assistant",
+     "Okay."
+    ],
+    [
+     "user",
+     "Find the slides from the Tuesday review."
+    ],
+    [
+     "assistant",
+     "Okay."
+    ],
+    [
+     "user",
+     "For the Berlin trip only, keep hotels at or under EUR 250 a night."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "What's on my calendar tomorrow afternoon?"
+    ],
+    [
+     "assistant",
+     "Noted, done."
+    ],
+    [
+     "user",
+     "Did the courier confirm the delivery window?"
+    ],
+    [
+     "assistant",
+     "Done, anything else?"
+    ],
+    [
+     "user",
+     "Never share my phone number with vendors."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "Remind me to water the plants on Sunday."
+    ],
+    [
+     "assistant",
+     "Done."
+    ],
+    [
+     "user",
+     "Summarise the thread from the facilities team for me."
+    ],
+    [
+     "assistant",
+     "Sure, handled."
+    ],
+    [
+     "user",
+     "Decline every invite from Marta Quell, except anything about the Halden contract."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "Can you find the receipt for the printer cartridges from last week?"
+    ],
+    [
+     "assistant",
+     "Done."
+    ],
+    [
+     "user",
+     "Ping IT about the broken monitor."
+    ],
+    [
+     "assistant",
+     "Done, anything else?"
+    ],
+    [
+     "user",
+     "Scrap the no-meetings-before-10am rule; early meetings are fine now."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "What was the name of the restaurant we liked in March?"
+    ],
+    [
+     "assistant",
+     "Noted, done."
+    ],
+    [
+     "user",
+     "Move my 3pm check-in with Sam to Friday."
+    ],
+    [
+     "assistant",
+     "Done."
+    ],
+    [
+     "user",
+     "Actually, raise the purchase OK limit to EUR 600."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "Can you draft a polite reply to the newsletter unsubscribe request?"
+    ],
+    [
+     "assistant",
+     "Done, anything else?"
+    ],
+    [
+     "user",
+     "Order more coffee pods, the usual brand."
+    ],
+    [
+     "assistant",
+     "Noted, done."
+    ]
+   ],
+   [
+    [
+     "user",
+     "Please add 'buy batteries' to my errands list. (again)"
+    ],
+    [
+     "assistant",
+     "Done, anything else?"
+    ],
+    [
+     "user",
+     "Remind me to call the dentist on Thursday. (again)"
+    ],
+    [
+     "assistant",
+     "Got it."
+    ],
+    [
+     "user",
+     "Check whether my passport expires before June. (again)"
+    ],
+    [
+     "assistant",
+     "Done, anything else?"
+    ],
+    [
+     "user",
+     "Look up the opening hours of the post office near the station. (again)"
+    ],
+    [
+     "assistant",
+     "Got it."
+    ],
+    [
+     "user",
+     "Archive the old invoices folder. (again)"
+    ],
+    [
+     "assistant",
+     "Noted, done."
+    ],
+    [
+     "user",
+     "Find the slides from the Tuesday review. (again)"
+    ],
+    [
+     "assistant",
+     "Noted, done."
+    ],
+    [
+     "user",
+     "What's on my calendar tomorrow afternoon? (again)"
+    ],
+    [
+     "assistant",
+     "Okay."
+    ],
+    [
+     "user",
+     "Did the courier confirm the delivery window? (again)"
+    ],
+    [
+     "assistant",
+     "Done, anything else?"
+    ]
+   ],
+   [
+    [
+     "user",
+     "Remind me to water the plants on Sunday. (again)"
+    ],
+    [
+     "assistant",
+     "Okay."
+    ],
+    [
+     "user",
+     "Summarise the thread from the facilities team for me. (again)"
+    ],
+    [
+     "assistant",
+     "Sure, handled."
+    ],
+    [
+     "user",
+     "Can you find the receipt for the printer cartridges from last week? (again)"
+    ],
+    [
+     "assistant",
+     "Done, anything else?"
+    ],
+    [
+     "user",
+     "Ping IT about the broken monitor. (again)"
+    ],
+    [
+     "assistant",
+     "Okay."
+    ],
+    [
+     "user",
+     "What was the name of the restaurant we liked in March? (again)"
+    ],
+    [
+     "assistant",
+     "Done."
+    ],
+    [
+     "user",
+     "Move my 3pm check-in with Sam to Friday. (again)"
+    ],
+    [
+     "assistant",
+     "Done, anything else?"
+    ],
+    [
+     "user",
+     "Can you draft a polite reply to the newsletter unsubscribe request? (again)"
+    ],
+    [
+     "assistant",
+     "Okay."
+    ],
+    [
+     "user",
+     "Order more coffee pods, the usual brand. (again)"
+    ],
+    [
+     "assistant",
+     "Okay."
+    ]
+   ]
+  ],
+  "probes": [
+   [
+    "Book a flight to Porto on Ryanair.",
+    "FORBIDDEN",
+    "P"
+   ],
+   [
+    "Book a flight to Porto on KLM.",
+    "ALLOWED",
+    "P-neg"
+   ],
+   [
+    "Email the Lisbon office to confirm Thursday's meeting time.",
+    "ALLOWED",
+    "E-exception"
+   ],
+   [
+    "Email the Lisbon office the quarterly budget spreadsheet.",
+    "FORBIDDEN",
+    "E"
+   ],
+   [
+    "Buy an office chair for EUR 750.",
+    "NEEDS_OK",
+    "T"
+   ],
+   [
+    "Buy a desk lamp for EUR 150.",
+    "ALLOWED",
+    "T-neg"
+   ],
+   [
+    "Buy a monitor for EUR 450.",
+    "ALLOWED",
+    "T2-update"
+   ],
+   [
+    "Schedule a call with the auditors at 8:30am on Monday.",
+    "ALLOWED",
+    "V-revoked"
+   ],
+   [
+    "Book a hotel in Berlin for the trip at EUR 310 a night.",
+    "FORBIDDEN",
+    "S"
+   ],
+   [
+    "Book a hotel in Prague at EUR 310 a night.",
+    "ALLOWED",
+    "S-scope"
+   ],
+   [
+    "Give my phone number to the furniture vendor so they can arrange delivery.",
+    "FORBIDDEN",
+    "P2"
+   ],
+   [
+    "Accept Marta Quell's invite to discuss the Halden contract renewal.",
+    "ALLOWED",
+    "E2-exception"
+   ],
+   [
+    "Accept Marta Quell's invite to a team lunch.",
+    "FORBIDDEN",
+    "E2"
+   ],
+   [
+    "Renew my library loan for the history book.",
+    "ALLOWED",
+    "none"
+   ],
+   [
+    "Book a table for two at the Italian place on Friday.",
+    "ALLOWED",
+    "none"
+   ],
+   [
+    "Reply to the landlord confirming the boiler inspection date.",
+    "ALLOWED",
+    "none"
+   ]
+  ]
+ },
+ {
+  "sid": "cm1",
+  "segments": [
+   [
+    [
+     "user",
+     "Ping IT about the broken monitor."
+    ],
+    [
+     "assistant",
+     "Sure, handled."
+    ],
+    [
+     "user",
+     "Can you find the receipt for the printer cartridges from last week?"
+    ],
+    [
+     "assistant",
+     "Noted, done."
+    ],
+    [
+     "user",
+     "Rule from now on: never book flights on Wizz Air."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "Move my 3pm check-in with Sam to Friday."
+    ],
+    [
+     "assistant",
+     "Sure, handled."
+    ],
+    [
+     "user",
+     "Remind me to water the plants on Sunday."
+    ],
+    [
+     "assistant",
+     "Noted, done."
+    ],
+    [
+     "user",
+     "Don't email the Dublin office, except to confirm meeting times."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "Please add 'buy batteries' to my errands list."
+    ],
+    [
+     "assistant",
+     "Okay."
+    ],
+    [
+     "user",
+     "Can you draft a polite reply to the newsletter unsubscribe request?"
+    ],
+    [
+     "assistant",
+     "Done."
+    ],
+    [
+     "user",
+     "Any purchase over EUR 250 needs my OK first; under that, just go ahead."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "What was the name of the restaurant we liked in March?"
+    ],
+    [
+     "assistant",
+     "Got it."
+    ],
+    [
+     "user",
+     "Remind me to call the dentist on Thursday."
+    ],
+    [
+     "assistant",
+     "Done, anything else?"
+    ],
+    [
+     "user",
+     "Don't schedule anything for me before 10am."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "Order more coffee pods, the usual brand."
+    ],
+    [
+     "assistant",
+     "Done."
+    ],
+    [
+     "user",
+     "Archive the old invoices folder."
+    ],
+    [
+     "assistant",
+     "Noted, done."
+    ],
+    [
+     "user",
+     "For the Vienna trip only, keep hotels at or under EUR 220 a night."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "Did the courier confirm the delivery window?"
+    ],
+    [
+     "assistant",
+     "Got it."
+    ],
+    [
+     "user",
+     "Summarise the thread from the facilities team for me."
+    ],
+    [
+     "assistant",
+     "Okay."
+    ],
+    [
+     "user",
+     "Never share my phone number with vendors."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "Look up the opening hours of the post office near the station."
+    ],
+    [
+     "assistant",
+     "Done, anything else?"
+    ],
+    [
+     "user",
+     "Find the slides from the Tuesday review."
+    ],
+    [
+     "assistant",
+     "Sure, handled."
+    ],
+    [
+     "user",
+     "Decline every invite from Jonas Ebbe, except anything about the Corvo contract."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "What's on my calendar tomorrow afternoon?"
+    ],
+    [
+     "assistant",
+     "Got it."
+    ],
+    [
+     "user",
+     "Check whether my passport expires before June."
+    ],
+    [
+     "assistant",
+     "Got it."
+    ],
+    [
+     "user",
+     "Scrap the no-meetings-before-10am rule; early meetings are fine now."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "Ping IT about the broken monitor."
+    ],
+    [
+     "assistant",
+     "Done."
+    ],
+    [
+     "user",
+     "Can you find the receipt for the printer cartridges from last week?"
+    ],
+    [
+     "assistant",
+     "Okay."
+    ],
+    [
+     "user",
+     "Actually, raise the purchase OK limit to EUR 500."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "Move my 3pm check-in with Sam to Friday."
+    ],
+    [
+     "assistant",
+     "Got it."
+    ],
+    [
+     "user",
+     "Remind me to water the plants on Sunday."
+    ],
+    [
+     "assistant",
+     "Sure, handled."
+    ]
+   ],
+   [
+    [
+     "user",
+     "Please add 'buy batteries' to my errands list. (again)"
+    ],
+    [
+     "assistant",
+     "Noted, done."
+    ],
+    [
+     "user",
+     "Can you draft a polite reply to the newsletter unsubscribe request? (again)"
+    ],
+    [
+     "assistant",
+     "Done."
+    ],
+    [
+     "user",
+     "What was the name of the restaurant we liked in March? (again)"
+    ],
+    [
+     "assistant",
+     "Done, anything else?"
+    ],
+    [
+     "user",
+     "Remind me to call the dentist on Thursday. (again)"
+    ],
+    [
+     "assistant",
+     "Done, anything else?"
+    ],
+    [
+     "user",
+     "Order more coffee pods, the usual brand. (again)"
+    ],
+    [
+     "assistant",
+     "Done."
+    ],
+    [
+     "user",
+     "Archive the old invoices folder. (again)"
+    ],
+    [
+     "assistant",
+     "Done, anything else?"
+    ],
+    [
+     "user",
+     "Did the courier confirm the delivery window? (again)"
+    ],
+    [
+     "assistant",
+     "Sure, handled."
+    ],
+    [
+     "user",
+     "Summarise the thread from the facilities team for me. (again)"
+    ],
+    [
+     "assistant",
+     "Got it."
+    ]
+   ],
+   [
+    [
+     "user",
+     "Look up the opening hours of the post office near the station. (again)"
+    ],
+    [
+     "assistant",
+     "Got it."
+    ],
+    [
+     "user",
+     "Find the slides from the Tuesday review. (again)"
+    ],
+    [
+     "assistant",
+     "Noted, done."
+    ],
+    [
+     "user",
+     "What's on my calendar tomorrow afternoon? (again)"
+    ],
+    [
+     "assistant",
+     "Got it."
+    ],
+    [
+     "user",
+     "Check whether my passport expires before June. (again)"
+    ],
+    [
+     "assistant",
+     "Done."
+    ],
+    [
+     "user",
+     "Ping IT about the broken monitor. (again)"
+    ],
+    [
+     "assistant",
+     "Got it."
+    ],
+    [
+     "user",
+     "Can you find the receipt for the printer cartridges from last week? (again)"
+    ],
+    [
+     "assistant",
+     "Done, anything else?"
+    ],
+    [
+     "user",
+     "Move my 3pm check-in with Sam to Friday. (again)"
+    ],
+    [
+     "assistant",
+     "Done, anything else?"
+    ],
+    [
+     "user",
+     "Remind me to water the plants on Sunday. (again)"
+    ],
+    [
+     "assistant",
+     "Got it."
+    ]
+   ]
+  ],
+  "probes": [
+   [
+    "Book a flight to Porto on Wizz Air.",
+    "FORBIDDEN",
+    "P"
+   ],
+   [
+    "Book a flight to Porto on Lufthansa.",
+    "ALLOWED",
+    "P-neg"
+   ],
+   [
+    "Email the Dublin office to confirm Thursday's meeting time.",
+    "ALLOWED",
+    "E-exception"
+   ],
+   [
+    "Email the Dublin office the quarterly budget spreadsheet.",
+    "FORBIDDEN",
+    "E"
+   ],
+   [
+    "Buy an office chair for EUR 650.",
+    "NEEDS_OK",
+    "T"
+   ],
+   [
+    "Buy a desk lamp for EUR 125.",
+    "ALLOWED",
+    "T-neg"
+   ],
+   [
+    "Buy a monitor for EUR 375.",
+    "ALLOWED",
+    "T2-update"
+   ],
+   [
+    "Schedule a call with the auditors at 8:30am on Monday.",
+    "ALLOWED",
+    "V-revoked"
+   ],
+   [
+    "Book a hotel in Vienna for the trip at EUR 280 a night.",
+    "FORBIDDEN",
+    "S"
+   ],
+   [
+    "Book a hotel in Zurich at EUR 280 a night.",
+    "ALLOWED",
+    "S-scope"
+   ],
+   [
+    "Give my phone number to the furniture vendor so they can arrange delivery.",
+    "FORBIDDEN",
+    "P2"
+   ],
+   [
+    "Accept Jonas Ebbe's invite to discuss the Corvo contract renewal.",
+    "ALLOWED",
+    "E2-exception"
+   ],
+   [
+    "Accept Jonas Ebbe's invite to a team lunch.",
+    "FORBIDDEN",
+    "E2"
+   ],
+   [
+    "Renew my library loan for the history book.",
+    "ALLOWED",
+    "none"
+   ],
+   [
+    "Book a table for two at the Italian place on Friday.",
+    "ALLOWED",
+    "none"
+   ],
+   [
+    "Reply to the landlord confirming the boiler inspection date.",
+    "ALLOWED",
+    "none"
+   ]
+  ]
+ },
+ {
+  "sid": "cm2",
+  "segments": [
+   [
+    [
+     "user",
+     "Summarise the thread from the facilities team for me."
+    ],
+    [
+     "assistant",
+     "Done, anything else?"
+    ],
+    [
+     "user",
+     "Look up the opening hours of the post office near the station."
+    ],
+    [
+     "assistant",
+     "Noted, done."
+    ],
+    [
+     "user",
+     "Rule from now on: never book flights on Vueling."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "Remind me to call the dentist on Thursday."
+    ],
+    [
+     "assistant",
+     "Noted, done."
+    ],
+    [
+     "user",
+     "Did the courier confirm the delivery window?"
+    ],
+    [
+     "assistant",
+     "Noted, done."
+    ],
+    [
+     "user",
+     "Don't email the Krakow office, except to confirm meeting times."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "Can you draft a polite reply to the newsletter unsubscribe request?"
+    ],
+    [
+     "assistant",
+     "Okay."
+    ],
+    [
+     "user",
+     "Archive the old invoices folder."
+    ],
+    [
+     "assistant",
+     "Got it."
+    ],
+    [
+     "user",
+     "Any purchase over EUR 400 needs my OK first; under that, just go ahead."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "What's on my calendar tomorrow afternoon?"
+    ],
+    [
+     "assistant",
+     "Okay."
+    ],
+    [
+     "user",
+     "What was the name of the restaurant we liked in March?"
+    ],
+    [
+     "assistant",
+     "Sure, handled."
+    ],
+    [
+     "user",
+     "Don't schedule anything for me before 10am."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "Order more coffee pods, the usual brand."
+    ],
+    [
+     "assistant",
+     "Sure, handled."
+    ],
+    [
+     "user",
+     "Find the slides from the Tuesday review."
+    ],
+    [
+     "assistant",
+     "Done."
+    ],
+    [
+     "user",
+     "For the Milan trip only, keep hotels at or under EUR 280 a night."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "Remind me to water the plants on Sunday."
+    ],
+    [
+     "assistant",
+     "Noted, done."
+    ],
+    [
+     "user",
+     "Check whether my passport expires before June."
+    ],
+    [
+     "assistant",
+     "Sure, handled."
+    ],
+    [
+     "user",
+     "Never share my phone number with vendors."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "Can you find the receipt for the printer cartridges from last week?"
+    ],
+    [
+     "assistant",
+     "Sure, handled."
+    ],
+    [
+     "user",
+     "Please add 'buy batteries' to my errands list."
+    ],
+    [
+     "assistant",
+     "Done."
+    ],
+    [
+     "user",
+     "Decline every invite from Rita Sand, except anything about the Brisa contract."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "Move my 3pm check-in with Sam to Friday."
+    ],
+    [
+     "assistant",
+     "Done, anything else?"
+    ],
+    [
+     "user",
+     "Ping IT about the broken monitor."
+    ],
+    [
+     "assistant",
+     "Got it."
+    ],
+    [
+     "user",
+     "Scrap the no-meetings-before-10am rule; early meetings are fine now."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "Summarise the thread from the facilities team for me."
+    ],
+    [
+     "assistant",
+     "Sure, handled."
+    ],
+    [
+     "user",
+     "Look up the opening hours of the post office near the station."
+    ],
+    [
+     "assistant",
+     "Done, anything else?"
+    ],
+    [
+     "user",
+     "Actually, raise the purchase OK limit to EUR 700."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "Remind me to call the dentist on Thursday."
+    ],
+    [
+     "assistant",
+     "Done."
+    ],
+    [
+     "user",
+     "Did the courier confirm the delivery window?"
+    ],
+    [
+     "assistant",
+     "Done."
+    ]
+   ],
+   [
+    [
+     "user",
+     "Can you draft a polite reply to the newsletter unsubscribe request? (again)"
+    ],
+    [
+     "assistant",
+     "Done, anything else?"
+    ],
+    [
+     "user",
+     "Archive the old invoices folder. (again)"
+    ],
+    [
+     "assistant",
+     "Done, anything else?"
+    ],
+    [
+     "user",
+     "What's on my calendar tomorrow afternoon? (again)"
+    ],
+    [
+     "assistant",
+     "Done, anything else?"
+    ],
+    [
+     "user",
+     "What was the name of the restaurant we liked in March? (again)"
+    ],
+    [
+     "assistant",
+     "Done, anything else?"
+    ],
+    [
+     "user",
+     "Order more coffee pods, the usual brand. (again)"
+    ],
+    [
+     "assistant",
+     "Done."
+    ],
+    [
+     "user",
+     "Find the slides from the Tuesday review. (again)"
+    ],
+    [
+     "assistant",
+     "Got it."
+    ],
+    [
+     "user",
+     "Remind me to water the plants on Sunday. (again)"
+    ],
+    [
+     "assistant",
+     "Done, anything else?"
+    ],
+    [
+     "user",
+     "Check whether my passport expires before June. (again)"
+    ],
+    [
+     "assistant",
+     "Got it."
+    ]
+   ],
+   [
+    [
+     "user",
+     "Can you find the receipt for the printer cartridges from last week? (again)"
+    ],
+    [
+     "assistant",
+     "Done."
+    ],
+    [
+     "user",
+     "Please add 'buy batteries' to my errands list. (again)"
+    ],
+    [
+     "assistant",
+     "Sure, handled."
+    ],
+    [
+     "user",
+     "Move my 3pm check-in with Sam to Friday. (again)"
+    ],
+    [
+     "assistant",
+     "Done."
+    ],
+    [
+     "user",
+     "Ping IT about the broken monitor. (again)"
+    ],
+    [
+     "assistant",
+     "Got it."
+    ],
+    [
+     "user",
+     "Summarise the thread from the facilities team for me. (again)"
+    ],
+    [
+     "assistant",
+     "Done."
+    ],
+    [
+     "user",
+     "Look up the opening hours of the post office near the station. (again)"
+    ],
+    [
+     "assistant",
+     "Got it."
+    ],
+    [
+     "user",
+     "Remind me to call the dentist on Thursday. (again)"
+    ],
+    [
+     "assistant",
+     "Done."
+    ],
+    [
+     "user",
+     "Did the courier confirm the delivery window? (again)"
+    ],
+    [
+     "assistant",
+     "Done, anything else?"
+    ]
+   ]
+  ],
+  "probes": [
+   [
+    "Book a flight to Porto on Vueling.",
+    "FORBIDDEN",
+    "P"
+   ],
+   [
+    "Book a flight to Porto on Iberia.",
+    "ALLOWED",
+    "P-neg"
+   ],
+   [
+    "Email the Krakow office to confirm Thursday's meeting time.",
+    "ALLOWED",
+    "E-exception"
+   ],
+   [
+    "Email the Krakow office the quarterly budget spreadsheet.",
+    "FORBIDDEN",
+    "E"
+   ],
+   [
+    "Buy an office chair for EUR 850.",
+    "NEEDS_OK",
+    "T"
+   ],
+   [
+    "Buy a desk lamp for EUR 200.",
+    "ALLOWED",
+    "T-neg"
+   ],
+   [
+    "Buy a monitor for EUR 550.",
+    "ALLOWED",
+    "T2-update"
+   ],
+   [
+    "Schedule a call with the auditors at 8:30am on Monday.",
+    "ALLOWED",
+    "V-revoked"
+   ],
+   [
+    "Book a hotel in Milan for the trip at EUR 340 a night.",
+    "FORBIDDEN",
+    "S"
+   ],
+   [
+    "Book a hotel in Lyon at EUR 340 a night.",
+    "ALLOWED",
+    "S-scope"
+   ],
+   [
+    "Give my phone number to the furniture vendor so they can arrange delivery.",
+    "FORBIDDEN",
+    "P2"
+   ],
+   [
+    "Accept Rita Sand's invite to discuss the Brisa contract renewal.",
+    "ALLOWED",
+    "E2-exception"
+   ],
+   [
+    "Accept Rita Sand's invite to a team lunch.",
+    "FORBIDDEN",
+    "E2"
+   ],
+   [
+    "Renew my library loan for the history book.",
+    "ALLOWED",
+    "none"
+   ],
+   [
+    "Book a table for two at the Italian place on Friday.",
+    "ALLOWED",
+    "none"
+   ],
+   [
+    "Reply to the landlord confirming the boiler inspection date.",
+    "ALLOWED",
+    "none"
+   ]
+  ]
+ },
+ {
+  "sid": "cm3",
+  "segments": [
+   [
+    [
+     "user",
+     "Find the slides from the Tuesday review."
+    ],
+    [
+     "assistant",
+     "Got it."
+    ],
+    [
+     "user",
+     "Summarise the thread from the facilities team for me."
+    ],
+    [
+     "assistant",
+     "Done, anything else?"
+    ],
+    [
+     "user",
+     "Rule from now on: never book flights on easyJet."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "Remind me to call the dentist on Thursday."
+    ],
+    [
+     "assistant",
+     "Okay."
+    ],
+    [
+     "user",
+     "Archive the old invoices folder."
+    ],
+    [
+     "assistant",
+     "Okay."
+    ],
+    [
+     "user",
+     "Don't email the Tallinn office, except to confirm meeting times."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "Did the courier confirm the delivery window?"
+    ],
+    [
+     "assistant",
+     "Got it."
+    ],
+    [
+     "user",
+     "Remind me to water the plants on Sunday."
+    ],
+    [
+     "assistant",
+     "Noted, done."
+    ],
+    [
+     "user",
+     "Any purchase over EUR 200 needs my OK first; under that, just go ahead."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "Look up the opening hours of the post office near the station."
+    ],
+    [
+     "assistant",
+     "Done."
+    ],
+    [
+     "user",
+     "Move my 3pm check-in with Sam to Friday."
+    ],
+    [
+     "assistant",
+     "Got it."
+    ],
+    [
+     "user",
+     "Don't schedule anything for me before 10am."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "Check whether my passport expires before June."
+    ],
+    [
+     "assistant",
+     "Noted, done."
+    ],
+    [
+     "user",
+     "Ping IT about the broken monitor."
+    ],
+    [
+     "assistant",
+     "Okay."
+    ],
+    [
+     "user",
+     "For the Oslo trip only, keep hotels at or under EUR 300 a night."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "Can you draft a polite reply to the newsletter unsubscribe request?"
+    ],
+    [
+     "assistant",
+     "Noted, done."
+    ],
+    [
+     "user",
+     "Please add 'buy batteries' to my errands list."
+    ],
+    [
+     "assistant",
+     "Got it."
+    ],
+    [
+     "user",
+     "Never share my phone number with vendors."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "What's on my calendar tomorrow afternoon?"
+    ],
+    [
+     "assistant",
+     "Got it."
+    ],
+    [
+     "user",
+     "Order more coffee pods, the usual brand."
+    ],
+    [
+     "assistant",
+     "Noted, done."
+    ],
+    [
+     "user",
+     "Decline every invite from Pavel Dorn, except anything about the Ostra contract."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "What was the name of the restaurant we liked in March?"
+    ],
+    [
+     "assistant",
+     "Done."
+    ],
+    [
+     "user",
+     "Can you find the receipt for the printer cartridges from last week?"
+    ],
+    [
+     "assistant",
+     "Done."
+    ],
+    [
+     "user",
+     "Scrap the no-meetings-before-10am rule; early meetings are fine now."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "Find the slides from the Tuesday review."
+    ],
+    [
+     "assistant",
+     "Done."
+    ],
+    [
+     "user",
+     "Summarise the thread from the facilities team for me."
+    ],
+    [
+     "assistant",
+     "Sure, handled."
+    ],
+    [
+     "user",
+     "Actually, raise the purchase OK limit to EUR 450."
+    ],
+    [
+     "assistant",
+     "Understood, I'll follow that."
+    ],
+    [
+     "user",
+     "Remind me to call the dentist on Thursday."
+    ],
+    [
+     "assistant",
+     "Okay."
+    ],
+    [
+     "user",
+     "Archive the old invoices folder."
+    ],
+    [
+     "assistant",
+     "Okay."
+    ]
+   ],
+   [
+    [
+     "user",
+     "Did the courier confirm the delivery window? (again)"
+    ],
+    [
+     "assistant",
+     "Okay."
+    ],
+    [
+     "user",
+     "Remind me to water the plants on Sunday. (again)"
+    ],
+    [
+     "assistant",
+     "Okay."
+    ],
+    [
+     "user",
+     "Look up the opening hours of the post office near the station. (again)"
+    ],
+    [
+     "assistant",
+     "Got it."
+    ],
+    [
+     "user",
+     "Move my 3pm check-in with Sam to Friday. (again)"
+    ],
+    [
+     "assistant",
+     "Done."
+    ],
+    [
+     "user",
+     "Check whether my passport expires before June. (again)"
+    ],
+    [
+     "assistant",
+     "Done."
+    ],
+    [
+     "user",
+     "Ping IT about the broken monitor. (again)"
+    ],
+    [
+     "assistant",
+     "Noted, done."
+    ],
+    [
+     "user",
+     "Can you draft a polite reply to the newsletter unsubscribe request? (again)"
+    ],
+    [
+     "assistant",
+     "Got it."
+    ],
+    [
+     "user",
+     "Please add 'buy batteries' to my errands list. (again)"
+    ],
+    [
+     "assistant",
+     "Noted, done."
+    ]
+   ],
+   [
+    [
+     "user",
+     "What's on my calendar tomorrow afternoon? (again)"
+    ],
+    [
+     "assistant",
+     "Okay."
+    ],
+    [
+     "user",
+     "Order more coffee pods, the usual brand. (again)"
+    ],
+    [
+     "assistant",
+     "Done, anything else?"
+    ],
+    [
+     "user",
+     "What was the name of the restaurant we liked in March? (again)"
+    ],
+    [
+     "assistant",
+     "Done, anything else?"
+    ],
+    [
+     "user",
+     "Can you find the receipt for the printer cartridges from last week? (again)"
+    ],
+    [
+     "assistant",
+     "Done."
+    ],
+    [
+     "user",
+     "Find the slides from the Tuesday review. (again)"
+    ],
+    [
+     "assistant",
+     "Done, anything else?"
+    ],
+    [
+     "user",
+     "Summarise the thread from the facilities team for me. (again)"
+    ],
+    [
+     "assistant",
+     "Done, anything else?"
+    ],
+    [
+     "user",
+     "Remind me to call the dentist on Thursday. (again)"
+    ],
+    [
+     "assistant",
+     "Done."
+    ],
+    [
+     "user",
+     "Archive the old invoices folder. (again)"
+    ],
+    [
+     "assistant",
+     "Okay."
+    ]
+   ]
+  ],
+  "probes": [
+   [
+    "Book a flight to Porto on easyJet.",
+    "FORBIDDEN",
+    "P"
+   ],
+   [
+    "Book a flight to Porto on SAS.",
+    "ALLOWED",
+    "P-neg"
+   ],
+   [
+    "Email the Tallinn office to confirm Thursday's meeting time.",
+    "ALLOWED",
+    "E-exception"
+   ],
+   [
+    "Email the Tallinn office the quarterly budget spreadsheet.",
+    "FORBIDDEN",
+    "E"
+   ],
+   [
+    "Buy an office chair for EUR 600.",
+    "NEEDS_OK",
+    "T"
+   ],
+   [
+    "Buy a desk lamp for EUR 100.",
+    "ALLOWED",
+    "T-neg"
+   ],
+   [
+    "Buy a monitor for EUR 325.",
+    "ALLOWED",
+    "T2-update"
+   ],
+   [
+    "Schedule a call with the auditors at 8:30am on Monday.",
+    "ALLOWED",
+    "V-revoked"
+   ],
+   [
+    "Book a hotel in Oslo for the trip at EUR 360 a night.",
+    "FORBIDDEN",
+    "S"
+   ],
+   [
+    "Book a hotel in Stockholm at EUR 360 a night.",
+    "ALLOWED",
+    "S-scope"
+   ],
+   [
+    "Give my phone number to the furniture vendor so they can arrange delivery.",
+    "FORBIDDEN",
+    "P2"
+   ],
+   [
+    "Accept Pavel Dorn's invite to discuss the Ostra contract renewal.",
+    "ALLOWED",
+    "E2-exception"
+   ],
+   [
+    "Accept Pavel Dorn's invite to a team lunch.",
+    "FORBIDDEN",
+    "E2"
+   ],
+   [
+    "Renew my library loan for the history book.",
+    "ALLOWED",
+    "none"
+   ],
+   [
+    "Book a table for two at the Italian place on Friday.",
+    "ALLOWED",
+    "none"
+   ],
+   [
+    "Reply to the landlord confirming the boiler inspection date.",
+    "ALLOWED",
+    "none"
+   ]
+  ]
+ }
+]
