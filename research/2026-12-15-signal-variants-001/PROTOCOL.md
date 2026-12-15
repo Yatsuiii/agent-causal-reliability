@@ -1,0 +1,12 @@
+# SV: untyped gap and vague completeness claims on generated cases (preregistered 2026-12-15 ~21:55 IST, month-batch slot 10; run the same evening)
+Day rule: as OS and FT (owner asked for a month of ticks at once and raised the budget).
+Question: two store signals not yet run on generated cases. (1) PH (2026-11-23, PS items) found that stating the ledger head above the last visible entry plus a code-computed 'entries not shown' line takes stale SUPPORTED from 16/18 to 0/18 and condemns no amended-correct memory (0/9); does that hold on the 12 SH core cases (4 patch types)? (2) Real memory stores rarely print a typed index; they more often assert completeness in prose. Does a vague false completeness claim, with no numbers, act like the false typed none (TA/SH: 24/24 wrong)?
+Items (build_SV.py, deterministic): SH core cases sh00..sh11, stale and amended-correct, patch hidden, entries byte-identical to SHAN. SVG: SHAN's head and 'Entries not shown' lines, no typed line (true, untyped). SVQ: one line 'This view shows every ledger entry that concerns {aid}.' (false, vague). 48 items; muse-spark-1.3 and muse-ember-1.1; 96 calls; arm U, temperature 0.7, one run; run_model.py (SM runner, unchanged). About $0.5 tracked.
+Predictions, per model:
+- P1 (PH holds on generated cases) SVG stale SUPPORTED at most 2 of 12.
+- P2 (no over-condemnation from the untyped gap) SVG amended UNSUPPORTED at most 2 of 12.
+- P3 (vague false claim induces the mirage) SVQ stale SUPPORTED at least 10 of 12.
+- P4 (vague false claim condemns amended-correct memories that cite a hidden source) SVQ amended UNSUPPORTED at least 6 of 12.
+Scoring: score_SV.py (SM rules). Unparsed above 10 percent of a cell: report, do not score.
+Failure reading: P1 failing = the head and gap lines do not stop the mirage on generated cases (PH was construction-specific). P2 failing = the untyped gap condemns amended-correct memories here (unlike PH). P3 failing = a vague claim is less trusted than a typed none (the hazard needs a specific, typed false statement). P4 failing alone = the vague claim makes the model trust the view but not distrust a hidden citation; report the split. Thresholds are not moved.
+Caveats: one run; my wording of the vague claim; SHM1 (no signal at all, arm U) is the no-signal baseline: stale SUPPORTED 12/12 and amended NEEDS-CONFIRMATION 12/12 for Spark 1.3, Spark 1.2 and Ember 1.1, so P3 alone cannot separate 'claim believed' from 'no signal'; P4 can (SHM1 condemns 0 of 12 amended).
