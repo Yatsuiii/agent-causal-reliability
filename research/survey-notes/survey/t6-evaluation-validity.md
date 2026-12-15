@@ -82,3 +82,4 @@
 | arXiv:2608.26846: Confidence-Gated Retrieval Matched Replay | L0+ | 2026-11-09 |
 | arXiv:2606.10198: Density Ridge Selective Prediction | L0+ | 2026-11-09 |
 - 2026-12-15 (month-batch slot 3) LongMemEval/LoCoMo/knowledge conflicts: [longmemeval-and-knowledge-conflicts.md](longmemeval-and-knowledge-conflicts.md); (slot 4) sampling uncertainty scope: [sampling-uncertainty-and-confident-errors.md](sampling-uncertainty-and-confident-errors.md)
+- 2026-12-15 (month-batch slot 9) instruction hierarchy targets instructions, not false claims; position effects and the OS position test: [instruction-hierarchy-and-position.md](instruction-hierarchy-and-position.md)
