@@ -153,3 +153,4 @@
 | arXiv:2610.10657: Beyond Owls subliminal learning | L0+ | 2026-11-08 |
 | arXiv:2610.04589: StegoMemory | L1p-summary | 2026-11-08 |
 | arXiv:2608.24022: AttnLocate | L1p-summary | 2026-11-08 |
+- 2026-12-15 (month-batch slot 3) LongMemEval knowledge updates and abstention, LoCoMo, LLM knowledge conflicts (the mirage sits between KU, update reachable, and ABS, fact never stated; a sole typed line is believed as sole counter-memory is): [longmemeval-and-knowledge-conflicts.md](longmemeval-and-knowledge-conflicts.md)
