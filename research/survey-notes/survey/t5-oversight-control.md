@@ -52,3 +52,4 @@
 | arXiv:2610.18614: Agent Predict Own Failure | L0+ | 2026-11-09 |
 | arXiv:2608.26846: Confidence-Gated Retrieval Matched Replay | L0+ | 2026-11-09 |
 | arXiv:2606.10198: Density Ridge Selective Prediction | L0+ | 2026-11-09 |
+- 2026-12-15 (month-batch slot 4) semantic entropy and SelfCheckGPT target arbitrary errors by their authors' own scope; SA's confident false-none errors are outside it; HV P7 tests the complementary case: [sampling-uncertainty-and-confident-errors.md](sampling-uncertainty-and-confident-errors.md)
