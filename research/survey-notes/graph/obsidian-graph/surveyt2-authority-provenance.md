@@ -1,11 +1,11 @@
 ---
 source_file: "survey/t2-authority-provenance.md"
 type: "document"
-community: "C0 survey/t2-authority-provenance / Theme T2"
+community: "C0 survey/t1-memory-poisoning.md / Theme T1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C0_survey/t2-authority-provenance_/_Theme_T2
+  - community/C0_survey/t1-memory-poisoningmd_/_Theme_T1
 ---
 
 # survey/t2-authority-provenance.md
@@ -97,5 +97,6 @@ tags:
 - [[surveyinstruction-hierarchy-and-position]] - `links_to` [EXTRACTED]
 - [[surveyskill-inconsistencies-2610.18927]] - `links_to` [EXTRACTED]
 - [[surveyverifiable-absence-transparency-logs]] - `links_to` [EXTRACTED]
+- [[surveywide-scope-lanes-prior-art]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C0_survey/t2-authority-provenance_/_Theme_T2
+#graphify/document #graphify/EXTRACTED #community/C0_survey/t1-memory-poisoningmd_/_Theme_T1

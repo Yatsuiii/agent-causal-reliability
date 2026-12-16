@@ -39,3 +39,4 @@
 | arXiv:2608.24022: AttnLocate | L1p-summary | 2026-11-08 |
 
 - 2026-12-16: wide-scope lanes prior art (failure attribution, handoff relays, drift, compaction; all L0): [wide-scope-lanes-prior-art.md](wide-scope-lanes-prior-art.md)
+- 2026-12-16 (daily tick): self-check vs fresh auditor for FP/C10 (Who&When L1p-summary, Self-Correction Bench L1p-summary, 2610.34577 L1p-partial, others L0+) and the FPX confound: [self-check-vs-fresh-auditor-fp.md](self-check-vs-fresh-auditor-fp.md)

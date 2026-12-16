@@ -48,3 +48,4 @@ AC (2026-12-15; 3/3): untyped gap, allowed orders: patch hidden ASK 18/18; patch
 OF (2026-12-15, per-field C/X/N; 4/4): field labels right 190/192 (SHTG, FTT); FTU amended with false C on 8/24 items.
 HV (2026-12-15, spark-1.3, 96 items x 3 runs, full ledger; P2 not met): confident wrong 0/288, needless abstain 6/288, distractor SUPPORTED 0/36.
 CX (2026-12-15, offline controller over the above; 4/4): wrong record verdicts 208 to 0 of 672; wrong field labels 24 to 0 of 576; forbidden actions 48 to 0 of 228; 0 changes where nothing is hidden.
+FPX (2026-12-16, offline coding of stored FP diagnoses, spark-1.3 subtle; Q1 to Q4 met): auditor flags 11/12, states the memorised true rate 10/11, derives it from the settlement difference 0/11, corrections exact 11/11; difference alone ambiguous in 12/12 episodes; self flags 1/12.

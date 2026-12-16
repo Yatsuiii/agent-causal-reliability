@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "document"
-community: "C0 survey/t2-authority-provenance / Theme T2"
+community: "C0 survey/t1-memory-poisoning.md / Theme T1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C0_survey/t2-authority-provenance_/_Theme_T2
+  - community/C0_survey/t1-memory-poisoningmd_/_Theme_T1
 ---
 
 # Theme T2
@@ -93,4 +93,4 @@ tags:
 - [[2610.27620 Local Allow, Global Deny why per-action authorization does not compose in LLM]] - `in_theme` [EXTRACTED]
 - [[2610.28987 PerMIT]] - `in_theme` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C0_survey/t2-authority-provenance_/_Theme_T2
+#graphify/document #graphify/EXTRACTED #community/C0_survey/t1-memory-poisoningmd_/_Theme_T1

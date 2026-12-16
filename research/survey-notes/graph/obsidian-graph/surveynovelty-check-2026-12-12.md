@@ -1,17 +1,17 @@
 ---
 source_file: "survey/novelty-check-2026-12-12.md"
 type: "document"
-community: "C16 survey/novelty-check-2026-12-1 / 2605.11032 Portable Agent Memo"
+community: "C4 Depth L0 / survey/novelty-check-2026-12-1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C16_survey/novelty-check-2026-12-1_/_260511032_Portable_Agent_Memo
+  - community/C4_Depth_L0_/_survey/novelty-check-2026-12-1
 ---
 
 # survey/novelty-check-2026-12-12.md
 
 ## Connections
-- [[2605.06527 STALE benchmark do agents know when memories are invalid]] - `mentions` [EXTRACTED]
+- [[2605.06527 STALE can agents know when memories are no longer valid]] - `mentions` [EXTRACTED]
 - [[2605.11032 Portable Agent Memory provenance-verified memory transfer]] - `mentions` [EXTRACTED]
 - [[2605.25002 MemMark state-evolution attribution watermarking for agent memory]] - `mentions` [EXTRACTED]
 - [[2606.07834 Cherry-pick Override LLM judges under-use non-directional verdicts]] - `mentions` [EXTRACTED]
@@ -33,4 +33,4 @@ tags:
 - [[surveyt3-rollback-undo]] - `links_to` [EXTRACTED]
 - [[surveyt6-evaluation-validity]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C16_survey/novelty-check-2026-12-1_/_260511032_Portable_Agent_Memo
+#graphify/document #graphify/EXTRACTED #community/C4_Depth_L0_/_survey/novelty-check-2026-12-1

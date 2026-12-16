@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "document"
-community: "C4 survey/t6-evaluation-validity. / Theme T6"
+community: "C5 survey/t6-evaluation-validity. / Theme T6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C4_survey/t6-evaluation-validity_/_Theme_T6
+  - community/C5_survey/t6-evaluation-validity_/_Theme_T6
 ---
 
 # Theme T6
@@ -27,7 +27,6 @@ tags:
 - [[2606.30963 Loc2Repair]] - `in_theme` [EXTRACTED]
 - [[2607.01935 A-TMA ghost memory]] - `in_theme` [EXTRACTED]
 - [[2607.03528 Aligning LMs with Selective Prediction]] - `in_theme` [EXTRACTED]
-- [[2607.09803 Self-correction blind spot]] - `in_theme` [EXTRACTED]
 - [[2607.10511 Kahneman4Review]] - `in_theme` [EXTRACTED]
 - [[2607.16215 RAIL Guard]] - `in_theme` [EXTRACTED]
 - [[2607.19843 Beyond Fail-to-Pass]] - `in_theme` [EXTRACTED]
@@ -83,4 +82,4 @@ tags:
 - [[2611.11840 Correct Answers from Insufficient Histories agent memory evaluation]] - `in_theme` [EXTRACTED]
 - [[2612.06967 EvidenceFlip counterfactual evidence audits for LLM judges]] - `in_theme` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C4_survey/t6-evaluation-validity_/_Theme_T6
+#graphify/document #graphify/EXTRACTED #community/C5_survey/t6-evaluation-validity_/_Theme_T6

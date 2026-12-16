@@ -1,11 +1,11 @@
 ---
 source_file: "survey/sampling-uncertainty-and-confident-errors.md"
 type: "document"
-community: "C10 C9 (2026-11-08): prompt-level  / 2610.31130 Post-Audit Mirage"
+community: "C3 survey/t5-oversight-control.md / Theme T5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C10_C9_2026-11-08_prompt-level__/_261031130_Post-Audit_Mirage
+  - community/C3_survey/t5-oversight-controlmd_/_Theme_T5
 ---
 
 # survey/sampling-uncertainty-and-confident-errors.md
@@ -17,4 +17,4 @@ tags:
 - [[surveyt5-oversight-control]] - `links_to` [EXTRACTED]
 - [[surveyt6-evaluation-validity]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C10_C9_2026-11-08_prompt-level__/_261031130_Post-Audit_Mirage
+#graphify/document #graphify/EXTRACTED #community/C3_survey/t5-oversight-controlmd_/_Theme_T5

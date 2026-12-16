@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "document"
-community: "C0 survey/t2-authority-provenance / Theme T2"
+community: "C0 survey/t1-memory-poisoning.md / Theme T1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C0_survey/t2-authority-provenance_/_Theme_T2
+  - community/C0_survey/t1-memory-poisoningmd_/_Theme_T1
 ---
 
 # Depth L1p
@@ -38,4 +38,4 @@ tags:
 - [[2610.27645 CUA-Recovery error recovery in long-horizon computer-use agents]] - `read_depth` [EXTRACTED]
 - [[2611.11840 Correct Answers from Insufficient Histories agent memory evaluation]] - `read_depth` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C0_survey/t2-authority-provenance_/_Theme_T2
+#graphify/document #graphify/EXTRACTED #community/C0_survey/t1-memory-poisoningmd_/_Theme_T1

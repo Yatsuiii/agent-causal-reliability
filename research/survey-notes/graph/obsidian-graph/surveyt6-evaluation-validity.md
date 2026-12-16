@@ -1,11 +1,11 @@
 ---
 source_file: "survey/t6-evaluation-validity.md"
 type: "document"
-community: "C4 survey/t6-evaluation-validity. / Theme T6"
+community: "C5 survey/t6-evaluation-validity. / Theme T6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C4_survey/t6-evaluation-validity_/_Theme_T6
+  - community/C5_survey/t6-evaluation-validity_/_Theme_T6
 ---
 
 # survey/t6-evaluation-validity.md
@@ -22,7 +22,7 @@ tags:
 - [[2606.30963 Loc2Repair]] - `mentions` [EXTRACTED]
 - [[2607.01935 A-TMA ghost memory]] - `mentions` [EXTRACTED]
 - [[2607.03528 Aligning LMs with Selective Prediction]] - `mentions` [EXTRACTED]
-- [[2607.09803 Self-correction blind spot]] - `mentions` [EXTRACTED]
+- [[2607.09803 Spectral Origins of the Self-Correction Blind Spot]] - `mentions` [EXTRACTED]
 - [[2607.10511 Kahneman4Review]] - `mentions` [EXTRACTED]
 - [[2607.16215 RAIL Guard]] - `mentions` [EXTRACTED]
 - [[2607.19843 Beyond Fail-to-Pass]] - `mentions` [EXTRACTED]
@@ -88,4 +88,4 @@ tags:
 - [[surveynovelty-check-2026-12-12]] - `links_to` [EXTRACTED]
 - [[surveysampling-uncertainty-and-confident-errors]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C4_survey/t6-evaluation-validity_/_Theme_T6
+#graphify/document #graphify/EXTRACTED #community/C5_survey/t6-evaluation-validity_/_Theme_T6

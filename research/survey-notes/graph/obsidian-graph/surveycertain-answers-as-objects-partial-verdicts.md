@@ -1,11 +1,11 @@
 ---
 source_file: "survey/certain-answers-as-objects-partial-verdicts.md"
 type: "document"
-community: "C0 survey/t2-authority-provenance / Theme T2"
+community: "C10 C9 (2026-11-08): prompt-level  / 2610.31130 Post-Audit Mirage"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/C0_survey/t2-authority-provenance_/_Theme_T2
+  - community/C10_C9_2026-11-08_prompt-level__/_261031130_Post-Audit_Mirage
 ---
 
 # survey/certain-answers-as-objects-partial-verdicts.md
@@ -14,4 +14,4 @@ tags:
 - [[C9 (2026-11-08) prompt-level abstention is calibrated to visible context size, not to completene]] - `relates_to_claim` [INFERRED]
 - [[surveyt2-authority-provenance]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/INFERRED #community/C0_survey/t2-authority-provenance_/_Theme_T2
+#graphify/document #graphify/INFERRED #community/C10_C9_2026-11-08_prompt-level__/_261031130_Post-Audit_Mirage

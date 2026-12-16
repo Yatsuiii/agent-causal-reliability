@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-ak-program-repair-evidence.md"
 type: "document"
-community: "C4 survey/t6-evaluation-validity. / Theme T6"
+community: "C18 survey/batch-2026-11-08-ak-pro / 2606.30963 Loc2Repair"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C4_survey/t6-evaluation-validity_/_Theme_T6
+  - community/C18_survey/batch-2026-11-08-ak-pro_/_260630963_Loc2Repair
 ---
 
 # survey/batch-2026-11-08-ak-program-repair-evidence.md
@@ -21,4 +21,4 @@ tags:
 - [[2610.20245 P2Patch]] - `mentions` [EXTRACTED]
 - [[surveyt3-rollback-undo]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C4_survey/t6-evaluation-validity_/_Theme_T6
+#graphify/document #graphify/EXTRACTED #community/C18_survey/batch-2026-11-08-ak-pro_/_260630963_Loc2Repair

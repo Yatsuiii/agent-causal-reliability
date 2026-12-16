@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "document"
-community: "C1 survey/t3-rollback-undo.md / Theme T3"
+community: "C8 Theme T3 / survey/batch-2026-11-08-m-roll"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C1_survey/t3-rollback-undomd_/_Theme_T3
+  - community/C8_Theme_T3_/_survey/batch-2026-11-08-m-roll
 ---
 
 # Theme T3
@@ -17,7 +17,6 @@ tags:
 - [[2603.08852 LDP]] - `in_theme` [EXTRACTED]
 - [[2603.20625 ACRFence semantic rollback attacks in checkpoint-restore]] - `in_theme` [EXTRACTED]
 - [[2605.03409 Robust Agent Compensation (RAC)]] - `in_theme` [EXTRACTED]
-- [[2605.06527 STALE benchmark do agents know when memories are invalid]] - `in_theme` [EXTRACTED]
 - [[2605.09934 TRACER]] - `in_theme` [EXTRACTED]
 - [[2605.29630 Entity-Collision]] - `in_theme` [EXTRACTED]
 - [[2606.06240 TOKI]] - `in_theme` [EXTRACTED]
@@ -161,4 +160,4 @@ tags:
 - [[2611.19264 Read Boundaries in Agent Memory consistency, completeness, repair]] - `in_theme` [EXTRACTED]
 - [[2611.40585 Derivation-Certificate Memory under silent environment drift (StaleWorld)]] - `in_theme` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C1_survey/t3-rollback-undomd_/_Theme_T3
+#graphify/document #graphify/EXTRACTED #community/C8_Theme_T3_/_survey/batch-2026-11-08-m-roll

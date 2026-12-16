@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-y-self-correction-and-oversight-capacity.md"
 type: "document"
-community: "C5 survey/t5-oversight-control.md / Theme T5"
+community: "C12 survey/batch-2026-11-08-y-self / 2606.05647 Coding with Enemy"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C5_survey/t5-oversight-controlmd_/_Theme_T5
+  - community/C12_survey/batch-2026-11-08-y-self_/_260605647_Coding_with_Enemy
 ---
 
 # survey/batch-2026-11-08-y-self-correction-and-oversight-capacity.md
@@ -16,7 +16,7 @@ tags:
 - [[2606.21724 DISC]] - `mentions` [EXTRACTED]
 - [[2606.29033 HITL nugget annotation]] - `mentions` [EXTRACTED]
 - [[2606.30658]] - `mentions` [EXTRACTED]
-- [[2607.09803 Self-correction blind spot]] - `mentions` [EXTRACTED]
+- [[2607.09803 Spectral Origins of the Self-Correction Blind Spot]] - `mentions` [EXTRACTED]
 - [[2607.16215 RAIL Guard]] - `mentions` [EXTRACTED]
 - [[2607.26117 Try Again Don't Look Back]] - `mentions` [EXTRACTED]
 - [[2608.21976]] - `mentions` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[2610.22987 From Approval to Abuse]] - `mentions` [EXTRACTED]
 - [[2610.24977]] - `mentions` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C5_survey/t5-oversight-controlmd_/_Theme_T5
+#graphify/document #graphify/EXTRACTED #community/C12_survey/batch-2026-11-08-y-self_/_260605647_Coding_with_Enemy

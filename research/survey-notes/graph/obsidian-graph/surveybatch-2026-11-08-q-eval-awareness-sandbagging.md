@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-q-eval-awareness-sandbagging.md"
 type: "document"
-community: "C15 survey/batch-2026-11-08-q-eval / 2606.08629 Sycophancy performa"
+community: "C1 Depth L0+ / survey/batch-2026-11-08-u-dece"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C15_survey/batch-2026-11-08-q-eval_/_260608629_Sycophancy_performa
+  - community/C1_Depth_L0_/_survey/batch-2026-11-08-u-dece
 ---
 
 # survey/batch-2026-11-08-q-eval-awareness-sandbagging.md
@@ -22,4 +22,4 @@ tags:
 - [[2609.35841]] - `mentions` [EXTRACTED]
 - [[2609.36316 Verbalize eval awareness]] - `mentions` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C15_survey/batch-2026-11-08-q-eval_/_260608629_Sycophancy_performa
+#graphify/document #graphify/EXTRACTED #community/C1_Depth_L0_/_survey/batch-2026-11-08-u-dece

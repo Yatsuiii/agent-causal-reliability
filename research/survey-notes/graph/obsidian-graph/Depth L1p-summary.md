@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "document"
-community: "C17 Depth L1p-summary / survey/batch-2026-11-08-al-con"
+community: "C3 survey/t5-oversight-control.md / Theme T5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C17_Depth_L1p-summary_/_survey/batch-2026-11-08-al-con
+  - community/C3_survey/t5-oversight-controlmd_/_Theme_T5
 ---
 
 # Depth L1p-summary
 
 ## Connections
+- [[2505.00212 Which Agent Causes Task Failures and When (Who&When)]] - `read_depth` [EXTRACTED]
+- [[2507.02778 Self-Correction Bench the self-correction blind spot]] - `read_depth` [EXTRACTED]
 - [[2606.15376 CoAgent]] - `read_depth` [EXTRACTED]
 - [[2607.21910 TRACE-RealWorld]] - `read_depth` [EXTRACTED]
 - [[2608.13921 TANGLE]] - `read_depth` [EXTRACTED]
@@ -26,4 +28,4 @@ tags:
 - [[2610.27548 Act on your behalf, beyond your authorization authorization benchmark for LLM]] - `read_depth` [EXTRACTED]
 - [[2610.31657 Cost-Aware Abstention IT tickets]] - `read_depth` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C17_Depth_L1p-summary_/_survey/batch-2026-11-08-al-con
+#graphify/document #graphify/EXTRACTED #community/C3_survey/t5-oversight-controlmd_/_Theme_T5

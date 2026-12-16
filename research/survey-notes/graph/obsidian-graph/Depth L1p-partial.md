@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "document"
-community: "C11 Depth L1p-partial / survey/batch-2026-11-08-aa-sta"
+community: "C9 Depth L1p-partial / survey/batch-2026-11-08-h-stal"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C11_Depth_L1p-partial_/_survey/batch-2026-11-08-aa-sta
+  - community/C9_Depth_L1p-partial_/_survey/batch-2026-11-08-h-stal
 ---
 
 # Depth L1p-partial
@@ -35,5 +35,6 @@ tags:
 - [[2610.26935 Intervention history and sabotage]] - `read_depth` [EXTRACTED]
 - [[2610.30571 Stale Instruction Files Override the Code]] - `read_depth` [EXTRACTED]
 - [[2610.31130 Post-Audit Mirage]] - `read_depth` [EXTRACTED]
+- [[2610.34577 Rethinking Verification in Agent Harnesses]] - `read_depth` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C11_Depth_L1p-partial_/_survey/batch-2026-11-08-aa-sta
+#graphify/document #graphify/EXTRACTED #community/C9_Depth_L1p-partial_/_survey/batch-2026-11-08-h-stal

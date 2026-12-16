@@ -14,4 +14,4 @@ Purpose: bound novelty for FP, HC, WD, CM before their first runs. Every number 
 - 'Lost in Compaction' (COMPINT; compactors keep about 17 percent of session constraints), 'What Compression Preserves' (NeurIPS 2026; tau-bench and AppWorld), CompAct-Bench (2611.25673), 'Benchmarks are surprisingly compaction-friendly' (2610.31778), memory survey 2603.07670 (summarisation drift).
 - Our CM: no loss at 9 rules for two Meta models; CM2 tests 30 rules.
 ## IG (internals): Plato's Key (Hazy Research blog, L0) and the PK0 pilot note; no lane-specific search yet.
-Next reading: open Who&When and SOAP (FP), COMPINT (CM), STALE and DRIFTBENCH (WD) to L1p before any write-up.
+Next reading: Who&When and SOAP done 2026-12-16 (see self-check-vs-fresh-auditor-fp.md); still open COMPINT (CM), STALE and DRIFTBENCH (WD), 2607.09678 (HC) to L1p before any write-up.
