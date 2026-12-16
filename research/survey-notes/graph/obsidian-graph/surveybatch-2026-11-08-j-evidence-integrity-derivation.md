@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-j-evidence-integrity-derivation.md"
 type: "document"
-community: "C3 survey/t1-memory-poisoning.md / Theme T1"
+community: "C0 survey/t1-memory-poisoning.md / Theme T1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C3_survey/t1-memory-poisoningmd_/_Theme_T1
+  - community/C0_survey/t1-memory-poisoningmd_/_Theme_T1
 ---
 
 # survey/batch-2026-11-08-j-evidence-integrity-derivation.md
@@ -25,4 +25,4 @@ tags:
 - [[2609.36130 DerivAudit  Memory Is a Derivation]] - `mentions` [EXTRACTED]
 - [[2610.00093 Safety in Self-Evolving Agents survey]] - `mentions` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C3_survey/t1-memory-poisoningmd_/_Theme_T1
+#graphify/document #graphify/EXTRACTED #community/C0_survey/t1-memory-poisoningmd_/_Theme_T1

@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-al-confidence-and-escalation.md"
 type: "document"
-community: "C17 Depth L1p-summary / survey/batch-2026-11-08-al-con"
+community: "C3 survey/t5-oversight-control.md / Theme T5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C17_Depth_L1p-summary_/_survey/batch-2026-11-08-al-con
+  - community/C3_survey/t5-oversight-controlmd_/_Theme_T5
 ---
 
 # survey/batch-2026-11-08-al-confidence-and-escalation.md
@@ -21,4 +21,4 @@ tags:
 - [[2610.21270 Escalation Reliability Healthcare Agents]] - `mentions` [EXTRACTED]
 - [[surveyt5-oversight-control]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C17_Depth_L1p-summary_/_survey/batch-2026-11-08-al-con
+#graphify/document #graphify/EXTRACTED #community/C3_survey/t5-oversight-controlmd_/_Theme_T5

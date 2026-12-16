@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-f-safety-monitoring.md"
 type: "document"
-community: "C24 survey/batch-2026-11-08-f-safe / 2602.00933 MCP-Atlas"
+community: "C1 Depth L0+ / survey/batch-2026-11-08-u-dece"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C24_survey/batch-2026-11-08-f-safe_/_260200933_MCP-Atlas
+  - community/C1_Depth_L0_/_survey/batch-2026-11-08-u-dece
 ---
 
 # survey/batch-2026-11-08-f-safety-monitoring.md
@@ -15,4 +15,4 @@ tags:
 - [[2604.17596 Terminal Wrench]] - `mentions` [EXTRACTED]
 - [[2609.08126 SchemeArena]] - `mentions` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C24_survey/batch-2026-11-08-f-safe_/_260200933_MCP-Atlas
+#graphify/document #graphify/EXTRACTED #community/C1_Depth_L0_/_survey/batch-2026-11-08-u-dece

@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-x-memory-privacy-unlearning.md"
 type: "document"
-community: "C23 survey/batch-2026-11-08-x-memo / 2606.10062 Deployment-time mem"
+community: "C11 survey/t3-rollback-undo.md / survey/batch-2026-11-08-ai-con"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C23_survey/batch-2026-11-08-x-memo_/_260610062_Deployment-time_mem
+  - community/C11_survey/t3-rollback-undomd_/_survey/batch-2026-11-08-ai-con
 ---
 
 # survey/batch-2026-11-08-x-memory-privacy-unlearning.md
@@ -20,4 +20,4 @@ tags:
 - [[2610.18052 Can Agents Forget When Asked]] - `mentions` [EXTRACTED]
 - [[2610.28315 Disclosure Begets Disclosure]] - `mentions` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C23_survey/batch-2026-11-08-x-memo_/_260610062_Deployment-time_mem
+#graphify/document #graphify/EXTRACTED #community/C11_survey/t3-rollback-undomd_/_survey/batch-2026-11-08-ai-con

@@ -54,16 +54,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_C8 Depth L0+  surveybatch-2026-11-08-u-dece]]
-- 10 edges to [[_COMMUNITY_C5 surveyt5-oversight-control.md  Theme T5]]
+- 22 edges to [[_COMMUNITY_C1 Depth L0+  surveybatch-2026-11-08-u-dece]]
+- 11 edges to [[_COMMUNITY_C3 surveyt5-oversight-control.md  Theme T5]]
 - 9 edges to [[_COMMUNITY_C2 surveyt4-attribution-replay.m  Theme T4]]
-- 6 edges to [[_COMMUNITY_C4 surveyt6-evaluation-validity.  Theme T6]]
+- 6 edges to [[_COMMUNITY_C5 surveyt6-evaluation-validity.  Theme T6]]
 - 3 edges to [[_COMMUNITY_C10 C9 (2026-11-08) prompt-level   2610.31130 Post-Audit Mirage]]
-- 2 edges to [[_COMMUNITY_C11 Depth L1p-partial  surveybatch-2026-11-08-aa-sta]]
-- 1 edge to [[_COMMUNITY_C17 Depth L1p-summary  surveybatch-2026-11-08-al-con]]
+- 2 edges to [[_COMMUNITY_C9 Depth L1p-partial  surveybatch-2026-11-08-h-stal]]
 - 1 edge to [[_COMMUNITY_C7 surveyai-safety-side.md  surveys-aisafety]]
-- 1 edge to [[_COMMUNITY_C14 surveygovernance-side.md  surveygovernance-primary-sour]]
-- 1 edge to [[_COMMUNITY_C0 surveyt2-authority-provenance  Theme T2]]
+- 1 edge to [[_COMMUNITY_C0 surveyt1-memory-poisoning.md  Theme T1]]
 
 ## Top bridge nodes
 - [[surveyt7-governance-standards]] - degree 31, connects to 3 communities

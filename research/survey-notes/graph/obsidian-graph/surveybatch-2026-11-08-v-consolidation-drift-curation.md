@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-v-consolidation-drift-curation.md"
 type: "document"
-community: "C1 survey/t3-rollback-undo.md / Theme T3"
+community: "C13 survey/batch-2026-11-08-v-cons / 2606.12411 Context-driven incr"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C1_survey/t3-rollback-undomd_/_Theme_T3
+  - community/C13_survey/batch-2026-11-08-v-cons_/_260612411_Context-driven_incr
 ---
 
 # survey/batch-2026-11-08-v-consolidation-drift-curation.md
@@ -25,4 +25,4 @@ tags:
 - [[2609.32256 LAM lossy agent memory]] - `mentions` [EXTRACTED]
 - [[2609.36595]] - `mentions` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C1_survey/t3-rollback-undomd_/_Theme_T3
+#graphify/document #graphify/EXTRACTED #community/C13_survey/batch-2026-11-08-v-cons_/_260612411_Context-driven_incr

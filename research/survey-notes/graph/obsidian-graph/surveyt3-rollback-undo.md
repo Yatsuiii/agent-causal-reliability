@@ -1,11 +1,11 @@
 ---
 source_file: "survey/t3-rollback-undo.md"
 type: "document"
-community: "C1 survey/t3-rollback-undo.md / Theme T3"
+community: "C11 survey/t3-rollback-undo.md / survey/batch-2026-11-08-ai-con"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C1_survey/t3-rollback-undomd_/_Theme_T3
+  - community/C11_survey/t3-rollback-undomd_/_survey/batch-2026-11-08-ai-con
 ---
 
 # survey/t3-rollback-undo.md
@@ -164,4 +164,4 @@ tags:
 - [[surveynovelty-check-2026-12-12]] - `links_to` [EXTRACTED]
 - [[surveypacmi-and-reasoning-contraction]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C1_survey/t3-rollback-undomd_/_Theme_T3
+#graphify/document #graphify/EXTRACTED #community/C11_survey/t3-rollback-undomd_/_survey/batch-2026-11-08-ai-con

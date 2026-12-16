@@ -1,11 +1,11 @@
 ---
 source_file: "survey/synthesis-authority-and-repair.md"
 type: "document"
-community: "C0 survey/t2-authority-provenance / Theme T2"
+community: "C0 survey/t1-memory-poisoning.md / Theme T1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C0_survey/t2-authority-provenance_/_Theme_T2
+  - community/C0_survey/t1-memory-poisoningmd_/_Theme_T1
 ---
 
 # survey/synthesis-authority-and-repair.md
@@ -39,4 +39,4 @@ tags:
 - [[surveymemory-rollback-2608.10502]] - `links_to` [EXTRACTED]
 - [[surveymisattribution-gap-2605.22842]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C0_survey/t2-authority-provenance_/_Theme_T2
+#graphify/document #graphify/EXTRACTED #community/C0_survey/t1-memory-poisoningmd_/_Theme_T1

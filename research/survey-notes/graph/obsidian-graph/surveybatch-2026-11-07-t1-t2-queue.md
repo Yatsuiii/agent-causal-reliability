@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-07-t1-t2-queue.md"
 type: "document"
-community: "C0 survey/t2-authority-provenance / Theme T2"
+community: "C0 survey/t1-memory-poisoning.md / Theme T1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C0_survey/t2-authority-provenance_/_Theme_T2
+  - community/C0_survey/t1-memory-poisoningmd_/_Theme_T1
 ---
 
 # survey/batch-2026-11-07-t1-t2-queue.md
@@ -20,4 +20,4 @@ tags:
 - [[2609.13889 PMPA persistent memory poisoning]] - `mentions` [EXTRACTED]
 - [[2610.00450 ZoneClaw static partial read]] - `mentions` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C0_survey/t2-authority-provenance_/_Theme_T2
+#graphify/document #graphify/EXTRACTED #community/C0_survey/t1-memory-poisoningmd_/_Theme_T1

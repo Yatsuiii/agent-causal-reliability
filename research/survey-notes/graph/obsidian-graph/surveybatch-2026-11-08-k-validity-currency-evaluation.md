@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-k-validity-currency-evaluation.md"
 type: "document"
-community: "C22 2608.25553 When Stale Constrai / survey/batch-2026-11-08-k-vali"
+community: "C19 survey/batch-2026-11-08-k-vali / 2606.13174 Compiling user corr"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C22_260825553_When_Stale_Constrai_/_survey/batch-2026-11-08-k-vali
+  - community/C19_survey/batch-2026-11-08-k-vali_/_260613174_Compiling_user_corr
 ---
 
 # survey/batch-2026-11-08-k-validity-currency-evaluation.md
@@ -19,4 +19,4 @@ tags:
 - [[2609.33517 TRACE memory validity]] - `mentions` [EXTRACTED]
 - [[2610.22209 Beyond Downstream QA  FEB-30]] - `mentions` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C22_260825553_When_Stale_Constrai_/_survey/batch-2026-11-08-k-vali
+#graphify/document #graphify/EXTRACTED #community/C19_survey/batch-2026-11-08-k-vali_/_260613174_Compiling_user_corr

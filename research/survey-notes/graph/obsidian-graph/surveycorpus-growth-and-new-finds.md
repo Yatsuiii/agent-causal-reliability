@@ -1,11 +1,11 @@
 ---
 source_file: "survey/corpus-growth-and-new-finds.md"
 type: "document"
-community: "C7 survey/ai-safety-side.md / survey/s-aisafety.md"
+community: "C1 Depth L0+ / survey/batch-2026-11-08-u-dece"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C7_survey/ai-safety-sidemd_/_survey/s-aisafetymd
+  - community/C1_Depth_L0_/_survey/batch-2026-11-08-u-dece
 ---
 
 # survey/corpus-growth-and-new-finds.md
@@ -20,4 +20,4 @@ tags:
 - [[surveyai-safety-side]] - `links_to` [EXTRACTED]
 - [[surveysynthesis-authority-and-repair]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C7_survey/ai-safety-sidemd_/_survey/s-aisafetymd
+#graphify/document #graphify/EXTRACTED #community/C1_Depth_L0_/_survey/batch-2026-11-08-u-dece

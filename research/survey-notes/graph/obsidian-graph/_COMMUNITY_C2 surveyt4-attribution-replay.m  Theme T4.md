@@ -65,24 +65,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_C8 Depth L0+  surveybatch-2026-11-08-u-dece]]
-- 12 edges to [[_COMMUNITY_C5 surveyt5-oversight-control.md  Theme T5]]
+- 22 edges to [[_COMMUNITY_C1 Depth L0+  surveybatch-2026-11-08-u-dece]]
+- 14 edges to [[_COMMUNITY_C3 surveyt5-oversight-control.md  Theme T5]]
+- 12 edges to [[_COMMUNITY_C0 surveyt1-memory-poisoning.md  Theme T1]]
 - 9 edges to [[_COMMUNITY_C6 surveyt7-governance-standards  Theme T7]]
-- 7 edges to [[_COMMUNITY_C0 surveyt2-authority-provenance  Theme T2]]
-- 6 edges to [[_COMMUNITY_C3 surveyt1-memory-poisoning.md  Theme T1]]
-- 4 edges to [[_COMMUNITY_C11 Depth L1p-partial  surveybatch-2026-11-08-aa-sta]]
+- 6 edges to [[_COMMUNITY_C9 Depth L1p-partial  surveybatch-2026-11-08-h-stal]]
+- 5 edges to [[_COMMUNITY_C4 Depth L0  surveynovelty-check-2026-12-1]]
 - 4 edges to [[_COMMUNITY_C7 surveyai-safety-side.md  surveys-aisafety]]
-- 3 edges to [[_COMMUNITY_C4 surveyt6-evaluation-validity.  Theme T6]]
+- 3 edges to [[_COMMUNITY_C5 surveyt6-evaluation-validity.  Theme T6]]
 - 2 edges to [[_COMMUNITY_C10 C9 (2026-11-08) prompt-level   2610.31130 Post-Audit Mirage]]
-- 2 edges to [[_COMMUNITY_C16 surveynovelty-check-2026-12-1  2605.11032 Portable Agent Memo]]
-- 2 edges to [[_COMMUNITY_C1 surveyt3-rollback-undo.md  Theme T3]]
-- 2 edges to [[_COMMUNITY_C17 Depth L1p-summary  surveybatch-2026-11-08-al-con]]
-- 2 edges to [[_COMMUNITY_C9 surveybatch-2026-11-08-h-stal  surveyoverlap-and-positioning]]
-- 1 edge to [[_COMMUNITY_C13 surveybatch-2026-11-08-n-over  2609.06966 MOLE]]
+- 1 edge to [[_COMMUNITY_C11 surveyt3-rollback-undo.md  surveybatch-2026-11-08-ai-con]]
+- 1 edge to [[_COMMUNITY_C8 Theme T3  surveybatch-2026-11-08-m-roll]]
+- 1 edge to [[_COMMUNITY_C20 2606.09900 Engram  2606.27472 Supersede]]
 
 ## Top bridge nodes
 - [[2610.09581 Correct Answers Unsupported Findings]] - degree 10, connects to 4 communities
 - [[2609.01992 ClaimReceipt]] - degree 9, connects to 3 communities
 - [[2608.24022 AttnLocate]] - degree 8, connects to 3 communities
 - [[2610.04589 StegoMemory]] - degree 8, connects to 3 communities
-- [[journal]] - degree 14, connects to 2 communities
+- [[2610.25776 TRACE-FIX LongH-Debug]] - degree 8, connects to 3 communities

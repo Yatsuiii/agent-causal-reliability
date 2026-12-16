@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-ai-consistency-and-compensation.md"
 type: "document"
-community: "C1 survey/t3-rollback-undo.md / Theme T3"
+community: "C11 survey/t3-rollback-undo.md / survey/batch-2026-11-08-ai-con"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C1_survey/t3-rollback-undomd_/_Theme_T3
+  - community/C11_survey/t3-rollback-undomd_/_survey/batch-2026-11-08-ai-con
 ---
 
 # survey/batch-2026-11-08-ai-consistency-and-compensation.md
@@ -21,4 +21,4 @@ tags:
 - [[2608.18637]] - `mentions` [EXTRACTED]
 - [[surveyt3-rollback-undo]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C1_survey/t3-rollback-undomd_/_Theme_T3
+#graphify/document #graphify/EXTRACTED #community/C11_survey/t3-rollback-undomd_/_survey/batch-2026-11-08-ai-con

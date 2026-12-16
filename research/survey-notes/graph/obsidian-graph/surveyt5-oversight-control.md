@@ -1,11 +1,11 @@
 ---
 source_file: "survey/t5-oversight-control.md"
 type: "document"
-community: "C5 survey/t5-oversight-control.md / Theme T5"
+community: "C3 survey/t5-oversight-control.md / Theme T5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C5_survey/t5-oversight-controlmd_/_Theme_T5
+  - community/C3_survey/t5-oversight-controlmd_/_Theme_T5
 ---
 
 # survey/t5-oversight-control.md
@@ -29,7 +29,7 @@ tags:
 - [[2606.29033 HITL nugget annotation]] - `mentions` [EXTRACTED]
 - [[2607.03528 Aligning LMs with Selective Prediction]] - `mentions` [EXTRACTED]
 - [[2607.07702 STRACE]] - `mentions` [EXTRACTED]
-- [[2607.09803 Self-correction blind spot]] - `mentions` [EXTRACTED]
+- [[2607.09803 Spectral Origins of the Self-Correction Blind Spot]] - `mentions` [EXTRACTED]
 - [[2607.16215 RAIL Guard]] - `mentions` [EXTRACTED]
 - [[2607.26117 Try Again Don't Look Back]] - `mentions` [EXTRACTED]
 - [[2608.19376 Marginal Coverage Class-Conditional Safety]] - `mentions` [EXTRACTED]
@@ -60,4 +60,4 @@ tags:
 - [[surveysampling-uncertainty-and-confident-errors]] - `links_to` [EXTRACTED]
 - [[surveyselective-risk-and-the-cap]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C5_survey/t5-oversight-controlmd_/_Theme_T5
+#graphify/document #graphify/EXTRACTED #community/C3_survey/t5-oversight-controlmd_/_Theme_T5

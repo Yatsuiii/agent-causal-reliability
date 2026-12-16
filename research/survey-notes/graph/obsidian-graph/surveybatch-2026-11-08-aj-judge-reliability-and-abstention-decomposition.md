@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-aj-judge-reliability-and-abstention-decomposition.md"
 type: "document"
-community: "C20 survey/batch-2026-11-08-aj-jud / 2606.21627 Counsel meta-evalua"
+community: "C17 survey/batch-2026-11-08-aj-jud / 2606.21627 Counsel meta-evalua"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C20_survey/batch-2026-11-08-aj-jud_/_260621627_Counsel_meta-evalua
+  - community/C17_survey/batch-2026-11-08-aj-jud_/_260621627_Counsel_meta-evalua
 ---
 
 # survey/batch-2026-11-08-aj-judge-reliability-and-abstention-decomposition.md
@@ -22,4 +22,4 @@ tags:
 - [[2610.19992]] - `mentions` [EXTRACTED]
 - [[surveyt5-oversight-control]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C20_survey/batch-2026-11-08-aj-jud_/_260621627_Counsel_meta-evalua
+#graphify/document #graphify/EXTRACTED #community/C17_survey/batch-2026-11-08-aj-jud_/_260621627_Counsel_meta-evalua

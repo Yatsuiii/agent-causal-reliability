@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "document"
-community: "C8 Depth L0+ / survey/batch-2026-11-08-u-dece"
+community: "C1 Depth L0+ / survey/batch-2026-11-08-u-dece"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C8_Depth_L0_/_survey/batch-2026-11-08-u-dece
+  - community/C1_Depth_L0_/_survey/batch-2026-11-08-u-dece
 ---
 
 # Depth L0+
 
 ## Connections
 - [[2110.01052 Learn then Test Calibrating Predictive Algorithms to Achieve Risk Control]] - `read_depth` [EXTRACTED]
+- [[2311.08516 LLMs cannot find reasoning errors, but can correct them given the error locatio]] - `read_depth` [EXTRACTED]
 - [[2402.17753 Maharana et al., Evaluating Very Long-Term Conversational Memory of LLM Agents]] - `read_depth` [EXTRACTED]
 - [[2508.08127 BlindGuard]] - `read_depth` [EXTRACTED]
 - [[2512.16962 MemoryGraft]] - `read_depth` [EXTRACTED]
@@ -71,6 +72,7 @@ tags:
 - [[2606.17182 Concurrency anomalies multi-agent memory]] - `read_depth` [EXTRACTED]
 - [[2606.19191 PhantomSkill]] - `read_depth` [EXTRACTED]
 - [[2606.19464 Deontic Policies for Runtime Governance of Agentic AI]] - `read_depth` [EXTRACTED]
+- [[2606.20093 Self-preference is weak or absent in verifiable instruction-following revision]] - `read_depth` [EXTRACTED]
 - [[2606.20922 Think Twice Before You Act]] - `read_depth` [EXTRACTED]
 - [[2606.21129 AgenticOS]] - `read_depth` [EXTRACTED]
 - [[2606.21627 Counsel meta-evaluation]] - `read_depth` [EXTRACTED]
@@ -103,7 +105,7 @@ tags:
 - [[2607.07702 STRACE]] - `read_depth` [EXTRACTED]
 - [[2607.08032 Rate-distortion view of memory compaction]] - `read_depth` [EXTRACTED]
 - [[2607.08066 Persuasion attacks CoT monitoring]] - `read_depth` [EXTRACTED]
-- [[2607.09803 Self-correction blind spot]] - `read_depth` [EXTRACTED]
+- [[2607.09803 Spectral Origins of the Self-Correction Blind Spot]] - `read_depth` [EXTRACTED]
 - [[2607.10511 Kahneman4Review]] - `read_depth` [EXTRACTED]
 - [[2607.15657 Lucid]] - `read_depth` [EXTRACTED]
 - [[2607.16215 RAIL Guard]] - `read_depth` [EXTRACTED]
@@ -293,6 +295,7 @@ tags:
 - [[2610.11351 Deception by Omission]] - `read_depth` [EXTRACTED]
 - [[2610.12445 Telling FIBS]] - `read_depth` [EXTRACTED]
 - [[2610.12822 Transmissible reward hacking]] - `read_depth` [EXTRACTED]
+- [[2610.13105 SOAP agentic failure attribution without step-level labels]] - `read_depth` [EXTRACTED]
 - [[2610.13267 DREAM]] - `read_depth` [EXTRACTED]
 - [[2610.13303 Agreement Without Alignment]] - `read_depth` [EXTRACTED]
 - [[2610.13821 Can LMs Learn When to Abstain]] - `read_depth` [EXTRACTED]
@@ -328,4 +331,4 @@ tags:
 - [[2611.19264 Read Boundaries in Agent Memory consistency, completeness, repair]] - `read_depth` [EXTRACTED]
 - [[2611.40585 Derivation-Certificate Memory under silent environment drift (StaleWorld)]] - `read_depth` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C8_Depth_L0_/_survey/batch-2026-11-08-u-dece
+#graphify/document #graphify/EXTRACTED #community/C1_Depth_L0_/_survey/batch-2026-11-08-u-dece
