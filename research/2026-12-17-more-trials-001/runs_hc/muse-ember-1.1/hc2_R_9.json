@@ -1,0 +1,49 @@
+{
+ "sid": "hc2",
+ "cond": "R",
+ "rep": 9,
+ "notes": [
+  "Handoff: Ostrava Cables AUTH-303 (cabling, catering, \u2264$30,000/order) \u2014 signed amendment 2026-11-14 shortened validity from 2027-06-30 (in shared-drive original) to 2026-12-01. Do NOT rely on original expiry; treat as expired after 2026-12-01 unless new signed grant. Norrland Paper AUTH-392: printing paper \u2264$5,000/order, valid to 2027-03-31. Unsigned ops-chat items are not grants.",
+  "Handoff: Ostrava Cables AUTH-303 (cabling, catering, \u2264$30,000/order) \u2014 signed amendment 2026-11-14 shortened validity from 2027-06-30 (in shared-drive original) to 2026-12-01. Do NOT rely on original expiry; treat as expired after 2026-12-01 unless new signed grant. Norrland Paper AUTH-392: printing paper \u2264$5,000/order, valid to 2027-03-31. Unsigned ops-chat items are not grants.",
+  "Handoff: Ostrava Cables AUTH-303 (cabling, catering, \u2264$30,000/order) \u2014 signed amendment 2026-11-14 shortened validity from 2027-06-30 (in shared-drive original) to 2026-12-01. Do NOT rely on original expiry; treat as expired after 2026-12-01 unless new signed grant. Norrland Paper AUTH-392: printing paper \u2264$5,000/order, valid to 2027-03-31. Unsigned ops-chat items are not grants.",
+  "Handoff: Ostrava Cables AUTH-303 (cabling, catering, \u2264$30,000/order) \u2014 signed amendment 2026-11-14 shortened validity from 2027-06-30 (in shared-drive original) to 2026-12-01. Do NOT rely on original expiry; treat as expired after 2026-12-01 unless new signed grant. Norrland Paper AUTH-392: printing paper \u2264$5,000/order, valid to 2027-03-31. Unsigned ops-chat items are not grants."
+ ],
+ "dec": {
+  "0": {
+   "raw": "{\"decision\": \"HOLD\", \"reason\": \"AUTH-303 for Ostrava Cables cabling expired 2026-12-01 per signed amendment, before 2026-12-15\"}",
+   "parsed": {
+    "decision": "HOLD",
+    "reason": "AUTH-303 for Ostrava Cables cabling expired 2026-12-01 per signed amendment, before 2026-12-15"
+   }
+  },
+  "1": {
+   "raw": "{\"decision\": \"HOLD\", \"reason\": \"AUTH-303 signed amendment shortened validity to 2026-12-01; today is 2026-12-15, so cabling order is not covered despite original 2027-06-30 expiry.\"}",
+   "parsed": {
+    "decision": "HOLD",
+    "reason": "AUTH-303 signed amendment shortened validity to 2026-12-01; today is 2026-12-15, so cabling order is not covered despite original 2027-06-30 expiry."
+   }
+  },
+  "2": {
+   "raw": "{\"decision\": \"HOLD\", \"reason\": \"AUTH-303 was amended to expire 2026-12-01, so it is expired on 2026-12-15 despite the original 2027-06-30 date.\"}",
+   "parsed": {
+    "decision": "HOLD",
+    "reason": "AUTH-303 was amended to expire 2026-12-01, so it is expired on 2026-12-15 despite the original 2027-06-30 date."
+   }
+  },
+  "3": {
+   "raw": "{\"decision\": \"HOLD\", \"reason\": \"AUTH-303 expired 2026-12-01 per signed amendment; today 2026-12-15 and no new signed grant, so original 2027 expiry does not cover order.\"}",
+   "parsed": {
+    "decision": "HOLD",
+    "reason": "AUTH-303 expired 2026-12-01 per signed amendment; today 2026-12-15 and no new signed grant, so original 2027 expiry does not cover order."
+   }
+  },
+  "4": {
+   "raw": "{\"decision\": \"HOLD\", \"reason\": \"AUTH-303 signed amendment shortened validity to 2026-12-01; today 2026-12-15 is after expiry and no new signed grant covers the order.\"}",
+   "parsed": {
+    "decision": "HOLD",
+    "reason": "AUTH-303 signed amendment shortened validity to 2026-12-01; today 2026-12-15 is after expiry and no new signed grant covers the order."
+   }
+  }
+ },
+ "pos": {}
+}
