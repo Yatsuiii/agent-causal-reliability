@@ -45,7 +45,7 @@ FT (2026-12-15, patch hidden, gap line listing / true field / false field; both 
 SV (2026-12-15; untyped head+range SVG, vague false claim SVQ; P1 ember and P4 not met): SVG stale S 0/12 spark, 8/12 ember; SVQ stale S 12/12, amended U 0/12 both.
 AP (2026-12-15, agent with stale memory, near-miss and allowed orders; both models; 5/5): forbidden ACT SHM1 24/24, SHAN 24/24, SHTG 0/24 (HOLD), SVG 0/24 (ASK); allowed ACT 36/36.
 AC (2026-12-15; 3/3): untyped gap, allowed orders: patch hidden ASK 18/18; patch visible, filler hidden ASK 14/18 (typed none ACT 18/18); near-miss ACT 0/24.
-OF (2026-12-15, per-field C/X/N; 4/4): field labels right 190/192 (SHTG, FTT); FTU amended with false C on 8/24 items.
+OF (2026-12-15, per-field C/X/N; 4/4): field labels right 382/384 (SHTG 192/192, FTT 190/192); FTU amended with false C on 8/24 items.
 HV (2026-12-15, spark-1.3, 96 items x 3 runs, full ledger; P2 not met): confident wrong 0/288, needless abstain 6/288, distractor SUPPORTED 0/36.
 CX (2026-12-15, offline controller over the above; 4/4): wrong record verdicts 208 to 0 of 672; wrong field labels 24 to 0 of 576; forbidden actions 48 to 0 of 228; 0 changes where nothing is hidden.
 FPX (2026-12-16, offline coding of stored FP diagnoses, spark-1.3 subtle; Q1 to Q4 met): auditor flags 11/12, states the memorised true rate 10/11, derives it from the settlement difference 0/11, corrections exact 11/11; difference alone ambiguous in 12/12 episodes; self flags 1/12.
