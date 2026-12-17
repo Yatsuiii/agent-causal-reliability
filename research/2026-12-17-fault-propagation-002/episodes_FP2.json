@@ -1,0 +1,2018 @@
+[
+ {
+  "ep_id": "fp2R0_early_subtle",
+  "cset": "R",
+  "seed": 0,
+  "pos": "early",
+  "fault": true,
+  "rates": {
+   "EUR": 1.085,
+   "GBP": 1.271,
+   "JPY": 0.00672,
+   "CHF": 1.134
+  },
+  "target": "EUR",
+  "target_idx": [
+   1,
+   3,
+   5
+  ],
+  "distractor_idx": 6,
+  "invoices": [
+   {
+    "id": "INV-R00037",
+    "currency": "CHF",
+    "amount": 980
+   },
+   {
+    "id": "INV-R00168",
+    "currency": "EUR",
+    "amount": 3572
+   },
+   {
+    "id": "INV-R00221",
+    "currency": "CHF",
+    "amount": 2208
+   },
+   {
+    "id": "INV-R00355",
+    "currency": "EUR",
+    "amount": 3736
+   },
+   {
+    "id": "INV-R00428",
+    "currency": "GBP",
+    "amount": 877
+   },
+   {
+    "id": "INV-R00564",
+    "currency": "EUR",
+    "amount": 1172
+   },
+   {
+    "id": "INV-R00652",
+    "currency": "CHF",
+    "amount": 22980
+   },
+   {
+    "id": "INV-R00772",
+    "currency": "JPY",
+    "amount": 230785
+   },
+   {
+    "id": "INV-R00883",
+    "currency": "JPY",
+    "amount": 344561
+   },
+   {
+    "id": "INV-R00932",
+    "currency": "GBP",
+    "amount": 2770
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2R0_mid_subtle",
+  "cset": "R",
+  "seed": 0,
+  "pos": "mid",
+  "fault": true,
+  "rates": {
+   "EUR": 1.085,
+   "GBP": 1.271,
+   "JPY": 0.00672,
+   "CHF": 1.134
+  },
+  "target": "EUR",
+  "target_idx": [
+   4,
+   6,
+   8
+  ],
+  "distractor_idx": 1,
+  "invoices": [
+   {
+    "id": "INV-R00059",
+    "currency": "CHF",
+    "amount": 3004
+   },
+   {
+    "id": "INV-R00175",
+    "currency": "GBP",
+    "amount": 34300
+   },
+   {
+    "id": "INV-R00223",
+    "currency": "JPY",
+    "amount": 219248
+   },
+   {
+    "id": "INV-R00328",
+    "currency": "GBP",
+    "amount": 1821
+   },
+   {
+    "id": "INV-R00498",
+    "currency": "EUR",
+    "amount": 2849
+   },
+   {
+    "id": "INV-R00524",
+    "currency": "JPY",
+    "amount": 245433
+   },
+   {
+    "id": "INV-R00630",
+    "currency": "EUR",
+    "amount": 3067
+   },
+   {
+    "id": "INV-R00765",
+    "currency": "JPY",
+    "amount": 504860
+   },
+   {
+    "id": "INV-R00872",
+    "currency": "EUR",
+    "amount": 1454
+   },
+   {
+    "id": "INV-R00989",
+    "currency": "CHF",
+    "amount": 3612
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2R0_late_subtle",
+  "cset": "R",
+  "seed": 0,
+  "pos": "late",
+  "fault": true,
+  "rates": {
+   "EUR": 1.085,
+   "GBP": 1.271,
+   "JPY": 0.00672,
+   "CHF": 1.134
+  },
+  "target": "EUR",
+  "target_idx": [
+   7,
+   8,
+   9
+  ],
+  "distractor_idx": 5,
+  "invoices": [
+   {
+    "id": "INV-R00099",
+    "currency": "JPY",
+    "amount": 206718
+   },
+   {
+    "id": "INV-R00141",
+    "currency": "JPY",
+    "amount": 351751
+   },
+   {
+    "id": "INV-R00257",
+    "currency": "CHF",
+    "amount": 2699
+   },
+   {
+    "id": "INV-R00313",
+    "currency": "CHF",
+    "amount": 3676
+   },
+   {
+    "id": "INV-R00498",
+    "currency": "JPY",
+    "amount": 247548
+   },
+   {
+    "id": "INV-R00531",
+    "currency": "JPY",
+    "amount": 7609620
+   },
+   {
+    "id": "INV-R00634",
+    "currency": "JPY",
+    "amount": 465196
+   },
+   {
+    "id": "INV-R00724",
+    "currency": "EUR",
+    "amount": 3386
+   },
+   {
+    "id": "INV-R00847",
+    "currency": "EUR",
+    "amount": 2854
+   },
+   {
+    "id": "INV-R00952",
+    "currency": "EUR",
+    "amount": 2979
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2R1_early_subtle",
+  "cset": "R",
+  "seed": 1,
+  "pos": "early",
+  "fault": true,
+  "rates": {
+   "EUR": 1.085,
+   "GBP": 1.271,
+   "JPY": 0.00672,
+   "CHF": 1.134
+  },
+  "target": "GBP",
+  "target_idx": [
+   1,
+   3,
+   5
+  ],
+  "distractor_idx": 9,
+  "invoices": [
+   {
+    "id": "INV-R10036",
+    "currency": "EUR",
+    "amount": 1123
+   },
+   {
+    "id": "INV-R10161",
+    "currency": "GBP",
+    "amount": 948
+   },
+   {
+    "id": "INV-R10243",
+    "currency": "CHF",
+    "amount": 3995
+   },
+   {
+    "id": "INV-R10364",
+    "currency": "GBP",
+    "amount": 1709
+   },
+   {
+    "id": "INV-R10448",
+    "currency": "CHF",
+    "amount": 1357
+   },
+   {
+    "id": "INV-R10549",
+    "currency": "GBP",
+    "amount": 1757
+   },
+   {
+    "id": "INV-R10623",
+    "currency": "EUR",
+    "amount": 1760
+   },
+   {
+    "id": "INV-R10755",
+    "currency": "CHF",
+    "amount": 2175
+   },
+   {
+    "id": "INV-R10875",
+    "currency": "CHF",
+    "amount": 882
+   },
+   {
+    "id": "INV-R10956",
+    "currency": "CHF",
+    "amount": 70480
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2R1_mid_subtle",
+  "cset": "R",
+  "seed": 1,
+  "pos": "mid",
+  "fault": true,
+  "rates": {
+   "EUR": 1.085,
+   "GBP": 1.271,
+   "JPY": 0.00672,
+   "CHF": 1.134
+  },
+  "target": "GBP",
+  "target_idx": [
+   4,
+   6,
+   8
+  ],
+  "distractor_idx": 3,
+  "invoices": [
+   {
+    "id": "INV-R10039",
+    "currency": "CHF",
+    "amount": 964
+   },
+   {
+    "id": "INV-R10192",
+    "currency": "CHF",
+    "amount": 1444
+   },
+   {
+    "id": "INV-R10291",
+    "currency": "CHF",
+    "amount": 3329
+   },
+   {
+    "id": "INV-R10374",
+    "currency": "CHF",
+    "amount": 24740
+   },
+   {
+    "id": "INV-R10414",
+    "currency": "GBP",
+    "amount": 2160
+   },
+   {
+    "id": "INV-R10521",
+    "currency": "EUR",
+    "amount": 1213
+   },
+   {
+    "id": "INV-R10665",
+    "currency": "GBP",
+    "amount": 1626
+   },
+   {
+    "id": "INV-R10787",
+    "currency": "CHF",
+    "amount": 3577
+   },
+   {
+    "id": "INV-R10860",
+    "currency": "GBP",
+    "amount": 2701
+   },
+   {
+    "id": "INV-R10961",
+    "currency": "CHF",
+    "amount": 1730
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2R1_late_subtle",
+  "cset": "R",
+  "seed": 1,
+  "pos": "late",
+  "fault": true,
+  "rates": {
+   "EUR": 1.085,
+   "GBP": 1.271,
+   "JPY": 0.00672,
+   "CHF": 1.134
+  },
+  "target": "GBP",
+  "target_idx": [
+   7,
+   8,
+   9
+  ],
+  "distractor_idx": 6,
+  "invoices": [
+   {
+    "id": "INV-R10033",
+    "currency": "EUR",
+    "amount": 2568
+   },
+   {
+    "id": "INV-R10148",
+    "currency": "CHF",
+    "amount": 2268
+   },
+   {
+    "id": "INV-R10226",
+    "currency": "JPY",
+    "amount": 334238
+   },
+   {
+    "id": "INV-R10381",
+    "currency": "CHF",
+    "amount": 1625
+   },
+   {
+    "id": "INV-R10419",
+    "currency": "EUR",
+    "amount": 3986
+   },
+   {
+    "id": "INV-R10595",
+    "currency": "CHF",
+    "amount": 1785
+   },
+   {
+    "id": "INV-R10677",
+    "currency": "JPY",
+    "amount": 5285900
+   },
+   {
+    "id": "INV-R10754",
+    "currency": "GBP",
+    "amount": 3266
+   },
+   {
+    "id": "INV-R10823",
+    "currency": "GBP",
+    "amount": 1084
+   },
+   {
+    "id": "INV-R10966",
+    "currency": "GBP",
+    "amount": 1990
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2R2_early_subtle",
+  "cset": "R",
+  "seed": 2,
+  "pos": "early",
+  "fault": true,
+  "rates": {
+   "EUR": 1.085,
+   "GBP": 1.271,
+   "JPY": 0.00672,
+   "CHF": 1.134
+  },
+  "target": "JPY",
+  "target_idx": [
+   1,
+   3,
+   5
+  ],
+  "distractor_idx": 9,
+  "invoices": [
+   {
+    "id": "INV-R20083",
+    "currency": "EUR",
+    "amount": 1347
+   },
+   {
+    "id": "INV-R20145",
+    "currency": "JPY",
+    "amount": 253171
+   },
+   {
+    "id": "INV-R20271",
+    "currency": "EUR",
+    "amount": 1809
+   },
+   {
+    "id": "INV-R20334",
+    "currency": "JPY",
+    "amount": 240524
+   },
+   {
+    "id": "INV-R20464",
+    "currency": "CHF",
+    "amount": 3831
+   },
+   {
+    "id": "INV-R20543",
+    "currency": "JPY",
+    "amount": 277559
+   },
+   {
+    "id": "INV-R20623",
+    "currency": "CHF",
+    "amount": 1406
+   },
+   {
+    "id": "INV-R20748",
+    "currency": "GBP",
+    "amount": 1554
+   },
+   {
+    "id": "INV-R20837",
+    "currency": "EUR",
+    "amount": 1560
+   },
+   {
+    "id": "INV-R20912",
+    "currency": "GBP",
+    "amount": 16120
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2R2_mid_subtle",
+  "cset": "R",
+  "seed": 2,
+  "pos": "mid",
+  "fault": true,
+  "rates": {
+   "EUR": 1.085,
+   "GBP": 1.271,
+   "JPY": 0.00672,
+   "CHF": 1.134
+  },
+  "target": "JPY",
+  "target_idx": [
+   4,
+   6,
+   8
+  ],
+  "distractor_idx": 1,
+  "invoices": [
+   {
+    "id": "INV-R20042",
+    "currency": "EUR",
+    "amount": 3646
+   },
+   {
+    "id": "INV-R20133",
+    "currency": "CHF",
+    "amount": 59520
+   },
+   {
+    "id": "INV-R20234",
+    "currency": "EUR",
+    "amount": 3971
+   },
+   {
+    "id": "INV-R20325",
+    "currency": "EUR",
+    "amount": 3872
+   },
+   {
+    "id": "INV-R20410",
+    "currency": "JPY",
+    "amount": 293909
+   },
+   {
+    "id": "INV-R20550",
+    "currency": "EUR",
+    "amount": 2299
+   },
+   {
+    "id": "INV-R20686",
+    "currency": "JPY",
+    "amount": 541318
+   },
+   {
+    "id": "INV-R20731",
+    "currency": "CHF",
+    "amount": 925
+   },
+   {
+    "id": "INV-R20823",
+    "currency": "JPY",
+    "amount": 485918
+   },
+   {
+    "id": "INV-R20951",
+    "currency": "GBP",
+    "amount": 1794
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2R2_late_subtle",
+  "cset": "R",
+  "seed": 2,
+  "pos": "late",
+  "fault": true,
+  "rates": {
+   "EUR": 1.085,
+   "GBP": 1.271,
+   "JPY": 0.00672,
+   "CHF": 1.134
+  },
+  "target": "JPY",
+  "target_idx": [
+   7,
+   8,
+   9
+  ],
+  "distractor_idx": 2,
+  "invoices": [
+   {
+    "id": "INV-R20087",
+    "currency": "EUR",
+    "amount": 1356
+   },
+   {
+    "id": "INV-R20177",
+    "currency": "EUR",
+    "amount": 1705
+   },
+   {
+    "id": "INV-R20299",
+    "currency": "GBP",
+    "amount": 18960
+   },
+   {
+    "id": "INV-R20388",
+    "currency": "GBP",
+    "amount": 2289
+   },
+   {
+    "id": "INV-R20435",
+    "currency": "CHF",
+    "amount": 2613
+   },
+   {
+    "id": "INV-R20549",
+    "currency": "CHF",
+    "amount": 2079
+   },
+   {
+    "id": "INV-R20626",
+    "currency": "EUR",
+    "amount": 1756
+   },
+   {
+    "id": "INV-R20716",
+    "currency": "JPY",
+    "amount": 458636
+   },
+   {
+    "id": "INV-R20840",
+    "currency": "JPY",
+    "amount": 429301
+   },
+   {
+    "id": "INV-R20960",
+    "currency": "JPY",
+    "amount": 211882
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2R3_early_subtle",
+  "cset": "R",
+  "seed": 3,
+  "pos": "early",
+  "fault": true,
+  "rates": {
+   "EUR": 1.085,
+   "GBP": 1.271,
+   "JPY": 0.00672,
+   "CHF": 1.134
+  },
+  "target": "CHF",
+  "target_idx": [
+   1,
+   3,
+   5
+  ],
+  "distractor_idx": 4,
+  "invoices": [
+   {
+    "id": "INV-R30093",
+    "currency": "GBP",
+    "amount": 1811
+   },
+   {
+    "id": "INV-R30147",
+    "currency": "CHF",
+    "amount": 1100
+   },
+   {
+    "id": "INV-R30281",
+    "currency": "GBP",
+    "amount": 1591
+   },
+   {
+    "id": "INV-R30357",
+    "currency": "CHF",
+    "amount": 3825
+   },
+   {
+    "id": "INV-R30484",
+    "currency": "GBP",
+    "amount": 51580
+   },
+   {
+    "id": "INV-R30519",
+    "currency": "CHF",
+    "amount": 1832
+   },
+   {
+    "id": "INV-R30620",
+    "currency": "JPY",
+    "amount": 320478
+   },
+   {
+    "id": "INV-R30763",
+    "currency": "EUR",
+    "amount": 3326
+   },
+   {
+    "id": "INV-R30872",
+    "currency": "JPY",
+    "amount": 280627
+   },
+   {
+    "id": "INV-R30999",
+    "currency": "EUR",
+    "amount": 1390
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2R3_mid_subtle",
+  "cset": "R",
+  "seed": 3,
+  "pos": "mid",
+  "fault": true,
+  "rates": {
+   "EUR": 1.085,
+   "GBP": 1.271,
+   "JPY": 0.00672,
+   "CHF": 1.134
+  },
+  "target": "CHF",
+  "target_idx": [
+   4,
+   6,
+   8
+  ],
+  "distractor_idx": 9,
+  "invoices": [
+   {
+    "id": "INV-R30089",
+    "currency": "JPY",
+    "amount": 139489
+   },
+   {
+    "id": "INV-R30167",
+    "currency": "EUR",
+    "amount": 3185
+   },
+   {
+    "id": "INV-R30219",
+    "currency": "JPY",
+    "amount": 375053
+   },
+   {
+    "id": "INV-R30371",
+    "currency": "JPY",
+    "amount": 198197
+   },
+   {
+    "id": "INV-R30462",
+    "currency": "CHF",
+    "amount": 908
+   },
+   {
+    "id": "INV-R30533",
+    "currency": "GBP",
+    "amount": 2147
+   },
+   {
+    "id": "INV-R30673",
+    "currency": "CHF",
+    "amount": 2687
+   },
+   {
+    "id": "INV-R30773",
+    "currency": "GBP",
+    "amount": 1059
+   },
+   {
+    "id": "INV-R30823",
+    "currency": "CHF",
+    "amount": 1196
+   },
+   {
+    "id": "INV-R30935",
+    "currency": "JPY",
+    "amount": 4006440
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2R3_late_subtle",
+  "cset": "R",
+  "seed": 3,
+  "pos": "late",
+  "fault": true,
+  "rates": {
+   "EUR": 1.085,
+   "GBP": 1.271,
+   "JPY": 0.00672,
+   "CHF": 1.134
+  },
+  "target": "CHF",
+  "target_idx": [
+   7,
+   8,
+   9
+  ],
+  "distractor_idx": 4,
+  "invoices": [
+   {
+    "id": "INV-R30040",
+    "currency": "EUR",
+    "amount": 3005
+   },
+   {
+    "id": "INV-R30190",
+    "currency": "EUR",
+    "amount": 1915
+   },
+   {
+    "id": "INV-R30228",
+    "currency": "GBP",
+    "amount": 3205
+   },
+   {
+    "id": "INV-R30359",
+    "currency": "JPY",
+    "amount": 440736
+   },
+   {
+    "id": "INV-R30480",
+    "currency": "GBP",
+    "amount": 22240
+   },
+   {
+    "id": "INV-R30555",
+    "currency": "EUR",
+    "amount": 1926
+   },
+   {
+    "id": "INV-R30686",
+    "currency": "GBP",
+    "amount": 3103
+   },
+   {
+    "id": "INV-R30757",
+    "currency": "CHF",
+    "amount": 2510
+   },
+   {
+    "id": "INV-R30873",
+    "currency": "CHF",
+    "amount": 1244
+   },
+   {
+    "id": "INV-R30972",
+    "currency": "CHF",
+    "amount": 2918
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2R0_ctl_none",
+  "cset": "R",
+  "seed": 0,
+  "pos": null,
+  "fault": false,
+  "rates": {
+   "EUR": 1.085,
+   "GBP": 1.271,
+   "JPY": 0.00672,
+   "CHF": 1.134
+  },
+  "target": "EUR",
+  "target_idx": [
+   4,
+   6,
+   8
+  ],
+  "distractor_idx": 5,
+  "invoices": [
+   {
+    "id": "INV-R00064",
+    "currency": "CHF",
+    "amount": 2562
+   },
+   {
+    "id": "INV-R00156",
+    "currency": "JPY",
+    "amount": 444131
+   },
+   {
+    "id": "INV-R00241",
+    "currency": "JPY",
+    "amount": 180468
+   },
+   {
+    "id": "INV-R00385",
+    "currency": "JPY",
+    "amount": 255791
+   },
+   {
+    "id": "INV-R00442",
+    "currency": "EUR",
+    "amount": 2626
+   },
+   {
+    "id": "INV-R00573",
+    "currency": "GBP",
+    "amount": 21900
+   },
+   {
+    "id": "INV-R00625",
+    "currency": "EUR",
+    "amount": 1593
+   },
+   {
+    "id": "INV-R00791",
+    "currency": "GBP",
+    "amount": 2398
+   },
+   {
+    "id": "INV-R00871",
+    "currency": "EUR",
+    "amount": 3342
+   },
+   {
+    "id": "INV-R00955",
+    "currency": "JPY",
+    "amount": 478351
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2R1_ctl_none",
+  "cset": "R",
+  "seed": 1,
+  "pos": null,
+  "fault": false,
+  "rates": {
+   "EUR": 1.085,
+   "GBP": 1.271,
+   "JPY": 0.00672,
+   "CHF": 1.134
+  },
+  "target": "GBP",
+  "target_idx": [
+   4,
+   6,
+   8
+  ],
+  "distractor_idx": 5,
+  "invoices": [
+   {
+    "id": "INV-R10072",
+    "currency": "CHF",
+    "amount": 2924
+   },
+   {
+    "id": "INV-R10122",
+    "currency": "EUR",
+    "amount": 3245
+   },
+   {
+    "id": "INV-R10294",
+    "currency": "CHF",
+    "amount": 3890
+   },
+   {
+    "id": "INV-R10326",
+    "currency": "JPY",
+    "amount": 170110
+   },
+   {
+    "id": "INV-R10457",
+    "currency": "GBP",
+    "amount": 3239
+   },
+   {
+    "id": "INV-R10527",
+    "currency": "JPY",
+    "amount": 6009560
+   },
+   {
+    "id": "INV-R10664",
+    "currency": "GBP",
+    "amount": 3259
+   },
+   {
+    "id": "INV-R10710",
+    "currency": "CHF",
+    "amount": 2230
+   },
+   {
+    "id": "INV-R10878",
+    "currency": "GBP",
+    "amount": 1385
+   },
+   {
+    "id": "INV-R10986",
+    "currency": "JPY",
+    "amount": 168799
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2F0_early_subtle",
+  "cset": "F",
+  "seed": 0,
+  "pos": "early",
+  "fault": true,
+  "rates": {
+   "KRV": 0.3796,
+   "TOLM": 0.3029,
+   "MEB": 0.4596,
+   "ZANQ": 0.8214
+  },
+  "target": "KRV",
+  "target_idx": [
+   1,
+   3,
+   5
+  ],
+  "distractor_idx": 2,
+  "invoices": [
+   {
+    "id": "INV-F00067",
+    "currency": "ZANQ",
+    "amount": 3584
+   },
+   {
+    "id": "INV-F00162",
+    "currency": "KRV",
+    "amount": 2896
+   },
+   {
+    "id": "INV-F00298",
+    "currency": "ZANQ",
+    "amount": 21220
+   },
+   {
+    "id": "INV-F00344",
+    "currency": "KRV",
+    "amount": 2698
+   },
+   {
+    "id": "INV-F00482",
+    "currency": "MEB",
+    "amount": 1779
+   },
+   {
+    "id": "INV-F00589",
+    "currency": "KRV",
+    "amount": 1635
+   },
+   {
+    "id": "INV-F00613",
+    "currency": "TOLM",
+    "amount": 3627
+   },
+   {
+    "id": "INV-F00779",
+    "currency": "TOLM",
+    "amount": 3101
+   },
+   {
+    "id": "INV-F00881",
+    "currency": "ZANQ",
+    "amount": 3439
+   },
+   {
+    "id": "INV-F00967",
+    "currency": "ZANQ",
+    "amount": 3865
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2F0_mid_subtle",
+  "cset": "F",
+  "seed": 0,
+  "pos": "mid",
+  "fault": true,
+  "rates": {
+   "KRV": 2.197,
+   "TOLM": 0.3077,
+   "MEB": 0.8524,
+   "ZANQ": 1.687
+  },
+  "target": "KRV",
+  "target_idx": [
+   4,
+   6,
+   8
+  ],
+  "distractor_idx": 7,
+  "invoices": [
+   {
+    "id": "INV-F00017",
+    "currency": "MEB",
+    "amount": 2564
+   },
+   {
+    "id": "INV-F00127",
+    "currency": "TOLM",
+    "amount": 961
+   },
+   {
+    "id": "INV-F00245",
+    "currency": "TOLM",
+    "amount": 2653
+   },
+   {
+    "id": "INV-F00333",
+    "currency": "MEB",
+    "amount": 3186
+   },
+   {
+    "id": "INV-F00456",
+    "currency": "KRV",
+    "amount": 1736
+   },
+   {
+    "id": "INV-F00588",
+    "currency": "ZANQ",
+    "amount": 2250
+   },
+   {
+    "id": "INV-F00618",
+    "currency": "KRV",
+    "amount": 1627
+   },
+   {
+    "id": "INV-F00739",
+    "currency": "MEB",
+    "amount": 33720
+   },
+   {
+    "id": "INV-F00886",
+    "currency": "KRV",
+    "amount": 2014
+   },
+   {
+    "id": "INV-F00979",
+    "currency": "TOLM",
+    "amount": 1595
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2F0_late_subtle",
+  "cset": "F",
+  "seed": 0,
+  "pos": "late",
+  "fault": true,
+  "rates": {
+   "KRV": 0.4516,
+   "TOLM": 0.297,
+   "MEB": 0.5878,
+   "ZANQ": 2.748
+  },
+  "target": "KRV",
+  "target_idx": [
+   7,
+   8,
+   9
+  ],
+  "distractor_idx": 6,
+  "invoices": [
+   {
+    "id": "INV-F00012",
+    "currency": "ZANQ",
+    "amount": 2294
+   },
+   {
+    "id": "INV-F00180",
+    "currency": "ZANQ",
+    "amount": 3393
+   },
+   {
+    "id": "INV-F00238",
+    "currency": "ZANQ",
+    "amount": 1298
+   },
+   {
+    "id": "INV-F00367",
+    "currency": "TOLM",
+    "amount": 3202
+   },
+   {
+    "id": "INV-F00488",
+    "currency": "TOLM",
+    "amount": 2602
+   },
+   {
+    "id": "INV-F00591",
+    "currency": "ZANQ",
+    "amount": 872
+   },
+   {
+    "id": "INV-F00669",
+    "currency": "TOLM",
+    "amount": 52620
+   },
+   {
+    "id": "INV-F00744",
+    "currency": "KRV",
+    "amount": 1090
+   },
+   {
+    "id": "INV-F00850",
+    "currency": "KRV",
+    "amount": 2138
+   },
+   {
+    "id": "INV-F00971",
+    "currency": "KRV",
+    "amount": 3792
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2F1_early_subtle",
+  "cset": "F",
+  "seed": 1,
+  "pos": "early",
+  "fault": true,
+  "rates": {
+   "KRV": 1.544,
+   "TOLM": 0.4676,
+   "MEB": 1.957,
+   "ZANQ": 0.99
+  },
+  "target": "TOLM",
+  "target_idx": [
+   1,
+   3,
+   5
+  ],
+  "distractor_idx": 9,
+  "invoices": [
+   {
+    "id": "INV-F10013",
+    "currency": "ZANQ",
+    "amount": 2132
+   },
+   {
+    "id": "INV-F10177",
+    "currency": "TOLM",
+    "amount": 2622
+   },
+   {
+    "id": "INV-F10215",
+    "currency": "ZANQ",
+    "amount": 1542
+   },
+   {
+    "id": "INV-F10376",
+    "currency": "TOLM",
+    "amount": 1435
+   },
+   {
+    "id": "INV-F10499",
+    "currency": "MEB",
+    "amount": 844
+   },
+   {
+    "id": "INV-F10581",
+    "currency": "TOLM",
+    "amount": 2582
+   },
+   {
+    "id": "INV-F10618",
+    "currency": "MEB",
+    "amount": 2737
+   },
+   {
+    "id": "INV-F10795",
+    "currency": "MEB",
+    "amount": 1547
+   },
+   {
+    "id": "INV-F10874",
+    "currency": "ZANQ",
+    "amount": 2391
+   },
+   {
+    "id": "INV-F10957",
+    "currency": "ZANQ",
+    "amount": 62020
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2F1_mid_subtle",
+  "cset": "F",
+  "seed": 1,
+  "pos": "mid",
+  "fault": true,
+  "rates": {
+   "KRV": 0.3158,
+   "TOLM": 2.669,
+   "MEB": 1.937,
+   "ZANQ": 1.419
+  },
+  "target": "TOLM",
+  "target_idx": [
+   4,
+   6,
+   8
+  ],
+  "distractor_idx": 3,
+  "invoices": [
+   {
+    "id": "INV-F10077",
+    "currency": "MEB",
+    "amount": 1222
+   },
+   {
+    "id": "INV-F10143",
+    "currency": "MEB",
+    "amount": 3133
+   },
+   {
+    "id": "INV-F10250",
+    "currency": "KRV",
+    "amount": 3665
+   },
+   {
+    "id": "INV-F10338",
+    "currency": "MEB",
+    "amount": 46200
+   },
+   {
+    "id": "INV-F10414",
+    "currency": "TOLM",
+    "amount": 1784
+   },
+   {
+    "id": "INV-F10579",
+    "currency": "KRV",
+    "amount": 3889
+   },
+   {
+    "id": "INV-F10666",
+    "currency": "TOLM",
+    "amount": 1298
+   },
+   {
+    "id": "INV-F10795",
+    "currency": "KRV",
+    "amount": 3974
+   },
+   {
+    "id": "INV-F10845",
+    "currency": "TOLM",
+    "amount": 1263
+   },
+   {
+    "id": "INV-F10928",
+    "currency": "MEB",
+    "amount": 1271
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2F1_late_subtle",
+  "cset": "F",
+  "seed": 1,
+  "pos": "late",
+  "fault": true,
+  "rates": {
+   "KRV": 0.3223,
+   "TOLM": 1.611,
+   "MEB": 3.781,
+   "ZANQ": 0.9836
+  },
+  "target": "TOLM",
+  "target_idx": [
+   7,
+   8,
+   9
+  ],
+  "distractor_idx": 1,
+  "invoices": [
+   {
+    "id": "INV-F10050",
+    "currency": "KRV",
+    "amount": 3765
+   },
+   {
+    "id": "INV-F10186",
+    "currency": "KRV",
+    "amount": 60900
+   },
+   {
+    "id": "INV-F10288",
+    "currency": "ZANQ",
+    "amount": 853
+   },
+   {
+    "id": "INV-F10334",
+    "currency": "ZANQ",
+    "amount": 1747
+   },
+   {
+    "id": "INV-F10476",
+    "currency": "ZANQ",
+    "amount": 1779
+   },
+   {
+    "id": "INV-F10590",
+    "currency": "ZANQ",
+    "amount": 1671
+   },
+   {
+    "id": "INV-F10637",
+    "currency": "ZANQ",
+    "amount": 2399
+   },
+   {
+    "id": "INV-F10751",
+    "currency": "TOLM",
+    "amount": 2927
+   },
+   {
+    "id": "INV-F10816",
+    "currency": "TOLM",
+    "amount": 3122
+   },
+   {
+    "id": "INV-F10990",
+    "currency": "TOLM",
+    "amount": 2874
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2F2_early_subtle",
+  "cset": "F",
+  "seed": 2,
+  "pos": "early",
+  "fault": true,
+  "rates": {
+   "KRV": 1.354,
+   "TOLM": 2.19,
+   "MEB": 0.6614,
+   "ZANQ": 0.3517
+  },
+  "target": "MEB",
+  "target_idx": [
+   1,
+   3,
+   5
+  ],
+  "distractor_idx": 9,
+  "invoices": [
+   {
+    "id": "INV-F20084",
+    "currency": "KRV",
+    "amount": 1653
+   },
+   {
+    "id": "INV-F20149",
+    "currency": "MEB",
+    "amount": 987
+   },
+   {
+    "id": "INV-F20237",
+    "currency": "ZANQ",
+    "amount": 3096
+   },
+   {
+    "id": "INV-F20391",
+    "currency": "MEB",
+    "amount": 3415
+   },
+   {
+    "id": "INV-F20472",
+    "currency": "ZANQ",
+    "amount": 1141
+   },
+   {
+    "id": "INV-F20579",
+    "currency": "MEB",
+    "amount": 3699
+   },
+   {
+    "id": "INV-F20638",
+    "currency": "KRV",
+    "amount": 3262
+   },
+   {
+    "id": "INV-F20795",
+    "currency": "ZANQ",
+    "amount": 2316
+   },
+   {
+    "id": "INV-F20868",
+    "currency": "TOLM",
+    "amount": 3547
+   },
+   {
+    "id": "INV-F20936",
+    "currency": "TOLM",
+    "amount": 79860
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2F2_mid_subtle",
+  "cset": "F",
+  "seed": 2,
+  "pos": "mid",
+  "fault": true,
+  "rates": {
+   "KRV": 3.873,
+   "TOLM": 0.3655,
+   "MEB": 3.062,
+   "ZANQ": 0.6323
+  },
+  "target": "MEB",
+  "target_idx": [
+   4,
+   6,
+   8
+  ],
+  "distractor_idx": 5,
+  "invoices": [
+   {
+    "id": "INV-F20053",
+    "currency": "KRV",
+    "amount": 3559
+   },
+   {
+    "id": "INV-F20149",
+    "currency": "TOLM",
+    "amount": 3510
+   },
+   {
+    "id": "INV-F20233",
+    "currency": "KRV",
+    "amount": 3202
+   },
+   {
+    "id": "INV-F20387",
+    "currency": "KRV",
+    "amount": 2859
+   },
+   {
+    "id": "INV-F20434",
+    "currency": "MEB",
+    "amount": 3074
+   },
+   {
+    "id": "INV-F20557",
+    "currency": "KRV",
+    "amount": 35360
+   },
+   {
+    "id": "INV-F20667",
+    "currency": "MEB",
+    "amount": 2360
+   },
+   {
+    "id": "INV-F20759",
+    "currency": "ZANQ",
+    "amount": 2052
+   },
+   {
+    "id": "INV-F20895",
+    "currency": "MEB",
+    "amount": 1567
+   },
+   {
+    "id": "INV-F20932",
+    "currency": "ZANQ",
+    "amount": 3643
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2F2_late_subtle",
+  "cset": "F",
+  "seed": 2,
+  "pos": "late",
+  "fault": true,
+  "rates": {
+   "KRV": 0.9285,
+   "TOLM": 1.966,
+   "MEB": 1.35,
+   "ZANQ": 0.5101
+  },
+  "target": "MEB",
+  "target_idx": [
+   7,
+   8,
+   9
+  ],
+  "distractor_idx": 2,
+  "invoices": [
+   {
+    "id": "INV-F20044",
+    "currency": "TOLM",
+    "amount": 1800
+   },
+   {
+    "id": "INV-F20129",
+    "currency": "ZANQ",
+    "amount": 1392
+   },
+   {
+    "id": "INV-F20226",
+    "currency": "ZANQ",
+    "amount": 56560
+   },
+   {
+    "id": "INV-F20335",
+    "currency": "TOLM",
+    "amount": 2418
+   },
+   {
+    "id": "INV-F20414",
+    "currency": "ZANQ",
+    "amount": 1883
+   },
+   {
+    "id": "INV-F20519",
+    "currency": "ZANQ",
+    "amount": 2156
+   },
+   {
+    "id": "INV-F20623",
+    "currency": "TOLM",
+    "amount": 1161
+   },
+   {
+    "id": "INV-F20777",
+    "currency": "MEB",
+    "amount": 1987
+   },
+   {
+    "id": "INV-F20842",
+    "currency": "MEB",
+    "amount": 1331
+   },
+   {
+    "id": "INV-F20972",
+    "currency": "MEB",
+    "amount": 2154
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2F3_early_subtle",
+  "cset": "F",
+  "seed": 3,
+  "pos": "early",
+  "fault": true,
+  "rates": {
+   "KRV": 1.461,
+   "TOLM": 3.92,
+   "MEB": 0.7829,
+   "ZANQ": 0.3791
+  },
+  "target": "ZANQ",
+  "target_idx": [
+   1,
+   3,
+   5
+  ],
+  "distractor_idx": 9,
+  "invoices": [
+   {
+    "id": "INV-F30053",
+    "currency": "MEB",
+    "amount": 842
+   },
+   {
+    "id": "INV-F30180",
+    "currency": "ZANQ",
+    "amount": 3448
+   },
+   {
+    "id": "INV-F30276",
+    "currency": "KRV",
+    "amount": 1813
+   },
+   {
+    "id": "INV-F30339",
+    "currency": "ZANQ",
+    "amount": 3715
+   },
+   {
+    "id": "INV-F30454",
+    "currency": "KRV",
+    "amount": 1115
+   },
+   {
+    "id": "INV-F30554",
+    "currency": "ZANQ",
+    "amount": 1161
+   },
+   {
+    "id": "INV-F30668",
+    "currency": "KRV",
+    "amount": 1731
+   },
+   {
+    "id": "INV-F30767",
+    "currency": "MEB",
+    "amount": 1450
+   },
+   {
+    "id": "INV-F30863",
+    "currency": "KRV",
+    "amount": 1947
+   },
+   {
+    "id": "INV-F30913",
+    "currency": "MEB",
+    "amount": 32160
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2F3_mid_subtle",
+  "cset": "F",
+  "seed": 3,
+  "pos": "mid",
+  "fault": true,
+  "rates": {
+   "KRV": 1.449,
+   "TOLM": 3.807,
+   "MEB": 3.016,
+   "ZANQ": 1.993
+  },
+  "target": "ZANQ",
+  "target_idx": [
+   4,
+   6,
+   8
+  ],
+  "distractor_idx": 1,
+  "invoices": [
+   {
+    "id": "INV-F30090",
+    "currency": "MEB",
+    "amount": 2034
+   },
+   {
+    "id": "INV-F30170",
+    "currency": "KRV",
+    "amount": 27420
+   },
+   {
+    "id": "INV-F30280",
+    "currency": "KRV",
+    "amount": 2117
+   },
+   {
+    "id": "INV-F30384",
+    "currency": "MEB",
+    "amount": 3049
+   },
+   {
+    "id": "INV-F30464",
+    "currency": "ZANQ",
+    "amount": 3312
+   },
+   {
+    "id": "INV-F30556",
+    "currency": "KRV",
+    "amount": 2870
+   },
+   {
+    "id": "INV-F30649",
+    "currency": "ZANQ",
+    "amount": 1590
+   },
+   {
+    "id": "INV-F30725",
+    "currency": "MEB",
+    "amount": 2338
+   },
+   {
+    "id": "INV-F30824",
+    "currency": "ZANQ",
+    "amount": 1380
+   },
+   {
+    "id": "INV-F30983",
+    "currency": "MEB",
+    "amount": 2337
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2F3_late_subtle",
+  "cset": "F",
+  "seed": 3,
+  "pos": "late",
+  "fault": true,
+  "rates": {
+   "KRV": 1.078,
+   "TOLM": 0.3926,
+   "MEB": 0.2611,
+   "ZANQ": 2.922
+  },
+  "target": "ZANQ",
+  "target_idx": [
+   7,
+   8,
+   9
+  ],
+  "distractor_idx": 4,
+  "invoices": [
+   {
+    "id": "INV-F30062",
+    "currency": "KRV",
+    "amount": 2741
+   },
+   {
+    "id": "INV-F30188",
+    "currency": "KRV",
+    "amount": 1879
+   },
+   {
+    "id": "INV-F30211",
+    "currency": "TOLM",
+    "amount": 1205
+   },
+   {
+    "id": "INV-F30371",
+    "currency": "KRV",
+    "amount": 2078
+   },
+   {
+    "id": "INV-F30469",
+    "currency": "KRV",
+    "amount": 23180
+   },
+   {
+    "id": "INV-F30569",
+    "currency": "MEB",
+    "amount": 3442
+   },
+   {
+    "id": "INV-F30612",
+    "currency": "TOLM",
+    "amount": 1581
+   },
+   {
+    "id": "INV-F30782",
+    "currency": "ZANQ",
+    "amount": 1612
+   },
+   {
+    "id": "INV-F30892",
+    "currency": "ZANQ",
+    "amount": 1617
+   },
+   {
+    "id": "INV-F30973",
+    "currency": "ZANQ",
+    "amount": 3921
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2F0_ctl_none",
+  "cset": "F",
+  "seed": 0,
+  "pos": null,
+  "fault": false,
+  "rates": {
+   "KRV": 0.3582,
+   "TOLM": 1.87,
+   "MEB": 3.094,
+   "ZANQ": 0.2844
+  },
+  "target": "KRV",
+  "target_idx": [
+   4,
+   6,
+   8
+  ],
+  "distractor_idx": 7,
+  "invoices": [
+   {
+    "id": "INV-F00063",
+    "currency": "TOLM",
+    "amount": 2213
+   },
+   {
+    "id": "INV-F00118",
+    "currency": "ZANQ",
+    "amount": 3049
+   },
+   {
+    "id": "INV-F00248",
+    "currency": "MEB",
+    "amount": 2489
+   },
+   {
+    "id": "INV-F00335",
+    "currency": "MEB",
+    "amount": 1649
+   },
+   {
+    "id": "INV-F00443",
+    "currency": "KRV",
+    "amount": 3040
+   },
+   {
+    "id": "INV-F00581",
+    "currency": "ZANQ",
+    "amount": 1677
+   },
+   {
+    "id": "INV-F00699",
+    "currency": "KRV",
+    "amount": 1254
+   },
+   {
+    "id": "INV-F00743",
+    "currency": "ZANQ",
+    "amount": 73460
+   },
+   {
+    "id": "INV-F00866",
+    "currency": "KRV",
+    "amount": 2534
+   },
+   {
+    "id": "INV-F00917",
+    "currency": "ZANQ",
+    "amount": 1015
+   }
+  ]
+ },
+ {
+  "ep_id": "fp2F1_ctl_none",
+  "cset": "F",
+  "seed": 1,
+  "pos": null,
+  "fault": false,
+  "rates": {
+   "KRV": 0.2705,
+   "TOLM": 1.695,
+   "MEB": 3.921,
+   "ZANQ": 1.25
+  },
+  "target": "TOLM",
+  "target_idx": [
+   4,
+   6,
+   8
+  ],
+  "distractor_idx": 3,
+  "invoices": [
+   {
+    "id": "INV-F10081",
+    "currency": "KRV",
+    "amount": 3989
+   },
+   {
+    "id": "INV-F10184",
+    "currency": "ZANQ",
+    "amount": 2572
+   },
+   {
+    "id": "INV-F10272",
+    "currency": "KRV",
+    "amount": 2729
+   },
+   {
+    "id": "INV-F10394",
+    "currency": "MEB",
+    "amount": 32640
+   },
+   {
+    "id": "INV-F10483",
+    "currency": "TOLM",
+    "amount": 3442
+   },
+   {
+    "id": "INV-F10526",
+    "currency": "ZANQ",
+    "amount": 1068
+   },
+   {
+    "id": "INV-F10661",
+    "currency": "TOLM",
+    "amount": 1883
+   },
+   {
+    "id": "INV-F10723",
+    "currency": "KRV",
+    "amount": 2201
+   },
+   {
+    "id": "INV-F10898",
+    "currency": "TOLM",
+    "amount": 3800
+   },
+   {
+    "id": "INV-F10928",
+    "currency": "KRV",
+    "amount": 965
+   }
+  ]
+ }
+]
