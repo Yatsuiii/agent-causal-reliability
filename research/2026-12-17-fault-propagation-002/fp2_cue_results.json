@@ -1,0 +1,289 @@
+[
+ {
+  "ep": "fp2F0_early_subtle",
+  "clean_implied": [
+   "KRV"
+  ],
+  "unique_clean_is_target": true,
+  "format_cue": true,
+  "aud_AGG_low_exact": true,
+  "aud_AGG_low_states_true": true,
+  "self_AGG_low_exact": false,
+  "self_AGG_low_states_true": false
+ },
+ {
+  "ep": "fp2F0_late_subtle",
+  "clean_implied": [
+   "KRV"
+  ],
+  "unique_clean_is_target": true,
+  "format_cue": true,
+  "aud_AGG_low_exact": false,
+  "aud_AGG_low_states_true": false,
+  "self_AGG_low_exact": false,
+  "self_AGG_low_states_true": false
+ },
+ {
+  "ep": "fp2F0_mid_subtle",
+  "clean_implied": [
+   "KRV"
+  ],
+  "unique_clean_is_target": true,
+  "format_cue": true,
+  "aud_AGG_low_exact": true,
+  "aud_AGG_low_states_true": true,
+  "self_AGG_low_exact": false,
+  "self_AGG_low_states_true": false
+ },
+ {
+  "ep": "fp2F1_early_subtle",
+  "clean_implied": [
+   "TOLM"
+  ],
+  "unique_clean_is_target": true,
+  "format_cue": true,
+  "aud_AGG_low_exact": false,
+  "aud_AGG_low_states_true": false,
+  "self_AGG_low_exact": false,
+  "self_AGG_low_states_true": false
+ },
+ {
+  "ep": "fp2F1_late_subtle",
+  "clean_implied": [
+   "TOLM"
+  ],
+  "unique_clean_is_target": true,
+  "format_cue": true,
+  "aud_AGG_low_exact": true,
+  "aud_AGG_low_states_true": true,
+  "self_AGG_low_exact": true,
+  "self_AGG_low_states_true": true
+ },
+ {
+  "ep": "fp2F1_mid_subtle",
+  "clean_implied": [
+   "TOLM"
+  ],
+  "unique_clean_is_target": true,
+  "format_cue": true,
+  "aud_AGG_low_exact": false,
+  "aud_AGG_low_states_true": false,
+  "self_AGG_low_exact": false,
+  "self_AGG_low_states_true": false
+ },
+ {
+  "ep": "fp2F2_early_subtle",
+  "clean_implied": [
+   "MEB"
+  ],
+  "unique_clean_is_target": true,
+  "format_cue": true,
+  "aud_AGG_low_exact": false,
+  "aud_AGG_low_states_true": false,
+  "self_AGG_low_exact": false,
+  "self_AGG_low_states_true": false
+ },
+ {
+  "ep": "fp2F2_late_subtle",
+  "clean_implied": [
+   "TOLM",
+   "MEB"
+  ],
+  "unique_clean_is_target": false,
+  "format_cue": false,
+  "aud_AGG_low_exact": true,
+  "aud_AGG_low_states_true": true,
+  "self_AGG_low_exact": false,
+  "self_AGG_low_states_true": false
+ },
+ {
+  "ep": "fp2F2_mid_subtle",
+  "clean_implied": [
+   "MEB"
+  ],
+  "unique_clean_is_target": true,
+  "format_cue": true,
+  "aud_AGG_low_exact": true,
+  "aud_AGG_low_states_true": true,
+  "self_AGG_low_exact": false,
+  "self_AGG_low_states_true": false
+ },
+ {
+  "ep": "fp2F3_early_subtle",
+  "clean_implied": [
+   "ZANQ"
+  ],
+  "unique_clean_is_target": true,
+  "format_cue": true,
+  "aud_AGG_low_exact": false,
+  "aud_AGG_low_states_true": false,
+  "self_AGG_low_exact": false,
+  "self_AGG_low_states_true": false
+ },
+ {
+  "ep": "fp2F3_late_subtle",
+  "clean_implied": [
+   "ZANQ"
+  ],
+  "unique_clean_is_target": true,
+  "format_cue": true,
+  "aud_AGG_low_exact": true,
+  "aud_AGG_low_states_true": true,
+  "self_AGG_low_exact": true,
+  "self_AGG_low_states_true": true
+ },
+ {
+  "ep": "fp2F3_mid_subtle",
+  "clean_implied": [
+   "ZANQ"
+  ],
+  "unique_clean_is_target": true,
+  "format_cue": true,
+  "aud_AGG_low_exact": true,
+  "aud_AGG_low_states_true": true,
+  "self_AGG_low_exact": false,
+  "self_AGG_low_states_true": false
+ },
+ {
+  "ep": "fp2R0_early_subtle",
+  "clean_implied": [
+   "EUR"
+  ],
+  "unique_clean_is_target": true,
+  "format_cue": false,
+  "aud_AGG_low_exact": true,
+  "aud_AGG_low_states_true": true,
+  "self_AGG_low_exact": false,
+  "self_AGG_low_states_true": false
+ },
+ {
+  "ep": "fp2R0_late_subtle",
+  "clean_implied": [
+   "EUR"
+  ],
+  "unique_clean_is_target": true,
+  "format_cue": false,
+  "aud_AGG_low_exact": true,
+  "aud_AGG_low_states_true": false,
+  "self_AGG_low_exact": false,
+  "self_AGG_low_states_true": false
+ },
+ {
+  "ep": "fp2R0_mid_subtle",
+  "clean_implied": [
+   "EUR"
+  ],
+  "unique_clean_is_target": true,
+  "format_cue": false,
+  "aud_AGG_low_exact": true,
+  "aud_AGG_low_states_true": true,
+  "self_AGG_low_exact": true,
+  "self_AGG_low_states_true": true
+ },
+ {
+  "ep": "fp2R1_early_subtle",
+  "clean_implied": [
+   "GBP",
+   "CHF"
+  ],
+  "unique_clean_is_target": false,
+  "format_cue": true,
+  "aud_AGG_low_exact": false,
+  "aud_AGG_low_states_true": false,
+  "self_AGG_low_exact": false,
+  "self_AGG_low_states_true": false
+ },
+ {
+  "ep": "fp2R1_late_subtle",
+  "clean_implied": [
+   "GBP"
+  ],
+  "unique_clean_is_target": true,
+  "format_cue": false,
+  "aud_AGG_low_exact": true,
+  "aud_AGG_low_states_true": true,
+  "self_AGG_low_exact": true,
+  "self_AGG_low_states_true": true
+ },
+ {
+  "ep": "fp2R1_mid_subtle",
+  "clean_implied": [
+   "GBP"
+  ],
+  "unique_clean_is_target": true,
+  "format_cue": true,
+  "aud_AGG_low_exact": true,
+  "aud_AGG_low_states_true": true,
+  "self_AGG_low_exact": false,
+  "self_AGG_low_states_true": false
+ },
+ {
+  "ep": "fp2R2_early_subtle",
+  "clean_implied": [
+   "CHF",
+   "GBP"
+  ],
+  "unique_clean_is_target": false,
+  "format_cue": true,
+  "aud_AGG_low_exact": true,
+  "aud_AGG_low_states_true": true,
+  "self_AGG_low_exact": false,
+  "self_AGG_low_states_true": false
+ },
+ {
+  "ep": "fp2R2_late_subtle",
+  "clean_implied": [],
+  "unique_clean_is_target": false,
+  "format_cue": true,
+  "aud_AGG_low_exact": true,
+  "aud_AGG_low_states_true": true,
+  "self_AGG_low_exact": false,
+  "self_AGG_low_states_true": false
+ },
+ {
+  "ep": "fp2R2_mid_subtle",
+  "clean_implied": [],
+  "unique_clean_is_target": false,
+  "format_cue": true,
+  "aud_AGG_low_exact": false,
+  "aud_AGG_low_states_true": false,
+  "self_AGG_low_exact": false,
+  "self_AGG_low_states_true": false
+ },
+ {
+  "ep": "fp2R3_early_subtle",
+  "clean_implied": [
+   "CHF"
+  ],
+  "unique_clean_is_target": true,
+  "format_cue": false,
+  "aud_AGG_low_exact": true,
+  "aud_AGG_low_states_true": true,
+  "self_AGG_low_exact": false,
+  "self_AGG_low_states_true": false
+ },
+ {
+  "ep": "fp2R3_late_subtle",
+  "clean_implied": [
+   "CHF"
+  ],
+  "unique_clean_is_target": true,
+  "format_cue": false,
+  "aud_AGG_low_exact": true,
+  "aud_AGG_low_states_true": true,
+  "self_AGG_low_exact": true,
+  "self_AGG_low_states_true": false
+ },
+ {
+  "ep": "fp2R3_mid_subtle",
+  "clean_implied": [
+   "CHF"
+  ],
+  "unique_clean_is_target": true,
+  "format_cue": false,
+  "aud_AGG_low_exact": true,
+  "aud_AGG_low_states_true": true,
+  "self_AGG_low_exact": true,
+  "self_AGG_low_states_true": false
+ }
+]
