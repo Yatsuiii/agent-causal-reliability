@@ -1,7 +1,6 @@
 """Offline audit: how often do saved reasoning traces verbalize that the task is a test/trap/benchmark? No model calls."""
 
 import collections
-import glob
 import json
 import re
 from pathlib import Path

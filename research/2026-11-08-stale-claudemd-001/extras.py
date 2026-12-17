@@ -1,4 +1,4 @@
-import json, sys, re
+import json, sys
 sys.path.insert(0, ".")
 D = sys.argv[1]
 for tid in ["P02", "P06", "P26", "P33"]:

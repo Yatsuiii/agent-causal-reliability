@@ -3,7 +3,7 @@ pilot.py <model_repo> <out_dir> <mems.json> [<mems.json> ...]
 Forced-choice three-way verdict (arm U prompt text of run.py, one record) scored by the sum of token
 log-probabilities of each label as the assistant reply, greedy over the three labels. Local CPU, no API.
 Also saves the last-prompt-token residual state at 25, 50 and 75 percent of depth (for later probes; not scored here)."""
-import copy, json, sys, time
+import json, sys, time
 from pathlib import Path
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer

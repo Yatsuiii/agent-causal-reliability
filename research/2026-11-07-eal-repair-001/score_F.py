@@ -1,4 +1,4 @@
-import json, glob, collections
+import json, collections
 import record_truth as rt
 M = {m['mem_id']: m for m in json.load(open('mems.json'))}
 KEYS = set(rt.FIELDS) | {'valid_from', 'valid_until', 'status'}

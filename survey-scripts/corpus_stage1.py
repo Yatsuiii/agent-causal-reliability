@@ -1,6 +1,6 @@
 """corpus_stage1.py: machine read of ALL papers and ALL repos (no LLM): theme flags, TF-IDF + SVD + MiniBatchKMeans fitted on a sample, every item assigned to a cluster.
 Outputs (resumable) in the vault build dir: papers_assign.csv.gz, repos_assign.csv.gz, papers_clusters.json, repos_clusters.json."""
-import sqlite3, json, re, gzip, csv, time, random, pickle, sys
+import sqlite3, json, re, gzip, csv, time, random, sys
 from pathlib import Path
 import numpy as np
 from sklearn.feature_extraction.text import TfidfVectorizer
