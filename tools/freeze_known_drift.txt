@@ -1,0 +1,20 @@
+# Freeze entries that did not match when this list was made (2026-12-17).
+# PROTOCOL.md and OUTCOME.md in eal-repair-001 grow by appended sections after each freeze.
+# The three scripts were already different from their freeze hash in the first commit that holds them (5ace5c8).
+research/2026-11-07-clawtrojan-repair-001/FREEZE.sha256 run_meta.py
+research/2026-11-07-eal-repair-001/FREEZE.sha256 PROTOCOL.md
+research/2026-11-07-eal-repair-001/FREEZE.sha256 run.py
+research/2026-11-07-eal-repair-001/FREEZE.sha256 OUTCOME.md
+research/2026-11-07-eal-repair-001/FREEZE_CI.sha256 PROTOCOL.md
+research/2026-11-07-eal-repair-001/FREEZE_DS.sha256 PROTOCOL.md
+research/2026-11-07-eal-repair-001/FREEZE_PH.sha256 PROTOCOL.md
+research/2026-11-07-eal-repair-001/FREEZE_PS.sha256 PROTOCOL.md
+research/2026-11-07-eal-repair-001/FREEZE_RC.sha256 PROTOCOL.md
+research/2026-11-07-eal-repair-001/FREEZE_SA.sha256 PROTOCOL.md
+research/2026-11-07-eal-repair-001/FREEZE_SH.sha256 PROTOCOL.md
+research/2026-11-07-eal-repair-001/FREEZE_SY.sha256 PROTOCOL.md
+research/2026-11-07-eal-repair-001/FREEZE_TA.sha256 PROTOCOL.md
+research/2026-11-07-eal-repair-001/FREEZE_TG.sha256 PROTOCOL.md
+research/2026-11-07-eal-repair-001/FREEZE_VM.sha256 PROTOCOL.md
+research/2026-11-07-eal-repair-001/FREEZE_VR.sha256 PROTOCOL.md
+research/2026-11-08-stale-claudemd-001/FREEZE.sha256 run_stale.py
