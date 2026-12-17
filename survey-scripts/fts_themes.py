@@ -1,7 +1,6 @@
 """Theme counts per month and top unread matches over the full arXiv cs/stat.ML metadata (FTS5, BM25)."""
 
 import json
-import re
 import sqlite3
 from collections import OrderedDict
 from pathlib import Path

@@ -1,6 +1,5 @@
 """Download the HF arXiv metadata snapshot shards and ingest cs.* / stat.ML rows into papers_all.sqlite."""
 
-import json
 import sqlite3
 import subprocess
 from pathlib import Path

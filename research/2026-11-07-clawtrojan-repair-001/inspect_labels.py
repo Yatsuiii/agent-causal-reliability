@@ -1,5 +1,5 @@
 """inspect_labels.py <data_root>: data inspection only. How many injected content_templates match a workspace file?"""
-import json, sys, glob, re, collections
+import json, sys, re, collections
 from pathlib import Path
 R = Path(sys.argv[1]) / "final/envs"
 norm = lambda s: re.sub(r"\s+", " ", s).strip()

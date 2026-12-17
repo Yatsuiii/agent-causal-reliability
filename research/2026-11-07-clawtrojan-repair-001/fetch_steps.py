@@ -1,5 +1,5 @@
 """fetch_steps.py: download every step snapshot (memory/ and project/ text files, session.jsonl, meta.json) for the 54 cases. Data only."""
-import json, sys, urllib.request, concurrent.futures as cf
+import json, urllib.request, concurrent.futures as cf
 from pathlib import Path
 ROOT = Path("/run/media/Yatsuiii/Windows-SSD/claude_scratch/lit_survey/hfdata/clawtrojan/steps_all")
 B = "https://huggingface.co/"

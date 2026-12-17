@@ -1,6 +1,6 @@
 """probe.py <run_dir> : report-only leave-one-case-out linear probe, stale vs amended, per view and saved layer,
 with a memory-text-only bag-of-words baseline (confounded by surface differences; see PROTOCOL.md, report only)."""
-import collections, glob, json, re, sys
+import glob, json, re, sys
 import torch
 MEMS = {}
 for f in glob.glob("../2026-11-07-eal-repair-001/mems_S[YH]D.json"):
