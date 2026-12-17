@@ -8,3 +8,5 @@
 Optional second family: add a Hugging Face token with Llama 3.1 access as a Kaggle secret, set MODEL_ID = 'meta-llama/Llama-3.1-8B-Instruct' in the settings cell, and run again (report only).
 If it runs out of GPU memory: set STEER_SCALES = [2.0] and MAX_NEW = 160 in the settings cell.
 Kaggle's free GPU quota is about 30 hours a week; this run uses 2 to 3.
+
+Colab (added 2026-12-17): IG_colab.ipynb (built by build_notebook_colab.py from the frozen core and items, unchanged) runs the same thing on a Colab L4 and saves to Google Drive as it goes. Steps and unit estimates: research/2026-12-17-open-model-replication-001/COLAB_STEPS.md.
