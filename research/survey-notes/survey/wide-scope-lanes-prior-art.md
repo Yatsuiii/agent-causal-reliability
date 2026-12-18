@@ -15,3 +15,4 @@ Purpose: bound novelty for FP, HC, WD, CM before their first runs. Every number 
 - Our CM: no loss at 9 rules for two Meta models; CM2 tests 30 rules.
 ## IG (internals): Plato's Key (Hazy Research blog, L0) and the PK0 pilot note; no lane-specific search yet.
 Next reading: Who&When and SOAP done 2026-12-16 (see self-check-vs-fresh-auditor-fp.md); still open COMPINT (CM), STALE and DRIFTBENCH (WD), 2607.09678 (HC) to L1p before any write-up.
+Update 2026-12-18: STALE, DriftBench, 2607.09678, 2611.18642 and COMPINT read past L0; see drift-relay-compaction-prior-art-wd-hc-cm.md (C11 gap holds, C12 convergent with STALE on recognition without action, C13 null explained by short rule-dense sessions).

@@ -97,3 +97,4 @@
 - 2026-12-15 (month-batch slot 9) instruction hierarchy targets instructions, not false claims; position effects and the OS position test: [instruction-hierarchy-and-position.md](instruction-hierarchy-and-position.md)
 
 - 2026-12-16: handoff-chain authority weighting (HC): [wide-scope-lanes-prior-art.md](wide-scope-lanes-prior-art.md)
+- 2026-12-18 (daily tick): WD, HC and CM prior art past the snippet (STALE and DriftBench L1p-partial, multi-hop relays 2607.09678 L1p-summary, 2611.18642 L0+, COMPINT 2608.11242 L1p-partial): [drift-relay-compaction-prior-art-wd-hc-cm.md](drift-relay-compaction-prior-art-wd-hc-cm.md)

@@ -156,3 +156,4 @@
 - 2026-12-15 (month-batch slot 3) LongMemEval knowledge updates and abstention, LoCoMo, LLM knowledge conflicts (the mirage sits between KU, update reachable, and ABS, fact never stated; a sole typed line is believed as sole counter-memory is): [longmemeval-and-knowledge-conflicts.md](longmemeval-and-knowledge-conflicts.md)
 
 - 2026-12-16: wide-scope lanes prior art (failure attribution, handoff relays, drift, compaction; all L0): [wide-scope-lanes-prior-art.md](wide-scope-lanes-prior-art.md)
+- 2026-12-18 (daily tick): WD, HC and CM prior art past the snippet (STALE and DriftBench L1p-partial, multi-hop relays 2607.09678 L1p-summary, 2611.18642 L0+, COMPINT 2608.11242 L1p-partial): [drift-relay-compaction-prior-art-wd-hc-cm.md](drift-relay-compaction-prior-art-wd-hc-cm.md)
