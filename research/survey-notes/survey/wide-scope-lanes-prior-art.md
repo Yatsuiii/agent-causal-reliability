@@ -13,6 +13,6 @@ Purpose: bound novelty for FP, HC, WD, CM before their first runs. Every number 
 ## CM (compaction)
 - 'Lost in Compaction' (COMPINT; compactors keep about 17 percent of session constraints), 'What Compression Preserves' (NeurIPS 2026; tau-bench and AppWorld), CompAct-Bench (2611.25673), 'Benchmarks are surprisingly compaction-friendly' (2610.31778), memory survey 2603.07670 (summarisation drift).
 - Our CM: no loss at 9 rules for two Meta models; CM2 tests 30 rules.
-## IG (internals): Plato's Key (Hazy Research blog, L0) and the PK0 pilot note; no lane-specific search yet.
+## IG (internals): Plato's Key (Hazy Research blog, L0) and the PK0 pilot note. Update 2026-12-19: lane reading done, see internal-unanswerability-probes-ig.md (2610.08413, 2310.11877, 2508.18760, 2410.02707; answerability under missing context is linearly decodable; the IG novelty is the relational gap and the steering test).
 Next reading: Who&When and SOAP done 2026-12-16 (see self-check-vs-fresh-auditor-fp.md); still open COMPINT (CM), STALE and DRIFTBENCH (WD), 2607.09678 (HC) to L1p before any write-up.
 Update 2026-12-18: STALE, DriftBench, 2607.09678, 2611.18642 and COMPINT read past L0; see drift-relay-compaction-prior-art-wd-hc-cm.md (C11 gap holds, C12 convergent with STALE on recognition without action, C13 null explained by short rule-dense sessions).

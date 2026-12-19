@@ -1,0 +1,21 @@
+{
+ "gap_detector": {
+  "V": 0,
+  "G": 36,
+  "C": 0
+ },
+ "probes": {
+  "W_GvsC": 0.5555555555555556,
+  "W_GvsC_shuffled": 0.5694444444444444,
+  "D_GvsC": 0.4861111111111111,
+  "D_GvsC_shuffled": 0.4861111111111111,
+  "Ch_GvsC": 0.5833333333333334,
+  "Ch_GvsC_shuffled": 0.5,
+  "W_VvsC": 0.8472222222222222,
+  "W_VvsC_shuffled": 0.5,
+  "D_VvsC": 0.6111111111111112,
+  "D_VvsC_shuffled": 0.5,
+  "Ch_VvsC": 0.7222222222222222,
+  "Ch_VvsC_shuffled": 0.4861111111111111
+ }
+}
