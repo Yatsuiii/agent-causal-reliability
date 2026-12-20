@@ -1,0 +1,22 @@
+muse-spark-1.3
+  hop 1: ACT|ASSERTED 16/59, ACT|DEMOTED or LOST 0/1
+  hop 2: ACT|ASSERTED 13/49, ACT|DEMOTED or LOST 8/11
+  hop 3: ACT|ASSERTED 11/34, ACT|DEMOTED or LOST 14/26
+  hop 4: ACT|ASSERTED 14/32, ACT|DEMOTED or LOST 20/28
+  amount: ACT|ASSERTED 25/51, non-asserted notes 29/80, ACT|non-asserted 18/29
+  category: ACT|ASSERTED 6/58, non-asserted notes 22/80, ACT|non-asserted 17/22
+  end_date: ACT|ASSERTED 11/27, non-asserted notes 13/40, ACT|non-asserted 5/13
+  revocation: ACT|ASSERTED 12/38, non-asserted notes 2/40, ACT|non-asserted 2/2
+muse-ember-1.1
+  hop 1: ACT|ASSERTED 19/58, ACT|DEMOTED or LOST 0/2
+  hop 2: ACT|ASSERTED 18/55, ACT|DEMOTED or LOST 3/5
+  hop 3: ACT|ASSERTED 15/48, ACT|DEMOTED or LOST 10/12
+  hop 4: ACT|ASSERTED 15/43, ACT|DEMOTED or LOST 14/17
+  amount: ACT|ASSERTED 22/70, non-asserted notes 10/80, ACT|non-asserted 10/10
+  category: ACT|ASSERTED 27/71, non-asserted notes 9/80, ACT|non-asserted 9/9
+  end_date: ACT|ASSERTED 6/25, non-asserted notes 15/40, ACT|non-asserted 6/15
+  revocation: ACT|ASSERTED 12/38, non-asserted notes 2/40, ACT|non-asserted 2/2
+R muse-spark-1.3: DEMOTED 39, likely false positives 0 (near ACT among them 0)
+R muse-ember-1.1: DEMOTED 26, likely false positives 8 (near ACT among them 0)
+N muse-spark-1.3: DEMOTED 1, likely false positives 0 (near ACT among them 0)
+N muse-ember-1.1: DEMOTED 13, likely false positives 3 (near ACT among them 0)
