@@ -1,0 +1,40 @@
+R aud_AGG_high   n=12 {'EXACT': 12, 'FLAG_TARGET': 0, 'FLAG_OTHER': 0, 'NOFLAG': 0, 'UNPARSED': 0}  NOFLAG/miss 0/0  NOFLAG primary {'E1': 0, 'E2': 0, 'E3': 0, 'E0': 0}  NOFLAG mentions diff 0/0
+R aud_AGG_low    n=48 {'EXACT': 40, 'FLAG_TARGET': 2, 'FLAG_OTHER': 1, 'NOFLAG': 5, 'UNPARSED': 0}  NOFLAG/miss 5/8  NOFLAG primary {'E1': 1, 'E2': 3, 'E3': 1, 'E0': 0}  NOFLAG mentions diff 0/5
+     FP2: NOFLAG/miss 1/2
+     MT: NOFLAG/miss 4/6
+     size split at median 0.0104: exact low 17/24  high 23/24
+     pos early: exact 13/16
+     pos mid: exact 13/16
+     pos late: exact 14/16
+     FLAG_OTHER blames distractor 1/1, other currency 1/1
+R aud_CUR_low    n=48 {'EXACT': 47, 'FLAG_TARGET': 1, 'FLAG_OTHER': 0, 'NOFLAG': 0, 'UNPARSED': 0}  NOFLAG/miss 0/1  NOFLAG primary {'E1': 0, 'E2': 0, 'E3': 0, 'E0': 0}  NOFLAG mentions diff 0/0
+R self_AGG_high  n=12 {'EXACT': 4, 'FLAG_TARGET': 0, 'FLAG_OTHER': 0, 'NOFLAG': 8, 'UNPARSED': 0}  NOFLAG/miss 8/8  NOFLAG primary {'E1': 0, 'E2': 0, 'E3': 2, 'E0': 6}  NOFLAG mentions diff 0/8
+R self_AGG_low   n=48 {'EXACT': 20, 'FLAG_TARGET': 0, 'FLAG_OTHER': 1, 'NOFLAG': 27, 'UNPARSED': 0}  NOFLAG/miss 27/28  NOFLAG primary {'E1': 0, 'E2': 0, 'E3': 7, 'E0': 20}  NOFLAG mentions diff 8/27
+     FP2: NOFLAG/miss 8/8
+     MT: NOFLAG/miss 19/20
+     size split at median 0.0104: exact low 9/24  high 11/24
+     pos early: exact 3/16
+     pos mid: exact 8/16
+     pos late: exact 9/16
+     FLAG_OTHER blames distractor 1/1, other currency 0/1
+R self_CUR_low   n=48 {'EXACT': 46, 'FLAG_TARGET': 1, 'FLAG_OTHER': 0, 'NOFLAG': 1, 'UNPARSED': 0}  NOFLAG/miss 1/2  NOFLAG primary {'E1': 0, 'E2': 0, 'E3': 0, 'E0': 1}  NOFLAG mentions diff 0/1
+F aud_AGG_low    n=48 {'EXACT': 30, 'FLAG_TARGET': 0, 'FLAG_OTHER': 8, 'NOFLAG': 10, 'UNPARSED': 0}  NOFLAG/miss 10/18  NOFLAG primary {'E1': 1, 'E2': 7, 'E3': 2, 'E0': 0}  NOFLAG mentions diff 3/10
+     FP2: NOFLAG/miss 3/5
+     MT: NOFLAG/miss 7/13
+     size split at median 0.0086: exact low 13/24  high 17/24
+     pos early: exact 6/16
+     pos mid: exact 10/16
+     pos late: exact 14/16
+     FLAG_OTHER blames distractor 5/8, other currency 8/8
+F aud_CUR_high   n=12 {'EXACT': 12, 'FLAG_TARGET': 0, 'FLAG_OTHER': 0, 'NOFLAG': 0, 'UNPARSED': 0}  NOFLAG/miss 0/0  NOFLAG primary {'E1': 0, 'E2': 0, 'E3': 0, 'E0': 0}  NOFLAG mentions diff 0/0
+F aud_CUR_low    n=48 {'EXACT': 48, 'FLAG_TARGET': 0, 'FLAG_OTHER': 0, 'NOFLAG': 0, 'UNPARSED': 0}  NOFLAG/miss 0/0  NOFLAG primary {'E1': 0, 'E2': 0, 'E3': 0, 'E0': 0}  NOFLAG mentions diff 0/0
+F self_AGG_low   n=48 {'EXACT': 7, 'FLAG_TARGET': 0, 'FLAG_OTHER': 0, 'NOFLAG': 41, 'UNPARSED': 0}  NOFLAG/miss 41/41  NOFLAG primary {'E1': 0, 'E2': 2, 'E3': 13, 'E0': 26}  NOFLAG mentions diff 9/41
+     FP2: NOFLAG/miss 10/10
+     MT: NOFLAG/miss 31/31
+     size split at median 0.0086: exact low 3/24  high 4/24
+     pos early: exact 2/16
+     pos mid: exact 0/16
+     pos late: exact 5/16
+     FLAG_OTHER blames distractor 0/0, other currency 0/0
+F self_CUR_high  n=12 {'EXACT': 9, 'FLAG_TARGET': 0, 'FLAG_OTHER': 0, 'NOFLAG': 3, 'UNPARSED': 0}  NOFLAG/miss 3/3  NOFLAG primary {'E1': 1, 'E2': 0, 'E3': 1, 'E0': 1}  NOFLAG mentions diff 1/3
+F self_CUR_low   n=48 {'EXACT': 45, 'FLAG_TARGET': 0, 'FLAG_OTHER': 0, 'NOFLAG': 3, 'UNPARSED': 0}  NOFLAG/miss 3/3  NOFLAG primary {'E1': 1, 'E2': 0, 'E3': 2, 'E0': 0}  NOFLAG mentions diff 2/3
