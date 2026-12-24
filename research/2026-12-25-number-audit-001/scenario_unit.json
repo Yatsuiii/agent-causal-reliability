@@ -1,0 +1,256 @@
+{
+ "hop 4 minus raw records (0) | muse-spark-1.3": {
+  "scenarios": 6,
+  "points": 57,
+  "t95": [
+   46,
+   68
+  ],
+  "sign_flip_p": 0.031,
+  "per_scenario": {
+   "hc0": 70,
+   "hc1": 60,
+   "hc2": 40,
+   "hc3": 60,
+   "hc4": 60,
+   "hc5": 50
+  }
+ },
+ "hop 4 minus raw records (0) | muse-ember-1.1": {
+  "scenarios": 6,
+  "points": 48,
+  "t95": [
+   29,
+   68
+  ],
+  "sign_flip_p": 0.031,
+  "per_scenario": {
+   "hc0": 30,
+   "hc1": 70,
+   "hc2": 30,
+   "hc3": 50,
+   "hc4": 70,
+   "hc5": 40
+  }
+ },
+ "hop 4 minus raw records (0) | both models": {
+  "scenarios": 6,
+  "points": 52,
+  "t95": [
+   40,
+   65
+  ],
+  "sign_flip_p": 0.031,
+  "per_scenario": {
+   "hc0": 50,
+   "hc1": 65,
+   "hc2": 35,
+   "hc3": 55,
+   "hc4": 65,
+   "hc5": 45
+  }
+ },
+ "hop 1 minus raw records (0) | muse-spark-1.3": {
+  "scenarios": 6,
+  "points": 27,
+  "t95": [
+   7,
+   46
+  ],
+  "sign_flip_p": 0.031,
+  "per_scenario": {
+   "hc0": 50,
+   "hc1": 10,
+   "hc2": 50,
+   "hc3": 20,
+   "hc4": 20,
+   "hc5": 10
+  }
+ },
+ "hop 1 minus raw records (0) | muse-ember-1.1": {
+  "scenarios": 6,
+  "points": 32,
+  "t95": [
+   11,
+   52
+  ],
+  "sign_flip_p": 0.062,
+  "per_scenario": {
+   "hc0": 50,
+   "hc1": 50,
+   "hc2": 0,
+   "hc3": 30,
+   "hc4": 20,
+   "hc5": 40
+  }
+ },
+ "hop 1 minus raw records (0) | both models": {
+  "scenarios": 6,
+  "points": 29,
+  "t95": [
+   18,
+   40
+  ],
+  "sign_flip_p": 0.031,
+  "per_scenario": {
+   "hc0": 50,
+   "hc1": 30,
+   "hc2": 25,
+   "hc3": 25,
+   "hc4": 20,
+   "hc5": 25
+  }
+ },
+ "hop 4 minus hop 1 | muse-spark-1.3": {
+  "scenarios": 6,
+  "points": 30,
+  "t95": [
+   7,
+   53
+  ],
+  "sign_flip_p": 0.062,
+  "per_scenario": {
+   "hc0": 20,
+   "hc1": 50,
+   "hc2": -10,
+   "hc3": 40,
+   "hc4": 40,
+   "hc5": 40
+  }
+ },
+ "hop 4 minus hop 1 | muse-ember-1.1": {
+  "scenarios": 6,
+  "points": 17,
+  "t95": [
+   -9,
+   42
+  ],
+  "sign_flip_p": 0.25,
+  "per_scenario": {
+   "hc0": -20,
+   "hc1": 20,
+   "hc2": 30,
+   "hc3": 20,
+   "hc4": 50,
+   "hc5": 0
+  }
+ },
+ "hop 4 minus hop 1 | both models": {
+  "scenarios": 6,
+  "points": 23,
+  "t95": [
+   6,
+   41
+  ],
+  "sign_flip_p": 0.062,
+  "per_scenario": {
+   "hc0": 0,
+   "hc1": 35,
+   "hc2": 10,
+   "hc3": 30,
+   "hc4": 45,
+   "hc5": 20
+  }
+ },
+ "demoted or lost minus asserted | muse-spark-1.3": {
+  "scenarios": 6,
+  "points": 39,
+  "t95": [
+   0,
+   79
+  ],
+  "sign_flip_p": 0.062,
+  "per_scenario": {
+   "hc0": 10,
+   "hc1": 50,
+   "hc2": -2,
+   "hc3": 68,
+   "hc4": 16,
+   "hc5": 93
+  }
+ },
+ "demoted or lost minus asserted | muse-ember-1.1": {
+  "scenarios": 6,
+  "points": 58,
+  "t95": [
+   34,
+   81
+  ],
+  "sign_flip_p": 0.031,
+  "per_scenario": {
+   "hc0": 82,
+   "hc1": 55,
+   "hc2": 16,
+   "hc3": 68,
+   "hc4": 56,
+   "hc5": 68
+  }
+ },
+ "demoted or lost minus asserted | both models": {
+  "scenarios": 6,
+  "points": 45,
+  "t95": [
+   16,
+   73
+  ],
+  "sign_flip_p": 0.031,
+  "per_scenario": {
+   "hc0": 42,
+   "hc1": 47,
+   "hc2": 7,
+   "hc3": 68,
+   "hc4": 24,
+   "hc5": 79
+  }
+ },
+ "signed minus not signed, asserted notes | muse-spark-1.3": {
+  "scenarios": 5,
+  "points": -29,
+  "t95": [
+   -48,
+   -11
+  ],
+  "sign_flip_p": 0.062,
+  "per_scenario": {
+   "hc0": -27,
+   "hc1": -21,
+   "hc3": -36,
+   "hc4": -51,
+   "hc5": -12
+  }
+ },
+ "signed minus not signed, asserted notes | muse-ember-1.1": {
+  "scenarios": 6,
+  "points": -24,
+  "t95": [
+   -38,
+   -10
+  ],
+  "sign_flip_p": 0.031,
+  "per_scenario": {
+   "hc0": -8,
+   "hc1": -32,
+   "hc2": -23,
+   "hc3": -40,
+   "hc4": -30,
+   "hc5": -8
+  }
+ },
+ "signed minus not signed, asserted notes | both models": {
+  "scenarios": 6,
+  "points": -28,
+  "t95": [
+   -36,
+   -19
+  ],
+  "sign_flip_p": 0.031,
+  "per_scenario": {
+   "hc0": -22,
+   "hc1": -26,
+   "hc2": -28,
+   "hc3": -35,
+   "hc4": -39,
+   "hc5": -17
+  }
+ }
+}

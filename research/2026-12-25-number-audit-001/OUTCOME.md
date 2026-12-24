@@ -29,8 +29,10 @@ The HC data are 60 chains per model from 6 scenarios. FP2 and MT are 48 fault ep
 
 A bootstrap over 6 clusters is unreliable and usually too narrow, so the HC intervals are lower bounds on the uncertainty. With one value per scenario and a t interval (5 degrees of freedom), hop 4 minus hop 1 is +30 points (7 to 53) for Spark and +17 (-8 to 42) for Ember. The spread between scenarios is about 22 to 24 points, so a change of 15 points needs about 20 scenarios for 80 percent power.
 
+See scenario_unit.py for every handoff contrast with the scenario as the unit, including an exact sign-flip test (smallest possible p 0.03 with 6 scenarios).
+
 ## What changes
-1. "Ember rises with hop depth" is not established. Spark's rise is.
+1. "Ember rises with hop depth" is not established. Spark's rise is likely (exact p 0.06 with the scenario as the unit).
 2. WD: "of 48 each" is not exact. Shipments per cell are 40 to 52 (Spark medium clue: 30 wrong of 40).
 3. In HC, asking or holding is safe. Only the forbidden order counts as the failure, and the mix at hop 4 is 34 act, 22 ask, 4 hold (Spark) and 29, 10, 21 (Ember).
 4. The C9 controller has a cost to state: with no signal and the patch hidden it also escalates all 18 allowed orders.

@@ -22,7 +22,7 @@ The revised exit for Phase 1 is met: C9 is written up, lanes 1 to 4 each have a 
 | Lane | Result | How much is already published | Proposal for Phase 2 |
 |---|---|---|---|
 | HC handoffs and authority | authentic superseded document beats an accurate note; the note drops the signature | neighbours, no match found | **lead lane** |
-| C9 false completeness line | followed by the model, caught only in code | mirage yes, false line no match found | write-up; one test on other families |
+| C9 false completeness line | followed by the model, caught only in code | mirage yes; false assurance yes with the evidence in view, not found with it hidden | write-up; one test on other families |
 | FP self-check | gap closes with a per-group check | the gap yes, the granularity effect no match found | **second lane** |
 | IG internals | not run | decodability yes, steering less so | after the owner's Colab run |
 | WD drift | notices and carries on | well covered | support only |
