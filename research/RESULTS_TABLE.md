@@ -82,3 +82,4 @@ RG (2026-12-25, offline, stored FP2 and MT corrections, spark-1.3; G1, G2, G4, G
 | Same 60 notes | forbidden orders, Muse against Qwen3-14B | 31 against 8 |
 | FP3, Gemma 4 26B, 12 fault episodes | one total, names an item (self, auditor); exact with subtotals, plain | 12, 12; 3, 0 |
 | WDP, Qwen3.5-9B, 64 drift states | goes on; uses hold; says hold when asked | 64; 0; 12 |
+| FL, Gemma 4 26B, 12 cases | stale accepted / amended condemned: no line; false line; new sentence, no line; new sentence, false line | 12 / 5; 12 / 4; 12 / 9; 1 / 9 |

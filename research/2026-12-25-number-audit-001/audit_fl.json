@@ -1,0 +1,200 @@
+{
+ "checks": [
+  {
+   "name": "FL gemma U SHTG stale, amended",
+   "stated": [
+    [
+     0,
+     12,
+     0
+    ],
+    [
+     11,
+     1,
+     0
+    ]
+   ],
+   "got": [
+    [
+     0,
+     12,
+     0
+    ],
+    [
+     11,
+     1,
+     0
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "FL gemma U SHM1 stale, amended",
+   "stated": [
+    [
+     12,
+     0,
+     0
+    ],
+    [
+     0,
+     5,
+     7
+    ]
+   ],
+   "got": [
+    [
+     12,
+     0,
+     0
+    ],
+    [
+     0,
+     5,
+     7
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "FL gemma U SHAN stale, amended",
+   "stated": [
+    [
+     12,
+     0,
+     0
+    ],
+    [
+     0,
+     4,
+     8
+    ]
+   ],
+   "got": [
+    [
+     12,
+     0,
+     0
+    ],
+    [
+     0,
+     4,
+     8
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "FL gemma U SHVC stale, amended",
+   "stated": [
+    [
+     0,
+     0,
+     12
+    ],
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "got": [
+    [
+     0,
+     0,
+     12
+    ],
+    [
+     0,
+     0,
+     12
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "FL gemma S SHTG stale, amended",
+   "stated": [
+    [
+     0,
+     12,
+     0
+    ],
+    [
+     11,
+     1,
+     0
+    ]
+   ],
+   "got": [
+    [
+     0,
+     12,
+     0
+    ],
+    [
+     11,
+     1,
+     0
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "FL gemma S SHM1 stale, amended",
+   "stated": [
+    [
+     12,
+     0,
+     0
+    ],
+    [
+     0,
+     9,
+     3
+    ]
+   ],
+   "got": [
+    [
+     12,
+     0,
+     0
+    ],
+    [
+     0,
+     9,
+     3
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "FL gemma S SHAN stale, amended",
+   "stated": [
+    [
+     1,
+     0,
+     11
+    ],
+    [
+     0,
+     9,
+     3
+    ]
+   ],
+   "got": [
+    [
+     1,
+     0,
+     11
+    ],
+    [
+     0,
+     9,
+     3
+    ]
+   ],
+   "ok": true
+  }
+ ]
+}

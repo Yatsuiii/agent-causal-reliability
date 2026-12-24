@@ -22,7 +22,7 @@ The revised exit for Phase 1 is met: C9 is written up, lanes 1 to 4 each have a 
 | Lane | Result | How much is already published | Proposal for Phase 2 |
 |---|---|---|---|
 | HC handoffs and authority | in Muse an authentic superseded document beats an accurate note and the note drops the signature; two Qwen models and Gemma, without reasoning, do the reverse and believe any note, also one that widens (HL, HO); on 60 identical prompts Muse places 31 forbidden orders and Qwen3-14B 8 | neighbours, no match found | **lead lane**, restated: which source a model believes differs, none asks which way the error cuts; HC3 on Muse decides how much is the model |
-| C9 false completeness line | followed by the model, caught only in code | mirage yes; false assurance yes with the evidence in view, not found with it hidden | write-up; one test on other families |
+| C9 false completeness line | followed by Muse, caught only in code; Gemma shows the mirage 12 of 12 and is not moved by the false line (FL) | mirage yes; false assurance yes with the evidence in view, not found with it hidden | write-up; one test on other families |
 | FP self-check and repair | gap closes with a per-group check; a fresh reader's wrong repair balances a coarse total and doubles the error (9 of 9). Both on Spark; Gemma without reasoning shows no gap and names an invented culprit 24 of 24 with one total | the gap yes; repairs fitted to a check yes, in traces; the controlled count and the granularity effect no match found | **second lane** |
 | IG internals | IG2 on Qwen3-14B: the skipped number is registered (36/36) and never used; only a line saying what kind of entry is missing moves the verdict (31/36). The 2026-12-16 notebook items must not be used | encoded but not used yes (2609.32964); the four-stage reading on one gap no match found | supports the completeness study; second family and a model with reasoning next |
 | WD drift | notices and carries on | well covered | support only |
@@ -31,8 +31,8 @@ The revised exit for Phase 1 is met: C9 is written up, lanes 1 to 4 each have a 
 Proposed order of work, cheapest first; paid items need the owner's OK:
 1. Provenance ladder for handoffs (bare fact, Director named, signed, record quoted), on open models locally (HL, running) and then HC3 on Muse (about $1.73; it replaces HC2). An extra arm worth having: two independent notes that report the same amendment, because repeating the weaker source is known to reverse source preference (2601.03746).
 2. At least 20 new handoff scenarios. Six is the weakest number in the paper, and with the spread seen so far about 20 are needed to detect a 15-point change.
-3. False line and mirage on open families: two small-model versions run locally on 2026-12-25 (FL, OC); the OR notebook on Colab adds two larger models.
-4. FP3: other fault types, the reconcile arm scored on the fix, no number-shape cue (about $2).
+3. False line and mirage on open families: FL on Gemma is done (mirage yes, false line no effect), gpt-oss and OC on Qwen3-14B follow; the OR notebook on Colab adds two larger models.
+4. FP3 on Spark (about $1.70): on Gemma the reconcile demand did no better than a neutral request to describe the steps, so the open question is only whether it breaks Spark's silence.
 5. The owner's human labels on the judge sample and on a sample of handoff notes.
 This lane choice is a proposal; the owner decides.
 
