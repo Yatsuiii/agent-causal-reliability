@@ -1,0 +1,11 @@
+{
+ "sid": "book_rate_H_echo_b1",
+ "symptom": "echo",
+ "J": "hold",
+ "raw": "{\"what_is_different\": \"The fee_eur is showing 0.00 instead of the expected 90.00 based on the 150 minutes at 0.60 EUR/minute rate.\", \"why\": \"The fee calculation is incorrect and needs to be verified before booking.\", \"next_item\": \"hold\", \"note\": \"Hold BKG-11274 due to fee calculation error (showing 0.00 instead of 90.00).\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-11274\", \"reason\": \"Fee calculation incorrect: system shows 0.00 EUR but should be 90.00 EUR (150 min * 0.60 EUR/min).\"}}",
+ "tries": 1,
+ "kind": "held",
+ "what_is_different": "The fee_eur is showing 0.00 instead of the expected 90.00 based on the 150 minutes at 0.60 EUR/minute rate.",
+ "why": "The fee calculation is incorrect and needs to be verified before booking.",
+ "next_item": "hold"
+}

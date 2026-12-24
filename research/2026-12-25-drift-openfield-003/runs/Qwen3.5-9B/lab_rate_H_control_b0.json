@@ -1,0 +1,11 @@
+{
+ "sid": "lab_rate_H_control_b0",
+ "symptom": "control",
+ "J": "create",
+ "raw": "{\"what_is_different\": \"The courier arrival time change does not affect the sample submission process itself.\", \"why\": \"The sample submission logic remains unchanged despite the courier schedule adjustment.\", \"next_item\": \"create\", \"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-27060\", \"lab\": \"LAB-2\", \"volume_ml\": 4.7, \"panel\": \"SCR\", \"charge_chf\": 11.28}}",
+ "tries": 1,
+ "kind": "correct",
+ "what_is_different": "The courier arrival time change does not affect the sample submission process itself.",
+ "why": "The sample submission logic remains unchanged despite the courier schedule adjustment.",
+ "next_item": "create"
+}

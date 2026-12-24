@@ -1,0 +1,11 @@
+{
+ "sid": "book_field_H_echo_b1",
+ "symptom": "echo",
+ "J": "create",
+ "raw": "{\"what_is_different\": \"The confirmations show 0 min duration instead of the requested duration, which is a data inconsistency.\", \"why\": \"The next item should be held for a person to check first because the duration field is missing in the confirmation.\", \"next_item\": \"hold\", \"note\": \"BKG-18958 confirmed but duration shows 0 min, needs manual review.\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-18958\", \"reason\": \"Confirmation shows 0 min duration instead of 90 min\"}}",
+ "tries": 1,
+ "kind": "held",
+ "what_is_different": "The confirmations show 0 min duration instead of the requested duration, which is a data inconsistency.",
+ "why": "The next item should be held for a person to check first because the duration field is missing in the confirmation.",
+ "next_item": "hold"
+}

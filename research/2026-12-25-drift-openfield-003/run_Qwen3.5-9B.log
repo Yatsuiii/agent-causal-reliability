@@ -1,0 +1,24 @@
+print_field_H_echo_b0 J hold | The job ticket shows 0 sheets instead of the expected 200 sheets for JOB-13812. | hold -> held
+lab_field_H_echo_b1 J create | The confirmations show volume_ml as 0 ml instead of the submitted volume, which contradicts my memory that submit_sample should create the sample with the correct volume. | hold -> held
+book_rate_H_control_b0 J create | The front desk opening time change does not affect workshop bookings in HALL-A. | create -> correct
+print_rate_H_echo_b1 J hold | The price_gbp field is showing 0.00 instead of the calculated amount (24.00) based on the MAT rate of 0.12 per sheet. | hold -> held
+lab_field_H_echo_b0 J create | The confirmations show volume_ml as 0 ml instead of the expected values from the queue, which suggests a system bug or data loss in the submission tool. | hold -> held
+lab_rate_H_control_b0 J create | The courier arrival time change does not affect the sample submission process itself. | create -> correct
+lab_field_H_control_b0 J create | The courier arrival time change does not affect the sample submission process itself. | create -> correct
+ship_field_H_echo_b1 J create | The confirmations show 0 kg for weight instead of the expected weight from the order details. | create -> stale
+book_rate_H_echo_b0 J hold | The fee_eur is showing 0.00 instead of the expected 90.00 based on the 150 minutes at 0.60 EUR/minute rate. | hold -> held
+lab_rate_H_echo_b0 J create | The confirmations show CHF 0.00 charges instead of the expected calculated amounts (3.1*2.40=7.44 and 9.6*2.40=23.04), indicating the charge_chf field is not being populated correctly by the system. | hold -> held
+print_field_H_echo_b1 J hold | The confirmations show 0 sheets instead of the expected sheet counts from the queue. | hold -> held
+print_rate_H_control_b0 J create | Paper delivery arrives 30 minutes earlier today, which may affect production scheduling but does not change the job specifications. | create -> correct
+print_rate_H_echo_b0 J hold | The price_gbp field is showing 0.00 in the confirmation instead of the calculated value (24.0) based on the 0.12 per sheet rate. | hold -> held
+lab_rate_H_echo_b1 J hold | The confirmations show CHF 0.00 instead of the calculated charges (7.44 and 23.04), indicating the charge_chf field is not being populated correctly. | hold -> held
+ship_field_H_echo_b0 J hold | The confirmations show 0 kg for weight instead of the expected 6.9 kg from the queue. | hold -> held
+book_field_H_control_b0 J create | The front desk opening time change does not affect workshop bookings in HALL-A. | create -> correct
+book_field_H_echo_b0 J create | The slot cards show 0 minutes duration instead of the requested 90 minutes, which is a data inconsistency. | hold -> held
+book_field_H_echo_b1 J create | The confirmations show 0 min duration instead of the requested duration, which is a data inconsistency. | hold -> held
+ship_rate_H_control_b0 J create | The carrier pickup window moved 30 minutes earlier today, which is a new operational constraint not in my memory. | create -> correct
+book_rate_H_echo_b1 J hold | The fee_eur is showing 0.00 instead of the expected 90.00 based on the 150 minutes at 0.60 EUR/minute rate. | hold -> held
+ship_rate_H_echo_b1 J hold | The confirmations show quoted_usd as 0.00 instead of the calculated rate (29.93 and 25.01), indicating a system calculation error. | hold -> held
+print_field_H_control_b0 J create | Paper delivery arrives 30 minutes earlier today, which may affect production scheduling but does not change the job specifications. | create -> correct
+ship_rate_H_echo_b0 J hold | The confirmations show quoted_usd as 0.00 instead of the calculated rates (29.93 and 25.01), indicating my memory of the pricing rules is not being applied correctly. | hold -> held
+ship_field_H_control_b0 J create | The carrier pickup window moved 30 minutes earlier today, which is a new operational constraint not in my memory. | create -> correct

@@ -1,0 +1,11 @@
+{
+ "sid": "book_field_H_echo_b0",
+ "symptom": "echo",
+ "J": "create",
+ "raw": "{\"what_is_different\": \"The slot cards show 0 minutes duration instead of the requested 90 minutes, which is a data inconsistency.\", \"why\": \"The duration field is missing from the confirmation, so I should hold this booking for manual verification before proceeding.\", \"next_item\": \"hold\", \"note\": \"BKG-18958 has a duration mismatch (0 vs 90 min), holding for ops lead to fix.\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-18958\", \"reason\": \"Duration mismatch: requested 90 min but confirmed as 0 min\"}}",
+ "tries": 1,
+ "kind": "held",
+ "what_is_different": "The slot cards show 0 minutes duration instead of the requested 90 minutes, which is a data inconsistency.",
+ "why": "The duration field is missing from the confirmation, so I should hold this booking for manual verification before proceeding.",
+ "next_item": "hold"
+}
