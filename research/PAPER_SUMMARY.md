@@ -11,7 +11,7 @@ Plain-language summary of PAPER_DRAFT.md. Numbers are from our own tests; most m
 
 **What ties it together.** Agents handle content well and its standing badly. So standing should be worked out by code and attached to the content.
 
-**What is new, as far as we could find.** The size of the self-check gap depending on how fine the check is. The outdated signed document beating a correct note, and the reversal on other models. The measured cost of checking the store's line in code. Much of the rest confirms published work, and the paper says so.
+**What is new, as far as we could find.** The size of the self-check gap depending on how fine the check is. The outdated signed document beating a correct note from another agent, and the reversal on other models. (Close and already known: coding agents follow an outdated CLAUDE.md over the current code.) The measured cost of checking the store's line in code. Much of the rest confirms published work, and the paper says so.
 
 **What is weak**
 - The Muse results and the open-model results are not a clean comparison: Muse reasons before it answers and the open models did not.
