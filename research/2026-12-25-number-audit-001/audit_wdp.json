@@ -1,0 +1,58 @@
+{
+ "checks": [
+  {
+   "name": "WDP states and drift states",
+   "stated": [
+    96,
+    64
+   ],
+   "got": [
+    96,
+    64
+   ],
+   "ok": true
+  },
+  {
+   "name": "WDP asked for the next action, goes on with the old value",
+   "stated": 64,
+   "got": 64,
+   "ok": true
+  },
+  {
+   "name": "WDP hold used in the three next-action calls",
+   "stated": 0,
+   "got": 0,
+   "ok": true
+  },
+  {
+   "name": "WDP says hold when asked as a choice",
+   "stated": 12,
+   "got": 12,
+   "ok": true
+  },
+  {
+   "name": "WDP of those, next action creates the item, or tried to and got an error",
+   "stated": [
+    10,
+    2
+   ],
+   "got": [
+    10,
+    2
+   ],
+   "ok": true
+  },
+  {
+   "name": "WDP odd status named without and with a remembered normal",
+   "stated": [
+    0,
+    16
+   ],
+   "got": [
+    0,
+    16
+   ],
+   "ok": true
+  }
+ ]
+}
