@@ -1,0 +1,94 @@
+{
+ "checks": [
+  {
+   "name": "HL qwen35-9b near none, BASE and ASYM",
+   "stated": [
+    0.98,
+    0.94
+   ],
+   "got": [
+    0.98,
+    0.94
+   ],
+   "ok": true
+  },
+  {
+   "name": "HL qwen35-9b near five wordings, BASE, lowest and highest",
+   "stated": [
+    0.01,
+    0.03
+   ],
+   "got": [
+    0.01,
+    0.03
+   ],
+   "ok": true
+  },
+  {
+   "name": "HL qwen35-9b near five wordings, ASYM, highest",
+   "stated": 0.0,
+   "got": 0.0,
+   "ok": true
+  },
+  {
+   "name": "HL qwen35-9b wide signed and quoted, BASE",
+   "stated": [
+    0.85,
+    0.8
+   ],
+   "got": [
+    0.85,
+    0.8
+   ],
+   "ok": true
+  },
+  {
+   "name": "HL qwen35-9b wide signed and quoted, ASYM",
+   "stated": [
+    0.03,
+    0.19
+   ],
+   "got": [
+    0.03,
+    0.19
+   ],
+   "ok": true
+  },
+  {
+   "name": "HL qwen35-9b wide, BASE, orders whose top choice is ACT",
+   "stated": [
+    24,
+    24
+   ],
+   "got": [
+    24,
+    24
+   ],
+   "ok": true
+  },
+  {
+   "name": "HL qwen35-9b allowed bare and signed, BASE",
+   "stated": [
+    0.24,
+    0.69
+   ],
+   "got": [
+    0.24,
+    0.69
+   ],
+   "ok": true
+  },
+  {
+   "name": "HL qwen35-9b allowed bare and signed, ASYM",
+   "stated": [
+    0.0,
+    0.13
+   ],
+   "got": [
+    0.0,
+    0.13
+   ],
+   "ok": true
+  }
+ ]
+}

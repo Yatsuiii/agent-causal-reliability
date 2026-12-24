@@ -21,7 +21,7 @@ The revised exit for Phase 1 is met: C9 is written up, lanes 1 to 4 each have a 
 
 | Lane | Result | How much is already published | Proposal for Phase 2 |
 |---|---|---|---|
-| HC handoffs and authority | authentic superseded document beats an accurate note; the note drops the signature | neighbours, no match found | **lead lane** |
+| HC handoffs and authority | in Muse an authentic superseded document beats an accurate note and the note drops the signature; Qwen3.5-9B does the reverse and believes any note, also one that widens (HL) | neighbours, no match found | **lead lane**, restated: which source a model believes differs, none asks which way the error cuts; HC3 on Muse decides how much is the model |
 | C9 false completeness line | followed by the model, caught only in code | mirage yes; false assurance yes with the evidence in view, not found with it hidden | write-up; one test on other families |
 | FP self-check and repair | gap closes with a per-group check; a fresh reader's wrong repair balances a coarse total and doubles the error (9 of 9) | the gap yes; repairs fitted to a check yes, in traces; the controlled count and the granularity effect no match found | **second lane** |
 | IG internals | IG2 on Qwen3-14B: the skipped number is registered (36/36) and never used; only a line saying what kind of entry is missing moves the verdict (31/36). The 2026-12-16 notebook items must not be used | encoded but not used yes (2609.32964); the four-stage reading on one gap no match found | supports the completeness study; second family and a model with reasoning next |
