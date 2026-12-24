@@ -37,6 +37,9 @@ Which invoice gets blamed (posthoc_guess.py; not preregistered, four features tr
 3. What helps is the evidence: with subtotals the exact set is reachable, though this model without thinking still misses half of them.
 4. The self does no worse than the auditor here, and often better (subtotals: 18 vs 8 exact over the three arms). This does not contradict FP2 and MT: the runs were scripted, the model is another one, and on the numeric fault runs it never stays silent. It does mean that "use a fresh auditor" is not a general remedy.
 
+## Prior art
+ClinDet-Bench (ACL 2026 Industry Track, read L1p-partial) already shows eight frontier models concluding when the evidence cannot decide (0.09 to 0.75 correct on undeterminable cases), with a cautious prompt helping only in part. P1 and P2 repeat that finding in another setting; they are not new. What is added: an agent's own log under a coarse and a fine check of the same run, self against auditor, the test of the reconcile demand, and what the guess blames.
+
 ## Limits
 As fixed in the protocol: scripted runs, a compressed model without thinking, one sample, one wording per arm. A model that can multiply reliably would not claim false arithmetic errors, so the content of the guesses is specific to this setting; RG shows that Spark guesses with correct arithmetic. The predictions for Gemma came from pilots on the same model.
 
