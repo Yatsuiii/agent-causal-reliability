@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-y-self-correction-and-oversight-capacity.md"
 type: "document"
-community: "C12 survey/batch-2026-11-08-y-self / 2606.05647 Coding with Enemy"
+community: "C5 survey/t5-oversight-control.md / Theme T5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C12_survey/batch-2026-11-08-y-self_/_260605647_Coding_with_Enemy
+  - community/C5_survey/t5-oversight-controlmd_/_Theme_T5
 ---
 
 # survey/batch-2026-11-08-y-self-correction-and-oversight-capacity.md
@@ -30,4 +30,4 @@ tags:
 - [[2610.22987 From Approval to Abuse]] - `mentions` [EXTRACTED]
 - [[2610.24977]] - `mentions` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C12_survey/batch-2026-11-08-y-self_/_260605647_Coding_with_Enemy
+#graphify/document #graphify/EXTRACTED #community/C5_survey/t5-oversight-controlmd_/_Theme_T5

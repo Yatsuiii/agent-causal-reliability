@@ -1,27 +1,29 @@
 ---
 source_file: "survey/t2-authority-provenance.md"
 type: "document"
-community: "C0 survey/t1-memory-poisoning.md / Theme T1"
+community: "C4 survey/t2-authority-provenance / Theme T2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C0_survey/t1-memory-poisoningmd_/_Theme_T1
+  - community/C4_survey/t2-authority-provenance_/_Theme_T2
 ---
 
 # survey/t2-authority-provenance.md
 
 ## Connections
+- [[2503.13657 Why Do Multi-Agent LLM Systems Fail (MAST)]] - `mentions` [EXTRACTED]
 - [[2508.08127 BlindGuard]] - `mentions` [EXTRACTED]
 - [[2512.16962 MemoryGraft]] - `mentions` [EXTRACTED]
 - [[2603.02240 SuperLocalMemory Bayesian trust]] - `mentions` [EXTRACTED]
 - [[2603.09192 Dual-Tree Agent-RAG]] - `mentions` [EXTRACTED]
-- [[2603.18043 LDP provenance paradox]] - `mentions` [EXTRACTED]
+- [[2603.18043 The Provenance Paradox in Multi-Agent LLM Routing]] - `mentions` [EXTRACTED]
 - [[2604.04522 HDP lightweight cryptographic protocol for human delegation provenance in agen]] - `mentions` [EXTRACTED]
 - [[2604.14228 Dive into Claude Code]] - `mentions` [EXTRACTED]
 - [[2605.09934 TRACER]] - `mentions` [EXTRACTED]
 - [[2605.13471 Sleeper channels and provenance gates persistent prompt injection in always-on]] - `mentions` [EXTRACTED]
 - [[2605.14421 MemLineage lineage-guided enforcement]] - `mentions` [EXTRACTED]
 - [[2605.22842 The Misattribution Gap  Semantic Norm Drift (same paper)]] - `mentions` [EXTRACTED]
+- [[2605.27157 Detecting Is Not Resolving The Monitoring-Control Gap in Retrieval-Augmented L]] - `mentions` [EXTRACTED]
 - [[2605.31042 ClawTrojan  DASGuard]] - `mentions` [EXTRACTED]
 - [[2606.03895 Agent libOS capability-controlled self-evolving agents]] - `mentions` [EXTRACTED]
 - [[2606.06240 TOKI]] - `mentions` [EXTRACTED]
@@ -31,11 +33,13 @@ tags:
 - [[2606.17182 Concurrency anomalies multi-agent memory]] - `mentions` [EXTRACTED]
 - [[2606.21129 AgenticOS]] - `mentions` [EXTRACTED]
 - [[2606.22030 Nous belief memory]] - `mentions` [EXTRACTED]
+- [[2606.22528 Governance Decay How Context Compaction Silently Erases Safety Constraints in]] - `mentions` [EXTRACTED]
 - [[2606.24322 TMA-NM origin-bound authority]] - `mentions` [EXTRACTED]
 - [[2607.01136 Skills Are Not Islands]] - `mentions` [EXTRACTED]
 - [[2607.03516 AGL-1]] - `mentions` [EXTRACTED]
 - [[2607.05518 aiAuthZ off-host, identity-bound authorization for AI agents (repo sports-visi]] - `mentions` [EXTRACTED]
 - [[2607.05844 StateFuse]] - `mentions` [EXTRACTED]
+- [[2607.09678 Faithful, Not Corrective Model Capability Governs Message-Format Effects in Mu]] - `mentions` [EXTRACTED]
 - [[2607.20827 Auditing Provenance Sensitivity]] - `mentions` [EXTRACTED]
 - [[2607.21962 Ground Truth First, provenance-typed memory eval]] - `mentions` [EXTRACTED]
 - [[2607.23999 ContainmentBench]] - `mentions` [EXTRACTED]
@@ -46,8 +50,10 @@ tags:
 - [[2608.02843 MutMem]] - `mentions` [EXTRACTED]
 - [[2608.04626 Blockchain trustworthy agent networks]] - `mentions` [EXTRACTED]
 - [[2608.10509 MAP-Graph]] - `mentions` [EXTRACTED]
+- [[2608.11242 Lost in Compaction Evaluating Side-Constraint Loss under Context Compaction (C]] - `mentions` [EXTRACTED]
 - [[2608.15888 Bounded Agents delegation security for multi-agent AI systems]] - `mentions` [EXTRACTED]
 - [[2608.16032 Proof-of-Execution Memory]] - `mentions` [EXTRACTED]
+- [[2608.22752 The Compaction Cliff in Long-Running AI Agent Memory]] - `mentions` [EXTRACTED]
 - [[2608.24017 WebMCP-Phalanx]] - `mentions` [EXTRACTED]
 - [[2608.27496 ROPE]] - `mentions` [EXTRACTED]
 - [[2608.28502 Instruction Self-Arbitration]] - `mentions` [EXTRACTED]
@@ -56,13 +62,15 @@ tags:
 - [[2608.30387 Attesting outputs and delegation ancestry]] - `mentions` [EXTRACTED]
 - [[2609.01235 MutMem-V2]] - `mentions` [EXTRACTED]
 - [[2609.01836 EAL-Bench Endogenous Authorization Laundering]] - `mentions` [EXTRACTED]
+- [[2609.01852 Memory Trust Gap]] - `mentions` [EXTRACTED]
 - [[2609.03884 Blind Trust hook updates]] - `mentions` [EXTRACTED]
 - [[2609.04875 Forgetting Without Restarting]] - `mentions` [EXTRACTED]
 - [[2609.06500 CAPMAS]] - `mentions` [EXTRACTED]
 - [[2609.08062 ResidualAuth]] - `mentions` [EXTRACTED]
+- [[2609.11024 The Missing Boundary How Autonomous Agents Lose Control]] - `mentions` [EXTRACTED]
 - [[2609.13889 PMPA persistent memory poisoning]] - `mentions` [EXTRACTED]
 - [[2609.14631 Capabilities follow task intent and context source]] - `mentions` [EXTRACTED]
-- [[2609.17648 Trust propagation multi-agent]] - `mentions` [EXTRACTED]
+- [[2609.17648 Trust propagation and structural containment in multi-agent pipelines]] - `mentions` [EXTRACTED]
 - [[2609.21081 Loopjacking]] - `mentions` [EXTRACTED]
 - [[2609.22944 NostrAgent]] - `mentions` [EXTRACTED]
 - [[2609.25054 Memory of Memory  P-Mem]] - `mentions` [EXTRACTED]
@@ -89,14 +97,18 @@ tags:
 - [[2610.27548 Act on your behalf, beyond your authorization authorization benchmark for LLM]] - `mentions` [EXTRACTED]
 - [[2610.27620 Local Allow, Global Deny why per-action authorization does not compose in LLM]] - `mentions` [EXTRACTED]
 - [[2610.28987 PerMIT]] - `mentions` [EXTRACTED]
+- [[2611.18642 Agents Cannot Hand Over What They Have Not Yet Understood]] - `mentions` [EXTRACTED]
 - [[C9 (2026-11-08) prompt-level abstention is calibrated to visible context size, not to completene]] - `relates_to_claim` [INFERRED]
 - [[surveyREADME]] - `links_to` [EXTRACTED]
 - [[surveycertain-answers-as-objects-partial-verdicts]] - `links_to` [EXTRACTED]
 - [[surveycertain-answers-incomplete-databases]] - `links_to` [EXTRACTED]
+- [[surveycompaction-regime-and-authority-cues]] - `links_to` [EXTRACTED]
 - [[surveycompleteness-statements-databases]] - `links_to` [EXTRACTED]
+- [[surveydrift-relay-compaction-prior-art-wd-hc-cm]] - `links_to` [EXTRACTED]
 - [[surveyinstruction-hierarchy-and-position]] - `links_to` [EXTRACTED]
 - [[surveyskill-inconsistencies-2610.18927]] - `links_to` [EXTRACTED]
 - [[surveyverifiable-absence-transparency-logs]] - `links_to` [EXTRACTED]
+- [[surveywide-lanes-related-work-2026-12-25]] - `links_to` [EXTRACTED]
 - [[surveywide-scope-lanes-prior-art]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C0_survey/t1-memory-poisoningmd_/_Theme_T1
+#graphify/document #graphify/EXTRACTED #community/C4_survey/t2-authority-provenance_/_Theme_T2

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "document"
-community: "C0 survey/t1-memory-poisoning.md / Theme T1"
+community: "C0 Depth L1p / survey/synthesis-authority-and"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C0_survey/t1-memory-poisoningmd_/_Theme_T1
+  - community/C0_Depth_L1p_/_survey/synthesis-authority-and
 ---
 
 # Depth L1p
@@ -22,12 +22,14 @@ tags:
 - [[2606.01138 memorywire memory operations wire format]] - `read_depth` [EXTRACTED]
 - [[2606.03895 Agent libOS capability-controlled self-evolving agents]] - `read_depth` [EXTRACTED]
 - [[2606.04990 From Agent Traces to Trust survey of evidence tracing and execution provenance]] - `read_depth` [EXTRACTED]
+- [[2606.22528 Governance Decay How Context Compaction Silently Erases Safety Constraints in]] - `read_depth` [EXTRACTED]
 - [[2607.05518 aiAuthZ off-host, identity-bound authorization for AI agents (repo sports-visi]] - `read_depth` [EXTRACTED]
 - [[2607.29167 Memory Provenance Laundering firewall]] - `read_depth` [EXTRACTED]
 - [[2608.01679 AuthMem-Bench authority collapse at memory consolidation]] - `read_depth` [EXTRACTED]
 - [[2608.04591 When Absence Is Evidence Completeness-Sensitive Negative Reasoning (CROWN-QA)]] - `read_depth` [EXTRACTED]
 - [[2608.15888 Bounded Agents delegation security for multi-agent AI systems]] - `read_depth` [EXTRACTED]
 - [[2608.27340 Not All Eval-Awareness Is Equal capabilities framing predicts compliance]] - `read_depth` [EXTRACTED]
+- [[2609.20211 Silence Is Endorsement (upgrade)]] - `read_depth` [EXTRACTED]
 - [[2609.20625 Chronicle cut-point replay for regression testing of LLM agents]] - `read_depth` [EXTRACTED]
 - [[2609.23790 Total Cost of Agency attribution of memory injection cost]] - `read_depth` [EXTRACTED]
 - [[2609.37616 Authority Bias in LMs source deference vs user agreement]] - `read_depth` [EXTRACTED]
@@ -38,4 +40,4 @@ tags:
 - [[2610.27645 CUA-Recovery error recovery in long-horizon computer-use agents]] - `read_depth` [EXTRACTED]
 - [[2611.11840 Correct Answers from Insufficient Histories agent memory evaluation]] - `read_depth` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C0_survey/t1-memory-poisoningmd_/_Theme_T1
+#graphify/document #graphify/EXTRACTED #community/C0_Depth_L1p_/_survey/synthesis-authority-and

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "document"
-community: "C0 survey/t1-memory-poisoning.md / Theme T1"
+community: "C4 survey/t2-authority-provenance / Theme T2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C0_survey/t1-memory-poisoningmd_/_Theme_T1
+  - community/C4_survey/t2-authority-provenance_/_Theme_T2
 ---
 
 # Depth L1p+L2p
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[2609.01836 EAL-Bench Endogenous Authorization Laundering]] - `read_depth` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C0_survey/t1-memory-poisoningmd_/_Theme_T1
+#graphify/document #graphify/EXTRACTED #community/C4_survey/t2-authority-provenance_/_Theme_T2

@@ -1,11 +1,11 @@
 ---
 source_file: "survey/interpretability-and-latent-reasoning.md"
 type: "document"
-community: "C7 survey/ai-safety-side.md / survey/s-aisafety.md"
+community: "C0 Depth L1p / survey/synthesis-authority-and"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C7_survey/ai-safety-sidemd_/_survey/s-aisafetymd
+  - community/C0_Depth_L1p_/_survey/synthesis-authority-and
 ---
 
 # survey/interpretability-and-latent-reasoning.md
@@ -21,4 +21,4 @@ tags:
 - [[surveyai-safety-side]] - `links_to` [EXTRACTED]
 - [[surveysynthesis-authority-and-repair]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C7_survey/ai-safety-sidemd_/_survey/s-aisafetymd
+#graphify/document #graphify/EXTRACTED #community/C0_Depth_L1p_/_survey/synthesis-authority-and

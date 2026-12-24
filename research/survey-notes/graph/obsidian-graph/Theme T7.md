@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "document"
-community: "C6 survey/t7-governance-standards / Theme T7"
+community: "C3 survey/t7-governance-standards / Theme T7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C6_survey/t7-governance-standards_/_Theme_T7
+  - community/C3_survey/t7-governance-standards_/_Theme_T7
 ---
 
 # Theme T7
@@ -38,4 +38,4 @@ tags:
 - [[2610.14460 Re-executing Coding-Agent Evaluations]] - `in_theme` [EXTRACTED]
 - [[2610.18230 Verifiable Agent Insurance]] - `in_theme` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C6_survey/t7-governance-standards_/_Theme_T7
+#graphify/document #graphify/EXTRACTED #community/C3_survey/t7-governance-standards_/_Theme_T7

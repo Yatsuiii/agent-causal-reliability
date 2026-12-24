@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-ab-benchmark-label-validity.md"
 type: "document"
-community: "C5 survey/t6-evaluation-validity. / Theme T6"
+community: "C19 survey/batch-2026-11-08-ab-ben / 2610.18927 Static Skill Incons"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C5_survey/t6-evaluation-validity_/_Theme_T6
+  - community/C19_survey/batch-2026-11-08-ab-ben_/_261018927_Static_Skill_Incons
 ---
 
 # survey/batch-2026-11-08-ab-benchmark-label-validity.md
@@ -24,4 +24,4 @@ tags:
 - [[surveyt5-oversight-control]] - `links_to` [EXTRACTED]
 - [[surveyt6-evaluation-validity]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C5_survey/t6-evaluation-validity_/_Theme_T6
+#graphify/document #graphify/EXTRACTED #community/C19_survey/batch-2026-11-08-ab-ben_/_261018927_Static_Skill_Incons

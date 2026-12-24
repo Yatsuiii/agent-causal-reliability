@@ -1,11 +1,11 @@
 ---
 source_file: "survey/auditable-claims-2610.07459-and-evidence-model-2609.08481.md"
 type: "document"
-community: "C6 survey/t7-governance-standards / Theme T7"
+community: "C3 survey/t7-governance-standards / Theme T7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C6_survey/t7-governance-standards_/_Theme_T7
+  - community/C3_survey/t7-governance-standards_/_Theme_T7
 ---
 
 # survey/auditable-claims-2610.07459-and-evidence-model-2609.08481.md
@@ -15,4 +15,4 @@ tags:
 - [[2610.07459 Auditable Claims about AI Agents]] - `mentions` [EXTRACTED]
 - [[surveyt7-governance-standards]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C6_survey/t7-governance-standards_/_Theme_T7
+#graphify/document #graphify/EXTRACTED #community/C3_survey/t7-governance-standards_/_Theme_T7

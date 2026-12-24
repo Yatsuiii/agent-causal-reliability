@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "document"
-community: "C0 survey/t1-memory-poisoning.md / Theme T1"
+community: "C4 survey/t2-authority-provenance / Theme T2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C0_survey/t1-memory-poisoningmd_/_Theme_T1
+  - community/C4_survey/t2-authority-provenance_/_Theme_T2
 ---
 
 # Theme T2
@@ -16,7 +16,6 @@ tags:
 - [[2512.16962 MemoryGraft]] - `in_theme` [EXTRACTED]
 - [[2603.02240 SuperLocalMemory Bayesian trust]] - `in_theme` [EXTRACTED]
 - [[2603.09192 Dual-Tree Agent-RAG]] - `in_theme` [EXTRACTED]
-- [[2603.18043 LDP provenance paradox]] - `in_theme` [EXTRACTED]
 - [[2604.04522 HDP lightweight cryptographic protocol for human delegation provenance in agen]] - `in_theme` [EXTRACTED]
 - [[2604.14228 Dive into Claude Code]] - `in_theme` [EXTRACTED]
 - [[2605.09934 TRACER]] - `in_theme` [EXTRACTED]
@@ -62,10 +61,8 @@ tags:
 - [[2609.03884 Blind Trust hook updates]] - `in_theme` [EXTRACTED]
 - [[2609.04875 Forgetting Without Restarting]] - `in_theme` [EXTRACTED]
 - [[2609.06500 CAPMAS]] - `in_theme` [EXTRACTED]
-- [[2609.08062 ResidualAuth]] - `in_theme` [EXTRACTED]
 - [[2609.13889 PMPA persistent memory poisoning]] - `in_theme` [EXTRACTED]
 - [[2609.14631 Capabilities follow task intent and context source]] - `in_theme` [EXTRACTED]
-- [[2609.17648 Trust propagation multi-agent]] - `in_theme` [EXTRACTED]
 - [[2609.21081 Loopjacking]] - `in_theme` [EXTRACTED]
 - [[2609.22944 NostrAgent]] - `in_theme` [EXTRACTED]
 - [[2609.25054 Memory of Memory  P-Mem]] - `in_theme` [EXTRACTED]
@@ -93,4 +90,4 @@ tags:
 - [[2610.27620 Local Allow, Global Deny why per-action authorization does not compose in LLM]] - `in_theme` [EXTRACTED]
 - [[2610.28987 PerMIT]] - `in_theme` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C0_survey/t1-memory-poisoningmd_/_Theme_T1
+#graphify/document #graphify/EXTRACTED #community/C4_survey/t2-authority-provenance_/_Theme_T2

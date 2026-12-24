@@ -1,11 +1,11 @@
 ---
 source_file: "journal.md"
 type: "document"
-community: "C2 survey/t4-attribution-replay.m / Theme T4"
+community: "C3 survey/t7-governance-standards / Theme T7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C2_survey/t4-attribution-replaym_/_Theme_T4
+  - community/C3_survey/t7-governance-standards_/_Theme_T7
 ---
 
 # journal.md
@@ -26,4 +26,4 @@ tags:
 - [[C8 (2026-11-07) history is the evidence kind for stale typed authority (EAL-Bench finance, explo]] - `relates_to_claim` [INFERRED]
 - [[reading2026-11-06-authority-and-fault-record-arms]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C2_survey/t4-attribution-replaym_/_Theme_T4
+#graphify/document #graphify/EXTRACTED #community/C3_survey/t7-governance-standards_/_Theme_T7

@@ -1,11 +1,11 @@
 ---
 source_file: "survey/longmemeval-and-knowledge-conflicts.md"
 type: "document"
-community: "C10 C9 (2026-11-08): prompt-level  / 2610.31130 Post-Audit Mirage"
+community: "C2 survey/t1-memory-poisoning.md / Theme T1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C10_C9_2026-11-08_prompt-level__/_261031130_Post-Audit_Mirage
+  - community/C2_survey/t1-memory-poisoningmd_/_Theme_T1
 ---
 
 # survey/longmemeval-and-knowledge-conflicts.md
@@ -18,4 +18,4 @@ tags:
 - [[surveyt1-memory-poisoning]] - `links_to` [EXTRACTED]
 - [[surveyt6-evaluation-validity]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C10_C9_2026-11-08_prompt-level__/_261031130_Post-Audit_Mirage
+#graphify/document #graphify/EXTRACTED #community/C2_survey/t1-memory-poisoningmd_/_Theme_T1

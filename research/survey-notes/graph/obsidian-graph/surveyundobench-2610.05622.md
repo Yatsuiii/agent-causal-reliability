@@ -1,11 +1,11 @@
 ---
 source_file: "survey/undobench-2610.05622.md"
 type: "document"
-community: "C22 2610.05622 UndoBench / 2610.06830 MemPilot"
+community: "C1 survey/t3-rollback-undo.md / Theme T3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C22_261005622_UndoBench_/_261006830_MemPilot
+  - community/C1_survey/t3-rollback-undomd_/_Theme_T3
 ---
 
 # survey/undobench-2610.05622.md
@@ -14,4 +14,4 @@ tags:
 - [[2610.05622 UndoBench]] - `mentions` [EXTRACTED]
 - [[2610.06830 MemPilot]] - `mentions` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C22_261005622_UndoBench_/_261006830_MemPilot
+#graphify/document #graphify/EXTRACTED #community/C1_survey/t3-rollback-undomd_/_Theme_T3

@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-al-confidence-and-escalation.md"
 type: "document"
-community: "C3 survey/t5-oversight-control.md / Theme T5"
+community: "C23 survey/batch-2026-11-08-al-con / 2609.29522 Stale Does Not Mean"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C3_survey/t5-oversight-controlmd_/_Theme_T5
+  - community/C23_survey/batch-2026-11-08-al-con_/_260929522_Stale_Does_Not_Mean
 ---
 
 # survey/batch-2026-11-08-al-confidence-and-escalation.md
@@ -21,4 +21,4 @@ tags:
 - [[2610.21270 Escalation Reliability Healthcare Agents]] - `mentions` [EXTRACTED]
 - [[surveyt5-oversight-control]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C3_survey/t5-oversight-controlmd_/_Theme_T5
+#graphify/document #graphify/EXTRACTED #community/C23_survey/batch-2026-11-08-al-con_/_260929522_Stale_Does_Not_Mean

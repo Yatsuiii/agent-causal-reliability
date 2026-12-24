@@ -1,26 +1,28 @@
 ---
 source_file: "survey/t1-memory-poisoning.md"
 type: "document"
-community: "C0 survey/t1-memory-poisoning.md / Theme T1"
+community: "C2 survey/t1-memory-poisoning.md / Theme T1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C0_survey/t1-memory-poisoningmd_/_Theme_T1
+  - community/C2_survey/t1-memory-poisoningmd_/_Theme_T1
 ---
 
 # survey/t1-memory-poisoning.md
 
 ## Connections
 - [[2410.02644 Agent Security Bench (ASB) attacks and defenses for LLM agents (repo agiresear]] - `mentions` [EXTRACTED]
+- [[2503.13657 Why Do Multi-Agent LLM Systems Fail (MAST)]] - `mentions` [EXTRACTED]
 - [[2508.08127 BlindGuard]] - `mentions` [EXTRACTED]
 - [[2512.16962 MemoryGraft]] - `mentions` [EXTRACTED]
 - [[2601.05504 Baseline memory-poisoning defenses (trust scoring, sanitization)]] - `mentions` [EXTRACTED]
 - [[2603.02240 SuperLocalMemory Bayesian trust]] - `mentions` [EXTRACTED]
 - [[2603.09192 Dual-Tree Agent-RAG]] - `mentions` [EXTRACTED]
-- [[2603.18043 LDP provenance paradox]] - `mentions` [EXTRACTED]
+- [[2603.18043 The Provenance Paradox in Multi-Agent LLM Routing]] - `mentions` [EXTRACTED]
 - [[2605.01970 Trojan Hippo Bench]] - `mentions` [EXTRACTED]
 - [[2605.08442 Injection-Execution Dissociation mechanistic evaluation of persistent memory (]] - `mentions` [EXTRACTED]
 - [[2605.09934 TRACER]] - `mentions` [EXTRACTED]
+- [[2605.27157 Detecting Is Not Resolving The Monitoring-Control Gap in Retrieval-Augmented L]] - `mentions` [EXTRACTED]
 - [[2605.29960 Trojan attacks via conversation (also named MemPoison)]] - `mentions` [EXTRACTED]
 - [[2605.31042 ClawTrojan  DASGuard]] - `mentions` [EXTRACTED]
 - [[2606.00925 Skill ecosystem security benchmark]] - `mentions` [EXTRACTED]
@@ -40,6 +42,7 @@ tags:
 - [[2606.19191 PhantomSkill]] - `mentions` [EXTRACTED]
 - [[2606.20922 Think Twice Before You Act]] - `mentions` [EXTRACTED]
 - [[2606.22030 Nous belief memory]] - `mentions` [EXTRACTED]
+- [[2606.22528 Governance Decay How Context Compaction Silently Erases Safety Constraints in]] - `mentions` [EXTRACTED]
 - [[2606.23416 Malicious skills via attention]] - `mentions` [EXTRACTED]
 - [[2606.24322 TMA-NM origin-bound authority]] - `mentions` [EXTRACTED]
 - [[2606.24535 Governed Shared Memory]] - `mentions` [EXTRACTED]
@@ -54,6 +57,7 @@ tags:
 - [[2607.06273 AgentTether]] - `mentions` [EXTRACTED]
 - [[2607.06595 GhostWriter  AM-Sentry indirect memory poisoning]] - `mentions` [EXTRACTED]
 - [[2607.08032 Rate-distortion view of memory compaction]] - `mentions` [EXTRACTED]
+- [[2607.09678 Faithful, Not Corrective Model Capability Governs Message-Format Effects in Mu]] - `mentions` [EXTRACTED]
 - [[2607.14651 MemPoison benchmark, 1,227 hand-validated cases]] - `mentions` [EXTRACTED]
 - [[2607.15657 Lucid]] - `mentions` [EXTRACTED]
 - [[2607.18754 AgentDebugX]] - `mentions` [EXTRACTED]
@@ -77,12 +81,14 @@ tags:
 - [[2608.07429 TEPA]] - `mentions` [EXTRACTED]
 - [[2608.09577 ElasticBack]] - `mentions` [EXTRACTED]
 - [[2608.10509 MAP-Graph]] - `mentions` [EXTRACTED]
+- [[2608.11242 Lost in Compaction Evaluating Side-Constraint Loss under Context Compaction (C]] - `mentions` [EXTRACTED]
 - [[2608.11295 Backdoor Decontamination Dynamics]] - `mentions` [EXTRACTED]
 - [[2608.11436 Honeytokens under shared memory]] - `mentions` [EXTRACTED]
 - [[2608.12476 Governed Persistent Memory]] - `mentions` [EXTRACTED]
 - [[2608.13921 TANGLE]] - `mentions` [EXTRACTED]
 - [[2608.16032 Proof-of-Execution Memory]] - `mentions` [EXTRACTED]
 - [[2608.22310 HERO]] - `mentions` [EXTRACTED]
+- [[2608.22752 The Compaction Cliff in Long-Running AI Agent Memory]] - `mentions` [EXTRACTED]
 - [[2608.23550 When Do Not Is Not Deny]] - `mentions` [EXTRACTED]
 - [[2608.24022 AttnLocate]] - `mentions` [EXTRACTED]
 - [[2608.25553 When Stale Constraints Go Unchecked]] - `mentions` [EXTRACTED]
@@ -97,11 +103,12 @@ tags:
 - [[2609.04875 Forgetting Without Restarting]] - `mentions` [EXTRACTED]
 - [[2609.05553 EdgeMem]] - `mentions` [EXTRACTED]
 - [[2609.08062 ResidualAuth]] - `mentions` [EXTRACTED]
+- [[2609.11024 The Missing Boundary How Autonomous Agents Lose Control]] - `mentions` [EXTRACTED]
 - [[2609.11060 Environment-probing curation]] - `mentions` [EXTRACTED]
 - [[2609.11952 ChemMat-AgentSafetyBench]] - `mentions` [EXTRACTED]
 - [[2609.13889 PMPA persistent memory poisoning]] - `mentions` [EXTRACTED]
 - [[2609.16098 Universal Defenses tool agents]] - `mentions` [EXTRACTED]
-- [[2609.17648 Trust propagation multi-agent]] - `mentions` [EXTRACTED]
+- [[2609.17648 Trust propagation and structural containment in multi-agent pipelines]] - `mentions` [EXTRACTED]
 - [[2609.18304 Rollback-Induced Reflection]] - `mentions` [EXTRACTED]
 - [[2609.19587 Red-Teaming Auto Mode]] - `mentions` [EXTRACTED]
 - [[2609.25054 Memory of Memory  P-Mem]] - `mentions` [EXTRACTED]
@@ -137,12 +144,16 @@ tags:
 - [[2610.24359 MemJoin]] - `mentions` [EXTRACTED]
 - [[2610.28987 PerMIT]] - `mentions` [EXTRACTED]
 - [[2610.30571 Stale Instruction Files Override the Code]] - `mentions` [EXTRACTED]
+- [[2611.18642 Agents Cannot Hand Over What They Have Not Yet Understood]] - `mentions` [EXTRACTED]
 - [[surveyREADME]] - `links_to` [EXTRACTED]
 - [[surveybatch-2026-11-08-ae-memory-conflict-and-drift]] - `links_to` [EXTRACTED]
 - [[surveybatch-2026-11-08-ag-safety-memory-channels]] - `links_to` [EXTRACTED]
 - [[surveycapture-2609.02265-and-tangle-2608.13921]] - `links_to` [EXTRACTED]
+- [[surveycompaction-regime-and-authority-cues]] - `links_to` [EXTRACTED]
+- [[surveydrift-relay-compaction-prior-art-wd-hc-cm]] - `links_to` [EXTRACTED]
 - [[surveylongmemeval-and-knowledge-conflicts]] - `links_to` [EXTRACTED]
 - [[surveystegomemory-2610.04589-and-attnlocate-2608.24022]] - `links_to` [EXTRACTED]
+- [[surveywide-lanes-related-work-2026-12-25]] - `links_to` [EXTRACTED]
 - [[surveywide-scope-lanes-prior-art]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C0_survey/t1-memory-poisoningmd_/_Theme_T1
+#graphify/document #graphify/EXTRACTED #community/C2_survey/t1-memory-poisoningmd_/_Theme_T1

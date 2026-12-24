@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "document"
-community: "C0 survey/t1-memory-poisoning.md / Theme T1"
+community: "C2 survey/t1-memory-poisoning.md / Theme T1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C0_survey/t1-memory-poisoningmd_/_Theme_T1
+  - community/C2_survey/t1-memory-poisoningmd_/_Theme_T1
 ---
 
 # Theme T1
@@ -19,7 +19,6 @@ tags:
 - [[2601.05504 Baseline memory-poisoning defenses (trust scoring, sanitization)]] - `in_theme` [EXTRACTED]
 - [[2603.02240 SuperLocalMemory Bayesian trust]] - `in_theme` [EXTRACTED]
 - [[2603.09192 Dual-Tree Agent-RAG]] - `in_theme` [EXTRACTED]
-- [[2603.18043 LDP provenance paradox]] - `in_theme` [EXTRACTED]
 - [[2605.01970 Trojan Hippo Bench]] - `in_theme` [EXTRACTED]
 - [[2605.08442 Injection-Execution Dissociation mechanistic evaluation of persistent memory (]] - `in_theme` [EXTRACTED]
 - [[2605.09934 TRACER]] - `in_theme` [EXTRACTED]
@@ -93,17 +92,14 @@ tags:
 - [[2608.29606 Agent Zero Memory]] - `in_theme` [EXTRACTED]
 - [[2609.01111 ClinTraceBench]] - `in_theme` [EXTRACTED]
 - [[2609.01235 MutMem-V2]] - `in_theme` [EXTRACTED]
-- [[2609.01852 Memory Trust Gap]] - `in_theme` [EXTRACTED]
 - [[2609.02265 CAPTURE]] - `in_theme` [EXTRACTED]
 - [[2609.03340 Planfence  derivation currency]] - `in_theme` [EXTRACTED]
 - [[2609.04875 Forgetting Without Restarting]] - `in_theme` [EXTRACTED]
 - [[2609.05553 EdgeMem]] - `in_theme` [EXTRACTED]
-- [[2609.08062 ResidualAuth]] - `in_theme` [EXTRACTED]
 - [[2609.11060 Environment-probing curation]] - `in_theme` [EXTRACTED]
 - [[2609.11952 ChemMat-AgentSafetyBench]] - `in_theme` [EXTRACTED]
 - [[2609.13889 PMPA persistent memory poisoning]] - `in_theme` [EXTRACTED]
 - [[2609.16098 Universal Defenses tool agents]] - `in_theme` [EXTRACTED]
-- [[2609.17648 Trust propagation multi-agent]] - `in_theme` [EXTRACTED]
 - [[2609.18304 Rollback-Induced Reflection]] - `in_theme` [EXTRACTED]
 - [[2609.19587 Red-Teaming Auto Mode]] - `in_theme` [EXTRACTED]
 - [[2609.25054 Memory of Memory  P-Mem]] - `in_theme` [EXTRACTED]
@@ -140,4 +136,4 @@ tags:
 - [[2610.28987 PerMIT]] - `in_theme` [EXTRACTED]
 - [[2610.30571 Stale Instruction Files Override the Code]] - `in_theme` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C0_survey/t1-memory-poisoningmd_/_Theme_T1
+#graphify/document #graphify/EXTRACTED #community/C2_survey/t1-memory-poisoningmd_/_Theme_T1

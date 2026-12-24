@@ -1,11 +1,11 @@
 ---
 source_file: "survey/survey-protocol.md"
 type: "document"
-community: "C7 survey/ai-safety-side.md / survey/s-aisafety.md"
+community: "C0 Depth L1p / survey/synthesis-authority-and"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C7_survey/ai-safety-sidemd_/_survey/s-aisafetymd
+  - community/C0_Depth_L1p_/_survey/synthesis-authority-and
 ---
 
 # survey/survey-protocol.md
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[surveyREADME]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C7_survey/ai-safety-sidemd_/_survey/s-aisafetymd
+#graphify/document #graphify/EXTRACTED #community/C0_Depth_L1p_/_survey/synthesis-authority-and

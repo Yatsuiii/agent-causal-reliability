@@ -30,7 +30,7 @@ The revised exit for Phase 1 is met: C9 is written up, lanes 1 to 4 each have a 
 
 Proposed order of work, cheapest first; paid items need the owner's OK:
 1. Provenance ladder for handoffs (bare fact, Director named, signed, record quoted), on open models locally and then HC2 on Muse (about $1.45).
-2. At least 20 new handoff scenarios. Six is the weakest number in the paper.
+2. At least 20 new handoff scenarios. Six is the weakest number in the paper, and with the spread seen so far about 20 are needed to detect a 15-point change.
 3. OR notebook on Colab: false line and mirage on two open families.
 4. FP3: other fault types, the reconcile arm scored on the fix, no number-shape cue (about $2).
 5. The owner's human labels on the judge sample and on a sample of handoff notes.

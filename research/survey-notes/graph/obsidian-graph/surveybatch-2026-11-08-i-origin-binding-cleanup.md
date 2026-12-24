@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-i-origin-binding-cleanup.md"
 type: "document"
-community: "C0 survey/t1-memory-poisoning.md / Theme T1"
+community: "C2 survey/t1-memory-poisoning.md / Theme T1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C0_survey/t1-memory-poisoningmd_/_Theme_T1
+  - community/C2_survey/t1-memory-poisoningmd_/_Theme_T1
 ---
 
 # survey/batch-2026-11-08-i-origin-binding-cleanup.md
@@ -19,7 +19,7 @@ tags:
 - [[2607.20827 Auditing Provenance Sensitivity]] - `mentions` [EXTRACTED]
 - [[2608.02843 MutMem]] - `mentions` [EXTRACTED]
 - [[2608.10509 MAP-Graph]] - `mentions` [EXTRACTED]
-- [[2609.17648 Trust propagation multi-agent]] - `mentions` [EXTRACTED]
+- [[2609.17648 Trust propagation and structural containment in multi-agent pipelines]] - `mentions` [EXTRACTED]
 - [[2609.25054 Memory of Memory  P-Mem]] - `mentions` [EXTRACTED]
 - [[2609.29647 AgentKernel]] - `mentions` [EXTRACTED]
 - [[2609.34134 StateGuard]] - `mentions` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[2610.17719 Keep Your Receipts  PolyGraph]] - `mentions` [EXTRACTED]
 - [[2610.28987 PerMIT]] - `mentions` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C0_survey/t1-memory-poisoningmd_/_Theme_T1
+#graphify/document #graphify/EXTRACTED #community/C2_survey/t1-memory-poisoningmd_/_Theme_T1

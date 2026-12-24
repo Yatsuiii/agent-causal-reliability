@@ -27,7 +27,7 @@ The HC data are 60 chains per model from 6 scenarios. FP2 and MT are 48 fault ep
 | FP auditor minus self, per currency, real | +2 points | 0 to 6 | |
 | FP auditor minus self, per currency, fictional | +6 points | 0 to 12 | |
 
-A bootstrap over 6 clusters is unreliable and usually too narrow, so the HC intervals are lower bounds on the uncertainty.
+A bootstrap over 6 clusters is unreliable and usually too narrow, so the HC intervals are lower bounds on the uncertainty. With one value per scenario and a t interval (5 degrees of freedom), hop 4 minus hop 1 is +30 points (7 to 53) for Spark and +17 (-8 to 42) for Ember. The spread between scenarios is about 22 to 24 points, so a change of 15 points needs about 20 scenarios for 80 percent power.
 
 ## What changes
 1. "Ember rises with hop depth" is not established. Spark's rise is.

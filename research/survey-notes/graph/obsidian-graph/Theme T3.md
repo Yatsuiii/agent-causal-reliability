@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "document"
-community: "C8 Theme T3 / survey/batch-2026-11-08-m-roll"
+community: "C1 survey/t3-rollback-undo.md / Theme T3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C8_Theme_T3_/_survey/batch-2026-11-08-m-roll
+  - community/C1_survey/t3-rollback-undomd_/_Theme_T3
 ---
 
 # Theme T3
@@ -95,17 +95,14 @@ tags:
 - [[2609.00065 Scientific Agent Skills]] - `in_theme` [EXTRACTED]
 - [[2609.01111 ClinTraceBench]] - `in_theme` [EXTRACTED]
 - [[2609.01235 MutMem-V2]] - `in_theme` [EXTRACTED]
-- [[2609.01852 Memory Trust Gap]] - `in_theme` [EXTRACTED]
 - [[2609.02265 CAPTURE]] - `in_theme` [EXTRACTED]
 - [[2609.03340 Planfence  derivation currency]] - `in_theme` [EXTRACTED]
 - [[2609.04875 Forgetting Without Restarting]] - `in_theme` [EXTRACTED]
 - [[2609.04909 Hallucination in LLM APR]] - `in_theme` [EXTRACTED]
 - [[2609.05553 EdgeMem]] - `in_theme` [EXTRACTED]
-- [[2609.08062 ResidualAuth]] - `in_theme` [EXTRACTED]
 - [[2609.11060 Environment-probing curation]] - `in_theme` [EXTRACTED]
 - [[2609.12320 AIM]] - `in_theme` [EXTRACTED]
 - [[2609.16073 The Immutable Past]] - `in_theme` [EXTRACTED]
-- [[2609.17648 Trust propagation multi-agent]] - `in_theme` [EXTRACTED]
 - [[2609.18304 Rollback-Induced Reflection]] - `in_theme` [EXTRACTED]
 - [[2609.25054 Memory of Memory  P-Mem]] - `in_theme` [EXTRACTED]
 - [[2609.29647 AgentKernel]] - `in_theme` [EXTRACTED]
@@ -156,8 +153,7 @@ tags:
 - [[2610.28987 PerMIT]] - `in_theme` [EXTRACTED]
 - [[2610.30571 Stale Instruction Files Override the Code]] - `in_theme` [EXTRACTED]
 - [[2610.31446 AMV-Guard action-conditioned verification for long-lived agents]] - `in_theme` [EXTRACTED]
-- [[2610.36308 When Retrieval Is Not Enough Obsolete Facts in Agent Memory]] - `in_theme` [EXTRACTED]
 - [[2611.19264 Read Boundaries in Agent Memory consistency, completeness, repair]] - `in_theme` [EXTRACTED]
 - [[2611.40585 Derivation-Certificate Memory under silent environment drift (StaleWorld)]] - `in_theme` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C8_Theme_T3_/_survey/batch-2026-11-08-m-roll
+#graphify/document #graphify/EXTRACTED #community/C1_survey/t3-rollback-undomd_/_Theme_T3

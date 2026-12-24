@@ -1,11 +1,11 @@
 ---
 source_file: "survey/t7-governance-standards.md"
 type: "document"
-community: "C6 survey/t7-governance-standards / Theme T7"
+community: "C3 survey/t7-governance-standards / Theme T7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C6_survey/t7-governance-standards_/_Theme_T7
+  - community/C3_survey/t7-governance-standards_/_Theme_T7
 ---
 
 # survey/t7-governance-standards.md
@@ -43,4 +43,4 @@ tags:
 - [[surveybatch-2026-11-08-ac-trace-integrity-and-audit-evidence]] - `links_to` [EXTRACTED]
 - [[surveybatch-2026-11-08-ad-identifiability-sufficiency-abstention]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C6_survey/t7-governance-standards_/_Theme_T7
+#graphify/document #graphify/EXTRACTED #community/C3_survey/t7-governance-standards_/_Theme_T7

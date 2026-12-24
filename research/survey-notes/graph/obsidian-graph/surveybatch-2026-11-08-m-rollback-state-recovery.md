@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-m-rollback-state-recovery.md"
 type: "document"
-community: "C8 Theme T3 / survey/batch-2026-11-08-m-roll"
+community: "C1 survey/t3-rollback-undo.md / Theme T3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C8_Theme_T3_/_survey/batch-2026-11-08-m-roll
+  - community/C1_survey/t3-rollback-undomd_/_Theme_T3
 ---
 
 # survey/batch-2026-11-08-m-rollback-state-recovery.md
@@ -24,4 +24,4 @@ tags:
 - [[2610.18082 BeliefWeaver]] - `mentions` [EXTRACTED]
 - [[2610.20100 Task-State Governance]] - `mentions` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C8_Theme_T3_/_survey/batch-2026-11-08-m-roll
+#graphify/document #graphify/EXTRACTED #community/C1_survey/t3-rollback-undomd_/_Theme_T3

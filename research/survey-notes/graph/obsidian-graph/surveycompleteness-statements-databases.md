@@ -1,11 +1,11 @@
 ---
 source_file: "survey/completeness-statements-databases.md"
 type: "document"
-community: "C10 C9 (2026-11-08): prompt-level  / 2610.31130 Post-Audit Mirage"
+community: "C27 2608.04591 When Absence Is Evi / 2611.11840 Correct Answers fro"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C10_C9_2026-11-08_prompt-level__/_261031130_Post-Audit_Mirage
+  - community/C27_260804591_When_Absence_Is_Evi_/_261111840_Correct_Answers_fro
 ---
 
 # survey/completeness-statements-databases.md
@@ -17,4 +17,4 @@ tags:
 - [[surveyt2-authority-provenance]] - `links_to` [EXTRACTED]
 - [[surveyt6-evaluation-validity]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C10_C9_2026-11-08_prompt-level__/_261031130_Post-Audit_Mirage
+#graphify/document #graphify/EXTRACTED #community/C27_260804591_When_Absence_Is_Evi_/_261111840_Correct_Answers_fro

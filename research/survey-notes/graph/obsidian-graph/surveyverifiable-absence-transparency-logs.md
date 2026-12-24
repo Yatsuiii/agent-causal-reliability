@@ -1,11 +1,11 @@
 ---
 source_file: "survey/verifiable-absence-transparency-logs.md"
 type: "document"
-community: "C10 C9 (2026-11-08): prompt-level  / 2610.31130 Post-Audit Mirage"
+community: "C14 C9 (2026-11-08): prompt-level  / survey/drift-relay-compaction-"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C10_C9_2026-11-08_prompt-level__/_261031130_Post-Audit_Mirage
+  - community/C14_C9_2026-11-08_prompt-level__/_survey/drift-relay-compaction-
 ---
 
 # survey/verifiable-absence-transparency-logs.md
@@ -14,4 +14,4 @@ tags:
 - [[C9 (2026-11-08) prompt-level abstention is calibrated to visible context size, not to completene]] - `relates_to_claim` [INFERRED]
 - [[surveyt2-authority-provenance]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C10_C9_2026-11-08_prompt-level__/_261031130_Post-Audit_Mirage
+#graphify/document #graphify/EXTRACTED #community/C14_C9_2026-11-08_prompt-level__/_survey/drift-relay-compaction-

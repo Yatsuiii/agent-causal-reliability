@@ -1,11 +1,11 @@
 ---
 source_file: "survey/README.md"
 type: "document"
-community: "C7 survey/ai-safety-side.md / survey/s-aisafety.md"
+community: "C0 Depth L1p / survey/synthesis-authority-and"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C7_survey/ai-safety-sidemd_/_survey/s-aisafetymd
+  - community/C0_Depth_L1p_/_survey/synthesis-authority-and
 ---
 
 # survey/README.md
@@ -23,4 +23,4 @@ tags:
 - [[surveyt5-oversight-control]] - `links_to` [EXTRACTED]
 - [[surveyt7-governance-standards]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C7_survey/ai-safety-sidemd_/_survey/s-aisafetymd
+#graphify/document #graphify/EXTRACTED #community/C0_Depth_L1p_/_survey/synthesis-authority-and

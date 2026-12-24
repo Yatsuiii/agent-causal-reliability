@@ -1,11 +1,11 @@
 ---
 source_file: "survey/stale-instruction-files-2610.30571.md"
 type: "document"
-community: "C8 Theme T3 / survey/batch-2026-11-08-m-roll"
+community: "C24 survey/stale-instruction-files / 2606.09090 Context Rot"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C8_Theme_T3_/_survey/batch-2026-11-08-m-roll
+  - community/C24_survey/stale-instruction-files_/_260609090_Context_Rot
 ---
 
 # survey/stale-instruction-files-2610.30571.md
@@ -21,4 +21,4 @@ tags:
 - [[2610.11007 Curating always-loaded context]] - `mentions` [EXTRACTED]
 - [[2610.30571 Stale Instruction Files Override the Code]] - `mentions` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C8_Theme_T3_/_survey/batch-2026-11-08-m-roll
+#graphify/document #graphify/EXTRACTED #community/C24_survey/stale-instruction-files_/_260609090_Context_Rot

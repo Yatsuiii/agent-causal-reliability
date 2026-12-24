@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "document"
-community: "C2 survey/t4-attribution-replay.m / Theme T4"
+community: "C9 survey/t4-attribution-replay.m / Theme T4"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C2_survey/t4-attribution-replaym_/_Theme_T4
+  - community/C9_survey/t4-attribution-replaym_/_Theme_T4
 ---
 
 # Theme T4
@@ -40,4 +40,4 @@ tags:
 - [[2610.25776 TRACE-FIX LongH-Debug]] - `in_theme` [EXTRACTED]
 - [[2610.28303 Reward Misspecification Degrades CoT Monitorability]] - `in_theme` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C2_survey/t4-attribution-replaym_/_Theme_T4
+#graphify/document #graphify/EXTRACTED #community/C9_survey/t4-attribution-replaym_/_Theme_T4

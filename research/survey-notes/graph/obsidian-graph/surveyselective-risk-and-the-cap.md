@@ -1,11 +1,11 @@
 ---
 source_file: "survey/selective-risk-and-the-cap.md"
 type: "document"
-community: "C3 survey/t5-oversight-control.md / Theme T5"
+community: "C28 survey/selective-risk-and-the- / 2110.01052 Learn then Test: Ca"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C3_survey/t5-oversight-controlmd_/_Theme_T5
+  - community/C28_survey/selective-risk-and-the-_/_211001052_Learn_then_Test_Ca
 ---
 
 # survey/selective-risk-and-the-cap.md
@@ -16,4 +16,4 @@ tags:
 - [[C9 (2026-11-08) prompt-level abstention is calibrated to visible context size, not to completene]] - `relates_to_claim` [INFERRED]
 - [[surveyt5-oversight-control]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C3_survey/t5-oversight-controlmd_/_Theme_T5
+#graphify/document #graphify/EXTRACTED #community/C28_survey/selective-risk-and-the-_/_211001052_Learn_then_Test_Ca

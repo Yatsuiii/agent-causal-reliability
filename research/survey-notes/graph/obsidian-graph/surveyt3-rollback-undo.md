@@ -1,11 +1,11 @@
 ---
 source_file: "survey/t3-rollback-undo.md"
 type: "document"
-community: "C11 survey/t3-rollback-undo.md / survey/batch-2026-11-08-ai-con"
+community: "C1 survey/t3-rollback-undo.md / Theme T3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C11_survey/t3-rollback-undomd_/_survey/batch-2026-11-08-ai-con
+  - community/C1_survey/t3-rollback-undomd_/_Theme_T3
 ---
 
 # survey/t3-rollback-undo.md
@@ -105,7 +105,7 @@ tags:
 - [[2609.11060 Environment-probing curation]] - `mentions` [EXTRACTED]
 - [[2609.12320 AIM]] - `mentions` [EXTRACTED]
 - [[2609.16073 The Immutable Past]] - `mentions` [EXTRACTED]
-- [[2609.17648 Trust propagation multi-agent]] - `mentions` [EXTRACTED]
+- [[2609.17648 Trust propagation and structural containment in multi-agent pipelines]] - `mentions` [EXTRACTED]
 - [[2609.18304 Rollback-Induced Reflection]] - `mentions` [EXTRACTED]
 - [[2609.25054 Memory of Memory  P-Mem]] - `mentions` [EXTRACTED]
 - [[2609.29647 AgentKernel]] - `mentions` [EXTRACTED]
@@ -164,4 +164,4 @@ tags:
 - [[surveynovelty-check-2026-12-12]] - `links_to` [EXTRACTED]
 - [[surveypacmi-and-reasoning-contraction]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C11_survey/t3-rollback-undomd_/_survey/batch-2026-11-08-ai-con
+#graphify/document #graphify/EXTRACTED #community/C1_survey/t3-rollback-undomd_/_Theme_T3

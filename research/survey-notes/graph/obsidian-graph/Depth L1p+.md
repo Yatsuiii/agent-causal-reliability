@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "document"
-community: "C21 2608.10502 From Faulty Memorie / survey/memory-rollback-2608.10"
+community: "C0 Depth L1p / survey/synthesis-authority-and"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C21_260810502_From_Faulty_Memorie_/_survey/memory-rollback-260810
+  - community/C0_Depth_L1p_/_survey/synthesis-authority-and
 ---
 
 # Depth L1p+
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[2608.10502 From Faulty Memories to Corrected Actions dependency-guided rollback repair (m]] - `read_depth` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C21_260810502_From_Faulty_Memorie_/_survey/memory-rollback-260810
+#graphify/document #graphify/EXTRACTED #community/C0_Depth_L1p_/_survey/synthesis-authority-and

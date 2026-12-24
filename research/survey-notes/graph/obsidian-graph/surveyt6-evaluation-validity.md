@@ -1,11 +1,11 @@
 ---
 source_file: "survey/t6-evaluation-validity.md"
 type: "document"
-community: "C5 survey/t6-evaluation-validity. / Theme T6"
+community: "C7 survey/t6-evaluation-validity. / Theme T6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C5_survey/t6-evaluation-validity_/_Theme_T6
+  - community/C7_survey/t6-evaluation-validity_/_Theme_T6
 ---
 
 # survey/t6-evaluation-validity.md
@@ -88,4 +88,4 @@ tags:
 - [[surveynovelty-check-2026-12-12]] - `links_to` [EXTRACTED]
 - [[surveysampling-uncertainty-and-confident-errors]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C5_survey/t6-evaluation-validity_/_Theme_T6
+#graphify/document #graphify/EXTRACTED #community/C7_survey/t6-evaluation-validity_/_Theme_T6

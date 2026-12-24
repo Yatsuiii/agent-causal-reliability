@@ -1,11 +1,11 @@
 ---
 source_file: "survey/instruction-hierarchy-and-position.md"
 type: "document"
-community: "C10 C9 (2026-11-08): prompt-level  / 2610.31130 Post-Audit Mirage"
+community: "C10 Depth L1p-partial / survey/self-check-vs-fresh-aud"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C10_C9_2026-11-08_prompt-level__/_261031130_Post-Audit_Mirage
+  - community/C10_Depth_L1p-partial_/_survey/self-check-vs-fresh-aud
 ---
 
 # survey/instruction-hierarchy-and-position.md
@@ -17,4 +17,4 @@ tags:
 - [[surveyt2-authority-provenance]] - `links_to` [EXTRACTED]
 - [[surveyt6-evaluation-validity]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C10_C9_2026-11-08_prompt-level__/_261031130_Post-Audit_Mirage
+#graphify/document #graphify/EXTRACTED #community/C10_Depth_L1p-partial_/_survey/self-check-vs-fresh-aud

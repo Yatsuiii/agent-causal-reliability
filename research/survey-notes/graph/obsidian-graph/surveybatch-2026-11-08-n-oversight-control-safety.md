@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-n-oversight-control-safety.md"
 type: "document"
-community: "C1 Depth L0+ / survey/batch-2026-11-08-u-dece"
+community: "C15 survey/batch-2026-11-08-n-over / 2610.26935 Intervention histor"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C1_Depth_L0_/_survey/batch-2026-11-08-u-dece
+  - community/C15_survey/batch-2026-11-08-n-over_/_261026935_Intervention_histor
 ---
 
 # survey/batch-2026-11-08-n-oversight-control-safety.md
@@ -28,4 +28,4 @@ tags:
 - [[2610.26935 Intervention history and sabotage]] - `mentions` [EXTRACTED]
 - [[2610.30803 Partition theory of evaluation]] - `mentions` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C1_Depth_L0_/_survey/batch-2026-11-08-u-dece
+#graphify/document #graphify/EXTRACTED #community/C15_survey/batch-2026-11-08-n-over_/_261026935_Intervention_histor

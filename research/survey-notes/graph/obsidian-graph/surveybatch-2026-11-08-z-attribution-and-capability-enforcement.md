@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-z-attribution-and-capability-enforcement.md"
 type: "document"
-community: "C2 survey/t4-attribution-replay.m / Theme T4"
+community: "C4 survey/t2-authority-provenance / Theme T2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C2_survey/t4-attribution-replaym_/_Theme_T4
+  - community/C4_survey/t2-authority-provenance_/_Theme_T2
 ---
 
 # survey/batch-2026-11-08-z-attribution-and-capability-enforcement.md
@@ -24,4 +24,4 @@ tags:
 - [[2610.18457 Kairos]] - `mentions` [EXTRACTED]
 - [[2610.25776 TRACE-FIX LongH-Debug]] - `mentions` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C2_survey/t4-attribution-replaym_/_Theme_T4
+#graphify/document #graphify/EXTRACTED #community/C4_survey/t2-authority-provenance_/_Theme_T2

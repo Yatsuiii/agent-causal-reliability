@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "document"
-community: "C5 survey/t6-evaluation-validity. / Theme T6"
+community: "C7 survey/t6-evaluation-validity. / Theme T6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C5_survey/t6-evaluation-validity_/_Theme_T6
+  - community/C7_survey/t6-evaluation-validity_/_Theme_T6
 ---
 
 # Theme T6
@@ -82,4 +82,4 @@ tags:
 - [[2611.11840 Correct Answers from Insufficient Histories agent memory evaluation]] - `in_theme` [EXTRACTED]
 - [[2612.06967 EvidenceFlip counterfactual evidence audits for LLM judges]] - `in_theme` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C5_survey/t6-evaluation-validity_/_Theme_T6
+#graphify/document #graphify/EXTRACTED #community/C7_survey/t6-evaluation-validity_/_Theme_T6

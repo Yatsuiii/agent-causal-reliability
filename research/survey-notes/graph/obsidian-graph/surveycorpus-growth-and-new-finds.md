@@ -1,11 +1,11 @@
 ---
 source_file: "survey/corpus-growth-and-new-finds.md"
 type: "document"
-community: "C1 Depth L0+ / survey/batch-2026-11-08-u-dece"
+community: "C2 survey/t1-memory-poisoning.md / Theme T1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C1_Depth_L0_/_survey/batch-2026-11-08-u-dece
+  - community/C2_survey/t1-memory-poisoningmd_/_Theme_T1
 ---
 
 # survey/corpus-growth-and-new-finds.md
@@ -20,4 +20,4 @@ tags:
 - [[surveyai-safety-side]] - `links_to` [EXTRACTED]
 - [[surveysynthesis-authority-and-repair]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C1_Depth_L0_/_survey/batch-2026-11-08-u-dece
+#graphify/document #graphify/EXTRACTED #community/C2_survey/t1-memory-poisoningmd_/_Theme_T1

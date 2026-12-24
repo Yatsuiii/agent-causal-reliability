@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-af-agent-instruction-files.md"
 type: "document"
-community: "C14 survey/batch-2026-11-08-af-age / 2610.30571 Stale Instruction F"
+community: "C18 survey/batch-2026-11-08-af-age / 2610.30571 Stale Instruction F"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C14_survey/batch-2026-11-08-af-age_/_261030571_Stale_Instruction_F
+  - community/C18_survey/batch-2026-11-08-af-age_/_261030571_Stale_Instruction_F
 ---
 
 # survey/batch-2026-11-08-af-agent-instruction-files.md
@@ -22,4 +22,4 @@ tags:
 - [[2610.30571 Stale Instruction Files Override the Code]] - `mentions` [EXTRACTED]
 - [[surveyt3-rollback-undo]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C14_survey/batch-2026-11-08-af-age_/_261030571_Stale_Instruction_F
+#graphify/document #graphify/EXTRACTED #community/C18_survey/batch-2026-11-08-af-age_/_261030571_Stale_Instruction_F

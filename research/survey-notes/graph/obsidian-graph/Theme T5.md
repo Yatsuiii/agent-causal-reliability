@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "document"
-community: "C3 survey/t5-oversight-control.md / Theme T5"
+community: "C5 survey/t5-oversight-control.md / Theme T5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C3_survey/t5-oversight-controlmd_/_Theme_T5
+  - community/C5_survey/t5-oversight-controlmd_/_Theme_T5
 ---
 
 # Theme T5
@@ -53,4 +53,4 @@ tags:
 - [[2610.28303 Reward Misspecification Degrades CoT Monitorability]] - `in_theme` [EXTRACTED]
 - [[2610.31657 Cost-Aware Abstention IT tickets]] - `in_theme` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C3_survey/t5-oversight-controlmd_/_Theme_T5
+#graphify/document #graphify/EXTRACTED #community/C5_survey/t5-oversight-controlmd_/_Theme_T5

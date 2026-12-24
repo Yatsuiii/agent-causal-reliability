@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-r-governance-regulation-agentic.md"
 type: "document"
-community: "C6 survey/t7-governance-standards / Theme T7"
+community: "C3 survey/t7-governance-standards / Theme T7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C6_survey/t7-governance-standards_/_Theme_T7
+  - community/C3_survey/t7-governance-standards_/_Theme_T7
 ---
 
 # survey/batch-2026-11-08-r-governance-regulation-agentic.md
@@ -22,4 +22,4 @@ tags:
 - [[2609.27632 Compliant AI infrastructure finance]] - `mentions` [EXTRACTED]
 - [[2609.27994 Collectively discriminatory multi-agent]] - `mentions` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C6_survey/t7-governance-standards_/_Theme_T7
+#graphify/document #graphify/EXTRACTED #community/C3_survey/t7-governance-standards_/_Theme_T7

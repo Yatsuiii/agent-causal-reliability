@@ -1,11 +1,11 @@
 ---
 source_file: "survey/authorizationbench-2610.27548.md"
 type: "document"
-community: "C0 survey/t1-memory-poisoning.md / Theme T1"
+community: "C0 Depth L1p / survey/synthesis-authority-and"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C0_survey/t1-memory-poisoningmd_/_Theme_T1
+  - community/C0_Depth_L1p_/_survey/synthesis-authority-and
 ---
 
 # survey/authorizationbench-2610.27548.md
@@ -14,4 +14,4 @@ tags:
 - [[2610.27548 Act on your behalf, beyond your authorization authorization benchmark for LLM]] - `mentions` [EXTRACTED]
 - [[surveysynthesis-authority-and-repair]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C0_survey/t1-memory-poisoningmd_/_Theme_T1
+#graphify/document #graphify/EXTRACTED #community/C0_Depth_L1p_/_survey/synthesis-authority-and

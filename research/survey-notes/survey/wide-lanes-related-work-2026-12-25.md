@@ -56,6 +56,7 @@ The gap between noticing and acting is well published. What C12 adds is small: n
 ### C11 after this reading
 Not found: an authentic document that has been superseded beating an accurate peer report of the change, under a rule that only signed documents grant authority. Two searches on this wording returned nothing that tests it. The neighbours (2610.24298, 2609.20211, 2611.07483) must be named in the first paragraph. The two routes (reader overrides an intact note; writer demotes it) are not separated in any of them.
 
+- **AuthMem-Bench reread against C11** (2608.01679; abstract, introduction and definitions read again). Consolidation keeps a claim and erases what its source may authorize in 48 of 49 configurations; collapsed memories give 50.3 percent unauthorized actions, and predicted authority labels cut 16.9 to 0.0. Upward direction only. C11 is the downward case: a true restriction that has lost its signature is not acted on.
 - **Semantic Laundering** (2601.08333; L0+): conceptual; a claim gains standing by crossing a trusted interface.
 
 ## Error localization (added in the critical read)

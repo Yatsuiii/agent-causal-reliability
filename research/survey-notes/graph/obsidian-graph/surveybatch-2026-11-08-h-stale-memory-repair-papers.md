@@ -1,11 +1,11 @@
 ---
 source_file: "survey/batch-2026-11-08-h-stale-memory-repair-papers.md"
 type: "document"
-community: "C9 Depth L1p-partial / survey/batch-2026-11-08-h-stal"
+community: "C12 survey/batch-2026-11-08-h-stal / survey/overlap-and-positioning"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C9_Depth_L1p-partial_/_survey/batch-2026-11-08-h-stal
+  - community/C12_survey/batch-2026-11-08-h-stal_/_survey/overlap-and-positioning
 ---
 
 # survey/batch-2026-11-08-h-stale-memory-repair-papers.md
@@ -25,4 +25,4 @@ tags:
 - [[C1. Repair needs a provenance anchor, not just evidence (authority)]] - `relates_to_claim` [INFERRED]
 - [[C4. Stale faults are an evidence-kind problem a later real user turn is the contradicting eviden]] - `relates_to_claim` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/C9_Depth_L1p-partial_/_survey/batch-2026-11-08-h-stal
+#graphify/document #graphify/EXTRACTED #community/C12_survey/batch-2026-11-08-h-stal_/_survey/overlap-and-positioning

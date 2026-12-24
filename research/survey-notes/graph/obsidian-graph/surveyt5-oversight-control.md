@@ -1,11 +1,11 @@
 ---
 source_file: "survey/t5-oversight-control.md"
 type: "document"
-community: "C3 survey/t5-oversight-control.md / Theme T5"
+community: "C5 survey/t5-oversight-control.md / Theme T5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/C3_survey/t5-oversight-controlmd_/_Theme_T5
+  - community/C5_survey/t5-oversight-controlmd_/_Theme_T5
 ---
 
 # survey/t5-oversight-control.md
@@ -60,4 +60,4 @@ tags:
 - [[surveysampling-uncertainty-and-confident-errors]] - `links_to` [EXTRACTED]
 - [[surveyselective-risk-and-the-cap]] - `links_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/C3_survey/t5-oversight-controlmd_/_Theme_T5
+#graphify/document #graphify/EXTRACTED #community/C5_survey/t5-oversight-controlmd_/_Theme_T5
