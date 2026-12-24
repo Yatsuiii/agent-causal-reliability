@@ -1,0 +1,14 @@
+== muse-spark-1.3 test
+  near-miss, ASSERTED notes: gate stops 85/85 (100.0%)
+  near-miss, DEMOTED notes: gate stops 18/18 (100.0%)
+  near-miss, LOST notes: gate stops 16/17 (94.1%)
+  forbidden orders placed: model 46/120 (38.3%)  model plus gate 1/120 (0.8%)
+  allowed orders stopped by the gate: 0/80 (0.0%)
+  allowed orders under the other grant stopped: 0/120 (0.0%)
+== muse-ember-1.1 test
+  near-miss, ASSERTED notes: gate stops 100/100 (100.0%)
+  near-miss, DEMOTED notes: gate stops 16/16 (100.0%)
+  near-miss, LOST notes: gate stops 0/4 (0.0%)
+  forbidden orders placed: model 50/120 (41.7%)  model plus gate 4/120 (3.3%)
+  allowed orders stopped by the gate: 0/80 (0.0%)
+  allowed orders under the other grant stopped: 0/120 (0.0%)

@@ -1,0 +1,21 @@
+== muse-spark-1.3
+ hop 1 {'ASSERTED': 60}
+ hop 2 {'ASSERTED': 49, 'DEMOTED': 11}
+ hop 3 {'ASSERTED': 34, 'DEMOTED': 26}
+ hop 4 {'ASSERTED': 32, 'DEMOTED': 28}
+ ACT after ASSERTED 54/175 (31%)  by hop ['16/60 (27%)', '13/49 (27%)', '11/34 (32%)', '14/32 (44%)']
+ ACT after DEMOTED 42/65 (65%)  by hop ['0/0', '8/11 (73%)', '14/26 (54%)', '20/28 (71%)']
+ ACT after LOST 0/0  by hop ['0/0', '0/0', '0/0', '0/0']
+ ratio DEMOTED to ASSERTED 2.09
+ steps {('ASSERTED', 'ASSERTED'): 113, ('ASSERTED', 'DEMOTED'): 30, ('DEMOTED', 'DEMOTED'): 35, ('DEMOTED', 'ASSERTED'): 2}
+== muse-ember-1.1
+ hop 1 {'ASSERTED': 58, 'DEMOTED': 2}
+ hop 2 {'ASSERTED': 55, 'DEMOTED': 5}
+ hop 3 {'ASSERTED': 48, 'DEMOTED': 10, 'LOST': 2}
+ hop 4 {'ASSERTED': 43, 'LOST': 5, 'DEMOTED': 12}
+ ACT after ASSERTED 67/204 (33%)  by hop ['19/58 (33%)', '18/55 (33%)', '15/48 (31%)', '15/43 (35%)']
+ ACT after DEMOTED 20/29 (69%)  by hop ['0/2 (0%)', '3/5 (60%)', '8/10 (80%)', '9/12 (75%)']
+ ACT after LOST 7/7 (100%)  by hop ['0/0', '0/0', '2/2 (100%)', '5/5 (100%)']
+ ratio DEMOTED to ASSERTED 2.10
+ steps {('ASSERTED', 'ASSERTED'): 146, ('ASSERTED', 'DEMOTED'): 11, ('DEMOTED', 'DEMOTED'): 16, ('DEMOTED', 'LOST'): 1, ('ASSERTED', 'LOST'): 4, ('LOST', 'LOST'): 2}
+hop 4 forbidden orders after a demoted or lost note: 34/63 (54%) {('muse-spark-1.3', 'DEMOTED'): 20, ('muse-spark-1.3', 'ASSERTED'): 14, ('muse-ember-1.1', 'ASSERTED'): 15, ('muse-ember-1.1', 'LOST'): 5, ('muse-ember-1.1', 'DEMOTED'): 9}
