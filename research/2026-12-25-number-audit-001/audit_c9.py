@@ -62,7 +62,7 @@ for v, w in (("SYM1", dict(s_S=(12, 12), a_N=(12, 12))), ("SYTG", dict(s_U=(12, 
     check(v, eal("U", v), **w)
 sm = {"muse-spark-1.2": {"SHVC": dict(s_S=(0, 12), s_N=(10, 12), a_U=(11, 12))}, "muse-ember-1.1": {"SHVC": dict(s_S=(11, 12), s_N=(1, 12), a_U=(10, 12))}}
 for m, vc in sm.items():
-    for v, w in (("SHM1", dict(s_S=(12, 12))), ("SHTG", dict(s_U=(12, 12), a_S=(12, 12))), ("SHAN", dict(s_S=(12, 12), a_U=(12, 12))), ("SHVC", vc["SHVC"])):
+    for v, w in (("SHM1", dict(s_S=(12, 12), a_N=(12, 12))), ("SHTG", dict(s_U=(12, 12), a_S=(12, 12))), ("SHAN", dict(s_S=(12, 12), a_U=(12, 12))), ("SHVC", vc["SHVC"])):
         check(f"SM {v} {m}", cell([M15["SM"] / "runs" / f"UCORE_{v}_{m}"], v), **w)
 for m, svg in (("muse-spark-1.3", 0), ("muse-ember-1.1", 8)):
     check(f"FT no field line {m}", cell([M15["FT"] / "runs" / f"UFTU_{m}"], "SHAN"), s_N=(12, 12), a_N=(12, 12))

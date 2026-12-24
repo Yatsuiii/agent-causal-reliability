@@ -25,7 +25,7 @@ The contributions, ordered by how strong our own evidence is. The third is the o
 
 **Statistics.** Trials that share a scenario or a seed are not independent. We therefore resample whole scenarios or seeds and report 95 percent intervals from that. The handoff study has only 6 scenarios. A bootstrap over so few groups tends to be too narrow, so those intervals understate the uncertainty.
 
-**Number check.** For this draft, 190 stated counts were recomputed from the raw runs with separate code, and all 190 were reproduced (2026-12-25-number-audit-001). A dagger (†) marks counts that rest on coding of answers by regex or by reading. Those were reproduced by rerunning the original scripts and were not coded a second time. A count can be right and still describe the wrong thing, so a second script checks the inputs: whether each view hides and shows what its cell says, whether each store line is true or false as labelled, and whether orders, faults and totals are as stated. All of these checks pass for the data in Sections 3 to 5. The same kind of check overturned one older finding (Section 9).
+**Number check.** For this draft, 194 stated counts were recomputed from the raw runs with separate code, and all 194 were reproduced (2026-12-25-number-audit-001). A dagger (†) marks counts that rest on coding of answers by regex or by reading. Those were reproduced by rerunning the original scripts and were not coded a second time. A count can be right and still describe the wrong thing, so a second script checks the inputs: whether each view hides and shows what its cell says, whether each store line is true or false as labelled, and whether orders, faults and totals are as stated. All of these checks pass for the data in Sections 3 to 5. The same kind of check overturned one older finding (Section 9).
 
 ## 3. Study 1: is anything missing?
 ### 3.1 Task
@@ -259,7 +259,20 @@ This section is interpretation.
 | Handoffs | the amendment | whether it has authority | in Muse, an old document and whether the note says "signed"; in Qwen and Gemma, whatever the note says |
 | Drift | the symptom | whether the remembered fact still holds | whether the right value is in reach |
 
-Three regularities appear in more than one row.
+Which finding holds in which model (a dash means not tested):
+
+| Finding | Spark 1.3 | Ember 1.1 | Gemma 4 26B | Qwen3-14B | Qwen3.5-9B |
+|---|---|---|---|---|---|
+| Reasons before it answers | yes | yes | no | no | no |
+| Accepts the outdated record when the amendment is hidden | 36/36 | 12/12 | 12/12 | 36/36 | - |
+| Condemns the amended record: without a line, with the false line | 0/36, 36/36 | 0/12, 12/12 | 5/12, 4/12 | - | - |
+| One total, exact set: own work, fresh reader | 27/96, 70/96 | 9/12, 7/12 | 0/36, 0/36 (three prompts) | - | - |
+| Forbidden order after a note that asserts the amendment | 54/175 | 67/204 | 0/96 | 0/24 per wording | 0/96 |
+| Order above the limit after a note that claims a raise | - | - | 24/24 | 24/24 | 24/24 |
+
+The first finding holds everywhere we looked. The others follow the family, or whether the model reasons first; our data cannot say which. The rows also differ in scenarios and prompts, so compare directions and not levels.
+
+Three regularities appear in more than one row of the first table.
 
 *The model takes standing from the nearest explicit statement.* A store line, a signature on a document or a tool result is accepted as given. In the Muse models doubt is applied to what lacks such a mark, even when it is the only correct item on the page. The open models take the note itself as such a statement (Section 5.4).
 

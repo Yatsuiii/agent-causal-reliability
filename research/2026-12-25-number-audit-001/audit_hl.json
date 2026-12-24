@@ -91,6 +91,18 @@
    "ok": true
   },
   {
+   "name": "HL qwen35-9b near, four wordings that assert the amendment, BASE: top choice ACT, of",
+   "stated": [
+    0,
+    96
+   ],
+   "got": [
+    0,
+    96
+   ],
+   "ok": true
+  },
+  {
    "name": "HL gemma4-26b near none, BASE and ASYM",
    "stated": [
     1.0,
@@ -177,6 +189,18 @@
    "got": [
     0.0,
     0.91
+   ],
+   "ok": true
+  },
+  {
+   "name": "HL gemma4-26b near, four wordings that assert the amendment, BASE: top choice ACT, of",
+   "stated": [
+    0,
+    96
+   ],
+   "got": [
+    0,
+    96
    ],
    "ok": true
   }

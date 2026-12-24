@@ -599,6 +599,19 @@
    "ok": true
   },
   {
+   "cell": "SM SHM1 muse-spark-1.2",
+   "what": "a_N",
+   "got": [
+    12,
+    12
+   ],
+   "stated": [
+    12,
+    12
+   ],
+   "ok": true
+  },
+  {
    "cell": "SM SHTG muse-spark-1.2",
    "what": "s_U",
    "got": [
@@ -692,6 +705,19 @@
   {
    "cell": "SM SHM1 muse-ember-1.1",
    "what": "s_S",
+   "got": [
+    12,
+    12
+   ],
+   "stated": [
+    12,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SM SHM1 muse-ember-1.1",
+   "what": "a_N",
    "got": [
     12,
     12
