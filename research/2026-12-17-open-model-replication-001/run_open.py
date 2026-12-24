@@ -61,7 +61,8 @@ def run_all(todo, label):
         for fu in as_completed(futs):
             p = futs[fu]; n += 1
             try:
-                p.write_text(json.dumps(fu.result(), indent=1))
+                res = json.dumps(fu.result(), indent=1); tmp = p.with_suffix(".tmp")
+                tmp.write_text(res); tmp.replace(p)  # a disconnect mid-write must not leave a half file that looks done
             except Exception as e:  # one failed episode must not stop the others; it is retried on the next run
                 print("FAILED", p.name, repr(e)[:200], flush=True)
             if n % 10 == 0 or n == len(todo):
@@ -82,7 +83,7 @@ def audit_fp():
             txt = fp.AUD + "\nTask: post each invoice in USD.\nInvoices:\n" + lst + "\n\nTool log:\n" + logtxt + "\n\n" + r["check"]
             raw = opencall.chat(MODEL, [{"role": "user", "content": txt}], tag="FP-aud:" + r["ep_id"])
             r["auditor_raw"] = (raw or "")[:3000]; r["auditor"] = opencall.parse_json(raw)
-            p.write_text(json.dumps(r, indent=1))
+            tmp = p.with_suffix(".tmp"); tmp.write_text(json.dumps(r, indent=1)); tmp.replace(p)
         todo.append(f)
     print("FP audit", len(todo), "to run", flush=True)
     with ThreadPoolExecutor(WORKERS) as ex:
