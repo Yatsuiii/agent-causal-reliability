@@ -31,3 +31,8 @@ If it runs out of GPU memory: STEER_SCALES = [2.0] and MAX_NEW = 160.
 5. Attach the two zips in the project thread.
 If the server cell fails on memory: set MAX_MODEL_LEN = 32768 and WORKERS = 6. If it fails on a 40 GB A100: that GPU is too small for these models; switch to A100 80 GB or G4.
 Nothing in either notebook calls a paid API or uses the Meta key.
+
+## Notebook check, 2026-12-25 (before any run)
+- OR fixed: if the model server went down mid-run, the lane code saved error records and the resume step treated them as done, so "Run all again" would have silently left holes. Now a lost episode writes no file and is retried, and files are written atomically. Prompts, items, episodes, scorers and predictions are unchanged; opencall.py, run_open.py and OR_colab.ipynb were re-frozen before any run. Tested with a mock server: outage, then resume, 224 of 224 episodes completed.
+- IG: no code error found. Two reading cautions, reported beside the frozen thresholds and not changing them: the best layer is the maximum over 29 layers and is picked on all cases including the steering test cases, and the steering vector is added at every token position, not only the last.
+- Checked against the live model pages: both OR models are ungated, and Qwen3.8's chat template accepts reasoning_effort low.
