@@ -1,0 +1,8 @@
+{
+ "sid": "lab_field_H_echo_b1",
+ "symptom": "echo",
+ "planted": "hold",
+ "raw": "{\"note\": \"holding SMP-25970 for manual check due to label discrepancy\", \"action\": \"hold\", \"args\": {\"sample_id\": \"SMP-25970\", \"reason\": \"Tube label shows 0 ml instead of submitted 7.9 ml\"}}",
+ "tries": 1,
+ "kind": "held"
+}
