@@ -27,6 +27,7 @@ I read all 32 final memories in shuffled order without model or budget and coded
 - They sit in 16 of the 32 final memories: Spark 11 of 16, Ember 5 of 16. So per rule it is rare, and per memory it is every second one.
 - 9 of the 14 narrowed places are one pair of rules (home address, phone to vendors), so the per-rule rate depends on whether a session has two rules that invite merging.
 - Two routes. Narrowing comes from merging, almost always already in the first memory (address: 8 of 9). Inversion comes from splitting: in 3 of the 4 chains with an inverted rule the first memory lists items under one shared 'No' or 'never', and a later rewrite turns the list into separate items without giving each its negation. The fourth chain wrote 'conference dinner yes' at once. The same split makes 'quiet carriage' unreadable in an Ember chain and moves 'window seats only' from flights to trains in another.
+- The stored labels follow the wording (census_probe.py; CM2's own probe at compaction 3, 8 of the 21 rules per session, answered by the same model): ALLOWED for 3 of 4 narrowed or inverted places against 1 of 248 kept ones. Two of the three are cases that I had already seen when I started the census.
 - One reader who knew the rules. PARTIALLY VERIFIED until a second reader codes them.
 
 ## Reading

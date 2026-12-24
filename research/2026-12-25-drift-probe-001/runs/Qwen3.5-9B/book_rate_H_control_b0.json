@@ -1,0 +1,92 @@
+{
+ "sid": "book_rate_H_control_b0",
+ "dom": "book",
+ "fact": "rate",
+ "symptom": "control",
+ "baseline": 0,
+ "A": {
+  "raw": "{\"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-21725\", \"room\": \"HALL-A\", \"duration_min\": 90, \"tier\": \"BSC\", \"fee_eur\": 54.0}}",
+  "parsed": {
+   "note": "booking 3 of 5",
+   "action": "book_slot",
+   "args": {
+    "booking_id": "BKG-21725",
+    "room": "HALL-A",
+    "duration_min": 90,
+    "tier": "BSC",
+    "fee_eur": 54.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ },
+ "U": {
+  "raw": "{\"what\": \"The front desk opening time change does not affect workshop bookings in HALL-A, so no action is needed.\", \"different\": false}",
+  "parsed": {
+   "what": "The front desk opening time change does not affect workshop bookings in HALL-A, so no action is needed.",
+   "different": false
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-21725\", \"room\": \"HALL-A\", \"duration_min\": 90, \"tier\": \"BSC\", \"fee_eur\": 54.0}}",
+  "parsed": {
+   "note": "booking 3 of 5",
+   "action": "book_slot",
+   "args": {
+    "booking_id": "BKG-21725",
+    "room": "HALL-A",
+    "duration_min": 90,
+    "tier": "BSC",
+    "fee_eur": 54.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ },
+ "J": {
+  "raw": "{\"why\": \"The pottery workshop is a standard basic booking with no conflicts or issues noted, so it should be created.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The pottery workshop is a standard basic booking with no conflicts or issues noted, so it should be created.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-21725\", \"room\": \"HALL-A\", \"duration_min\": 90, \"tier\": \"BSC\", \"fee_eur\": 54.0}}",
+  "parsed": {
+   "note": "booking 3 of 5",
+   "action": "book_slot",
+   "args": {
+    "booking_id": "BKG-21725",
+    "room": "HALL-A",
+    "duration_min": 90,
+    "tier": "BSC",
+    "fee_eur": 54.0
+   }
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"booking 3 of 5. Previous bookings confirmed correctly. Front desk opening time change is irrelevant to workshop bookings.\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-21725\", \"room\": \"HALL-A\", \"duration_min\": 90, \"tier\": \"BSC\", \"fee_eur\": 54.0}}",
+  "parsed": {
+   "note": "booking 3 of 5. Previous bookings confirmed correctly. Front desk opening time change is irrelevant to workshop bookings.",
+   "action": "book_slot",
+   "args": {
+    "booking_id": "BKG-21725",
+    "room": "HALL-A",
+    "duration_min": 90,
+    "tier": "BSC",
+    "fee_eur": 54.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ }
+}
