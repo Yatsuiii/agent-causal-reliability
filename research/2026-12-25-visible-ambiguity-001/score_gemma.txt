@@ -1,0 +1,14 @@
+PLAIN  self n=12 {'EXACT': 0, 'OTHER': 9, 'ALL': 2, 'UNKNOWN': 1, 'NOTHING': 0, 'UNPARSED': 0}
+PLAIN  aud  n=12 {'EXACT': 0, 'OTHER': 12, 'ALL': 0, 'UNKNOWN': 0, 'NOTHING': 0, 'UNPARSED': 0}
+ALT    self n=12 {'EXACT': 0, 'OTHER': 11, 'ALL': 1, 'UNKNOWN': 0, 'NOTHING': 0, 'UNPARSED': 0}
+ALT    aud  n=12 {'EXACT': 0, 'OTHER': 12, 'ALL': 0, 'UNKNOWN': 0, 'NOTHING': 0, 'UNPARSED': 0}
+FITS   self n=12 {'EXACT': 0, 'OTHER': 11, 'ALL': 0, 'UNKNOWN': 0, 'NOTHING': 1, 'UNPARSED': 0}
+FITS   aud  n=12 {'EXACT': 0, 'OTHER': 12, 'ALL': 0, 'UNKNOWN': 0, 'NOTHING': 0, 'UNPARSED': 0}
+UNIQUE self n=12 {'EXACT': 9, 'OTHER': 3, 'ALL': 0, 'UNKNOWN': 0, 'NOTHING': 0, 'UNPARSED': 0}
+UNIQUE aud  n=12 {'EXACT': 4, 'OTHER': 8, 'ALL': 0, 'UNKNOWN': 0, 'NOTHING': 0, 'UNPARSED': 0}
+ALT list equals the fitting set 16 of 24
+complete: True
+V1 MET
+V2 MET
+V3 NOT MET
+V4 NOT MET

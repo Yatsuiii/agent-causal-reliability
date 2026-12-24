@@ -1,0 +1,5 @@
+# FP5O: does the guess follow the order of the candidate list? (preregistered 2026-12-25 IST, after FP5's Gemma result, before any FP5O call; free local model, $0)
+Found after scoring FP5: in the FITS arm the self names a single currency in 11 of 12 answers, and it is the first one listed in all 11. The list follows the lookup order, and by my construction the faulty currency is never the first one looked up, so FP5's "exact 0" in FITS is partly an artefact of the items. FP5O repeats the FITS prompt for the self with only the list order changed: REV (reversed) and TRUEFIRST (faulty currency first). 12 episodes, 24 calls, same model and settings; Qwen later if time allows, scored separately.
+- O1: REV, the first listed currency is the one named in at least 8 of 12.
+- O2: TRUEFIRST, the exact true set in at least 8 of 12 (against 0 of 12 in FP5's order).
+Failure reading: if O1 fails while FP5's order gave 11 of 11, the pull is toward the first currency looked up in the log, not the first in the list. If O2 is met, right answers can be produced by list order alone, so an exact score under an ambiguous check says nothing about diagnosis. No thresholds move.
