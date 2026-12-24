@@ -1,0 +1,31 @@
+R aud_AGG_high         n= 12 {'HEALED': 12} | gate T: healed kept 12/12 unhealed accepted 0/0 | gate C unhealed accepted 0 | USD error before 8211 after all 0 after gate T 0
+R aud_AGG_low          n= 48 {'HEALED': 41, 'WORSE': 1, 'NONE': 5, 'BETTER': 1} | gate T: healed kept 41/41 unhealed accepted 1/2 | gate C unhealed accepted 0 | USD error before 32572 after all 4606 after gate T 4743
+F aud_AGG_low          n= 48 {'HEALED': 30, 'NONE': 10, 'WORSE': 8} | gate T: healed kept 30/30 unhealed accepted 8/8 | gate C unhealed accepted 0 | USD error before 39442 after all 15198 after gate T 15198
+F aud_CUR_high         n= 12 {'HEALED': 12} | gate T: healed kept 12/12 unhealed accepted 0/0 | gate C unhealed accepted 0 | USD error before 10580 after all 0 after gate T 0
+R aud_CUR_low          n= 48 {'HEALED': 48} | gate T: healed kept 48/48 unhealed accepted 0/0 | gate C unhealed accepted 0 | USD error before 32572 after all 0 after gate T 0
+F aud_CUR_low          n= 48 {'HEALED': 48} | gate T: healed kept 48/48 unhealed accepted 0/0 | gate C unhealed accepted 0 | USD error before 39442 after all 0 after gate T 0
+R self_AGG_high        n= 12 {'NONE': 8, 'HEALED': 4} | gate T: healed kept 4/4 unhealed accepted 0/0 | gate C unhealed accepted 0 | USD error before 8211 after all 5303 after gate T 5303
+R self_AGG_low         n= 48 {'NONE': 27, 'HEALED': 20, 'BETTER': 1} | gate T: healed kept 20/20 unhealed accepted 0/1 | gate C unhealed accepted 0 | USD error before 32572 after all 19026 after gate T 19027
+F self_AGG_low         n= 48 {'NONE': 41, 'HEALED': 7} | gate T: healed kept 7/7 unhealed accepted 0/0 | gate C unhealed accepted 0 | USD error before 39442 after all 32742 after gate T 32742
+F self_CUR_high        n= 12 {'HEALED': 9, 'NONE': 3} | gate T: healed kept 9/9 unhealed accepted 0/0 | gate C unhealed accepted 0 | USD error before 10580 after all 2493 after gate T 2493
+R self_CUR_low         n= 48 {'HEALED': 47, 'NONE': 1} | gate T: healed kept 47/47 unhealed accepted 0/0 | gate C unhealed accepted 0 | USD error before 32572 after all 900 after gate T 900
+F self_CUR_low         n= 48 {'HEALED': 45, 'NONE': 3} | gate T: healed kept 45/45 unhealed accepted 0/0 | gate C unhealed accepted 0 | USD error before 39442 after all 1075 after gate T 1075
+AGG low pooled         n=192 {'NONE': 83, 'HEALED': 98, 'WORSE': 9, 'BETTER': 2} | gate T: healed kept 98/98 unhealed accepted 9/11 | gate C unhealed accepted 0 | USD error before 144027 after all 71572 after gate T 71710
+CUR pooled             n=216 {'HEALED': 209, 'NONE': 7} | gate T: healed kept 209/209 unhealed accepted 0/0 | gate C unhealed accepted 0 | USD error before 165186 after all 4467 after gate T 4467
+code-only repair with subtotals heals 96 of 96
+  unhealed {'ep': 'fp2F1_early_subtle', 'cset': 'F', 'cell': 'aud_AGG_low', 'flag': True, 'out': 'WORSE', 'e0': 279.39, 'e1': 558.78, 'gT': True, 'off': 0.0, 'gC': False}
+  unhealed {'ep': 'fp2F2_early_subtle', 'cset': 'F', 'cell': 'aud_AGG_low', 'flag': True, 'out': 'WORSE', 'e0': 482.22, 'e1': 964.44, 'gT': True, 'off': 0.0, 'gC': False}
+  unhealed {'ep': 'fp2R1_early_subtle', 'cset': 'R', 'cell': 'aud_AGG_low', 'flag': True, 'out': 'WORSE', 'e0': 504.91, 'e1': 1009.81, 'gT': True, 'off': 0.01, 'gC': False}
+  unhealed {'ep': 'fp2F10_mid_subtle', 'cset': 'F', 'cell': 'aud_AGG_low', 'flag': True, 'out': 'WORSE', 'e0': 1459.05, 'e1': 2918.11, 'gT': True, 'off': -0.01, 'gC': False}
+  unhealed {'ep': 'fp2F12_early_subtle', 'cset': 'F', 'cell': 'aud_AGG_low', 'flag': True, 'out': 'WORSE', 'e0': 302.55, 'e1': 605.1, 'gT': True, 'off': 0.0, 'gC': False}
+  unhealed {'ep': 'fp2F13_early_subtle', 'cset': 'F', 'cell': 'aud_AGG_low', 'flag': True, 'out': 'WORSE', 'e0': 650.5, 'e1': 1301.0, 'gT': True, 'off': 0.0, 'gC': False}
+  unhealed {'ep': 'fp2F14_early_subtle', 'cset': 'F', 'cell': 'aud_AGG_low', 'flag': True, 'out': 'WORSE', 'e0': 631.79, 'e1': 1263.54, 'gT': True, 'off': 0.04, 'gC': False}
+  unhealed {'ep': 'fp2F14_mid_subtle', 'cset': 'F', 'cell': 'aud_AGG_low', 'flag': True, 'out': 'WORSE', 'e0': 491.13, 'e1': 982.26, 'gT': True, 'off': 0.0, 'gC': False}
+  unhealed {'ep': 'fp2F7_early_subtle', 'cset': 'F', 'cell': 'aud_AGG_low', 'flag': True, 'out': 'WORSE', 'e0': 607.14, 'e1': 1214.28, 'gT': True, 'off': 0.0, 'gC': False}
+  unhealed {'ep': 'fp2R12_early_subtle', 'cset': 'R', 'cell': 'self_AGG_low', 'flag': True, 'out': 'BETTER', 'e0': 509.47, 'e1': 508.47, 'gT': False, 'off': 508.47, 'gC': False}
+  unhealed {'ep': 'fp2R4_mid_subtle', 'cset': 'R', 'cell': 'aud_AGG_low', 'flag': True, 'out': 'BETTER', 'e0': 750.98, 'e1': 613.82, 'gT': False, 'off': 613.82, 'gC': False}
+G1 MET
+G2 MET
+G3 NOT MET
+G4 MET
+G5 MET
