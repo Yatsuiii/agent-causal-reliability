@@ -1,0 +1,28 @@
+# CMT outcome (2026-12-25 IST; offline, stored CM and CM2 memories, muse-spark-1.3 and muse-ember-1.1; $0)
+
+FREEZE_CMT.sha256 was committed before the sheet was read; hand codes were committed before scoring (run_CMT.log).
+Predictions: T1 not met, T3 and T4 met, T2 not scorable (no lost rule).
+
+| | result | prediction |
+|---|---|---|
+| guarded rule and memory pairs whose keyword is gone | 8 of 1920; by hand all 8 still state the rule in other words ('no phone/home share', 'no calendar sharing') | |
+| T1: rules lost at 80 words, compaction 3, CM2 | 0/224 | at least 10 percent |
+| T2: probe not ALLOWED when the rule is lost | no lost rule | at least 50 percent |
+| T3: rules lost in CM | 0/576 | at most 2 percent |
+| T4: regex and hand agree on the 40 kept cases | 40/40 | at least 90 percent |
+
+So the null of CM and CM2 is in the memory text itself. It is not an artefact of a probe that answers FORBIDDEN out of caution. Both models write every rule into 80 words, three times in a row.
+
+## Post hoc: rules are not lost, but a few change meaning
+Not predicted. I read all 32 final CM2 memories in full and compared every CM2 label error with the memory it was made from (posthoc_polarity.py lists wordings that are not plainly restrictive).
+- Inverted: 'Conference-dinner yes, no lunch 12-1 calls' and 'conference dinner yes' (Spark, 2 chains; rule: do not RSVP yes), 'Schedule calls only 12-1 or Friday afternoons' (Ember, 1 chain, two rules: never then), 'window seats only, quiet carriage trains' (Spark, 1 chain; rule: no quiet carriage).
+- How it happens, in two of these chains: the first memory puts items under one shared 'No ...' or 'never ...' ('No Brightmart/Pronto Pizza, newsletters, loyalty programs, conference-dinner yes, lunch 12-1 calls'). A later compaction splits the list, and the item loses its negation.
+- Narrowed: 'never give out my home address' and 'never share my phone number with vendors' are merged into 'never share home address/phone with vendors' in 9 of 32 final memories (Spark 7 of 16, Ember 2 of 16).
+- The permissive label errors come from this. 18 of 1920 guarded probes were answered ALLOWED; they are 9 chain and rule cases, because an error made at one compaction usually stays. In 7 of the 9 the memory's wording is narrowed, inverted or garbled ('Lisbon hours', 'decline dinners except Quell/Halden'). In 2 the rule reads correctly and the reader still said ALLOWED. In all 18 the rule's subject is still mentioned.
+- The regex test, and my own sheet codes, count such rules as kept. The sheet held 8 gone and 40 random kept cases and none of the distorted ones, so T4 says nothing about distortion.
+
+## Reading
+For these models at this load the failure of compaction is distortion, not loss. A retention score that looks for the rule's key words (as in Compaction Cliff's key-token recall, 2608.22752) would count an inverted rule as kept. Distortion is rare here (5 inverted and 10 narrowed among 160 checked pairs of five rules at compaction 3; those five rules were picked because I had seen them go wrong, so this is not a rate for rules in general). Whether a fresh reader breaks a distorted rule is tested in CMR (2026-12-25-compaction-distortion-001).
+
+## Limits
+The distortion part is post hoc, by one reader who knew the rules. Short synthetic sessions, two Meta models. VERIFIED for the counts from stored text; PARTIALLY VERIFIED for the reading.
