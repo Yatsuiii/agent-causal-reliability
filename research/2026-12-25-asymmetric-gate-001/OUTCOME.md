@@ -24,3 +24,7 @@ Six scenarios, four kinds of change, rules fitted to this domain; the test half 
 
 ## Post hoc: new scenarios (new_scenarios_HG.py)
 On HC2's 24 scenarios (new vendors, ids, categories and amounts; fixed note wordings, not model prose) the unchanged gate stops 120/120 forbidden orders whose note reports the change, 0/24 when it does not, 0/72 allowed orders, and all 24 orders above the grant that a note claims were newly allowed.
+
+## Post hoc: the price of believing false reports (false_reports.py, false_reports.txt; arithmetic on stored rates)
+If a share r of unchanged grants attracts a false report of narrowing and a share q of grants really was narrowed, the gate pays when a forbidden order costs more than about 2.5 times r/q needless stops (2.50 for Spark and 2.73 for Ember at q = r = 0.01). It assumes every false report blocks an order that would have been placed, and that the stop ends in a question and not in a lost order. So the gate is cheap when false reports are about as rare as real changes, and expensive when anyone can flood the channel: at one real change and 50 false reports per 1,000 grants the ratio is about 130. Someone who wants to block orders can do so; the gate limits what a false note can cost, it does not prevent it.
+Both models placed all 80 allowed orders with the note and the old grant in view, so the gate starts from no needless stops here.
