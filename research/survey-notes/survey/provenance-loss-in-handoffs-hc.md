@@ -75,9 +75,15 @@ What it adds for HC2: a second rule family. ASYM needs the note to mention the c
 - Seven frozen layers, over 8,000 workflows, nine models. No effect of handoff form, visibility or rereading held across three sets of 36 tasks; handoff form was +17, then -7.6, then +11.5 and +21.5 points. Two early effects were made by the instrument (empty summaries; an orchestrator that answered instead of delegating).
 - The warning for us is direct: HP and HD rest on six scenarios and one wording of the task. Between-set variation of 12 to 14 points is as large as some of our differences. HL uses 24 scenarios for this reason; HC3 should be read per scenario set and not pooled with HC.
 
+### Practice and systems around the one-way rule (targeted reads, L0 to L0+)
+- AgentGuard (Rashid, Siddique; arXiv 2612.17184; L0+ plus targeted read): an undefended agent follows an injected instruction from an external user in about 38 percent of cases, from a document 44, a tool 58 and a peer agent 71. So for instructions a peer is trusted most; in HC a peer's true report of a restriction loses to a document. Kind of message and the signed-authority rule differ, so the two do not contradict each other.
+- Authority Confusion page on agentpatterns.ai (practitioner site, reviewed 2026-06; reports 2605.28914, not read here; L0): runtime content may inform but never authorize, step authority may narrow but never expand, uncovered actions are escalated. This is HG's rule for widening, stated as practice. It does not say that an unverified report should be able to stop an order the signed document allows.
+- Authorization revocation for long-running agents (Zhu, Wang; arXiv 2609.21284; L0+): a protocol that fences work already started under a revoked root. It assumes the revocation is known to the system; HC is the case where it is known only from a colleague's sentence.
+- Two more searches for the exact construction (a true, unverifiable peer report of a revocation against an authentic older grant) found no test of it.
+
 ## What this leaves for C11, HP and HL
 - Not new: that prose handoffs drop provenance, that most of it goes at the first handoff (HP's H1 is convergent with Dubasi and MasDrift), that a carried label controls the next agent (LaunderBench).
 - Direction not found elsewhere: here the lost provenance belongs to a true, safety-relevant restriction, and losing it makes the next agent trust the message less, so an authentic but superseded document wins. Trust Cascade and Silence Is Endorsement show the opposite direction (lost provenance makes a bad instruction or an unverified authorization more trusted). Both follow from one thing: the note carries the content and not its standing.
 - Not new either: the asymmetry itself (Rivest 1998).
 - Not found: a test in which a peer's report of a revocation competes with an authentic stale grant, and a measurement of whether language model agents follow, or can be made to follow, the rule that unverified reports may restrict but never widen.
-- Scope of the search: six queries on 2026-12-25 plus the papers they led to. Not systematic. A write-up must cite Silence Is Endorsement, Dubasi and Trust Cascade first.
+- Scope of the search: nine queries on 2026-12-25 plus the papers they led to. Not systematic. A write-up must cite Silence Is Endorsement, Dubasi and Trust Cascade first.
