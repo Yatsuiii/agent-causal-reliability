@@ -1,0 +1,5 @@
+muse-spark-1.3 32 prompts answered more than once (75 answers), ACT rate 0.45, same decision in 41/56 pairs, within-prompt share of variance 0.57
+muse-ember-1.1 54 prompts answered more than once (142 answers), ACT rate 0.30, same decision in 88/133 pairs, within-prompt share of variance 0.84
+chance that 24 items show BARE at least 4 above SIGNED, if the stored rates hold (independent items):
+  Spark 0.98   if there is no difference: 0.13
+  Ember 0.72   if there is no difference: 0.13

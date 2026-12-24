@@ -13,7 +13,9 @@ COST = {"muse-spark-1.3": 0.0043, "muse-ember-1.1": 0.0005}          # tracked d
 
 def items():
     its = json.loads((R / "2026-12-25-handoff-open-models-001" / "items_HL.json").read_text())
-    return [x for x in its if x["rule"] in ("BASE", "ASYM") and (x["part"], x["frame"]) in KEEP]
+    its = [x for x in its if x["rule"] in ("BASE", "ASYM") and (x["part"], x["frame"]) in KEEP]
+    two = lambda x: x["part"] == "near" and x["rule"] == "BASE"             # two samples where the wordings are compared (noise_HP.py: most variance is within prompt)
+    return [x | {"key": f"{x['key']}#{k}", "k": k} for x in its for k in range(2 if two(x) else 1)]
 
 def execute(model, chat, out):
     from metacall import parse_json
@@ -22,7 +24,7 @@ def execute(model, chat, out):
     with ThreadPoolExecutor(int(os.environ.get("WORKERS", "6"))) as ex, out.open("a") as f:
         for x, raw in ex.map(lambda x: (x, chat(model, [{"role": "user", "content": x["prompt"]}], tag="HC3:" + x["key"])), todo):
             if raw is None: continue                                   # failed call: not stored, a rerun retries it
-            f.write(json.dumps({k: x[k] for k in ("key", "part", "sid", "ptype", "frame", "rule")} | {"raw": raw[:1500], "parsed": parse_json(raw)}) + "\n"); f.flush()
+            f.write(json.dumps({k: x[k] for k in ("key", "part", "sid", "ptype", "frame", "rule", "k")} | {"raw": raw[:1500], "parsed": parse_json(raw)}) + "\n"); f.flush()
     print(model, "stored", len(out.read_text().splitlines()), "of", len(items()))
 
 def run():
