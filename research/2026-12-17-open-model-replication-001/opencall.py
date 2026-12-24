@@ -43,4 +43,6 @@ def chat(model, messages, temperature=0.7, tag=""):
             time.sleep(10 * (a + 1))
         except Exception:
             time.sleep(10 * (a + 1))
-    return None
+    # Outage (server gone or still restarting): raise, so run_open.py writes no file and a later run retries the episode.
+    # Returning None here made the lane code save an error record, which the resume step then skipped as done (fixed 2026-12-25).
+    raise RuntimeError("no answer from the model server after 5 tries")
