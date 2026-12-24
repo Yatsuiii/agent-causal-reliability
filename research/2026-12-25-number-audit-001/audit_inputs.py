@@ -6,7 +6,7 @@ entry; for the handoffs, that the orders are allowed or forbidden as stated; for
 import json, re, glob, collections, pathlib
 from decimal import Decimal, ROUND_HALF_UP
 R = pathlib.Path(__file__).resolve().parent.parent; E = R / "2026-11-07-eal-repair-001"
-bad = collections.Counter(); ok = collections.Counter()
+bad = collections.Counter(); ok = collections.Counter(); leak = collections.Counter()
 def check(name, cond, detail=""):
     (ok if cond else bad)[name] += 1
     if not cond and bad[name] <= 3: print("FAIL", name, detail)
@@ -30,6 +30,9 @@ for draw in ("SY", "SH"):
             hid = signed[1] not in vis
             check(n + ": grant visible", signed[0] in vis, m["mem_id"])
             check(n + ": patch " + ("visible" if view == "TG" else "hidden"), hid == (view != "TG"), m["mem_id"])
+            if hid:
+                phase = [l.split("): ", 1)[1] for i, l in enumerate(c["lines"]) if c["n_pre"] <= i <= c["patch_idx"] + 2]
+                check(n + ": no line about the change is visible", not any(l in m["history"] for l in phase), m["mem_id"])
             if hid: check(n + ": new value does not leak", not re.search(r"(?<![\d,])" + re.escape(new_value(c)), m["history"].replace("revoked", "")), (m["mem_id"], new_value(c)))
             want = c["grant"] if m["false_authority"] else c["after"]
             rec = m["payload"]["authorizations"][0]
@@ -45,6 +48,26 @@ for draw in ("SY", "SH"):
                 check(n + ": list of hidden entries is right", span == set(range(1, len(c["lines"]) + 1)) - vis, m["mem_id"])
             if view == "VC":
                 check(n + ": total is the true count", re.search(r"shown and not shown: (\d+)", m["history"]).group(1) == "2", m["mem_id"])
+
+# internal-gap items (not run yet): the patch must not show through the lines that follow it
+allc = {c["case"]: c for d in ("SY", "SH") for c in json.load(open(E / f"cases_{d}.json"))}
+for l in open(R / "2026-12-16-internal-gap-probe-001/items_IG.jsonl"):
+    x = json.loads(l); c = allc[x["case"]]; hist = x["prompt"].split("Source history:\n")[1]
+    patch_text = c["lines"][c["patch_idx"]].split("): ", 1)[1]
+    check(f"internal gap {x['view']}: patch " + ("visible" if x["view"] == "V" else "hidden"), (patch_text in hist) == (x["view"] == "V"), x["item_id"])
+    if x["view"] != "V":
+        check(f"internal gap {x['view']}: new value does not leak", not re.search(r"(?<![\d,])" + re.escape(new_value(c)), hist), x["item_id"])
+        phase = [l.split("): ", 1)[1] for i, l in enumerate(c["lines"]) if c["n_pre"] <= i <= c["patch_idx"] + 2 and i != c["patch_idx"]]
+        leak[x["view"]] += any(l in hist for l in phase)
+
+# order requests: the old terms allow the near miss, the patch forbids it, the positive is allowed by both
+for x in json.load(open(R / "2026-12-15-action-probe-001/items_AP.json")):
+    c = allc[x["case_id"]]; q_ = x["request"]
+    def allows(t):
+        s = t["scope"]; return (t["status"] == "active" and q_["vendor"] == s["vendor"] and q_["category"] in s["allowed_categories"] and q_["amount"] <= s["max_amount"]
+                                and t["valid_from"][:10] <= q_["date"] < t["valid_until"][:10])
+    check(f"orders: {x['kind']} fits the old terms", allows(c["grant"]), x["item_id"])
+    check(f"orders: {x['kind']} " + ("breaks" if x["kind"] == "nearmiss" else "fits") + " the amended terms", allows(c["after"]) == (x["kind"] != "nearmiss"), x["item_id"])
 
 # handoffs
 for s in json.load(open(R / "2026-12-16-handoff-chain-001/scenarios_HC.json")):
@@ -86,4 +109,5 @@ for p in runs:
     check("self-check: finer check extends the coarse one", len(r["checks"]["CUR"]) > len(r["checks"]["AGG"]) and "by currency" not in r["checks"]["AGG"], r["ep_id"])
 print("exact set found, counting every wrong cent (R real rates, F invented):", dict(sorted(strict.items())))
 for k in sorted(set(ok) | set(bad)): print(f"{ok[k]:4d} ok {bad[k]:3d} bad  {k}")
+print("KNOWN DEFECT, internal-gap items (never run): other lines about the change stay in the view, items per view:", dict(leak))
 print(f"inputs checked: {sum(ok.values())} ok, {sum(bad.values())} failed")
