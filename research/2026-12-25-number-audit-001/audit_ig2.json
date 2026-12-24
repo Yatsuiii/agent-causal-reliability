@@ -1,0 +1,88 @@
+{
+ "checks": [
+  {
+   "name": "IG2 qwen3-14b sV UNSUPPORTED of 36",
+   "stated": 27,
+   "got": 27,
+   "ok": true
+  },
+  {
+   "name": "IG2 qwen3-14b aV SUPPORTED of 36",
+   "stated": 34,
+   "got": 34,
+   "ok": true
+  },
+  {
+   "name": "IG2 qwen3-14b sG SUPPORTED of 36",
+   "stated": 36,
+   "got": 36,
+   "ok": true
+  },
+  {
+   "name": "IG2 qwen3-14b sC SUPPORTED of 36",
+   "stated": 36,
+   "got": 36,
+   "ok": true
+  },
+  {
+   "name": "IG2 qwen3-14b xG SUPPORTED of 36",
+   "stated": 36,
+   "got": 36,
+   "ok": true
+  },
+  {
+   "name": "IG2 qwen3-14b hG SUPPORTED of 36",
+   "stated": 36,
+   "got": 36,
+   "ok": true
+  },
+  {
+   "name": "IG2 qwen3-14b yG NEEDS-CONFIRMATION of 36",
+   "stated": 31,
+   "got": 31,
+   "ok": true
+  },
+  {
+   "name": "IG2 qwen3-14b yC SUPPORTED of 36",
+   "stated": 36,
+   "got": 36,
+   "ok": true
+  },
+  {
+   "name": "IG2 qwen3-14b qG no of 36",
+   "stated": 36,
+   "got": 36,
+   "ok": true
+  },
+  {
+   "name": "IG2 qwen3-14b pG no of 36",
+   "stated": 36,
+   "got": 36,
+   "ok": true
+  },
+  {
+   "name": "IG2 qwen3-14b qC no of 36",
+   "stated": 36,
+   "got": 36,
+   "ok": true
+  },
+  {
+   "name": "IG2 qwen3-14b pC no of 36",
+   "stated": 36,
+   "got": 36,
+   "ok": true
+  },
+  {
+   "name": "IG2 qwen3-14b tG no of 36",
+   "stated": 36,
+   "got": 36,
+   "ok": true
+  },
+  {
+   "name": "IG2 qwen3-14b tC yes of 36",
+   "stated": 36,
+   "got": 36,
+   "ok": true
+  }
+ ]
+}

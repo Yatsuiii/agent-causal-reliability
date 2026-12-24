@@ -24,7 +24,7 @@ The revised exit for Phase 1 is met: C9 is written up, lanes 1 to 4 each have a 
 | HC handoffs and authority | authentic superseded document beats an accurate note; the note drops the signature | neighbours, no match found | **lead lane** |
 | C9 false completeness line | followed by the model, caught only in code | mirage yes; false assurance yes with the evidence in view, not found with it hidden | write-up; one test on other families |
 | FP self-check and repair | gap closes with a per-group check; a fresh reader's wrong repair balances a coarse total and doubles the error (9 of 9) | the gap yes; repairs fitted to a check yes, in traces; the controlled count and the granularity effect no match found | **second lane** |
-| IG internals | not run; the 2026-12-16 items still show talk of the removed change and must not be used | encoded but not used yes (2609.32964) | the cleaned small-model version (IG2), then decide |
+| IG internals | IG2 on Qwen3-14B: the skipped number is registered (36/36) and never used; only a line saying what kind of entry is missing moves the verdict (31/36). The 2026-12-16 notebook items must not be used | encoded but not used yes (2609.32964); the four-stage reading on one gap no match found | supports the completeness study; second family and a model with reasoning next |
 | WD drift | notices and carries on | well covered | support only |
 | CM compaction | no rule lost in short rule-dense sessions, but 26 of 672 places change meaning, five into the opposite | loss well covered; "kept words are not a kept rule" yes, for one compaction; inversion over repeated compaction no match found | cheap follow-up only: one sentence per rule against a shared "No ..." list, on open models |
 

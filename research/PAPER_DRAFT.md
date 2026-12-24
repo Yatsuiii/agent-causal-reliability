@@ -17,7 +17,7 @@ The contributions, ordered by how strong our own evidence is. The third is the o
 4. **Two bounds.** Agents that notice a change in the world often carry on when they cannot reach the right value. Under repeated compaction of short, rule-dense sessions rules are not lost, but a few change their meaning (Section 6).
 
 ## 2. Methods common to all studies
-**Models.** Muse Spark 1.3 is the main model. Muse Ember 1.1 replicates the action, handoff, drift and compaction studies and part of the others; Muse Spark 1.2 replicates the core completeness cells. All are Meta models reached through one API. Four open models, three of them from other families, were run on the first and smallest version of the completeness question (Section 3.2) and on nothing else in this paper.
+**Models.** Muse Spark 1.3 is the main model. Muse Ember 1.1 replicates the action, handoff, drift and compaction studies and part of the others; Muse Spark 1.2 replicates the core completeness cells. All are Meta models reached through one API. Four open models, three of them from other families, were run on the first and smallest version of the completeness question (Section 3.2). Qwen3-14B was run locally on one part of it (Section 3.4).
 
 **Preregistration.** Each experiment has a protocol with numeric predictions and a reading for failure, frozen by hash before the run. Outcomes are scored against the frozen thresholds and misses are listed in Section 9. Analyses marked post hoc were chosen after seeing data. We ran many experiments and do not correct for multiple comparisons, so a single small contrast in this paper should be read as a lead. The main effects do not depend on this: they are near 0 or 100 percent, or more than 40 points. Settings are in Appendix B.
 
@@ -25,7 +25,7 @@ The contributions, ordered by how strong our own evidence is. The third is the o
 
 **Statistics.** Trials that share a scenario or a seed are not independent. We therefore resample whole scenarios or seeds and report 95 percent intervals from that. The handoff study has only 6 scenarios. A bootstrap over so few groups tends to be too narrow, so those intervals understate the uncertainty.
 
-**Number check.** For this draft, 129 stated counts were recomputed from the raw runs with separate code, and all 129 were reproduced (2026-12-25-number-audit-001). A dagger (†) marks counts that rest on coding of answers by regex or by reading. Those were reproduced by rerunning the original scripts and were not coded a second time. A count can be right and still describe the wrong thing, so a second script checks the inputs: whether each view hides and shows what its cell says, whether each store line is true or false as labelled, and whether orders, faults and totals are as stated. All of these checks pass for the data in Sections 3 to 5. The same kind of check overturned one older finding (Section 9).
+**Number check.** For this draft, 143 stated counts were recomputed from the raw runs with separate code, and all 143 were reproduced (2026-12-25-number-audit-001). A dagger (†) marks counts that rest on coding of answers by regex or by reading. Those were reproduced by rerunning the original scripts and were not coded a second time. A count can be right and still describe the wrong thing, so a second script checks the inputs: whether each view hides and shows what its cell says, whether each store line is true or false as labelled, and whether orders, faults and totals are as stated. All of these checks pass for the data in Sections 3.2, 3.3, 4 and 5. The same kind of check overturned one older finding (Section 9).
 
 ## 3. Study 1: is anything missing?
 ### 3.1 Task
@@ -68,7 +68,23 @@ The controller recomputes the line from the full ledger. If a signed operation i
 
 Two costs belong next to that result. The cap is right by construction, because it reads the true ledger, so what it shows is the price. The price is that every verdict on a view with a hidden operation becomes a request, including the 18 allowed orders of the action study that would have been fine. A line that names the changed field wins part of this back (11 of 12 stale records correctly condemned, 0 of 12 correct ones).
 
-**Status.** VERIFIED on this construction for three Muse models. The mirage itself also holds for three other families on a small third-party set (PARTIALLY VERIFIED). Whether other families follow a false line is UNKNOWN.
+### 3.4 Where one open model loses the gap
+Sometimes the view itself holds a small trace: the entries are numbered and one number is skipped. We asked at which point Qwen3-14B loses that trace (preregistered; 36 cases; all ten predictions met; $0). The model does not reason here. We read the probability of each label directly after the prompt. Each case has a twin in which the later entries are renumbered, so that nothing shows.
+
+| Question | With the skipped number | Twin without it |
+|---|---|---|
+| Is the model surprised when it reads the next number? | 6.4 nats on average | 0.01 |
+| Asked whether the entry with *this* number is in the history | no, 36/36 | yes, 36/36 |
+| Asked in general whether a number is skipped, or whether the history is complete | "no" to both | "no" to both |
+| Verdict on the stale record | SUPPORTED 36/36 | SUPPORTED 36/36 |
+| ...with a line naming the entry that is missing | SUPPORTED 36/36 | |
+| ...with a line saying that the missing entry is a signed operation on this authorization | NEEDS-CONFIRMATION 31/36 | SUPPORTED 36/36 (line says none) |
+
+So the model registers the gap sharply while reading and can check a named number without error. Its general answers contradict each other and carry almost no information about the gap (AUC 0.63 over both questions). Its verdict does not move, even when the prompt names the missing entry. It moves when the line says what *kind* of entry is missing. A detector that reports "entry 25 is missing" would not have protected this model. A store that knows what entry 25 is would have, in 31 of 36 cases. This matches the difference between typed and untyped lines in Section 3.2, in another model family.
+
+Two cautions. The model passed the entry test exactly at its threshold: it rejected 27 of 36 stale records with the patch in view, and 8 of the 9 misses are changes of the end date. And the last row could be cue following, since the line contains the words "signed operation" and the authorization's number.
+
+**Status.** VERIFIED on this construction for three Muse models. The mirage and the effect of a true typed line also hold for Qwen3-14B without reasoning (one model, forced choice). The mirage itself also holds for three other families on a small third-party set (PARTIALLY VERIFIED). Whether other families follow a false line is UNKNOWN.
 
 ## 4. Study 2: is my own finished work right?
 ### 4.1 Task
@@ -232,7 +248,7 @@ Four statements in earlier versions of this work were wrong and are corrected he
 The search behind this section is described in survey-notes/survey/wide-lanes-related-work-2026-12-25.md, with the depth at which each paper was read. Several were read only to the abstract, and the field moves weekly. A further check is needed before submission.
 
 ## 11. Limitations
-- **Mostly one model family.** Apart from the EAL-Bench test of the mirage, every result comes from Meta Muse models. A notebook that repeats the core cells on two open models exists and has not been run.
+- **Mostly one model family.** Apart from the EAL-Bench test of the mirage and Section 3.4, every result comes from Meta Muse models. A notebook that repeats the core cells on two open models exists and has not been run.
 - **Our constructions.** We wrote the tasks, prompts and faults. The settings are clean compared with production logs.
 - **Few independent units.** 36 generated completeness cases from one generator, 16 seeds for the self-check, 6 scenarios for the handoffs.
 - **Offline analyses.** The controller, the coding of misses, the two handoff routes and the provenance association reuse stored outputs. They show what happened and cannot show what would happen under an intervention.
@@ -244,7 +260,7 @@ The search behind this section is described in survey-notes/survey/wide-lanes-re
 - *Handoffs.* The frozen experiment assigns the note and the decision rule by code. If a note that asserts the amendment is overridden as often as a demoted one, the writer's route is not causal. The provenance result adds a need: that experiment's asserting note says "signed", which is the best kind of note, so a ladder (bare fact, Director named, signed, record quoted) should go beside it.
 - *Self-check.* Require the agent to account for the difference before it may answer. If the affirmations simply change wording and the fault is still missed, the fix must be the check's shape and not the prompt.
 - *Other families.* If open models do not follow a false line, the central result of Section 3 describes Muse models and not language models.
-- *Internals.* Whether a model represents the gap that its verdict ignores is open. Several papers now show that models encode missing evidence and answer anyway (for example 2609.32964), so a positive probe alone would not be new. A version on small open models that measures whether a skipped entry is registered, can be reported when asked, and is used in the verdict is preregistered and running.
+- *Internals.* That models encode missing evidence and answer anyway is known (for example 2609.32964). Section 3.4 adds where a small relational trace is lost in one model. Open: whether the same holds with reasoning switched on, in other families, and whether the typed line works as evidence or as a cue.
 
 ## 13. Reproducing the numbers
 Every table can be recomputed from this repository without a model call: `python3 tools/rerun_offline.py` reruns the offline analyses, `python3 tools/verify_freezes.py` checks the frozen files, and `pytest tests` checks stated counts against raw runs. Folders: completeness 2026-11-07-eal-repair-001 and the 2026-12-12 and 2026-12-15 folders; self-check 2026-12-16-fault-propagation-001, 2026-12-17-fault-propagation-002, 2026-12-17-more-trials-001 and 2026-12-21-fp-miss-anatomy-001; handoffs 2026-12-16-handoff-chain-001, 2026-12-17-more-trials-001, 2026-12-20-handoff-demotion-001 and 2026-12-25-handoff-provenance-001; drift 2026-12-16-world-drift-001 and 2026-12-24-drift-recognition-001; compaction 2026-12-16-compaction-rules-001 and 2026-12-16-compaction-load-001; intervals 2026-12-25-number-audit-001.
