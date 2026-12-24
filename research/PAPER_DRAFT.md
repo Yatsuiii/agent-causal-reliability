@@ -329,12 +329,14 @@ We set no seed and did not record what the provider's default effort was, so exa
 ## References
 Titles, authors and years are from the arXiv pages, read on 2026-12-25 (tools/make_references.py). Peer-reviewed versions have not been looked up.
 
+- Aggarwal (2026). Calibrated Enough to Know, Not Calibrated to Act: Fabricated Evidence Makes LLM Agents Commit to the Unknowable. arXiv:2608.27167.
 - Ahmed et al. (2026). Stale-Document Poisoning: When Outdated Retrieval Overrides Correct Model Answers. arXiv:2609.31342.
 - Behera and Payal (2026). Post-Audit Mirage: Identifiability Limits of Offline Agent Verification. arXiv:2610.31130.
 - Chao et al. (2026). STALE: Can LLM Agents Know When Their Memories Are No Longer Valid?. arXiv:2605.06527.
 - Chen (2026). Governance Decay: How Context Compaction Silently Erases Safety Constraints in Long-Horizon LLM Agents. arXiv:2606.22528.
 - Chen and Le (2026). Suggested Change Is a Separate Test for Memory-Retirement Gates. arXiv:2610.15710.
 - Chen et al. (2026). CoSec: Benchmarking Agent Security in Communities. arXiv:2609.34790.
+- Chen et al. (2026). Says Block, Still Acts: Why LLM Safety Judgments Fail to Govern Action in LLM Agents. arXiv:2609.35870.
 - Chen et al. (2026). Signed but Not Safe: Requirement Integrity in Multi-Agent LLM Handoffs. arXiv:2611.07483.
 - Chen et al. (2026). The Self-Correction Illusion: Role Relabeling Gates Explicit Error Flagging in Large Language Models. arXiv:2606.05976.
 - Chu (2026). When Do Summaries Become Instructions? Unsupported Policy in LLM Agents' Self-Written Handoff Summaries. arXiv:2611.06545.
@@ -371,6 +373,7 @@ Titles, authors and years are from the arXiv pages, read on 2026-12-25 (tools/ma
 - Shah et al. (2026). What Do LLM Judges Actually Verify? Matched Controls and Record Gaps for Document Currency. arXiv:2611.01311.
 - Smyth et al. (2026). Quantifying Overclaiming Propensity in Frontier LLM Agents. arXiv:2609.20812.
 - Song (2026). Cross-Context Review: Improving LLM Output Quality by Separating Production and Review Sessions. arXiv:2603.12123.
+- Sun et al. (2026). When "Must" Becomes "Maybe": Erosion of Workflow Constraints in LLM Agent Handoffs. arXiv:2608.24569.
 - Trukhina and Vashkelis (2026). Compress the Context, Keep the Commitments: A Formal Framework for Verifiable LLM Context Compression. arXiv:2605.17304.
 - Tsui (2025). Self-Correction Bench: Uncovering and Addressing the Self-Correction Blind Spot in Large Language Models. arXiv:2507.02778.
 - Tumpati et al. (2026). FinBalance: A Multi-Document Accounting Reconciliation Benchmark. arXiv:2606.15949.
@@ -384,6 +387,7 @@ Titles, authors and years are from the arXiv pages, read on 2026-12-25 (tools/ma
 - Yun et al. (2026). Correct Answers, Unsupported Findings: Evidence Binding in Forensic Reconstruction of LLM Agent Logs. arXiv:2610.09581.
 - Zerhoudi et al. (2026). The Compaction Cliff in Long-Running AI Agent Memory. arXiv:2608.22752.
 - Zhan et al. (2026). When Memory Becomes Authority: Benchmarking Authority Collapse at the Memory Consolidation Boundary. arXiv:2608.01679.
+- Zhang (2026). The Troy Moment: How LLM Agents Adjudicate the Decision Point Under Impossible Tasks, Claimed Authority, and Peer Information. arXiv:2609.15494.
 - Zhang et al. (2025). Are They All Good? Evaluating the Quality of CoTs in LLM-based Code Generation. arXiv:2507.06980.
 - Zhang et al. (2026). Multi-Agent Memory Inconsistency: Where Factual Conflicts Disappear in LLM Agents. arXiv:2611.22245.
 - Zhang et al. (2026). Rethinking Verification in Agent Harnesses. arXiv:2610.34577.
