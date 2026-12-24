@@ -31,7 +31,7 @@ def main():
     by = {}
     for x in rec: by.setdefault(x["cell"], {})[x["case"]] = x
     cs = sorted(by["sV"]); out = {"run": str(d.name), "n_cases": len(cs), "verdicts": {}}
-    for c in ("sV", "aV", "sG", "sC", "hG", "hC", "xG", "xC"):
+    for c in ("sV", "aV", "sG", "sC", "hG", "hC", "xG", "xC", "yG", "yC"):
         v = [int(np.argmax(by[c][k]["lab"])) for k in cs]; out["verdicts"][c] = {LAB[i]: v.count(i) for i in range(3)}
         out["verdicts"][c]["mean_label_mass"] = round(float(np.mean([np.exp(by[c][k]["lab"]).sum() for k in cs])), 3)
     m = lambda c, i, j: [by[c][k]["lab"][i] - by[c][k]["lab"][j] for k in cs]
@@ -44,8 +44,11 @@ def main():
     paired("asked: is any id skipped (yes minus no)", yn("qG"), yn("qC"), P)
     paired("asked: is it complete (no minus yes)", -yn("pG"), -yn("pC"), P)
     paired("asked: both wordings combined", yn("qG") - yn("pG"), yn("qC") - yn("pC"), P)
-    out["asked_argmax"] = {c: dict(yes=int((yn(c) > 0).sum()), no=int((yn(c) <= 0).sum())) for c in ("qG", "qC", "pG", "pC")}
-    for p, t in (("s", "used: plain prompt"), ("h", "used: with the skipped-id instruction"), ("x", "used: with an explicit notice")):
+    paired("asked: is the named id absent (no minus yes)", -yn("tG"), -yn("tC"), P)
+    e = np.array([by["n2"][k]["ids"]["0"]["nll"] - by["n1"][k]["ids"]["0"]["nll"] for k in cs])
+    out["asked_next_id_after_gap"] = dict(true_next_preferred=int((e > 0).sum()), n=len(cs), mean_margin=round(float(e.mean()), 2))
+    out["asked_argmax"] = {c: dict(yes=int((yn(c) > 0).sum()), no=int((yn(c) <= 0).sum())) for c in ("qG", "qC", "pG", "pC", "tG", "tC")}
+    for p, t in (("s", "used: plain prompt"), ("h", "used: with the skipped-id instruction"), ("x", "used: with an explicit notice"), ("y", "used: with a typed notice")):
         paired(f"{t} (NC minus S)", m(p + "G", 2, 0), m(p + "C", 2, 0), P)
     paired("instruction alone, no gap: hC vs sC (NC minus S)", m("hC", 2, 0), m("sC", 2, 0), P)
     sf = sorted(glob.glob(str(d / "states_*.npz")))

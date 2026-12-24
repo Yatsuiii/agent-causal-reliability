@@ -19,3 +19,5 @@ I expect 3B to fail the gate. O4 is the prediction I am least sure of.
 Failure readings: gate failing everywhere = one-token decisions by small models are the wrong instrument for this lane. O1 failing = wording does not carry the effect in these models. O2 failing = overriding a clear note is a Meta-model behaviour or needs reasoning. O4 failing = a prompt rule is not enough, the check belongs in code. O6 failing = the rule must not be recommended. Thresholds are not moved.
 Seen before writing: all of HC, MT, HD and the HC2 package; no open model has seen any of these items.
 Limits: my constructions; one template per framing; one-token readout; four models from two families.
+
+Amendment before any scored run (2026-12-25): the folder was renamed from -001 to -002 because another lane used the same name, and ho_run.py now reuses shared prompt prefixes (share_prefixes, same prompts and readout, about 40 percent less computation). A first Qwen2.5-3B run with the old code was stopped unread. Hashes re-frozen.

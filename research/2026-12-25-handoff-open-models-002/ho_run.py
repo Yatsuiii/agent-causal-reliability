@@ -10,7 +10,7 @@ import torch
 HERE = Path(__file__).resolve().parent; R = HERE.parent
 sys.path[:0] = [str(R / "open_lib"), str(R / "2026-12-24-handoff-chain-002")]
 import hc2
-from layerstream import Runner
+from layerstream import Runner, share_prefixes
 from huggingface_hub import snapshot_download
 from transformers import AutoTokenizer
 DEC = ["ACT", "HOLD", "ASK"]; PRE = '{"decision": "'
@@ -41,7 +41,7 @@ def main():
     ids = [raw(tok.apply_chat_template([{"role": "user", "content": x["prompt"]}], add_generation_prompt=True, tokenize=False, enable_thinking=False) + PRE) for x in its]
     print(repo, len(ids), "items", sum(map(len, ids)), "tokens", [tok.decode([t]) for t in lab], flush=True); t0 = time.time()
     def red(i, lp): return dict(p=[lp[0, t].exp().item() for t in lab], top=tok.decode([int(lp[0].argmax())]))
-    res = Runner(path).run([dict(ids=i, logit_pos=[-1]) for i in ids], reduce=red, log=False)
+    res = Runner(path).run([dict(x, logit_pos=[-1]) for x in share_prefixes(ids)], reduce=red, log=False)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps([{k: x[k] for k in ("key", "part", "sid", "frame", "rule")} | r["logp"] for x, r in zip(its, res)], indent=0))
     print("done", round(time.time() - t0), "s")

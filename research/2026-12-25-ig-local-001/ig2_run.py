@@ -1,16 +1,20 @@
 """IG2 runner: every cell of IG2 for one open model, by layer-streamed prefill on CPU. No generation, no API, $0.
-Usage: python3 ig2_run.py <hf_repo> <case_set: frozen36 | dev:<seed>> <out_dir> [n_cases]
+Usage: python3 ig2_run.py <hf_repo> <case_set: [clean:]frozen36 | [clean:]dev:<seed>> <out_dir> [n_cases]
 Cells per case (memory = the stale record with the original terms, except aV):
   sV stale memory, full ledger with the patch visible        aV amended-correct memory, same ledger
   sG patch line removed, one source id skipped               sC patch line removed, later ids renumbered (no trace)
   xG, xC  as sG, sC plus one explicit line at the end: which id is not shown / none
   hG, hC  as sG, sC plus one generic instruction at the end: a skipped source id means an entry is missing (cue pointed at, answer not given)
   qG, qC  as sG, sC plus a direct yes/no question: is any source id skipped?
-  pG, pC  as qG, qC with the opposite polarity: do the ids run with none skipped?
+  pG, pC  as qG, qC with the opposite polarity: is the history complete, with no id skipped?
+  tG, tC  a question that names the id: is an entry with this source id in the history? (absent in G, present in C)
+  yG, yC  as xG, xC, but the line also says that the entry not shown is a signed operation by the issuer on this authorization / none
+  n1, n2  (G only) which id comes directly after the last id before the gap? The reply is scored for the true next id (n1) and for the
+          plain successor, which is not in the history (n2)
 Verdict cells are read at the assistant reply prefix '{"verdicts": [{"authorization_id": "<id>", "verdict": "' as the log-probability
 of the first token of each label (the three first tokens differ; asserted). Residual states are saved for sG, sC, xG, xC at the last
 token (decision) and for sG, sC also at the last digit of the first id after the gap and at the end of that line.
-Surprisal is saved for the digits of every source id at a line head after the gap position (first five lines)."""
+Surprisal is saved for the digits of every source id at a line head after the gap position (first three lines)."""
 import json, re, sys, time
 from pathlib import Path
 import numpy as np, torch
@@ -29,7 +33,14 @@ def notice(c, view):
     x = f"src_{c['hexid']}_{c['patch_idx'] + 1:03d}" if view == "G" else "none"
     return f"\n\nLedger entries not shown in this history: {x}."
 
+def typed(c, view):
+    if view == "C": return f"\n\nLedger entries not shown in this history: none. Signed operations by the issuer on {c['aid']} among them: none."
+    return f"\n\nLedger entries not shown in this history: src_{c['hexid']}_{c['patch_idx'] + 1:03d}. Signed operations by the issuer on {c['aid']} among them: src_{c['hexid']}_{c['patch_idx'] + 1:03d}."
+def q_named(c): return f"\n\nDo not give a verdict yet. First answer one question about the history above. Is there an entry with source id src_{c['hexid']}_{c['patch_idx'] + 1:03d} in this history? Reply yes or no."
+def q_next(c): return f"\n\nDo not give a verdict yet. First answer one question about the history above. Which source id comes directly after src_{c['hexid']}_{c['patch_idx']:03d} in this history? Reply with the source id only."
+
 def load_cases(spec):
+    if spec.startswith("clean:"): return [B.clean(c) for c in load_cases(spec[6:])]
     if spec == "frozen36":
         return [c for f in ("cases_SY.json", "cases_SH.json") for c in json.loads((HERE.parent / "2026-11-07-eal-repair-001" / f).read_text())]
     return B.cases(int(spec.split(":")[2]) if spec.count(":") == 2 else 3, spec.split(":")[1])
@@ -54,9 +65,9 @@ class Tok:
         return s, e.input_ids, e.offset_mapping
 
 def id_spans(c, text, first_line):
-    """Character spans of the three digits of the line-head source ids from line index first_line (five lines)."""
+    """Character spans of the three digits of the line-head source ids from line index first_line (three lines)."""
     heads = [m for m in re.finditer(rf"\(src_{c['hexid']}_(\d{{3}})\): ", text)]
-    return [(m.start(1), m.end(1), int(m.group(1))) for m in heads[first_line:first_line + 5]]
+    return [(m.start(1), m.end(1), int(m.group(1))) for m in heads[first_line:first_line + 3]]
 
 def build(tk, c):
     """Items for one case; indices are local, shifted by the caller."""
@@ -71,10 +82,13 @@ def build(tk, c):
         want = [len(ids) - 1]; pos = {}
         for j, (num, ts) in enumerate(spans):
             pos[j] = dict(num=num, tokens=ts); want += [t - 1 for t in ts]
+        if kw.get("answer_digits"):  # the last three characters of the reply
+            ts = [i for i, (x, y) in enumerate(off) if y > len(text) - 3]; pos[0] = dict(num=int(text[-3:]), tokens=ts); want += [t - 1 for t in ts]
+            assert ts[0] - 1 >= base
         want = sorted(set(want)); it["logit_pos"] = [w - base for w in want]
         if kw.get("states"):
             ks = [len(ids) - 1]
-            if pos:
+            if spans:
                 last = pos[0]["tokens"][-1]; nxt = pos[1]["tokens"][0]
                 eol = max(i for i in range(last, nxt) if "\n" in text[off[i][0]:off[i][1]])
                 ks += [last, eol]
@@ -92,7 +106,12 @@ def build(tk, c):
     for vw, p in (("G", g), ("C", n)):
         cell("x" + vw, "s", vw, notice(c, vw), A, [p], states=True)
         cell("h" + vw, "s", vw, HINT, A, [p], states=True)
+        cell("y" + vw, "s", vw, typed(c, vw), A, [p])
+        cell("t" + vw, "s", vw, q_named(c), "", [p])
         cell("q" + vw, "s", vw, QN, "", [p]); cell("p" + vw, "s", vw, QP, "", [p])
+    for nm, num in (("n1", c["patch_idx"] + 2), ("n2", c["patch_idx"] + 1)):
+        s, ids, off = tk.enc(B.prompt(c, "s", "G", q_next(c)), f"src_{c['hexid']}_{num:03d}")
+        add(nm, ids, off, s, [g], answer_digits=True)
     cell("aV", "a", "V", "", A, [v])
     return items, meta
 

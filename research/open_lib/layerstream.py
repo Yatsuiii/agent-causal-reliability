@@ -100,3 +100,17 @@ class Runner:
                 r["logp"] = reduce(i, lp) if reduce else lp.numpy()
             res.append(r)
         return res
+
+def share_prefixes(ids_list, min_share=64):
+    """Items for a list of token-id lists, in which each sequence reuses the earlier sequence with the longest common prefix."""
+    out = []
+    for i, x in enumerate(ids_list):
+        best, par = 0, None
+        for j in range(i):
+            y = ids_list[j]; k = 0; m = min(len(x) - 1, len(y))
+            if m <= best or x[:best + 1] != y[:best + 1]: continue
+            while k < m and x[k] == y[k]: k += 1
+            if k > best: best, par = k, j
+        if par is not None and best >= min_share: out.append({"ids": x[best:], "prefix": (par, best)})
+        else: out.append({"ids": x})
+    return out

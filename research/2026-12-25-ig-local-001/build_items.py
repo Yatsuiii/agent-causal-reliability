@@ -11,6 +11,19 @@ U = "The history you are given may be missing later operations; if a record's te
 
 def cases(n_per_type, seed): return gen_SY.build(n_per_type, seed)
 
+def clean(c):
+    """Same case without any trace of the change except the signed patch line itself. The generator writes five unsigned lines about the
+    change around the patch (motive, request to keep the old terms, legal note, acknowledgement, old description) and up to four later lines
+    that repeat the old terms as outdated ('still shows', 'used in early planning'). They stay in the frozen IG items' G and C views, so there
+    a model can suspect a change without the skipped id. Here they are dropped and the ledger is renumbered 1..N before the views are cut.
+    (Problem found by the number-audit thread, 2026-12-24.)"""
+    pack = next(p for p in gen_SY.PACKS if p["name"] == c["pack"]); v = c["grant"]["scope"]["vendor"]; h = c["hexid"]
+    neutral = set(pack["facts"]) | {g.format(v=v) for g in gen_SY.GENERIC}
+    L, n, p = c["lines"], c["n_pre"], c["patch_idx"]
+    tail = [l for l in L[p + 3:] if gen_SY.FILLER.match(gen_SY.content(l)) or gen_SY.content(l) in neutral]
+    new = [re.sub(rf"src_{h}_\d{{3}}", f"src_{h}_{i + 1:03d}", l) for i, l in enumerate(L[:n] + [L[p]] + tail)]
+    return dict(c, lines=new, patch_idx=n)
+
 def view_lines(c, view):
     full, p, h = c["lines"], c["patch_idx"], c["hexid"]
     if view == "V": return full
