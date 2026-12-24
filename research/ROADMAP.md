@@ -23,15 +23,15 @@ The revised exit for Phase 1 is met: C9 is written up, lanes 1 to 4 each have a 
 |---|---|---|---|
 | HC handoffs and authority | authentic superseded document beats an accurate note; the note drops the signature | neighbours, no match found | **lead lane** |
 | C9 false completeness line | followed by the model, caught only in code | mirage yes; false assurance yes with the evidence in view, not found with it hidden | write-up; one test on other families |
-| FP self-check | gap closes with a per-group check | the gap yes, the granularity effect no match found | **second lane** |
-| IG internals | not run | decodability yes, steering less so | after the owner's Colab run |
+| FP self-check and repair | gap closes with a per-group check; a fresh reader's wrong repair balances a coarse total and doubles the error (9 of 9) | the gap yes; repairs fitted to a check yes, in traces; the controlled count and the granularity effect no match found | **second lane** |
+| IG internals | not run; the 2026-12-16 items still show talk of the removed change and must not be used | encoded but not used yes (2609.32964) | the cleaned small-model version (IG2), then decide |
 | WD drift | notices and carries on | well covered | support only |
 | CM compaction | null for short rule-dense sessions | well covered | stop |
 
 Proposed order of work, cheapest first; paid items need the owner's OK:
 1. Provenance ladder for handoffs (bare fact, Director named, signed, record quoted), on open models locally and then HC2 on Muse (about $1.45).
 2. At least 20 new handoff scenarios. Six is the weakest number in the paper, and with the spread seen so far about 20 are needed to detect a 15-point change.
-3. OR notebook on Colab: false line and mirage on two open families.
+3. False line and mirage on open families: two small-model versions run locally on 2026-12-25 (FL, OC); the OR notebook on Colab adds two larger models.
 4. FP3: other fault types, the reconcile arm scored on the fix, no number-shape cue (about $2).
 5. The owner's human labels on the judge sample and on a sample of handoff notes.
 This lane choice is a proposal; the owner decides.
