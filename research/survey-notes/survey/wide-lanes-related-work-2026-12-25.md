@@ -103,3 +103,10 @@ Four searches (superseded signed document against an unsigned message; aggregate
 - **LLM Agent Authorization Across Context Compaction** (2611.32194, now L1p-partial: abstract to section III, limitations). A tight bound: a text-only authorizer separates a forged record from its legitimate twin no better than the texts are distinguishable. Supports our recommendation to compute standing in code, and says that a model reading "signed" in a note cannot do better.
 - **Context Is a Pipeline, Not a Window** (2610.36114, L1p-partial: abstract, section V, threats). One deployed agent: 3,827 of 11,189 tool results cut before the model saw them, with no notice. Motivates C9's hidden entries. One harness, one domain.
 - **CoSec** (2609.34790, L1p-partial: abstract, section 4.6). After a change of membership or role, 19.4 percent of classified failures are permissions kept after withdrawal and 25.2 percent confuse where content came from. No relayed notice of the change.
+
+## Fifth pass: is "a finer check helps" already known? (2026-12-25, about 01:50 IST)
+Yes, for repair in general. This was missing from the draft and narrows C10.
+- **FeedbackEval** (2504.06939, L1p-partial: abstract, feedback types, results on types). Five models, three code sets, six feedback types. Repair success: mixed 63.6, expert model 62.9, failing tests 57.9, a fixed "the code is wrong" message 53.1, compiler 49.2, ordinary model advice 48.8 percent. So specific external feedback helps by some points, and unspecific model advice does not.
+- **Are They All Good? Quality of CoTs** (2507.06980, L1p-partial: abstract, finding 5). Repair of faulty reasoning improves with the level of detail of the feedback; absolute gains small.
+- **Is Self-Repair a Silver Bullet** (2306.09896, L0+). Gains are modest; the bottleneck is the feedback a model gives on its own code.
+- What stays ours: the interaction. The gap between author and fresh reader is 42 and 48 points with one total and 2 and 6 with one total per currency. Three searches found no paper that crosses the two (weak negative).
