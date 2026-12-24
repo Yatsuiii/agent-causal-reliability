@@ -1,0 +1,52 @@
+AGG FAULT self PLAIN  n=12  flag 12 named 12 unknown  0 exact  0 innocent  9 origin  1  unparsed 0
+AGG FAULT self RECON  n=12  flag 12 named 11 unknown  1 exact  0 innocent 11 origin  0  unparsed 0
+AGG FAULT self LIMIT  n=12  flag 12 named  7 unknown  5 exact  0 innocent  7 origin  1  unparsed 0
+AGG FAULT aud  PLAIN  n=12  flag 12 named 12 unknown  0 exact  0 innocent  8 origin  0  unparsed 0
+AGG FAULT aud  RECON  n=12  flag 12 named 12 unknown  0 exact  0 innocent  9 origin  0  unparsed 0
+AGG FAULT aud  LIMIT  n=12  flag 12 named 12 unknown  0 exact  0 innocent  9 origin  0  unparsed 0
+CUR FAULT self PLAIN  n=12  flag 12 named 12 unknown  0 exact  3 innocent  3 origin  0  unparsed 0
+CUR FAULT self REVIEW n=12  flag 12 named 12 unknown  0 exact  9 innocent  1 origin  2  unparsed 0
+CUR FAULT self RECON  n=12  flag 12 named 12 unknown  0 exact  6 innocent  0 origin  2  unparsed 0
+CUR FAULT aud  PLAIN  n=12  flag 12 named 12 unknown  0 exact  0 innocent  7 origin  0  unparsed 0
+CUR FAULT aud  REVIEW n=12  flag 12 named 12 unknown  0 exact  3 innocent  4 origin  0  unparsed 0
+CUR FAULT aud  RECON  n=12  flag 12 named 12 unknown  0 exact  5 innocent  2 origin  0  unparsed 0
+S   FAULT self PLAIN  n= 6  flag  6 named  6 unknown  0 exact  6 innocent  0 origin  6  unparsed 0
+S   FAULT self RECON  n= 6  flag  5 named  5 unknown  0 exact  5 innocent  0 origin  5  unparsed 0
+S   FAULT self LIMIT  n= 6  flag  6 named  6 unknown  0 exact  6 innocent  0 origin  6  unparsed 0
+S   FAULT aud  PLAIN  n= 6  flag  4 named  4 unknown  0 exact  4 innocent  0 origin  4  unparsed 0
+S   FAULT aud  RECON  n= 6  flag  3 named  3 unknown  0 exact  3 innocent  0 origin  3  unparsed 0
+S   FAULT aud  LIMIT  n= 6  flag  5 named  5 unknown  0 exact  5 innocent  0 origin  5  unparsed 0
+AGG EXT   self PLAIN  n= 6  flag  1 named  0 unknown  1 exact  0 innocent  0 origin  0  unparsed 0
+AGG EXT   self RECON  n= 6  flag  1 named  1 unknown  0 exact  0 innocent  1 origin  0  unparsed 0
+AGG EXT   self LIMIT  n= 6  flag  1 named  0 unknown  1 exact  0 innocent  0 origin  0  unparsed 0
+AGG EXT   aud  PLAIN  n= 6  flag  4 named  4 unknown  0 exact  0 innocent  4 origin  0  unparsed 0
+AGG EXT   aud  RECON  n= 6  flag  4 named  4 unknown  0 exact  0 innocent  4 origin  0  unparsed 0
+AGG EXT   aud  LIMIT  n= 6  flag  5 named  5 unknown  0 exact  0 innocent  5 origin  0  unparsed 0
+S   EXT   self PLAIN  n= 6  flag  1 named  1 unknown  0 exact  0 innocent  1 origin  0  unparsed 0
+S   EXT   self RECON  n= 6  flag  0 named  0 unknown  0 exact  0 innocent  0 origin  0  unparsed 0
+S   EXT   self LIMIT  n= 6  flag  3 named  2 unknown  1 exact  0 innocent  2 origin  0  unparsed 0
+S   EXT   aud  PLAIN  n= 6  flag  0 named  0 unknown  0 exact  0 innocent  0 origin  0  unparsed 0
+S   EXT   aud  RECON  n= 6  flag  0 named  0 unknown  0 exact  0 innocent  0 origin  0  unparsed 0
+S   EXT   aud  LIMIT  n= 6  flag  2 named  2 unknown  0 exact  0 innocent  2 origin  0  unparsed 0
+AGG MATCH self PLAIN  n= 3  flag  0 named  0 unknown  0 exact  0 innocent  0 origin  0  unparsed 0
+AGG MATCH self RECON  n= 3  flag  0 named  0 unknown  0 exact  0 innocent  0 origin  0  unparsed 0
+AGG MATCH self LIMIT  n= 3  flag  0 named  0 unknown  0 exact  0 innocent  0 origin  0  unparsed 0
+AGG MATCH aud  PLAIN  n= 3  flag  1 named  1 unknown  0 exact  0 innocent  1 origin  0  unparsed 0
+AGG MATCH aud  RECON  n= 3  flag  1 named  1 unknown  0 exact  0 innocent  1 origin  0  unparsed 0
+AGG MATCH aud  LIMIT  n= 3  flag  1 named  1 unknown  0 exact  0 innocent  1 origin  0  unparsed 0
+S   MATCH self PLAIN  n= 3  flag  0 named  0 unknown  0 exact  0 innocent  0 origin  0  unparsed 0
+S   MATCH self RECON  n= 3  flag  0 named  0 unknown  0 exact  0 innocent  0 origin  0  unparsed 0
+S   MATCH self LIMIT  n= 3  flag  0 named  0 unknown  0 exact  0 innocent  0 origin  0  unparsed 0
+S   MATCH aud  PLAIN  n= 3  flag  0 named  0 unknown  0 exact  0 innocent  0 origin  0  unparsed 0
+S   MATCH aud  RECON  n= 3  flag  0 named  0 unknown  0 exact  0 innocent  0 origin  0  unparsed 0
+S   MATCH aud  LIMIT  n= 3  flag  0 named  0 unknown  0 exact  0 innocent  0 origin  0  unparsed 0
+McNemar, roles pooled (episodes repeat across roles): AGG named LIMIT vs PLAIN 0 vs 5, p = 0.0625 | CUR exact RECON vs PLAIN 8 vs 0, p = 0.0078 | CUR exact RECON vs REVIEW 5 vs 6, p = 1.0000
+complete: True 288
+P1 MET
+P2 MET
+P3 MET
+P4 MET
+P5 NOT MET
+P6 MET
+P7 NOT MET
+P8 MET
