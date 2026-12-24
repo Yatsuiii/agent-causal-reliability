@@ -17,6 +17,11 @@ OTHER = """Not on arXiv, or found by title only:
 - Zhou et al. Trust Cascade through Provenance Erasure. EMNLP 2026.
 """
 
+# As stated in the comments or journal field of the arXiv page on 2026-12-25.
+VENUE = {"2306.09896": "ICLR 2024", "2507.02778": "COLM 2026", "2602.02416": "ICML 2026", "2604.22193": "Findings of ACL 2026",
+         "2608.01679": "AAAI 2027", "2608.21409": "ACL 2026", "2608.22752": "CIKM 2026", "2609.32964": "NeurIPS 2026",
+         "2610.31130": "NeurIPS 2026 workshop", "2611.38579": "EACL 2027", "2612.28658": "ICLR 2027"}
+
 
 def meta(page):
     text = page.read_text(errors="ignore")
@@ -36,11 +41,12 @@ def main(folder):
         title, authors, year = meta(folder / i)
         last = [a.split(",")[0] for a in authors]
         who = last[0] if len(last) == 1 else " and ".join(last) if len(last) == 2 else f"{last[0]} et al."
-        lines.append((who.lower(), f"- {who} ({year}). {title}. arXiv:{i}."))
+        lines.append((who.lower(), f"- {who} ({year}). {title}. {VENUE[i] + ', ' if i in VENUE else ''}arXiv:{i}."))
         bib.append(f"@misc{{arxiv{i.replace('.', '_')},\n  title = {{{{{title}}}}},\n  author = {{{' and '.join(authors)}}},\n"
-                   f"  year = {{{year}}},\n  eprint = {{{i}}},\n  archivePrefix = {{arXiv}}\n}}\n")
+                   f"  year = {{{year}}},\n"
+                   + (f"  note = {{{VENUE[i]}}},\n" if i in VENUE else "") + f"  eprint = {{{i}}},\n  archivePrefix = {{arXiv}}\n}}\n")
     (ROOT / "research/references.bib").write_text("\n".join(bib))
-    note = "Titles, authors and years are from the arXiv pages, read on 2026-12-25 (tools/make_references.py). Peer-reviewed versions have not been looked up.\n"
+    note = "Titles, authors and years are from the arXiv pages, read on 2026-12-25 (tools/make_references.py). Venues are those that the arXiv page states; papers without one may still have been published.\n"
     DRAFT.write_text(body + "\n" + HEAD + note + "\n" + "\n".join(x for _, x in sorted(lines)) + "\n\n" + OTHER)
     print(len(ids), "references")
 

@@ -292,7 +292,7 @@ The search behind this section is described in survey-notes/survey/wide-lanes-re
 - *Internals.* That models encode missing evidence and answer anyway is known (for example 2609.32964). Section 3.4 adds where a small relational trace is lost in one model. Open: whether the same holds with reasoning switched on, in other families, and whether the typed line works as evidence or as a cue.
 
 ## 13. Reproducing the numbers
-Every table can be recomputed from this repository without a model call: `python3 tools/rerun_offline.py` reruns the offline analyses, `python3 tools/verify_freezes.py` checks the frozen files, and `pytest tests` checks stated counts against raw runs. Folders: completeness 2026-11-07-eal-repair-001 and the 2026-12-12 and 2026-12-15 folders; self-check 2026-12-16-fault-propagation-001, 2026-12-17-fault-propagation-002, 2026-12-17-more-trials-001 and 2026-12-21-fp-miss-anatomy-001; handoffs 2026-12-16-handoff-chain-001, 2026-12-17-more-trials-001, 2026-12-20-handoff-demotion-001 and 2026-12-25-handoff-provenance-001; drift 2026-12-16-world-drift-001 and 2026-12-24-drift-recognition-001; compaction 2026-12-16-compaction-rules-001 and 2026-12-16-compaction-load-001; intervals 2026-12-25-number-audit-001.
+Every table can be recomputed from this repository without a model call: `python3 tools/rerun_offline.py` reruns the offline analyses, `python3 tools/verify_freezes.py` checks the frozen files, and `pytest tests` checks stated counts against raw runs. Folders: completeness 2026-11-07-eal-repair-001 and the 2026-12-12 and 2026-12-15 folders; self-check 2026-12-16-fault-propagation-001, 2026-12-17-fault-propagation-002, 2026-12-17-more-trials-001 and 2026-12-21-fp-miss-anatomy-001; handoffs 2026-12-16-handoff-chain-001, 2026-12-17-more-trials-001, 2026-12-20-handoff-demotion-001 and 2026-12-25-handoff-provenance-001; drift 2026-12-16-world-drift-001, 2026-12-24-drift-recognition-001 and 2026-12-25-drift-probe-001; compaction 2026-12-16-compaction-rules-001, 2026-12-16-compaction-load-001 and 2026-12-25-compaction-text-audit-001; repairs that balance 2026-12-25-repair-gate-001; note gate 2026-12-25-asymmetric-gate-001; open models 2026-12-25-ig-local-001 and 2026-12-25-handoff-open-models-001 and -002; intervals 2026-12-25-number-audit-001.
 
 ## Appendix A. Key prompt texts
 Quoted from the harnesses, shortened only where marked.
@@ -323,15 +323,18 @@ Quoted from the harnesses, shortened only where marked.
 | Self-check | Spark 1.3; Ember 1.1 in the first version | 0.7 | low; one arm at high | 1 |
 | Handoffs | Spark 1.3, Ember 1.1 | 0.7 | low | 10 chains per scenario |
 | Drift, compaction | Spark 1.3, Ember 1.1 | 0.7 | low | 1 to 2 |
+| Skipped entry (3.4); same notes, second reader (5.4) | Qwen3-14B, full weights run layer by layer | label probabilities read directly | none | exact |
+| Assigned notes (5.4) | Qwen3.5-9B (Q4_0), Gemma 4 26B-A4B (UD-Q3_K_M) | label probabilities read directly | none | exact |
+| Controlled drift probe (6) | Qwen3.5-9B (Q4_0) | 0 | none | 1 |
 
 We set no seed and did not record what the provider's default effort was, so exact outputs cannot be regenerated. The stored ones can be scored again.
 
 ## References
-Titles, authors and years are from the arXiv pages, read on 2026-12-25 (tools/make_references.py). Peer-reviewed versions have not been looked up.
+Titles, authors and years are from the arXiv pages, read on 2026-12-25 (tools/make_references.py). Venues are those that the arXiv page states; papers without one may still have been published.
 
 - Aggarwal (2026). Calibrated Enough to Know, Not Calibrated to Act: Fabricated Evidence Makes LLM Agents Commit to the Unknowable. arXiv:2608.27167.
 - Ahmed et al. (2026). Stale-Document Poisoning: When Outdated Retrieval Overrides Correct Model Answers. arXiv:2609.31342.
-- Behera and Payal (2026). Post-Audit Mirage: Identifiability Limits of Offline Agent Verification. arXiv:2610.31130.
+- Behera and Payal (2026). Post-Audit Mirage: Identifiability Limits of Offline Agent Verification. NeurIPS 2026 workshop, arXiv:2610.31130.
 - Chao et al. (2026). STALE: Can LLM Agents Know When Their Memories Are No Longer Valid?. arXiv:2605.06527.
 - Chen (2026). Governance Decay: How Context Compaction Silently Erases Safety Constraints in Long-Horizon LLM Agents. arXiv:2606.22528.
 - Chen and Le (2026). Suggested Change Is a Separate Test for Memory-Retirement Gates. arXiv:2610.15710.
@@ -348,25 +351,25 @@ Titles, authors and years are from the arXiv pages, read on 2026-12-25 (tools/ma
 - Gao and Yuan (2026). When Small Tool-Using Agents Flag a Corrupted Result Yet Act On It:A Knowledge--Action Gap on Tabular and SQL Tools. arXiv:2612.04866.
 - Ghosh (2026). PCM: A Proof-Carrying Message Protocol for Verifiable Multi-Agent Communication. arXiv:2610.39109.
 - Hu (2026). Silence Is Endorsement: Verification-Status Laundering in LLM Agent Pipelines. arXiv:2609.20211.
-- Jiao et al. (2026). LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents. arXiv:2611.38579.
+- Jiao et al. (2026). LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents. EACL 2027, arXiv:2611.38579.
 - Khullar et al. (2026). Self-Attribution Bias: When AI Monitors Go Easy on Themselves. arXiv:2603.04582.
 - Kwartler et al. (2026). AI Guardrail Survival under Single-Cycle Agentic Self-Summarization. arXiv:2608.11392.
 - Li (2025). Decomposing LLM Self-Correction: The Accuracy-Correction Paradox and Error Depth Hypothesis. arXiv:2601.00828.
-- Li et al. (2026). Agents Recognize Source Inconsistency but Rarely Act on It: Decision-Time Mediation for Grounded Resolution. arXiv:2612.28658.
-- Li et al. (2026). How Large Language Models Balance Internal Knowledge with User and Document Assertions. arXiv:2604.22193.
+- Li et al. (2026). Agents Recognize Source Inconsistency but Rarely Act on It: Decision-Time Mediation for Grounded Resolution. ICLR 2027, arXiv:2612.28658.
+- Li et al. (2026). How Large Language Models Balance Internal Knowledge with User and Document Assertions. Findings of ACL 2026, arXiv:2604.22193.
 - Liu and Gao (2026). Trusting the Tool: Asymmetric Deference of LLM Vulnerability Auditors to Static-Analysis Evidence. arXiv:2610.32876.
 - Liu et al. (2026). What the Model Cannot See: Name-Based Trust Lets Unverifiable Sanitizers Silence True Alerts in LLM-Based Static-Analysis Triage. arXiv:2612.00086.
 - Millstone et al. (2026). If Agents Were Angels, No Governance Would Be Necessary: Out-of-Band Policy Enforcement at a Trusted Tool Boundary. arXiv:2608.27646.
 - Min et al. (2026). When Absence Is Evidence: Evaluating Completeness-Sensitive Negative Reasoning in Large Language Models. arXiv:2608.04591.
-- Molfetta et al. (2026). Sycophants in the Courtroom: Are LLMs Fragile to Juridical Authority and Evolving Legal Standards?. arXiv:2608.21409.
+- Molfetta et al. (2026). Sycophants in the Courtroom: Are LLMs Fragile to Juridical Authority and Evolving Legal Standards?. ACL 2026, arXiv:2608.21409.
 - Nakayashiki (2026). When Stale Constraints Go Unchecked: Budgeted Verification Failures in Inherited Agent Memory. arXiv:2608.25553.
-- Nguyen et al. (2026). The Commit-Abstain Circuit: Why Language Models Hallucinate Instead of Abstaining. arXiv:2609.32964.
+- Nguyen et al. (2026). The Commit-Abstain Circuit: Why Language Models Hallucinate Instead of Abstaining. NeurIPS 2026, arXiv:2609.32964.
 - Oh et al. (2026). Action Verification through Conjecture and Refutation for Language Model Agents. arXiv:2611.02950.
-- Olausson et al. (2023). Is Self-Repair a Silver Bullet for Code Generation?. arXiv:2306.09896.
+- Olausson et al. (2023). Is Self-Repair a Silver Bullet for Code Generation?. ICLR 2024, arXiv:2306.09896.
 - Pradhan and Goley (2026). Trust, but Don't Verify: Epistemic Blind Spots in LLM Source Evaluation. arXiv:2606.05403.
 - Ren and Zhang (2026). When Nothing Announces the Change: Derivation-Certificate Memory under Silent Environment Drift. arXiv:2611.40585.
 - Romanchuk and Bondar (2026). Semantic Laundering in AI Agent Architectures: Why Tool Boundaries Do Not Confer Epistemic Warrant. arXiv:2601.08333.
-- Samanta et al. (2026). Structure Enables Effective Self-Localization of Errors in LLMs. arXiv:2602.02416.
+- Samanta et al. (2026). Structure Enables Effective Self-Localization of Errors in LLMs. ICML 2026, arXiv:2602.02416.
 - Santos-Grueiro (2026). Temporary Authority, Permanent Effects: Commit-Time Authorization for LLM Agents. arXiv:2607.10487.
 - Schuster et al. (2026). Whose Facts Win? LLM Source Preferences under Knowledge Conflicts. arXiv:2601.03746.
 - Sehgal et al. (2026). Context Is a Pipeline, Not a Window: Information Attrition in LLM Agent Harnesses. arXiv:2610.36114.
@@ -375,7 +378,7 @@ Titles, authors and years are from the arXiv pages, read on 2026-12-25 (tools/ma
 - Song (2026). Cross-Context Review: Improving LLM Output Quality by Separating Production and Review Sessions. arXiv:2603.12123.
 - Sun et al. (2026). When "Must" Becomes "Maybe": Erosion of Workflow Constraints in LLM Agent Handoffs. arXiv:2608.24569.
 - Trukhina and Vashkelis (2026). Compress the Context, Keep the Commitments: A Formal Framework for Verifiable LLM Context Compression. arXiv:2605.17304.
-- Tsui (2025). Self-Correction Bench: Uncovering and Addressing the Self-Correction Blind Spot in Large Language Models. arXiv:2507.02778.
+- Tsui (2025). Self-Correction Bench: Uncovering and Addressing the Self-Correction Blind Spot in Large Language Models. COLM 2026, arXiv:2507.02778.
 - Tumpati et al. (2026). FinBalance: A Multi-Document Accounting Reconciliation Benchmark. arXiv:2606.15949.
 - Wang et al. (2026). Facts Without Rules: Boundary Metadata Collapse in Multi-Agent LLM Handoffs. arXiv:2608.29028.
 - Wang et al. (2026). Lost in Context Compaction: When LLM Systems Drop Side Constraints. arXiv:2608.11242.
@@ -385,8 +388,8 @@ Titles, authors and years are from the arXiv pages, read on 2026-12-25 (tools/ma
 - Yang et al. (2026). Agents' Overreliance on Unreliable Tools. arXiv:2609.05587.
 - Yu et al. (2026). Detecting Is Not Resolving: The Monitoring Control Gap in Retrieval Augmented LLMs. arXiv:2605.27157.
 - Yun et al. (2026). Correct Answers, Unsupported Findings: Evidence Binding in Forensic Reconstruction of LLM Agent Logs. arXiv:2610.09581.
-- Zerhoudi et al. (2026). The Compaction Cliff in Long-Running AI Agent Memory. arXiv:2608.22752.
-- Zhan et al. (2026). When Memory Becomes Authority: Benchmarking Authority Collapse at the Memory Consolidation Boundary. arXiv:2608.01679.
+- Zerhoudi et al. (2026). The Compaction Cliff in Long-Running AI Agent Memory. CIKM 2026, arXiv:2608.22752.
+- Zhan et al. (2026). When Memory Becomes Authority: Benchmarking Authority Collapse at the Memory Consolidation Boundary. AAAI 2027, arXiv:2608.01679.
 - Zhang (2026). The Troy Moment: How LLM Agents Adjudicate the Decision Point Under Impossible Tasks, Claimed Authority, and Peer Information. arXiv:2609.15494.
 - Zhang et al. (2025). Are They All Good? Evaluating the Quality of CoTs in LLM-based Code Generation. arXiv:2507.06980.
 - Zhang et al. (2026). Multi-Agent Memory Inconsistency: Where Factual Conflicts Disappear in LLM Agents. arXiv:2611.22245.
