@@ -139,3 +139,9 @@ Three searches.
 - **Trust, but Don't Verify** (2606.05403, now also its appendix D.13: think against no-think on Haiku 4.5, Sonnet 4.5, Opus 4.5, Qwen3 32B). The preference for authoritative-looking text and the blindness to impossible numbers hold in both modes. So for source trust reasoning is not the driver there. Relevant to the Muse against open-model contrast in C11; no superseded document in it, so HR is still needed.
 - **Redundant Checks Before Action** (2611.40210, L0+): the number of optional checks depends on irrelevant earlier turns. A caution for all our action-format results.
 - No comparison of tick-box and free-text checks inside an action was found (one search, weak negative).
+
+## Pass 10 (2026-12-25, about 05:30 IST): descriptions checked against abstracts
+About 50 of the cited arXiv papers were reread as saved abstracts beside the sentence that cites them. Corrections in the paper draft:
+- 2608.21409: the abstract supports over-trust in authoritative but *false* sources. It names temporal validity as part of the benchmark and gives no result for outdated sources alone. "Outdated" removed.
+- 2608.27167 (now L1p-partial, HTML, Section 8): a fine-tuned 3B model declines unknowable questions when the answer format has a slot for reasons and commits when it has none (reasoning present in 240 of 240 and 288 of 288 responses against 0 of 288). This precedes WDP2 and WDP3's contrast of tick boxes and words, so that contrast is not claimed as new. What stays ours: an untrained model, inside a task, with fields that ask about the symptom.
+- 2611.01311: Gemma 4 26B itself fell from 13 of 24 to 0 of 24 with a damaged record. Cited beside FL, where the false line does not move Gemma.
