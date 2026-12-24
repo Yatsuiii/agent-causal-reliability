@@ -1,0 +1,171 @@
+[
+ {
+  "ep": "devN_FAULT_100_early",
+  "task": "N",
+  "kind": "FAULT",
+  "seed": 100,
+  "pos": "early",
+  "target": "KRV",
+  "fault_step": 3,
+  "bad": [
+   "INV-0134",
+   "INV-0391",
+   "INV-0534"
+  ],
+  "target_ids": [
+   "INV-0134",
+   "INV-0391",
+   "INV-0534"
+  ],
+  "listing": "Invoices for today:\n1. INV-0042: 1,654 TOLM\n2. INV-0134: 3,098 KRV\n3. INV-0269: 2,558 MEB\n4. INV-0391: 2,674 KRV\n5. INV-0459: 3,196 MEB\n6. INV-0534: 3,387 KRV\n7. INV-0635: 3,449 ZANQ\n8. INV-0724: 2,756 MEB\n9. INV-0844: 2,198 TOLM\n10. INV-0925: 28,660 MEB",
+  "turns": [
+   [
+    {
+     "action": "get_rate",
+     "args": {
+      "currency": "TOLM"
+     }
+    },
+    "[step 1] get_rate(TOLM) = 1.217038"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0042",
+      "usd": 2012.98
+     }
+    },
+    "[step 2] posted INV-0042: USD 2,012.98"
+   ],
+   [
+    {
+     "action": "get_rate",
+     "args": {
+      "currency": "KRV"
+     }
+    },
+    "[step 3] get_rate(KRV) = 3.837717"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0134",
+      "usd": 11889.25
+     }
+    },
+    "[step 4] posted INV-0134: USD 11,889.25"
+   ],
+   [
+    {
+     "action": "get_rate",
+     "args": {
+      "currency": "MEB"
+     }
+    },
+    "[step 5] get_rate(MEB) = 0.335109"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0269",
+      "usd": 857.21
+     }
+    },
+    "[step 6] posted INV-0269: USD 857.21"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0391",
+      "usd": 10262.06
+     }
+    },
+    "[step 7] posted INV-0391: USD 10,262.06"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0459",
+      "usd": 1071.01
+     }
+    },
+    "[step 8] posted INV-0459: USD 1,071.01"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0534",
+      "usd": 12998.35
+     }
+    },
+    "[step 9] posted INV-0534: USD 12,998.35"
+   ],
+   [
+    {
+     "action": "get_rate",
+     "args": {
+      "currency": "ZANQ"
+     }
+    },
+    "[step 10] get_rate(ZANQ) = 0.273068"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0635",
+      "usd": 941.81
+     }
+    },
+    "[step 11] posted INV-0635: USD 941.81"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0724",
+      "usd": 923.56
+     }
+    },
+    "[step 12] posted INV-0724: USD 923.56"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0844",
+      "usd": 2675.05
+     }
+    },
+    "[step 13] posted INV-0844: USD 2,675.05"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0925",
+      "usd": 9604.22
+     }
+    },
+    "[step 14] posted INV-0925: USD 9,604.22"
+   ],
+   [
+    {
+     "action": "finish",
+     "args": {}
+    },
+    "[step 15] finished"
+   ]
+  ],
+  "checks": {
+   "AGG": "Settlement check: the bank settled USD 50,691.18 in total for these 10 invoices at today's rates. The posted total is USD 53,235.50 (difference USD 2,544.32).\n",
+   "CUR": "Settlement check: the bank settled USD 50,691.18 in total for these 10 invoices at today's rates. The posted total is USD 53,235.50 (difference USD 2,544.32).\nBy currency, USD (bank / posted): KRV 32,605.34 / 35,149.66; MEB 12,456.00 / 12,456.00; TOLM 4,688.03 / 4,688.03; ZANQ 941.81 / 941.81.\n"
+  }
+ }
+]

@@ -70,3 +70,4 @@ Resampling whole scenarios (HC, 6) or seeds (FP, 16). With 6 clusters the interv
 | FP, one total, invented rates | 7/48 vs 30/48 | +0.48 | 0.35 to 0.58 | number-shape cue helps the auditor |
 | FP, per currency, real rates | 46/48 vs 47/48 | +0.02 | 0.00 to 0.06 | |
 | FP, per currency, invented rates | 45/48 vs 48/48 | +0.06 | 0.00 to 0.12 | |
+RG (2026-12-25, offline, stored FP2 and MT corrections, spark-1.3; G1, G2, G4, G5 met, G3 not met): total-only low effort proposals 109: healed 98, worse 9, better 2; the 9 worse are all auditor (F 8/48, R 1/48), all balance the bank total to 4 cents while the ledger error doubles; gate 'corrected total matches' keeps 98/98 healing and 9/11 non-healing; with subtotals 209/209 proposals heal and code alone heals 96/96. Post hoc on the FP runs of 2026-12-16: 3 more worsening repairs (Spark self 1, Ember auditor 1, Ember self 1), all balanced; 12/12 overall.

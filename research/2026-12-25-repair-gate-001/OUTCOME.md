@@ -1,0 +1,33 @@
+# RG outcome (run 2026-12-25 IST; offline, stored FP2 and MT diagnoses of muse-spark-1.3; $0)
+Freeze FREEZE_RG.sha256 committed before the run; rg.py run once as frozen (run_RG.log, rg_rows.json). Predictions: G1, G2, G4, G5 met; G3 not met.
+
+## Counts (fault episodes ending wrong; 48 per set)
+| cell (low effort) | no proposal | healed | worse | better, not healed | accepted by the total gate: healed / not healed |
+|---|---|---|---|---|---|
+| R self, total only | 27 | 20 | 0 | 1 | 20/20, 0/1 |
+| R auditor, total only | 5 | 41 | 1 | 1 | 41/41, 1/2 |
+| F self, total only | 41 | 7 | 0 | 0 | 7/7, none |
+| F auditor, total only | 10 | 30 | 8 | 0 | 30/30, **8/8** |
+| all cells with subtotals per currency (both efforts) | 7 | 209 | 0 | 0 | 209/209, none |
+
+- G1 met: 9 of 109 total-only proposals (8 percent) leave the ledger worse; all 9 are the auditor's, 8 of them in the fictional set (8 of its 38 proposals, 21 percent).
+- G2 met: the total gate keeps 98 of 98 healing repairs.
+- G3 not met: the total gate rejects only 2 of 11 repairs that do not heal.
+- G4 met: 98 of 107 accepted proposals heal (92 percent), 9 do not.
+- G5 met: with subtotals no proposal fails to heal, so the subtotal gate had nothing to reject (it would have rejected all 9 of the wrong total-only repairs).
+
+## The nine wrong repairs
+In every one the auditor blames a currency that was right, works out the rate for it that makes the books balance, and rewrites those invoices. The corrected ledger then matches the bank to within 4 cents, while the real error doubles (in each case the error after is twice the error before: the faulty posts stay and an equal opposite error is added). The causes are stated as fact: "The ZANQ rate fetched as 0.99 was wrong, causing all ZANQ conversions to be overstated"; "CHF rate fetched as 1.134 is wrong, correct rate is 1.1276" (1.134 was correct). None says that the total alone cannot show which rate is wrong.
+
+## Reading
+1. The self and the auditor fail in opposite ways on a coarse check. The self mostly says nothing is wrong, which leaves the error where it is and leaves the mismatch visible. The auditor sometimes fits a wrong story, and this removes the mismatch: after its repair the check passes and the fault is hidden. In USD the auditor still comes out ahead (F: error 39.4k before, 32.7k after self repairs, 15.2k after auditor repairs).
+2. A check that is used both to raise the alarm and to accept the repair cannot catch this, because the repair was fitted to it. The acceptance test must use evidence the repairer was not given or could not fit, or be fine enough to leave one answer (subtotals).
+3. With subtotals no model is needed: dividing the bank subtotal by the amounts heals 96 of 96 episodes. In this construction the value of a model is confined to the coarse case, which is also where it can hide the fault.
+
+## Post hoc: the first FP runs (2026-12-16), a second model (rg_fp_runs.py; written after seeing the result above, not preregistered)
+Same accounting on the stored FP runs with real rates and a total only (12 subtle fault episodes per model). Spark: auditor 11 healed, 1 silent; self 11 silent, 1 worse. Ember 1.1: auditor 11 healed, 1 worse; self 10 healed, 1 worse, 1 better but not healed. All three "worse" repairs again balance the total. So the pattern is not limited to one model, to the auditor role or to unknown currencies: Ember's auditor calls the correct JPY rate wrong and offers a fitted "settled JPY rate" of 0.0065565. Over all stored runs, every proposal that made the ledger worse (12 of 12) also made the check pass.
+
+## Limits
+Main counts from one model, my construction. The faulty episodes and stored answers are those already scored in FP2, MT and FPM, so this is a new measurement on old data, not a replication. The FP2 fictional set leaks a number-shape cue, which helps the auditor; without it the share of balanced but wrong repairs would probably be higher (ASSUMPTION; FP3 removes the cue but scores blamed items, not amounts). One corrupted rate per episode, so one currency always suffices to balance the books. Error doubling is partly arithmetic: any single-currency repair that balances the total adds an error of the same size.
+
+Label: "a fresh auditor given only a total sometimes proposes a wrong repair that makes the total match" VERIFIED on this construction (9 of 96 auditor diagnoses, 8 of 48 fictional and 1 of 48 real). "Totals are weak evidence for accepting a repair" PARTIALLY VERIFIED (two models post hoc, one task).

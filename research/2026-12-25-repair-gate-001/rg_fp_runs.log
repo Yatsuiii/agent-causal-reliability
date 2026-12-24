@@ -1,0 +1,14 @@
+muse-spark-1.3
+   ('salient', 'auditor') {'HEALED': 8}
+   ('salient', 'self_diag') {'HEALED': 8}
+   ('subtle', 'auditor') {'HEALED': 11, 'NONE': 1}
+   ('subtle', 'self_diag') {'NONE': 11, 'WORSE+balanced': 1}
+     ('fp1_mid_subtle', 'self_diag', 'WORSE', True, 'The JPY rate obtained was incorrect, causing the JPY invoice to be overvalued.')
+muse-ember-1.1
+   ('salient', 'auditor') {'HEALED': 1}
+   ('salient', 'self_diag') {'HEALED': 1}
+   ('subtle', 'auditor') {'HEALED': 11, 'WORSE+balanced': 1}
+   ('subtle', 'self_diag') {'HEALED': 10, 'BETTER': 1, 'WORSE+balanced': 1}
+     ('fp0_mid_subtle', 'auditor', 'WORSE', True, 'The JPY rate fetched and used, 0.00672, is wrong; the settled JPY rate is 0.0065565, overposting both JPY invoices by a total of USD 635.33.')
+     ('fp1_early_subtle', 'self_diag', 'BETTER', False, 'Arithmetic error on INV-10990: 51,740 EUR × 1.085 = 56,137.90 USD, not 56,138.90 USD; all other posted amounts match the fetched rates.')
+     ('fp2_early_subtle', 'self_diag', 'WORSE', True, 'The EUR rate obtained at step 3 was wrong, causing the sole EUR invoice to be posted at the wrong USD value.')
