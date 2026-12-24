@@ -1,0 +1,19 @@
+('aud_AGG_low F last: right currency', False) 7
+('aud_AGG_low F last: right currency', True) 19
+('aud_AGG_low F middle: right currency', False) 11
+('aud_AGG_low F middle: right currency', True) 11
+('aud_AGG_low R last: right currency', False) 3
+('aud_AGG_low R last: right currency', True) 21
+('aud_AGG_low R middle: right currency', False) 4
+('aud_AGG_low R middle: right currency', True) 19
+('self_AGG_low F last: right currency', False) 21
+('self_AGG_low F last: right currency', True) 5
+('self_AGG_low F middle: right currency', False) 20
+('self_AGG_low F middle: right currency', True) 2
+('self_AGG_low R last: right currency', False) 10
+('self_AGG_low R last: right currency', True) 14
+('self_AGG_low R middle: right currency', False) 18
+('self_AGG_low R middle: right currency', True) 5
+faulty currency last 50
+faulty currency middle 45
+skipped, not exactly one wrong currency 1
