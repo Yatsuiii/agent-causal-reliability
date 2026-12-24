@@ -16,6 +16,8 @@ So the credits cover everything here many times over. The times are my estimates
 Model size: a 7B (IG) fits an L4 easily. A 27B to 32B model in bf16 needs the 80 GB A100 or the G4; it does not fit an L4 or a 40 GB A100 unquantized. Larger (70B class) would need two GPUs or 4-bit weights; not needed for this.
 
 ## A. Inside-the-model run (IG): IG_colab.ipynb
+**Hold this one (2026-12-25); run section B first.** Three reasons: (1) its gap views still contain other hints that something changed, so a probe success would be ambiguous; (2) Qwen2.5-7B called the stale memory SUPPORTED in 3 of 4 development cases even with the patch in view, so its P0 gate would probably fail; (3) the same questions were answered on Qwen3-14B with cleaned items on this project's own machine, free (research/2026-12-25-ig-local-001/OUTCOME.md). The notebook and its freeze are unchanged. OR is the better use of the Colab units: it covers full generation with reasoning on larger models, which the local machine cannot do at that size.
+
 1. colab.research.google.com > File > Upload notebook > IG_colab.ipynb (project files, wide-scope/). The 108 items are inside it.
 2. Runtime > Change runtime type: GPU = L4, High-RAM on if offered. Save.
 3. Runtime > Run all. Approve the Google Drive prompt (first code cell). The model (Qwen/Qwen2.5-7B-Instruct, ungated, no token needed) downloads in a few minutes; progress prints every 12 items.
