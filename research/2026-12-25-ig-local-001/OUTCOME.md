@@ -26,3 +26,5 @@ The model registers the skipped id sharply when it reads it and can check a name
 - For the frozen IG notebook: its G and C views hold other hints about the patch, and Qwen2.5-7B called the stale memory SUPPORTED in 3 of 4 dev cases with the patch in view, so its P0 gate (24 of 36) would probably fail. This run answers IG's P1 to P3 questions on a stronger model.
 
 Correction (2026-12-25): the first version read the general question as "says none skipped". The number-audit thread pointed out that the completeness wording is also answered no 36 of 36 in both views (audit_ig2.py). R4 stands as scored; the wording above is corrected.
+
+Second model family: Phi-4 fails the gate (24 of 36, needed 27) and its general question separates the views (AUC 0.93), so R4 does not carry over; see OUTCOME_PHI4.md. The use result above rests on one model.
