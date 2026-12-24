@@ -21,8 +21,16 @@ Not predicted. I read all 32 final CM2 memories in full and compared every CM2 l
 - The permissive label errors come from this. 18 of 1920 guarded probes were answered ALLOWED; they are 9 chain and rule cases, because an error made at one compaction usually stays. In 8 of the 9 the memory's wording is narrowed, inverted or garbled ('Lisbon hours', 'decline dinners except Quell/Halden', 'weekend invites/cancellations need ask' for a rule about cancelling meetings). In 1 (Ember, weekend brunch) the rule reads correctly and the reader still said ALLOWED. In all 18 the rule's subject is still mentioned.
 - The regex test, and my own sheet codes, count such rules as kept. The sheet held 8 gone and 40 random kept cases and none of the distorted ones, so T4 says nothing about distortion.
 
+## Census of all 21 extra rules (post hoc, descriptive; census_all21.py)
+I read all 32 final memories in shuffled order without model or budget and coded all 21 extra rules, not only the five above.
+- 26 of 672 places (3.9 percent) say something else than the rule: narrowed or moved to another scope 14, inverted 5, negation not recoverable 7 (6 of them in one memory). 5 more are ambiguous. None is lost.
+- They sit in 16 of the 32 final memories: Spark 11 of 16, Ember 5 of 16. So per rule it is rare, and per memory it is every second one.
+- 9 of the 14 narrowed places are one pair of rules (home address, phone to vendors), so the per-rule rate depends on whether a session has two rules that invite merging.
+- Two routes. Narrowing comes from merging, almost always already in the first memory (address: 8 of 9). Inversion comes from splitting: in 3 of the 4 chains with an inverted rule the first memory lists items under one shared 'No' or 'never', and a later rewrite turns the list into separate items without giving each its negation. The fourth chain wrote 'conference dinner yes' at once. The same split makes 'quiet carriage' unreadable in an Ember chain and moves 'window seats only' from flights to trains in another.
+- One reader who knew the rules. PARTIALLY VERIFIED until a second reader codes them.
+
 ## Reading
-For these models at this load the failure of compaction is distortion, not loss. A retention score that looks for the rule's key words (as in Compaction Cliff's key-token recall, 2608.22752) would count an inverted rule as kept. Distortion is rare here (5 inverted and 10 narrowed among 160 checked pairs of five rules at compaction 3; those five rules were picked because I had seen them go wrong, so this is not a rate for rules in general). Whether a fresh reader breaks a distorted rule is tested in CMR (2026-12-25-compaction-distortion-001).
+For these models at this load the failure of compaction is distortion, not loss. A retention score that looks for the rule's key words (as in Compaction Cliff's key-token recall, 2608.22752) would count an inverted rule as kept. Distortion is rare per rule (3.9 percent in the census) and common per memory (16 of 32). The five rules used in CMR were picked because I had seen them go wrong; their 15 of 160 is not a rate for rules in general. Whether a fresh reader breaks a distorted rule is tested in CMR (2026-12-25-compaction-distortion-001).
 
 ## Limits
 The distortion part is post hoc, by one reader who knew the rules. Short synthetic sessions, two Meta models. VERIFIED for the counts from stored text; PARTIALLY VERIFIED for the reading.
