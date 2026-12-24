@@ -1,0 +1,21 @@
+distinct fault episodes 96 | currencies per episode [3, 4] | wrong currencies per episode [1, 2]
+bound 5%: true currency fits 0/96, one candidate 65 (right 0), several 23, none 8
+bound 10%: true currency fits 96/96, one candidate 2 (right 2), several 94, none 0
+bound 15%: true currency fits 96/96, one candidate 1 (right 1), several 95, none 0
+bound 20%: true currency fits 96/96, one candidate 0 (right 0), several 96, none 0
+bound 30%: true currency fits 96/96, one candidate 0 (right 0), several 96, none 0
+bound 50%: true currency fits 96/96, one candidate 0 (right 0), several 96, none 0
+true relative change: [-0.101, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.083, -0.082, -0.076]
+self 1 candidate within 15% n 1 healed 1 worse 0 no proposal 0
+self 2+ n 95 healed 26 worse 0 no proposal 68
+aud 1 candidate within 15% n 1 healed 1 worse 0 no proposal 0
+aud 2+ n 95 healed 70 worse 9 no proposal 15
+worse fp2F1_early_subtle aud_AGG_low {'ZANQ': -0.004, 'TOLM': -0.083, 'MEB': -0.028} true {'TOLM'}
+worse fp2F2_early_subtle aud_AGG_low {'KRV': -0.072, 'MEB': -0.083, 'ZANQ': -0.209, 'TOLM': -0.003} true {'MEB'}
+worse fp2R1_early_subtle aud_AGG_low {'EUR': -0.161, 'GBP': -0.083, 'CHF': -0.006} true {'GBP'}
+worse fp2F10_mid_subtle aud_AGG_low {'TOLM': -0.045, 'ZANQ': -0.019, 'MEB': -0.083} true {'MEB'}
+worse fp2F12_early_subtle aud_AGG_low {'ZANQ': -0.885, 'KRV': -0.083, 'MEB': -0.011, 'TOLM': -0.085} true {'KRV'}
+worse fp2F13_early_subtle aud_AGG_low {'MEB': -0.109, 'TOLM': -0.083, 'KRV': -0.887, 'ZANQ': -0.003} true {'TOLM'}
+worse fp2F14_early_subtle aud_AGG_low {'KRV': -0.208, 'MEB': -0.083, 'TOLM': -0.133, 'ZANQ': -0.006} true {'MEB'}
+worse fp2F14_mid_subtle aud_AGG_low {'TOLM': -0.141, 'ZANQ': -0.004, 'KRV': -0.12, 'MEB': -0.083} true {'MEB'}
+worse fp2F7_early_subtle aud_AGG_low {'KRV': -0.18, 'ZANQ': -0.083, 'MEB': -0.017} true {'ZANQ'}
