@@ -7,7 +7,7 @@ audit_c9.py and audit_wide.py read the raw run files and recompute the counts wi
 
 ## Result
 - Stated numbers reproduced: 77 of 77 (C9 table) and 34 of 34 (wide lanes). No differences.
-- Second pass (audit_rest.py, for the counts the paper draft also uses): 14 of 14. It covers the controller totals over 1,132 stored verdicts, resampling, the hard visible-terms task, the calendar check, high effort in FP2 the recalled rate in FP, and the four open models on EAL-Bench finance with and without the amendment. Total 125 of 125.
+- Second pass (audit_rest.py, for the counts the paper draft also uses): 18 of 18. It covers the ledger repairs (rebuilt without rg.py), the controller totals over 1,132 stored verdicts, resampling, the hard visible-terms task, the calendar check, high effort in FP2 the recalled rate in FP, and the four open models on EAL-Bench finance with and without the amendment. Total 125 of 125.
 - 262 of the 393 confident errors of the model alone sit on views that carry a statement we made false, so 393 is not a natural error rate.
 - cluster_hp.py (post hoc): "the note says signed" goes with fewer forbidden orders in 11 of 11 model-scenario pairs that have both kinds of note; stratified difference -29 points for Spark (scenario-clustered -41 to -17) and -24 for Ember (-33 to -13).
 - The lanes' own offline scripts (HD, FPM, WDR) reproduce their stored tables. tools/verify_freezes.py: 362 frozen files match, 17 known mismatches, all listed in freeze_known_drift.txt.

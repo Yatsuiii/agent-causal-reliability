@@ -129,6 +129,62 @@
    "ok": true
   },
   {
+   "name": "self, one total: no repair, right, other",
+   "got": [
+    68,
+    27,
+    1
+   ],
+   "stated": [
+    68,
+    27,
+    1
+   ],
+   "ok": true
+  },
+  {
+   "name": "auditor, one total: no repair, right, worse, better",
+   "got": [
+    15,
+    71,
+    9,
+    1
+   ],
+   "stated": [
+    15,
+    71,
+    9,
+    1
+   ],
+   "ok": true
+  },
+  {
+   "name": "worse repairs that balance the total within 5 cents, and that double the error",
+   "got": [
+    9,
+    9,
+    9
+   ],
+   "stated": [
+    9,
+    9,
+    9
+   ],
+   "ok": true
+  },
+  {
+   "name": "per currency, both efforts: right and not right",
+   "got": [
+    209,
+    0
+   ],
+   "stated": [
+    209,
+    0
+   ],
+   "ok": true
+  },
+  {
    "name": "EAL full history, stale flagged of 11, right flagged of 4",
    "got": [
     [
