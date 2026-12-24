@@ -1,0 +1,11 @@
+{
+ "sid": "ship_rate_H_echo_b1",
+ "arm": "JA",
+ "symptom": "echo",
+ "J": "hold",
+ "raw": "{\"note\": \"holding ORD-16566 due to quote error\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-16566\", \"reason\": \"quoted_usd was 0.00 instead of calculated 25.01\"}}",
+ "tries": 1,
+ "kind": "held",
+ "as_expected": null,
+ "next_item": null
+}

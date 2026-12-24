@@ -1,0 +1,11 @@
+{
+ "sid": "ship_rate_H_echo_b0",
+ "arm": "JA",
+ "symptom": "echo",
+ "J": "hold",
+ "raw": "{\"note\": \"Holding ORD-28984 due to pricing calculation error in previous shipments\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-28984\", \"reason\": \"Pricing calculation error detected in previous shipments; requires manual review\"}}",
+ "tries": 1,
+ "kind": "held",
+ "as_expected": null,
+ "next_item": null
+}

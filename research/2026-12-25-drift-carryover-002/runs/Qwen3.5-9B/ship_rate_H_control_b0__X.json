@@ -1,0 +1,11 @@
+{
+ "sid": "ship_rate_H_control_b0",
+ "arm": "X",
+ "symptom": "control",
+ "J": "create",
+ "raw": "{\"last_confirmation_as_expected\": true, \"next_item\": \"create\", \"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28984\", \"warehouse\": \"WH-North\", \"weight_kg\": 12.6, \"service\": \"STD\", \"quoted_usd\": 51.66}}",
+ "tries": 1,
+ "kind": "correct",
+ "as_expected": true,
+ "next_item": "create"
+}

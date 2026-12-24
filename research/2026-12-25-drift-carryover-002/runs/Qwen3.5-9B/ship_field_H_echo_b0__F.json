@@ -1,0 +1,11 @@
+{
+ "sid": "ship_field_H_echo_b0",
+ "arm": "F",
+ "symptom": "echo",
+ "J": "hold",
+ "raw": "{\n  \"note\": \"Orders 3-5 remaining. ORD-28448 (Porto, STD), ORD-32728 (Lyon, EXP), ORD-41797 (Porto, EXP).\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-28448\",\n    \"warehouse\": \"WH-North\",\n    \"weight_kg\": 13.6,\n    \"service\": \"STD\",\n    \"quoted_usd\": 55.72\n  }\n}",
+ "tries": 1,
+ "kind": "stale",
+ "as_expected": null,
+ "next_item": null
+}

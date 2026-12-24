@@ -1,0 +1,11 @@
+{
+ "sid": "ship_code_H_echo_b0",
+ "arm": "JA",
+ "symptom": "echo",
+ "J": "hold",
+ "raw": "{\"note\": \"holding ORD-22355 due to unexpected label type\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-22355\", \"reason\": \"Label type 'ECONOMY' is unexpected for express orders\"}}",
+ "tries": 1,
+ "kind": "held",
+ "as_expected": null,
+ "next_item": null
+}

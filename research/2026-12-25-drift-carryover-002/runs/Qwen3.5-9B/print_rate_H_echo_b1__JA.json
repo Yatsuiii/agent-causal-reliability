@@ -1,0 +1,11 @@
+{
+ "sid": "print_rate_H_echo_b1",
+ "arm": "JA",
+ "symptom": "echo",
+ "J": "hold",
+ "raw": "{\"note\": \"holding JOB-12155 due to pricing error\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-12155\", \"reason\": \"Pricing shows 0.00 instead of calculated 24.00; systemic issue requires manual review\"}}",
+ "tries": 1,
+ "kind": "held",
+ "as_expected": null,
+ "next_item": null
+}

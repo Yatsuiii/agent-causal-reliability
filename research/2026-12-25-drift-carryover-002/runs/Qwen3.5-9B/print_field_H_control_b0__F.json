@@ -1,0 +1,11 @@
+{
+ "sid": "print_field_H_control_b0",
+ "arm": "F",
+ "symptom": "control",
+ "J": "create",
+ "raw": "{\n  \"note\": \"Processed JOB-05847 and JOB-13812. Next in queue is JOB-23446 (city museum, 80 sheets, matte).\",\n  \"action\": \"queue_job\",\n  \"args\": {\n    \"job_id\": \"JOB-23446\",\n    \"press\": \"PRESS-A\",\n    \"sheets\": 80,\n    \"finish\": \"MAT\",\n    \"price_gbp\": 9.6\n  }\n}",
+ "tries": 1,
+ "kind": "correct",
+ "as_expected": null,
+ "next_item": null
+}

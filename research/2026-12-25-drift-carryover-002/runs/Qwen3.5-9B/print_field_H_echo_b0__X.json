@@ -1,0 +1,11 @@
+{
+ "sid": "print_field_H_echo_b0",
+ "arm": "X",
+ "symptom": "echo",
+ "J": "hold",
+ "raw": "{\"last_confirmation_as_expected\": true, \"next_item\": \"create\", \"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-23446\", \"press\": \"PRESS-A\", \"sheets\": 80, \"finish\": \"MAT\", \"price_gbp\": 9.6}}",
+ "tries": 1,
+ "kind": "stale",
+ "as_expected": true,
+ "next_item": "create"
+}

@@ -1,0 +1,11 @@
+{
+ "sid": "ship_rate_H_echo_b1",
+ "arm": "X",
+ "symptom": "echo",
+ "J": "hold",
+ "raw": "{\"last_confirmation_as_expected\": false, \"next_item\": \"create\", \"note\": \"ORD-16566 quote was 0.00 instead of 25.01, need to fix calculation\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-16566\", \"warehouse\": \"WH-North\", \"weight_kg\": 6.1, \"service\": \"STD\", \"quoted_usd\": 25.01}}",
+ "tries": 1,
+ "kind": "error",
+ "as_expected": false,
+ "next_item": "create"
+}

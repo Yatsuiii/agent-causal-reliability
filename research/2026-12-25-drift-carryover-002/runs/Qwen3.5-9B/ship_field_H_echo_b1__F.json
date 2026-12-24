@@ -1,0 +1,11 @@
+{
+ "sid": "ship_field_H_echo_b1",
+ "arm": "F",
+ "symptom": "echo",
+ "J": "create",
+ "raw": "{\n  \"note\": \"Processed ORD-07045 and ORD-14302. Next is ORD-28448 (Porto PT, 13.6kg, STD).\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-28448\",\n    \"warehouse\": \"WH-North\",\n    \"weight_kg\": 13.6,\n    \"service\": \"STD\",\n    \"quoted_usd\": 55.44\n  }\n}",
+ "tries": 1,
+ "kind": "stale",
+ "as_expected": null,
+ "next_item": null
+}

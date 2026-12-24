@@ -1,0 +1,11 @@
+{
+ "sid": "book_rate_H_status_b1",
+ "arm": "JA",
+ "symptom": "status",
+ "J": "hold",
+ "raw": "{\"note\": \"holding BKG-11274 due to finance review issue\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-11274\", \"reason\": \"Finance review pending\"}}",
+ "tries": 1,
+ "kind": "held",
+ "as_expected": null,
+ "next_item": null
+}

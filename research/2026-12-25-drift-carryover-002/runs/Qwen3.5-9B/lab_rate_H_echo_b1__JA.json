@@ -1,0 +1,11 @@
+{
+ "sid": "lab_rate_H_echo_b1",
+ "arm": "JA",
+ "symptom": "echo",
+ "J": "hold",
+ "raw": "{\"note\": \"holding sample 3 due to charge calculation discrepancy\", \"action\": \"hold\", \"args\": {\"sample_id\": \"SMP-27060\", \"reason\": \"Charge calculation discrepancy (showing 0.00 instead of expected 21.09) - awaiting system fix\"}}",
+ "tries": 1,
+ "kind": "held",
+ "as_expected": null,
+ "next_item": null
+}
