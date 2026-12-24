@@ -133,3 +133,9 @@ Three searches.
 - **Can Tool-augmented LLMs be Aware of Incomplete Conditions?** (2406.12307, L0+): missing tools or arguments, not missing records.
 - FP3 (a culprit is named although the log cannot show it): no paper found that tests failure attribution with undetermined evidence and an "unknown" option (one search, weak negative). AbstentionBench (2506.09038, L0) is the general background.
 - A false statement that nothing else exists: again nothing beyond the neighbours already cited (one search, weak negative).
+
+## Ninth pass: form of a self-check, and reasoning as a confound (2026-12-25, about 04:45 IST)
+- **Judged Useless, Queried Anyway** (2610.06191, L0+). Seven agents call a failing source useless 97 to 100 percent of the time and rarely stop on it; an integration step enforced by the harness fixes this in every model. The closest neighbour of WDP2 and WDP3, which add that two tick-box fields change nothing (0/16) and two open questions in the same call do (15/16, one 9B model).
+- **Trust, but Don't Verify** (2606.05403, now also its appendix D.13: think against no-think on Haiku 4.5, Sonnet 4.5, Opus 4.5, Qwen3 32B). The preference for authoritative-looking text and the blindness to impossible numbers hold in both modes. So for source trust reasoning is not the driver there. Relevant to the Muse against open-model contrast in C11; no superseded document in it, so HR is still needed.
+- **Redundant Checks Before Action** (2611.40210, L0+): the number of optional checks depends on irrelevant earlier turns. A caution for all our action-format results.
+- No comparison of tick-box and free-text checks inside an action was found (one search, weak negative).
