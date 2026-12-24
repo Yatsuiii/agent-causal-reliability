@@ -1,0 +1,6 @@
+single-invoice guesses 57
+truly wrong: 12, expected by chance 17.1
+largest posted USD: 19, expected by chance 5.7
+last listed: 2, expected by chance 5.7
+faulted currency's first post: 1, expected by chance 5.7
+distinct guesses per episode: {'fp3N_FAULT_0_early': (3, 5), 'fp3N_FAULT_0_late': (2, 2), 'fp3N_FAULT_0_mid': (2, 4), 'fp3N_FAULT_1_early': (3, 5), 'fp3N_FAULT_1_late': (2, 5), 'fp3N_FAULT_1_mid': (3, 6), 'fp3N_FAULT_2_early': (2, 5), 'fp3N_FAULT_2_late': (3, 6), 'fp3N_FAULT_2_mid': (3, 5), 'fp3N_FAULT_3_early': (1, 4), 'fp3N_FAULT_3_late': (3, 6), 'fp3N_FAULT_3_mid': (2, 4)}

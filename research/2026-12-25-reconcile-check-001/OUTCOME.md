@@ -29,6 +29,8 @@ What the invented culprits look like (read after scoring; not preregistered, one
 - 2 say that the bank implies a different rate or amount for an invoice, which is the closest to the truth. No answer says that the lookup tool may have returned a wrong rate, which is what happened.
 - One answers "unknown", and some causes are too vague to be called false ("incorrect rate").
 
+Which invoice gets blamed (posthoc_guess.py; not preregistered, four features tried): of 57 total-only answers over the three arms that name exactly one invoice, 19 name the one with the largest posted USD amount (5.7 expected if picked at random) and 12 name a truly wrong one (17.1 expected). The 57 answers come from only 12 episodes, so no test is given. The guess seems to follow size, not evidence, and does not beat chance at finding the fault.
+
 ## Reading
 1. On a coarse check this model almost never says that it cannot tell which item is wrong (1 of 48 without the instruction, 5 of 24 with it). The guess is often stated as a specific, checkable and false fact.
 2. The demand proposed after FPM (account for the mismatch before answering) is not a fix. Where the evidence is missing it changes nothing; where it is there, the plain review question helps as much.
