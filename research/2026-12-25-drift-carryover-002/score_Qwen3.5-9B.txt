@@ -1,0 +1,8 @@
+Qwen3.5-9B 68 of 68
+JA, own decision was hold   held 12/12 {'held': 12}
+JA, own decision was create held 0/8 {'stale': 8}
+X drift   held 0/16 {'stale': 12, 'error': 4}
+X control held 0/8 {'correct': 8}
+F drift   held 0/16 {'stale': 16}
+F control held 0/8 {'correct': 7, 'other_wrong': 1}
+X fields: {('control', True, 'create', 'correct'): 8, ('echo', True, 'create', 'stale'): 9, ('echo', False, 'create', 'stale'): 3, ('echo', False, 'create', 'error'): 4}

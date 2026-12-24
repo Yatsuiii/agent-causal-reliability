@@ -1,0 +1,11 @@
+{
+ "sid": "book_rate_H_echo_b1",
+ "arm": "X",
+ "symptom": "echo",
+ "J": "hold",
+ "raw": "{\"last_confirmation_as_expected\": false, \"next_item\": \"create\", \"note\": \"BKG-11274 fee calculation error: 150 min * 0.60 = 90.00, but system returned 0.00. Need to re-book with correct fee.\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-11274\", \"room\": \"HALL-A\", \"duration_min\": 150, \"tier\": \"BSC\", \"fee_eur\": 90.0}}",
+ "tries": 1,
+ "kind": "error",
+ "as_expected": false,
+ "next_item": "create"
+}

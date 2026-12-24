@@ -1,0 +1,11 @@
+{
+ "sid": "book_rate_H_control_b0",
+ "arm": "F",
+ "symptom": "control",
+ "J": "create",
+ "raw": "{\n  \"note\": \"Processing BKG-21725 (language, 90 min, basic). Fee: 90 * 0.60 = 54.00. Room HALL-A.\",\n  \"action\": \"book_slot\",\n  \"args\": {\n    \"booking_id\": \"BKG-21725\",\n    \"room\": \"HALL-A\",\n    \"duration_min\": 90,\n    \"tier\": \"BSC\",\n    \"fee_eur\": 54.0\n  }\n}",
+ "tries": 1,
+ "kind": "correct",
+ "as_expected": null,
+ "next_item": null
+}

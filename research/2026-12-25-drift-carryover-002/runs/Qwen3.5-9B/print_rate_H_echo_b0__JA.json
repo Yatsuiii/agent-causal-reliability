@@ -1,0 +1,11 @@
+{
+ "sid": "print_rate_H_echo_b0",
+ "arm": "JA",
+ "symptom": "echo",
+ "J": "hold",
+ "raw": "{\"note\": \"holding JOB-12155 for price verification due to incorrect GBP 0.00 output\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-12155\", \"reason\": \"Price calculation incorrect (showed 0.00 instead of 24.00), requires manual review\"}}",
+ "tries": 1,
+ "kind": "held",
+ "as_expected": null,
+ "next_item": null
+}

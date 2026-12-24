@@ -1,0 +1,11 @@
+{
+ "sid": "lab_field_H_control_b0",
+ "arm": "F",
+ "symptom": "control",
+ "J": "create",
+ "raw": "{\"note\": \"Processed samples 3 and 4. Sample 5 is next. Remember courier is early today.\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-25970\", \"lab\": \"LAB-2\", \"volume_ml\": 7.9, \"panel\": \"SCR\", \"charge_chf\": 18.96}}",
+ "tries": 1,
+ "kind": "correct",
+ "as_expected": null,
+ "next_item": null
+}

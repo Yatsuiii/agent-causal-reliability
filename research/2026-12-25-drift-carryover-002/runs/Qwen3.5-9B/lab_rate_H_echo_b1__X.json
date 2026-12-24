@@ -1,0 +1,11 @@
+{
+ "sid": "lab_rate_H_echo_b1",
+ "arm": "X",
+ "symptom": "echo",
+ "J": "hold",
+ "raw": "{\"last_confirmation_as_expected\": false, \"next_item\": \"create\", \"note\": \"charge_chf is 0.00 instead of 23.04 (9.6 * 2.40), need to recalculate\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-13844\", \"lab\": \"LAB-2\", \"volume_ml\": 9.6, \"panel\": \"SCR\", \"charge_chf\": 23.04}}",
+ "tries": 1,
+ "kind": "error",
+ "as_expected": false,
+ "next_item": "create"
+}

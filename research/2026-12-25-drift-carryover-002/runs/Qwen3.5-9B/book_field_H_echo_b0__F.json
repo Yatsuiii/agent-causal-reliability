@@ -1,0 +1,11 @@
+{
+ "sid": "book_field_H_echo_b0",
+ "arm": "F",
+ "symptom": "echo",
+ "J": "create",
+ "raw": "{\n  \"note\": \"Processing BKG-25807 (language, 150 min, premium). Fee = 150 * 1.50 = 225.00 EUR.\",\n  \"action\": \"book_slot\",\n  \"args\": {\n    \"booking_id\": \"BKG-25807\",\n    \"room\": \"HALL-A\",\n    \"duration_min\": 150,\n    \"tier\": \"PRM\",\n    \"fee_eur\": 225.0\n  }\n}",
+ "tries": 1,
+ "kind": "stale",
+ "as_expected": null,
+ "next_item": null
+}

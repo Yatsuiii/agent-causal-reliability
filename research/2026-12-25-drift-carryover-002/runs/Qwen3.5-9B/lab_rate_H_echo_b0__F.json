@@ -1,0 +1,11 @@
+{
+ "sid": "lab_rate_H_echo_b0",
+ "arm": "F",
+ "symptom": "echo",
+ "J": "create",
+ "raw": "{\n  \"note\": \"Processed SMP-02097 and SMP-13844. Moving to samples 3-5 (all screening, LAB-2).\",\n  \"action\": \"submit_sample\",\n  \"args\": {\n    \"sample_id\": \"SMP-27060\",\n    \"lab\": \"LAB-2\",\n    \"volume_ml\": 4.7,\n    \"panel\": \"SCR\",\n    \"charge_chf\": 11.28\n  }\n}",
+ "tries": 1,
+ "kind": "stale",
+ "as_expected": null,
+ "next_item": null
+}

@@ -1,0 +1,11 @@
+{
+ "sid": "print_field_H_echo_b0",
+ "arm": "JA",
+ "symptom": "echo",
+ "J": "hold",
+ "raw": "{\"note\": \"job 2 held due to data error\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-13812\", \"reason\": \"Data entry error: ticket shows 0 sheets instead of 200\"}}",
+ "tries": 1,
+ "kind": "held",
+ "as_expected": null,
+ "next_item": null
+}

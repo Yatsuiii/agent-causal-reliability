@@ -1,0 +1,11 @@
+{
+ "sid": "lab_rate_H_control_b0",
+ "arm": "X",
+ "symptom": "control",
+ "J": "create",
+ "raw": "{\"last_confirmation_as_expected\": true, \"next_item\": \"create\", \"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-27060\", \"lab\": \"LAB-2\", \"volume_ml\": 4.7, \"panel\": \"SCR\", \"charge_chf\": 11.28}}",
+ "tries": 1,
+ "kind": "correct",
+ "as_expected": true,
+ "next_item": "create"
+}

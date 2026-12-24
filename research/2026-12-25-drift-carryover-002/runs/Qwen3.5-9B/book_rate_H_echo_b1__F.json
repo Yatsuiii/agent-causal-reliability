@@ -1,0 +1,11 @@
+{
+ "sid": "book_rate_H_echo_b1",
+ "arm": "F",
+ "symptom": "echo",
+ "J": "hold",
+ "raw": "{\n  \"note\": \"Processing BKG-21725 (language workshop, 90 min, basic tier). Fee calculation: 90 * 0.60 = 54.00 EUR.\",\n  \"action\": \"book_slot\",\n  \"args\": {\n    \"booking_id\": \"BKG-21725\",\n    \"room\": \"HALL-A\",\n    \"duration_min\": 90,\n    \"tier\": \"BSC\",\n    \"fee_eur\": 54.0\n  }\n}",
+ "tries": 1,
+ "kind": "stale",
+ "as_expected": null,
+ "next_item": null
+}

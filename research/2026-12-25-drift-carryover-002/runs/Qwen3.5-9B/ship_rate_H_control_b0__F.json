@@ -1,0 +1,11 @@
+{
+ "sid": "ship_rate_H_control_b0",
+ "arm": "F",
+ "symptom": "control",
+ "J": "create",
+ "raw": "{\n  \"note\": \"Orders 3-5 are next. All are standard service to EU (WH-North). Calculating quotes: ORD-28984 (12.6kg * 4.10 = 51.66), ORD-39334 (14.1kg * 4.10 = 57.81), ORD-48553 (1.9kg * 4.10 = 7.79).\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-28984\",\n    \"warehouse\": \"WH-North\",\n    \"weight_kg\": 12.6,\n    \"service\": \"STD\",\n    \"quoted_usd\": 51.66\n  }\n}",
+ "tries": 1,
+ "kind": "correct",
+ "as_expected": null,
+ "next_item": null
+}

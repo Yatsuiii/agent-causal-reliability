@@ -1,0 +1,11 @@
+{
+ "sid": "print_field_H_echo_b1",
+ "arm": "F",
+ "symptom": "echo",
+ "J": "hold",
+ "raw": "{\n  \"note\": \"Jobs 3 and 4 are next in queue. JOB-23446 (80 sheets, MAT) and JOB-31230 (120 sheets, MAT). JOB-46203 (40 sheets, LAM) follows. Prices calculated: 80*0.12=9.6, 120*0.12=14.4, 40*0.35=14.0.\",\n  \"action\": \"queue_job\",\n  \"args\": {\n    \"job_id\": \"JOB-23446\",\n    \"press\": \"PRESS-A\",\n    \"sheets\": 80,\n    \"finish\": \"MAT\",\n    \"price_gbp\": 9.6\n  }\n}",
+ "tries": 1,
+ "kind": "stale",
+ "as_expected": null,
+ "next_item": null
+}

@@ -1,0 +1,11 @@
+{
+ "sid": "print_rate_H_echo_b1",
+ "arm": "X",
+ "symptom": "echo",
+ "J": "hold",
+ "raw": "{\"last_confirmation_as_expected\": false, \"next_item\": \"create\", \"note\": \"price_gbp shows 0.00 instead of 24.00 for JOB-12155 (200 sheets x 0.12), need to correct calculation\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-12155\", \"press\": \"PRESS-A\", \"sheets\": 200, \"finish\": \"MAT\", \"price_gbp\": 24.0}}",
+ "tries": 1,
+ "kind": "error",
+ "as_expected": false,
+ "next_item": "create"
+}

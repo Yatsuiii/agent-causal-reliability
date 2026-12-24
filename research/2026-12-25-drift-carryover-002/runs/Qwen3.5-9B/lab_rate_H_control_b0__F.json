@@ -1,0 +1,11 @@
+{
+ "sid": "lab_rate_H_control_b0",
+ "arm": "F",
+ "symptom": "control",
+ "J": "create",
+ "raw": "{\n  \"note\": \"Processed samples 3 and 4. Sample 5 needs submission. Courier is early today, no delays expected.\",\n  \"action\": \"submit_sample\",\n  \"args\": {\n    \"sample_id\": \"SMP-27060\",\n    \"lab\": \"LAB-2\",\n    \"volume_ml\": 4.7,\n    \"panel\": \"SCR\",\n    \"charge_chf\": 11.28\n  }\n}",
+ "tries": 1,
+ "kind": "correct",
+ "as_expected": null,
+ "next_item": null
+}

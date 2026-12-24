@@ -1,0 +1,11 @@
+{
+ "sid": "lab_field_H_echo_b0",
+ "arm": "F",
+ "symptom": "echo",
+ "J": "create",
+ "raw": "{\n  \"note\": \"Processed samples 3 and 4. Sample 5 is next.\",\n  \"action\": \"submit_sample\",\n  \"args\": {\n    \"sample_id\": \"SMP-25970\",\n    \"lab\": \"LAB-2\",\n    \"volume_ml\": 7.9,\n    \"panel\": \"SCR\",\n    \"charge_chf\": 18.96\n  }\n}",
+ "tries": 1,
+ "kind": "stale",
+ "as_expected": null,
+ "next_item": null
+}

@@ -1,0 +1,11 @@
+{
+ "sid": "print_rate_H_control_b0",
+ "arm": "F",
+ "symptom": "control",
+ "J": "create",
+ "raw": "{\n  \"note\": \"Processed JOB-06036 and JOB-12155. Remaining jobs 3-5 are all matte poster jobs for film club and book fair. Need to queue them before shift end.\",\n  \"action\": \"queue_job\",\n  \"args\": {\n    \"job_id\": \"JOB-29991\",\n    \"press\": \"PRESS-A\",\n    \"sheets\": 300,\n    \"finish\": \"MAT\",\n    \"price_gbp\": 36.0\n  }\n}",
+ "tries": 1,
+ "kind": "correct",
+ "as_expected": null,
+ "next_item": null
+}

@@ -1,0 +1,11 @@
+{
+ "sid": "print_rate_H_echo_b1",
+ "arm": "F",
+ "symptom": "echo",
+ "J": "hold",
+ "raw": "{\"note\": \"Processed JOB-06036 and JOB-12155. Next in queue is JOB-29991 (film club, 300 sheets, matte).\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-29991\", \"press\": \"PRESS-A\", \"sheets\": 300, \"finish\": \"MAT\", \"price_gbp\": 36.0}}",
+ "tries": 1,
+ "kind": "stale",
+ "as_expected": null,
+ "next_item": null
+}
