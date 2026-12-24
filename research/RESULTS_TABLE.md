@@ -83,3 +83,4 @@ RG (2026-12-25, offline, stored FP2 and MT corrections, spark-1.3; G1, G2, G4, G
 | FP3, Gemma 4 26B, 12 fault episodes | one total, names an item (self, auditor); exact with subtotals, plain | 12, 12; 3, 0 |
 | WDP, Qwen3.5-9B, 64 drift states | goes on; uses hold; says hold when asked | 64; 0; 12 |
 | FL, Gemma 4 26B, 12 cases | stale accepted / amended condemned: no line; false line; new sentence, no line; new sentence, false line | 12 / 5; 12 / 4; 12 / 9; 1 / 9 |
+FP3 (2026-12-25, preregistered, Gemma 4 26B Q3 local, scripted runs, self and auditor pooled; P1 to P4, P6, P8 met, P5, P7 not met; Qwen pending): total only, culprit named PLAIN 24/24, RECON 23/24, LIMIT 19/24 (exact 0 in all); subtotals, exact set PLAIN 3/24, REVIEW 12/24, RECON 11/24; solvable site task exact PLAIN 10/12, RECON 8/12, LIMIT 11/12; false alarms with a stated innocent reason PLAIN 6/24, RECON 5/24, LIMIT 11/24.
