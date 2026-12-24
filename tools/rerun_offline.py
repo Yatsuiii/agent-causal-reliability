@@ -77,6 +77,9 @@ JOBS = [
     (R + "2026-12-25-number-audit-001", "audit_rest.py"),
     (R + "2026-12-25-number-audit-001", "cluster_hp.py"),
     (R + "2026-12-25-handoff-provenance-001", "code_HP.py"),
+    (R + "2026-12-20-handoff-demotion-001", "recode_HD.py"),
+    (R + "2026-12-25-asymmetric-gate-001", "gate.py test"),
+    (R + "figures", "make_figures.py"),
 ]
 
 

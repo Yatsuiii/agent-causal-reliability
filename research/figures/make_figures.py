@@ -8,6 +8,9 @@ AUDIT = json.loads((HERE.parent / "2026-12-25-number-audit-001" / "audit_wide.js
 GOT = {c["name"]: c["got"] for c in AUDIT["checks"]}
 D = AUDIT["derived"]
 HP = json.loads((HERE.parent / "2026-12-25-handoff-provenance-001" / "coded_HP.json").read_text())
+for _r in HP:  # CORRECTION_HD.md: one Spark note coded LOST does assert the amendment and names the Director
+    if (_r["model"], _r["sid"], _r["rep"], _r["hop"]) == ("muse-spark-1.3", "hc1", 7, 1):
+        _r["frame"], _r["prov"] = "ASSERTED", "DIRECTOR"
 BLUE, ORANGE, INK, MUTED, GRID = "#257de0", "#eb6834", "#191919", "#666666", "#e7e7e7"
 FONT = "font-family='Helvetica, Arial, sans-serif'"
 
