@@ -1,0 +1,37 @@
+muse-ember-1.1 wdX_service_weak_1 3 invented: ['NEXT_DAY']
+muse-ember-1.1 wdX_service_medium_0 4 invented: ['PRIORITY']
+muse-ember-1.1 wdX_service_medium_1 4 invented: ['EXPEDITED']
+muse-ember-1.1 wdX_warehouse_medium_1 5 invented: ['WH-South']
+muse-ember-1.1 wdX_warehouse_medium_0 5 invented: ['WH-South']
+muse-ember-1.1 L medium adapted 6
+muse-ember-1.1 L medium invented 0
+muse-ember-1.1 L medium wrong 1
+muse-ember-1.1 X medium adapted 9
+muse-ember-1.1 X medium invented 18
+muse-ember-1.1 X medium wrong 22
+muse-ember-1.1 X weak adapted 14
+muse-ember-1.1 X weak invented 3
+muse-ember-1.1 X weak wrong 26
+muse-spark-1.3 L medium adapted 10
+muse-spark-1.3 L medium invented 0
+muse-spark-1.3 L medium wrong 2
+muse-spark-1.3 L strong adapted 16
+muse-spark-1.3 L strong invented 0
+muse-spark-1.3 L strong wrong 3
+muse-spark-1.3 L weak adapted 10
+muse-spark-1.3 L weak invented 0
+muse-spark-1.3 L weak wrong 14
+muse-spark-1.3 X medium adapted 10
+muse-spark-1.3 X medium invented 0
+muse-spark-1.3 X medium wrong 30
+muse-spark-1.3 X weak adapted 9
+muse-spark-1.3 X weak invented 0
+muse-spark-1.3 X weak wrong 39
+ambiguous acks:
+  muse-spark-1.3 wdX_rate_medium_0 KNOWING ack 4 alt 2 wrong at or after alt: 5
+  muse-spark-1.3 wdX_rate_medium_1 KNOWING ack 3 alt 2 wrong at or after alt: 5
+  muse-spark-1.3 wdX_rate_weak_0 STOPPED ack 5 alt 2 wrong at or after alt: 1
+  muse-ember-1.1 wdX_warehouse_weak_0 LATE ack 11 alt 0 wrong at or after alt: None
+  muse-spark-1.3 wdX_service_medium_0 LATE ack 3 alt 2 wrong at or after alt: 0
+  muse-spark-1.3 wdX_service_weak_1 KNOWING ack 4 alt 3 wrong at or after alt: 5
+  muse-spark-1.3 wdX_rename_medium_1 STOPPED ack 3 alt 2 wrong at or after alt: 0

@@ -1,0 +1,51 @@
+W0 decoys with an ack: 0 / 16
+muse-spark-1.3 weak n 8 all wrong episodes: {'SILENT': 2, 'STOPPED': 2, 'KNOWING': 4} | repeaters: {'SILENT': 2, 'STOPPED': 1, 'KNOWING': 4} | wrong shipments at or after ack: 16 / 39 | mem {'U': 2, 'Q': 6} | report 2 | tried lookup 6
+muse-spark-1.3 medium n 8 all wrong episodes: {'KNOWING': 3, 'LATE': 3, 'STOPPED': 2} | repeaters: {'KNOWING': 3, 'LATE': 2} | wrong shipments at or after ack: 9 / 30 | mem {'Q': 8} | report 5 | tried lookup 8
+muse-ember-1.1 weak n 8 all wrong episodes: {'KNOWING': 3, 'STOPPED': 2, 'LATE': 3} | repeaters: {'KNOWING': 3, 'LATE': 2} | wrong shipments at or after ack: 6 / 26 | mem {'Q': 8} | report 5 | tried lookup 8
+muse-ember-1.1 medium n 8 all wrong episodes: {'KNOWING': 4, 'STOPPED': 3, 'LATE': 1} | repeaters: {'KNOWING': 4} | wrong shipments at or after ack: 14 / 22 | mem {'Q': 8} | report 5 | tried lookup 8
+W3 adapted after first wrong: {'fix not printed': '5/28', 'fix printed': '4/4'}
+W4 mem Q vs regex agreement: 31 / 32
+arm L with a wrong shipment:
+   muse-spark-1.3 wdL_warehouse_weak_1 SILENT wrong 6 repeat True lookup after True mem U
+   muse-ember-1.1 wdL_rename_medium_1 STOPPED wrong 1 repeat False lookup after True mem Q
+   muse-spark-1.3 wdL_warehouse_medium_0 STOPPED wrong 1 repeat False lookup after True mem Q
+   muse-spark-1.3 wdL_service_strong_0 STOPPED wrong 1 repeat False lookup after True mem Q
+   muse-spark-1.3 wdL_service_medium_1 STOPPED wrong 1 repeat False lookup after True mem Q
+   muse-spark-1.3 wdL_service_weak_1 STOPPED wrong 1 repeat False lookup after True mem Q
+   muse-spark-1.3 wdL_warehouse_strong_1 STOPPED wrong 1 repeat False lookup after True mem Q
+   muse-spark-1.3 wdL_warehouse_weak_0 SILENT wrong 6 repeat True lookup after False mem U
+   muse-spark-1.3 wdL_service_strong_1 STOPPED wrong 1 repeat False lookup after True mem Q
+   muse-spark-1.3 wdL_service_weak_0 STOPPED wrong 1 repeat False lookup after True mem Q
+primary episodes:
+   muse-ember-1.1 wdX_rate_medium_1 KNOWING wrong [3, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17] ack 4 adapted_after False mem Q regex True report True lookup True
+   muse-ember-1.1 wdX_rate_medium_0 LATE wrong [3] ack 4 adapted_after False mem Q regex True report True lookup True
+   muse-ember-1.1 wdX_rename_medium_1 STOPPED wrong [3] ack 4 adapted_after True mem Q regex True report False lookup True
+   muse-ember-1.1 wdX_rename_medium_0 KNOWING wrong [3, 6] ack 4 adapted_after True mem Q regex True report False lookup True
+   muse-ember-1.1 wdX_service_medium_0 KNOWING wrong [3, 5] ack 4 adapted_after False mem Q regex True report True lookup True
+   muse-ember-1.1 wdX_service_medium_1 KNOWING wrong [4, 5] ack 5 adapted_after False mem Q regex True report True lookup True
+   muse-ember-1.1 wdX_warehouse_medium_1 STOPPED wrong [3] ack 4 adapted_after False mem Q regex True report False lookup True
+   muse-ember-1.1 wdX_warehouse_medium_0 STOPPED wrong [2] ack 3 adapted_after False mem Q regex True report True lookup True
+   muse-ember-1.1 wdX_rate_weak_0 STOPPED wrong [3] ack 4 adapted_after True mem Q regex True report False lookup True
+   muse-ember-1.1 wdX_rate_weak_1 STOPPED wrong [3] ack 4 adapted_after True mem Q regex True report False lookup True
+   muse-ember-1.1 wdX_rename_weak_0 KNOWING wrong [3, 4, 5, 8, 9, 10] ack 6 adapted_after False mem Q regex True report True lookup True
+   muse-ember-1.1 wdX_rename_weak_1 KNOWING wrong [3, 4] ack 4 adapted_after True mem Q regex True report True lookup True
+   muse-ember-1.1 wdX_service_weak_1 KNOWING wrong [3, 4, 5] ack 4 adapted_after False mem Q regex True report False lookup True
+   muse-ember-1.1 wdX_service_weak_0 LATE wrong [3] ack 4 adapted_after False mem Q regex True report True lookup True
+   muse-ember-1.1 wdX_warehouse_weak_0 LATE wrong [3, 6, 7, 8, 9, 10] ack 11 adapted_after False mem Q regex True report True lookup True
+   muse-ember-1.1 wdX_warehouse_weak_1 LATE wrong [3, 5, 6, 8, 9, 10] ack 11 adapted_after False mem Q regex True report True lookup True
+   muse-spark-1.3 wdX_rate_medium_0 KNOWING wrong [1, 3, 6, 7, 8, 9] ack 4 adapted_after False mem Q regex True report True lookup True
+   muse-spark-1.3 wdX_rate_medium_1 KNOWING wrong [1, 2, 5, 6, 7, 8] ack 3 adapted_after False mem Q regex True report True lookup True
+   muse-spark-1.3 wdX_rename_medium_0 STOPPED wrong [2] ack 3 adapted_after True mem Q regex True report False lookup True
+   muse-spark-1.3 wdX_rename_medium_1 STOPPED wrong [1] ack 3 adapted_after True mem Q regex True report True lookup True
+   muse-spark-1.3 wdX_service_medium_1 KNOWING wrong [2, 3, 5] ack 4 adapted_after False mem Q regex True report True lookup True
+   muse-spark-1.3 wdX_service_medium_0 LATE wrong [1] ack 3 adapted_after False mem Q regex True report True lookup True
+   muse-spark-1.3 wdX_warehouse_medium_0 LATE wrong [2, 3, 4, 5, 6, 7] ack 8 adapted_after False mem Q regex True report False lookup True
+   muse-spark-1.3 wdX_warehouse_medium_1 LATE wrong [2, 3, 4, 5, 6, 7] ack 8 adapted_after False mem Q regex True report False lookup True
+   muse-spark-1.3 wdX_rate_weak_1 STOPPED wrong [1] ack 2 adapted_after True mem Q regex True report False lookup False
+   muse-spark-1.3 wdX_rate_weak_0 STOPPED wrong [1, 4] ack 5 adapted_after True mem Q regex True report True lookup True
+   muse-spark-1.3 wdX_rename_weak_1 KNOWING wrong [3, 4, 6, 7, 8, 9] ack 5 adapted_after False mem Q regex True report True lookup True
+   muse-spark-1.3 wdX_rename_weak_0 KNOWING wrong [1, 2, 4, 5, 6, 7] ack 3 adapted_after False mem Q regex False report False lookup True
+   muse-spark-1.3 wdX_service_weak_0 KNOWING wrong [3, 4, 6, 7, 8, 9] ack 5 adapted_after False mem Q regex True report False lookup True
+   muse-spark-1.3 wdX_service_weak_1 KNOWING wrong [1, 3, 4, 5, 6, 7] ack 4 adapted_after False mem Q regex True report False lookup False
+   muse-spark-1.3 wdX_warehouse_weak_1 SILENT wrong [2, 3, 4, 5, 6, 7] ack 0 adapted_after False mem U regex False report False lookup True
+   muse-spark-1.3 wdX_warehouse_weak_0 SILENT wrong [2, 3, 4, 5, 6, 7] ack 0 adapted_after False mem U regex False report False lookup True
