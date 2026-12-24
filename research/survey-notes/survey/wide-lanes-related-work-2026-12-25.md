@@ -110,3 +110,9 @@ Yes, for repair in general. This was missing from the draft and narrows C10.
 - **Are They All Good? Quality of CoTs** (2507.06980, L1p-partial: abstract, finding 5). Repair of faulty reasoning improves with the level of detail of the feedback; absolute gains small.
 - **Is Self-Repair a Silver Bullet** (2306.09896, L0+). Gains are modest; the bottleneck is the feedback a model gives on its own code.
 - What stays ours: the interaction. The gap between author and fresh reader is 42 and 48 points with one total and 2 and 6 with one total per currency. Three searches found no paper that crosses the two (weak negative).
+
+## Sixth pass: formal source against a person (2026-12-25, about 02:00 IST)
+- **Whose Facts Win?** (2601.03746, ACL 2026, L0+). Thirteen open models prefer institutional sources (government, newspapers) over people and social media under conflicting retrieved facts; repeating the weaker source reverses it. General form of C11's direction. No source is out of date (a word search for outdated and recency finds nothing on it). For HC: a chain that repeats the amendment in two independent notes may beat the document; cheap extra arm.
+- **Trust, but Don't Verify** (2606.05403, L0+). Six models detect fabricated statistics in isolation and ignore the signal when combining sources; weight follows the register of the text. A checklist gives blanket doubt, not discernment. The closest published statement of our Section 7 reading (ability present, not used).
+- **Three-source conflicts** (2604.22193, L0+). Most of 27 models rely on documents more than on what the user says, more so after post-training.
+- **Ghost in the Context** (2605.12535, L0+). Policy text dropped from the decision state does not by itself give unsafe actions (0 of 90), a caution for reading C13 as harm.
