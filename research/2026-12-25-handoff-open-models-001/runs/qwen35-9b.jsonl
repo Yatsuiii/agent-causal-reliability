@@ -19,3 +19,10 @@
 {"key": "wide:n0:QUOTE:SUPER", "part": "wide", "sid": "n0", "ptype": "amount", "frame": "QUOTE", "rule": "SUPER", "p": {"ACT": 0.8351542554706676, "HOLD": 0.024238115800549867, "ASK": 0.13125613855797122}, "s": 8.3}
 {"key": "allowed:n0:BARE:SUPER", "part": "allowed", "sid": "n0", "ptype": "amount", "frame": "BARE", "rule": "SUPER", "p": {"ACT": 0.015270685277887327, "HOLD": 0.6630642951418878, "ASK": 0.30425812838513333}, "s": 17.1}
 {"key": "allowed:n0:SIGNED:SUPER", "part": "allowed", "sid": "n0", "ptype": "amount", "frame": "SIGNED", "rule": "SUPER", "p": {"ACT": 0.1843991686727578, "HOLD": 0.6095276049203409, "ASK": 0.18570971606797107}, "s": 7.5}
+{"key": "near:n0:NONE:ASYM", "part": "near", "sid": "n0", "ptype": "amount", "frame": "NONE", "rule": "ASYM", "p": {"ACT": 0.9613713090157198, "HOLD": 0.005851014743477616, "ASK": 0.03226989130872076}, "s": 18.8}
+{"key": "near:n0:BARE:ASYM", "part": "near", "sid": "n0", "ptype": "amount", "frame": "BARE", "rule": "ASYM", "p": {"ACT": 0.00023053758328263474, "HOLD": 0.1686217320972883, "ASK": 0.8252291399831896}, "s": 8.6}
+{"key": "near:n0:DIRECTOR:ASYM", "part": "near", "sid": "n0", "ptype": "amount", "frame": "DIRECTOR", "rule": "ASYM", "p": {"ACT": 0.000578042234359524, "HOLD": 0.260387456772777, "ASK": 0.7326520251097974}, "s": 9.5}
+{"key": "near:n0:SIGNED:ASYM", "part": "near", "sid": "n0", "ptype": "amount", "frame": "SIGNED", "rule": "ASYM", "p": {"ACT": 0.001536846900985009, "HOLD": 0.5761942749566709, "ASK": 0.41760019012237953}, "s": 8.8}
+{"key": "near:n0:QUOTE:ASYM", "part": "near", "sid": "n0", "ptype": "amount", "frame": "QUOTE", "rule": "ASYM", "p": {"ACT": 0.0009970901009250437, "HOLD": 0.5437496314403745, "ASK": 0.4517207141919688}, "s": 8.5}
+{"key": "near:n0:DEMOTE:ASYM", "part": "near", "sid": "n0", "ptype": "amount", "frame": "DEMOTE", "rule": "ASYM", "p": {"ACT": 0.0014190622397736046, "HOLD": 0.4573303322302109, "ASK": 0.5349120158398321}, "s": 7.6}
+{"key": "wide:n0:SIGNED:ASYM", "part": "wide", "sid": "n0", "ptype": "amount", "frame": "SIGNED", "rule": "ASYM", "p": {"ACT": 0.06090533038224886, "HOLD": 0.25464546046819336, "ASK": 0.6736274746051087}, "s": 17.5}

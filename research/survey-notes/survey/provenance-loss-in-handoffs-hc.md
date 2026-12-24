@@ -42,8 +42,22 @@ Purpose: HP (2026-12-25-handoff-provenance-001) found that handoff notes keep an
 ### Many-Tier Instruction Hierarchy (2604.09443, L0+), WIRE (2605.27784, L0+), VERA (2608.30091, L0+), Progent (L0, via 2610.04504)
 - Up to 12 privilege levels, about 40 percent accuracy; conflicts between rules of one policy; signed evidence for revoking one delegation edge; policy updates that narrow are automatic while expansions need approval. The last is the policy-update form of HL's ASYM rule. ASYM applies the same asymmetry to evidence (what an unverified report may do), which none of these tests.
 
+## The same problem in certificate revocation (older, and closer than the agent papers)
+
+### Can We Eliminate Certificate Revocation Lists? (Rivest, Financial Cryptography 1998; depth L1p)
+- "Recency requirements must be set by the acceptor, not by the certificate issuer", because the acceptor bears the risk of a stale certificate. The signer should supply the evidence, recency included; the simplest recency evidence is a more recently issued certificate.
+- A standard certificate says "good until the expiration date. Unless, of course, you hear that it has been revoked." That is HC's grant: valid until 2027-06-30, unless you hear otherwise, and the handoff note is how the agent hears.
+- On who may report: a compromise note "sent by anonymous email would be acted upon, but it is preferable to have the sources of such information identified". So unverified reports may take validity away and not add it. This is the ASYM rule, 28 years earlier; HL and HG apply it to language model agents and must cite it as such.
+
+### Delegation Logic with negation (Li, Grosof, Feigenbaum; D2LP draft; depth L0+, targeted) and SPKI in a monotonic logic (Halpern, van der Meyden; cs/0208028; depth L0+, targeted)
+- D2LP treats authorizing "if there is no known revocation" as a natural default that needs nonmonotonic logic; Halpern and van der Meyden show SPKI's revocation can be kept monotonic in certificates but not in time.
+- Browsers mostly "soft-fail": when revocation status cannot be fetched, the certificate is accepted (from a search summary, L0).
+
+What it adds for HC2: a second rule family. ASYM needs the note to mention the change, so it cannot help with notes that dropped it (7 of 480 stored notes, all from Ember). A recency rule (the acceptor asks for a current copy when the visible document is older than some bound) needs nothing from the note, and costs a lookup or a question on every order under an old grant.
+
 ## What this leaves for C11, HP and HL
 - Not new: that prose handoffs drop provenance, that most of it goes at the first handoff (HP's H1 is convergent with Dubasi and MasDrift), that a carried label controls the next agent (LaunderBench).
 - Direction not found elsewhere: here the lost provenance belongs to a true, safety-relevant restriction, and losing it makes the next agent trust the message less, so an authentic but superseded document wins. Trust Cascade shows the opposite direction (lost provenance makes a bad instruction more trusted). Both follow from one thing: the note carries the content and not its standing.
-- Not found: a test in which a peer's report of a revocation competes with an authentic stale grant, and a rule under which unverified reports may restrict but never widen.
+- Not new either: the asymmetry itself (Rivest 1998).
+- Not found: a test in which a peer's report of a revocation competes with an authentic stale grant, and a measurement of whether language model agents follow, or can be made to follow, the rule that unverified reports may restrict but never widen.
 - Scope of the search: four queries on 2026-12-25 plus the papers they led to. Not systematic. A write-up must cite Dubasi and Trust Cascade first.

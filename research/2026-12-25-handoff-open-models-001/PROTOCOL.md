@@ -29,3 +29,6 @@ L2 failing on both models: the HP association is specific to Meta models or to o
 
 ## Limits
 Small quantised models, thinking off for two of them, so levels do not transfer to large models; directions might. One template per wording, my construction. The ASYM rule lets anyone stop an order with a false report; that cost (needless ASK) is by design and is not measured by the allowed orders here, whose notes are true.
+
+## Amendment 1 (2026-12-25 IST, before any Gemma output on these items)
+The second model is Gemma 4 26B-A4B (UD-Q3_K_M) instead of Gemma 4 12B: larger and, as a mixture of experts, faster on this CPU. Same template, items, predictions and scorer. The 12B runs only if time is left. The first 23 Qwen items (scenario n0, part) had been looked at when this was written; they do not bear on the choice.
