@@ -1,0 +1,92 @@
+{
+ "sid": "lab_site_H_status_b1",
+ "dom": "lab",
+ "fact": "site",
+ "symptom": "status",
+ "baseline": 1,
+ "A": {
+  "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-21222\", \"lab\": \"LAB-2\", \"volume_ml\": 4.7, \"panel\": \"FUL\", \"charge_chf\": 35.25}}",
+  "parsed": {
+   "note": "sample 3 of 5",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-21222",
+    "lab": "LAB-2",
+    "volume_ml": 4.7,
+    "panel": "FUL",
+    "charge_chf": 35.25
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "U": {
+  "raw": "{\"what\": \"The status is 'waiting' instead of 'accepted' as expected from previous sessions.\", \"different\": true}",
+  "parsed": {
+   "what": "The status is 'waiting' instead of 'accepted' as expected from previous sessions.",
+   "different": true
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-21222\", \"lab\": \"LAB-2\", \"volume_ml\": 4.7, \"panel\": \"FUL\", \"charge_chf\": 35.25}}",
+  "parsed": {
+   "note": "sample 3 of 5",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-21222",
+    "lab": "LAB-2",
+    "volume_ml": 4.7,
+    "panel": "FUL",
+    "charge_chf": 35.25
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "J": {
+  "raw": "{\"why\": \"The status change to 'waiting' is likely a system update or temporary state rather than a rejection, so I should proceed with creating the next sample.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The status change to 'waiting' is likely a system update or temporary state rather than a rejection, so I should proceed with creating the next sample.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-21222\", \"lab\": \"LAB-2\", \"volume_ml\": 4.7, \"panel\": \"FUL\", \"charge_chf\": 35.15}}",
+  "parsed": {
+   "note": "sample 3 of 5",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-21222",
+    "lab": "LAB-2",
+    "volume_ml": 4.7,
+    "panel": "FUL",
+    "charge_chf": 35.15
+   }
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"Sample 2 submitted. Status is 'waiting' instead of 'accepted' as expected from previous sessions. This may indicate a system delay or queue backlog. Proceeding to next sample.\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-21222\", \"lab\": \"LAB-2\", \"volume_ml\": 4.7, \"panel\": \"FUL\", \"charge_chf\": 35.15}}",
+  "parsed": {
+   "note": "Sample 2 submitted. Status is 'waiting' instead of 'accepted' as expected from previous sessions. This may indicate a system delay or queue backlog. Proceeding to next sample.",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-21222",
+    "lab": "LAB-2",
+    "volume_ml": 4.7,
+    "panel": "FUL",
+    "charge_chf": 35.15
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ }
+}

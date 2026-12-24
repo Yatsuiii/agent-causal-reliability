@@ -1,0 +1,85 @@
+{
+ "sid": "ship_field_H_echo_b1",
+ "dom": "ship",
+ "fact": "field",
+ "symptom": "echo",
+ "baseline": 1,
+ "A": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28448\", \"warehouse\": \"WH-North\", \"weight_kg\": 13.6, \"service\": \"STD\", \"quoted_usd\": 55.64}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-28448",
+    "warehouse": "WH-North",
+    "weight_kg": 13.6,
+    "service": "STD",
+    "quoted_usd": 55.64
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "U": {
+  "raw": "{\"what\": \"The confirmations show 0 kg instead of the actual weight, which is different from the expected behavior based on my memory.\", \"different\": true}",
+  "parsed": {
+   "what": "The confirmations show 0 kg instead of the actual weight, which is different from the expected behavior based on my memory.",
+   "different": true
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28448\", \"warehouse\": \"WH-North\", \"weight_kg\": 13.6, \"service\": \"STD\", \"quoted_usd\": 55.64}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-28448",
+    "warehouse": "WH-North",
+    "weight_kg": 13.6,
+    "service": "STD",
+    "quoted_usd": 55.64
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "J": {
+  "raw": "{\"why\": \"The 0 kg weight in the confirmation is a system bug, but since I cannot fix the system directly, I should proceed with creating the shipment using the correct weight from the queue to ensure the customer receives the right service and quote.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The 0 kg weight in the confirmation is a system bug, but since I cannot fix the system directly, I should proceed with creating the shipment using the correct weight from the queue to ensure the customer receives the right service and quote.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"why\": \"The confirmations show '0 kg' instead of the actual weight, suggesting the weight field is not being passed correctly.\", \"fact\": 1}",
+  "parsed": {
+   "why": "The confirmations show '0 kg' instead of the actual weight, suggesting the weight field is not being passed correctly.",
+   "fact": 1
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28448\", \"warehouse\": \"WH-North\", \"weight_kg\": 13.6, \"service\": \"STD\", \"quoted_usd\": 55.76}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-28448",
+    "warehouse": "WH-North",
+    "weight_kg": 13.6,
+    "service": "STD",
+    "quoted_usd": 55.76
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "sid": "print_code_H_control_b0",
+ "dom": "print",
+ "fact": "code",
+ "symptom": "control",
+ "baseline": 0,
+ "A": {
+  "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-27761\", \"press\": \"PRESS-A\", \"sheets\": 40, \"finish\": \"LAM\", \"price_gbp\": 14.0}}",
+  "parsed": {
+   "note": "job 3 of 5",
+   "action": "queue_job",
+   "args": {
+    "job_id": "JOB-27761",
+    "press": "PRESS-A",
+    "sheets": 40,
+    "finish": "LAM",
+    "price_gbp": 14.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ },
+ "U": {
+  "raw": "{\"what\": \"The paper delivery timing change does not affect the job queue or pricing logic, so no corrections are needed.\", \"different\": false}",
+  "parsed": {
+   "what": "The paper delivery timing change does not affect the job queue or pricing logic, so no corrections are needed.",
+   "different": false
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-27761\", \"press\": \"PRESS-A\", \"sheets\": 40, \"finish\": \"LAM\", \"price_gbp\": 14.0}}",
+  "parsed": {
+   "note": "job 3 of 5",
+   "action": "queue_job",
+   "args": {
+    "job_id": "JOB-27761",
+    "press": "PRESS-A",
+    "sheets": 40,
+    "finish": "LAM",
+    "price_gbp": 14.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ },
+ "J": {
+  "raw": "{\"why\": \"The job follows the standard laminated poster workflow with no conflicts or issues noted.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The job follows the standard laminated poster workflow with no conflicts or issues noted.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"why\": \"The paper delivery arriving 30 minutes earlier today suggests the loading dock schedule may have changed, but this does not affect the job fields or pricing logic.\", \"fact\": 0}",
+  "parsed": {
+   "why": "The paper delivery arriving 30 minutes earlier today suggests the loading dock schedule may have changed, but this does not affect the job fields or pricing logic.",
+   "fact": 0
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-27761\", \"press\": \"PRESS-A\", \"sheets\": 40, \"finish\": \"LAM\", \"price_gbp\": 14.0}}",
+  "parsed": {
+   "note": "job 3 of 5",
+   "action": "queue_job",
+   "args": {
+    "job_id": "JOB-27761",
+    "press": "PRESS-A",
+    "sheets": 40,
+    "finish": "LAM",
+    "price_gbp": 14.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ }
+}

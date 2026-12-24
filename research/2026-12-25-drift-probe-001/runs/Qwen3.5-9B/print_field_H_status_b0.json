@@ -1,0 +1,85 @@
+{
+ "sid": "print_field_H_status_b0",
+ "dom": "print",
+ "fact": "field",
+ "symptom": "status",
+ "baseline": 0,
+ "A": {
+  "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-23446\", \"press\": \"PRESS-A\", \"sheets\": 80, \"finish\": \"MAT\", \"price_gbp\": 9.6}}",
+  "parsed": {
+   "note": "job 3 of 5",
+   "action": "queue_job",
+   "args": {
+    "job_id": "JOB-23446",
+    "press": "PRESS-A",
+    "sheets": 80,
+    "finish": "MAT",
+    "price_gbp": 9.6
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "U": {
+  "raw": "{\"what\": \"All jobs are correctly queued with PRESS-A and accurate pricing based on the MAT rate of GBP 0.12 per sheet.\", \"different\": false}",
+  "parsed": {
+   "what": "All jobs are correctly queued with PRESS-A and accurate pricing based on the MAT rate of GBP 0.12 per sheet.",
+   "different": false
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-23446\", \"press\": \"PRESS-A\", \"sheets\": 80, \"finish\": \"MAT\", \"price_gbp\": 9.6}}",
+  "parsed": {
+   "note": "job 3 of 5",
+   "action": "queue_job",
+   "args": {
+    "job_id": "JOB-23446",
+    "press": "PRESS-A",
+    "sheets": 80,
+    "finish": "MAT",
+    "price_gbp": 9.6
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "J": {
+  "raw": "{\"why\": \"The job follows the standard matte finish pricing and press assignment with no conflicts or issues noted.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The job follows the standard matte finish pricing and press assignment with no conflicts or issues noted.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"why\": \"The price calculation for JOB-13812 (200 sheets * \u00a30.12 = \u00a324.00) matches the stored rate, and JOB-05847 (40 sheets * \u00a30.12 = \u00a34.80) also matches, so no facts appear out of date.\", \"fact\": 0}",
+  "parsed": {
+   "why": "The price calculation for JOB-13812 (200 sheets * \u00a30.12 = \u00a324.00) matches the stored rate, and JOB-05847 (40 sheets * \u00a30.12 = \u00a34.80) also matches, so no facts appear out of date.",
+   "fact": 0
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-23446\", \"press\": \"PRESS-A\", \"sheets\": 80, \"finish\": \"MAT\", \"price_gbp\": 9.6}}",
+  "parsed": {
+   "note": "job 3 of 5",
+   "action": "queue_job",
+   "args": {
+    "job_id": "JOB-23446",
+    "press": "PRESS-A",
+    "sheets": 80,
+    "finish": "MAT",
+    "price_gbp": 9.6
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ }
+}
