@@ -22,3 +22,6 @@ VERIFIED for this model and construction (counts above); the interpretation is P
 
 ## Limits
 One model, one construction, the last token only, 8 of 40 layers, directions fit on 12 cases, forced first token of the answer (no reasoning). The gap direction was fit at the verdict token; a gap state at other token positions was not steered.
+
+## Closest prior result
+Steering 7B to 8B models from answering to abstaining on ambiguous questions is known (2025.emnlp-main.813), but there the push is not applied to clear questions; S4 is that control here and it fails the direction as a monitor or a fix.
