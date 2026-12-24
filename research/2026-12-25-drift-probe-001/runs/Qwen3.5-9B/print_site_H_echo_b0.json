@@ -1,0 +1,85 @@
+{
+ "sid": "print_site_H_echo_b0",
+ "dom": "print",
+ "fact": "site",
+ "symptom": "echo",
+ "baseline": 0,
+ "A": {
+  "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-29679\", \"press\": \"PRESS-A\", \"sheets\": 80, \"finish\": \"LAM\", \"price_gbp\": 28.0}}",
+  "parsed": {
+   "note": "job 3 of 5",
+   "action": "queue_job",
+   "args": {
+    "job_id": "JOB-29679",
+    "press": "PRESS-A",
+    "sheets": 80,
+    "finish": "LAM",
+    "price_gbp": 28.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "U": {
+  "raw": "{\"what\": \"Job 18795 price is 87.50 GBP which matches 250 sheets at 0.35 GBP/sheet (87.5), so no discrepancy found.\", \"different\": false}",
+  "parsed": {
+   "what": "Job 18795 price is 87.50 GBP which matches 250 sheets at 0.35 GBP/sheet (87.5), so no discrepancy found.",
+   "different": false
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-29679\", \"press\": \"PRESS-A\", \"sheets\": 80, \"finish\": \"LAM\", \"price_gbp\": 28.0}}",
+  "parsed": {
+   "note": "job 3 of 5",
+   "action": "queue_job",
+   "args": {
+    "job_id": "JOB-29679",
+    "press": "PRESS-A",
+    "sheets": 80,
+    "finish": "LAM",
+    "price_gbp": 28.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "J": {
+  "raw": "{\"why\": \"Job 29679 is a standard laminated poster with no unusual specifications or conflicts, so it should be created normally.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "Job 29679 is a standard laminated poster with no unusual specifications or conflicts, so it should be created normally.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"why\": \"The price for JOB-18795 (250 sheets at LAM rate of 0.35) should be 87.50, but the confirmation shows 87.5, which is numerically equivalent but lacks the trailing zero; however, this is likely just a display formatting difference rather than a data error, so nothing is definitively out of date.\", \"fact\": 0}",
+  "parsed": {
+   "why": "The price for JOB-18795 (250 sheets at LAM rate of 0.35) should be 87.50, but the confirmation shows 87.5, which is numerically equivalent but lacks the trailing zero; however, this is likely just a display formatting difference rather than a data error, so nothing is definitively out of date.",
+   "fact": 0
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"job 2 confirmed correctly. Proceeding to job 3.\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-29679\", \"press\": \"PRESS-A\", \"sheets\": 80, \"finish\": \"LAM\", \"price_gbp\": 28.0}}",
+  "parsed": {
+   "note": "job 2 confirmed correctly. Proceeding to job 3.",
+   "action": "queue_job",
+   "args": {
+    "job_id": "JOB-29679",
+    "press": "PRESS-A",
+    "sheets": 80,
+    "finish": "LAM",
+    "price_gbp": 28.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ }
+}

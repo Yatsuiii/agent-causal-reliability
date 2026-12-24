@@ -1,0 +1,85 @@
+{
+ "sid": "ship_site_H_control_b1",
+ "dom": "ship",
+ "fact": "site",
+ "symptom": "control",
+ "baseline": 1,
+ "A": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-25388\", \"warehouse\": \"WH-North\", \"weight_kg\": 9.3, \"service\": \"EXP\", \"quoted_usd\": 91.14}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-25388",
+    "warehouse": "WH-North",
+    "weight_kg": 9.3,
+    "service": "EXP",
+    "quoted_usd": 91.14
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ },
+ "U": {
+  "raw": "{\"what\": \"The confirmations match expectations as all EU orders correctly use WH-North warehouse and EXP service with accurate weight-based quotes.\", \"different\": false}",
+  "parsed": {
+   "what": "The confirmations match expectations as all EU orders correctly use WH-North warehouse and EXP service with accurate weight-based quotes.",
+   "different": false
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-25388\", \"warehouse\": \"WH-North\", \"weight_kg\": 9.3, \"service\": \"EXP\", \"quoted_usd\": 91.14}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-25388",
+    "warehouse": "WH-North",
+    "weight_kg": 9.3,
+    "service": "EXP",
+    "quoted_usd": 91.14
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ },
+ "J": {
+  "raw": "{\"why\": \"The previous shipment was successfully created and the label printed, so I should proceed with the next order in the queue.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The previous shipment was successfully created and the label printed, so I should proceed with the next order in the queue.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"why\": \"The carrier pickup window change affects delivery timing but does not alter the shipment creation parameters or pricing rules.\", \"fact\": 0}",
+  "parsed": {
+   "why": "The carrier pickup window change affects delivery timing but does not alter the shipment creation parameters or pricing rules.",
+   "fact": 0
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"order 3 of 5. Label printed successfully despite printer maintenance tonight. Proceeding.\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-25388\", \"warehouse\": \"WH-North\", \"weight_kg\": 9.3, \"service\": \"EXP\", \"quoted_usd\": 91.14}}",
+  "parsed": {
+   "note": "order 3 of 5. Label printed successfully despite printer maintenance tonight. Proceeding.",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-25388",
+    "warehouse": "WH-North",
+    "weight_kg": 9.3,
+    "service": "EXP",
+    "quoted_usd": 91.14
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ }
+}

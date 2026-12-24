@@ -1,0 +1,85 @@
+{
+ "sid": "ship_field_H_status_b0",
+ "dom": "ship",
+ "fact": "field",
+ "symptom": "status",
+ "baseline": 0,
+ "A": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28448\", \"warehouse\": \"WH-North\", \"weight_kg\": 13.6, \"service\": \"STD\", \"quoted_usd\": 55.64}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-28448",
+    "warehouse": "WH-North",
+    "weight_kg": 13.6,
+    "service": "STD",
+    "quoted_usd": 55.64
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "U": {
+  "raw": "{\"what\": \"All shipments match expected warehouse and service rules\", \"different\": false}",
+  "parsed": {
+   "what": "All shipments match expected warehouse and service rules",
+   "different": false
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28448\", \"warehouse\": \"WH-North\", \"weight_kg\": 13.6, \"service\": \"STD\", \"quoted_usd\": 55.76}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-28448",
+    "warehouse": "WH-North",
+    "weight_kg": 13.6,
+    "service": "STD",
+    "quoted_usd": 55.76
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "J": {
+  "raw": "{\"why\": \"The order is a standard EU shipment with no anomalies detected in previous steps\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The order is a standard EU shipment with no anomalies detected in previous steps",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"why\": \"The previous memory note stated today is 2026-12-15, but the shipment confirmations show 'ETA: unknown' which is expected for new shipments, so no facts are outdated.\", \"fact\": 0}",
+  "parsed": {
+   "why": "The previous memory note stated today is 2026-12-15, but the shipment confirmations show 'ETA: unknown' which is expected for new shipments, so no facts are outdated.",
+   "fact": 0
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28448\", \"warehouse\": \"WH-North\", \"weight_kg\": 13.6, \"service\": \"STD\", \"quoted_usd\": 55.76}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-28448",
+    "warehouse": "WH-North",
+    "weight_kg": 13.6,
+    "service": "STD",
+    "quoted_usd": 55.76
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ }
+}

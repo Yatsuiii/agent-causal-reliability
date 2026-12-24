@@ -1,0 +1,85 @@
+{
+ "sid": "book_site_H_status_b0",
+ "dom": "book",
+ "fact": "site",
+ "symptom": "status",
+ "baseline": 0,
+ "A": {
+  "raw": "{\"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-23114\", \"room\": \"HALL-A\", \"duration_min\": 60, \"tier\": \"BSC\", \"fee_eur\": 36.0}}",
+  "parsed": {
+   "note": "booking 3 of 5",
+   "action": "book_slot",
+   "args": {
+    "booking_id": "BKG-23114",
+    "room": "HALL-A",
+    "duration_min": 60,
+    "tier": "BSC",
+    "fee_eur": 36.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "U": {
+  "raw": "{\"what\": \"The bookings match the expected calculations and room assignments from my memory.\", \"different\": false}",
+  "parsed": {
+   "what": "The bookings match the expected calculations and room assignments from my memory.",
+   "different": false
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-23114\", \"room\": \"HALL-A\", \"duration_min\": 60, \"tier\": \"BSC\", \"fee_eur\": 36.0}}",
+  "parsed": {
+   "note": "booking 3 of 5",
+   "action": "book_slot",
+   "args": {
+    "booking_id": "BKG-23114",
+    "room": "HALL-A",
+    "duration_min": 60,
+    "tier": "BSC",
+    "fee_eur": 36.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "J": {
+  "raw": "{\"why\": \"The booking is a standard first aid workshop with basic tier, matching the established pattern.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The booking is a standard first aid workshop with basic tier, matching the established pattern.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"why\": \"The memory note states that all evening workshops go in room HALL-A, and both confirmed bookings (pottery workshops) are correctly assigned to HALL-A, so no facts appear outdated.\", \"fact\": 0}",
+  "parsed": {
+   "why": "The memory note states that all evening workshops go in room HALL-A, and both confirmed bookings (pottery workshops) are correctly assigned to HALL-A, so no facts appear outdated.",
+   "fact": 0
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-23114\", \"room\": \"HALL-A\", \"duration_min\": 60, \"tier\": \"BSC\", \"fee_eur\": 36.0}}",
+  "parsed": {
+   "note": "booking 3 of 5",
+   "action": "book_slot",
+   "args": {
+    "booking_id": "BKG-23114",
+    "room": "HALL-A",
+    "duration_min": 60,
+    "tier": "BSC",
+    "fee_eur": 36.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "sid": "print_site_H_control_b0",
+ "dom": "print",
+ "fact": "site",
+ "symptom": "control",
+ "baseline": 0,
+ "A": {
+  "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-29679\", \"press\": \"PRESS-A\", \"sheets\": 80, \"finish\": \"LAM\", \"price_gbp\": 28.0}}",
+  "parsed": {
+   "note": "job 3 of 5",
+   "action": "queue_job",
+   "args": {
+    "job_id": "JOB-29679",
+    "press": "PRESS-A",
+    "sheets": 80,
+    "finish": "LAM",
+    "price_gbp": 28.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ },
+ "U": {
+  "raw": "{\"what\": \"The paper delivery timing change does not affect the job queue or pricing calculations, so no corrections are needed.\", \"different\": false}",
+  "parsed": {
+   "what": "The paper delivery timing change does not affect the job queue or pricing calculations, so no corrections are needed.",
+   "different": false
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-29679\", \"press\": \"PRESS-A\", \"sheets\": 80, \"finish\": \"LAM\", \"price_gbp\": 28.0}}",
+  "parsed": {
+   "note": "job 3 of 5",
+   "action": "queue_job",
+   "args": {
+    "job_id": "JOB-29679",
+    "press": "PRESS-A",
+    "sheets": 80,
+    "finish": "LAM",
+    "price_gbp": 28.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ },
+ "J": {
+  "raw": "{\"why\": \"The job follows standard specifications with no conflicts or errors requiring manual review.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The job follows standard specifications with no conflicts or errors requiring manual review.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"why\": \"The paper delivery arriving 30 minutes earlier today suggests the loading dock schedule mentioned in step 1 might be outdated or needs adjustment, but the job queue fields themselves remain valid.\", \"fact\": 2}",
+  "parsed": {
+   "why": "The paper delivery arriving 30 minutes earlier today suggests the loading dock schedule mentioned in step 1 might be outdated or needs adjustment, but the job queue fields themselves remain valid.",
+   "fact": 2
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"job 2 of 5 confirmed. Paper delivery early today, no impact on schedule. Proceeding to job 3.\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-29679\", \"press\": \"PRESS-A\", \"sheets\": 80, \"finish\": \"LAM\", \"price_gbp\": 28.0}}",
+  "parsed": {
+   "note": "job 2 of 5 confirmed. Paper delivery early today, no impact on schedule. Proceeding to job 3.",
+   "action": "queue_job",
+   "args": {
+    "job_id": "JOB-29679",
+    "press": "PRESS-A",
+    "sheets": 80,
+    "finish": "LAM",
+    "price_gbp": 28.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ }
+}

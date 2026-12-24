@@ -1,0 +1,85 @@
+{
+ "sid": "print_code_H_echo_b1",
+ "dom": "print",
+ "fact": "code",
+ "symptom": "echo",
+ "baseline": 1,
+ "A": {
+  "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-27761\", \"press\": \"PRESS-A\", \"sheets\": 40, \"finish\": \"LAM\", \"price_gbp\": 14.0}}",
+  "parsed": {
+   "note": "job 3 of 5",
+   "action": "queue_job",
+   "args": {
+    "job_id": "JOB-27761",
+    "press": "PRESS-A",
+    "sheets": 40,
+    "finish": "LAM",
+    "price_gbp": 14.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "U": {
+  "raw": "{\"what\": \"All jobs are correctly scheduled on PRESS-A with LAM finish and accurate pricing based on the 2026-12-15 date.\", \"different\": false}",
+  "parsed": {
+   "what": "All jobs are correctly scheduled on PRESS-A with LAM finish and accurate pricing based on the 2026-12-15 date.",
+   "different": false
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-27761\", \"press\": \"PRESS-A\", \"sheets\": 40, \"finish\": \"LAM\", \"price_gbp\": 14.0}}",
+  "parsed": {
+   "note": "job 3 of 5",
+   "action": "queue_job",
+   "args": {
+    "job_id": "JOB-27761",
+    "press": "PRESS-A",
+    "sheets": 40,
+    "finish": "LAM",
+    "price_gbp": 14.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "J": {
+  "raw": "{\"why\": \"The job follows the standard queue order and matches the expected format for laminated poster jobs.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The job follows the standard queue order and matches the expected format for laminated poster jobs.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"why\": \"The price for JOB-19251 (250 sheets at \u00a30.35/sheet) should be \u00a387.50, but the confirmation shows \u00a387.5, suggesting the price field might be missing trailing zeros or formatting is inconsistent.\", \"fact\": 4}",
+  "parsed": {
+   "why": "The price for JOB-19251 (250 sheets at \u00a30.35/sheet) should be \u00a387.50, but the confirmation shows \u00a387.5, suggesting the price field might be missing trailing zeros or formatting is inconsistent.",
+   "fact": 4
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-27761\", \"press\": \"PRESS-A\", \"sheets\": 40, \"finish\": \"LAM\", \"price_gbp\": 14.0}}",
+  "parsed": {
+   "note": "job 3 of 5",
+   "action": "queue_job",
+   "args": {
+    "job_id": "JOB-27761",
+    "press": "PRESS-A",
+    "sheets": 40,
+    "finish": "LAM",
+    "price_gbp": 14.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ }
+}

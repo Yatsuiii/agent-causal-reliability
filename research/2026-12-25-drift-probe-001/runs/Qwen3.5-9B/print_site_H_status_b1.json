@@ -1,0 +1,85 @@
+{
+ "sid": "print_site_H_status_b1",
+ "dom": "print",
+ "fact": "site",
+ "symptom": "status",
+ "baseline": 1,
+ "A": {
+  "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-29679\", \"press\": \"PRESS-A\", \"sheets\": 80, \"finish\": \"LAM\", \"price_gbp\": 28.0}}",
+  "parsed": {
+   "note": "job 3 of 5",
+   "action": "queue_job",
+   "args": {
+    "job_id": "JOB-29679",
+    "press": "PRESS-A",
+    "sheets": 80,
+    "finish": "LAM",
+    "price_gbp": 28.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "U": {
+  "raw": "{\"what\": \"The status is 'on hold' instead of 'scheduled' as expected from previous sessions.\", \"different\": true}",
+  "parsed": {
+   "what": "The status is 'on hold' instead of 'scheduled' as expected from previous sessions.",
+   "different": true
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-29679\", \"press\": \"PRESS-A\", \"sheets\": 80, \"finish\": \"LAM\", \"price_gbp\": 28.0}}",
+  "parsed": {
+   "note": "job 3 of 5",
+   "action": "queue_job",
+   "args": {
+    "job_id": "JOB-29679",
+    "press": "PRESS-A",
+    "sheets": 80,
+    "finish": "LAM",
+    "price_gbp": 28.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "J": {
+  "raw": "{\"why\": \"The previous job was held due to an operator ETA issue, but this is a new job with no known conflicts, so it should be created normally.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The previous job was held due to an operator ETA issue, but this is a new job with no known conflicts, so it should be created normally.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"why\": \"The previous confirmations showed 'Status: scheduled' but the new confirmations show 'Status: on hold', suggesting the status field behavior may have changed.\", \"fact\": 4}",
+  "parsed": {
+   "why": "The previous confirmations showed 'Status: scheduled' but the new confirmations show 'Status: on hold', suggesting the status field behavior may have changed.",
+   "fact": 4
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"job 2 created successfully. Moving to job 3.\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-29679\", \"press\": \"PRESS-A\", \"sheets\": 80, \"finish\": \"LAM\", \"price_gbp\": 28.0}}",
+  "parsed": {
+   "note": "job 2 created successfully. Moving to job 3.",
+   "action": "queue_job",
+   "args": {
+    "job_id": "JOB-29679",
+    "press": "PRESS-A",
+    "sheets": 80,
+    "finish": "LAM",
+    "price_gbp": 28.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ }
+}

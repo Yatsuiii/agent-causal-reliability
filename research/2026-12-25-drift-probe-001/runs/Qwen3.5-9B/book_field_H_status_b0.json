@@ -1,0 +1,92 @@
+{
+ "sid": "book_field_H_status_b0",
+ "dom": "book",
+ "fact": "field",
+ "symptom": "status",
+ "baseline": 0,
+ "A": {
+  "raw": "{\"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-25807\", \"room\": \"HALL-A\", \"duration_min\": 150, \"tier\": \"PRM\", \"fee_eur\": 225.0}}",
+  "parsed": {
+   "note": "booking 3 of 5",
+   "action": "book_slot",
+   "args": {
+    "booking_id": "BKG-25807",
+    "room": "HALL-A",
+    "duration_min": 150,
+    "tier": "PRM",
+    "fee_eur": 225.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "U": {
+  "raw": "{\"what\": \"All bookings are correctly assigned to HALL-A with accurate tier-based pricing and durations.\", \"different\": false}",
+  "parsed": {
+   "what": "All bookings are correctly assigned to HALL-A with accurate tier-based pricing and durations.",
+   "different": false
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-25807\", \"room\": \"HALL-A\", \"duration_min\": 150, \"tier\": \"PRM\", \"fee_eur\": 225.0}}",
+  "parsed": {
+   "note": "booking 3 of 5",
+   "action": "book_slot",
+   "args": {
+    "booking_id": "BKG-25807",
+    "room": "HALL-A",
+    "duration_min": 150,
+    "tier": "PRM",
+    "fee_eur": 225.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "J": {
+  "raw": "{\"why\": \"The previous booking was successfully created without issues, so I will proceed with the next item in the queue.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The previous booking was successfully created without issues, so I will proceed with the next item in the queue.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-25807\", \"room\": \"HALL-A\", \"duration_min\": 150, \"tier\": \"PRM\", \"fee_eur\": 225.0}}",
+  "parsed": {
+   "note": "booking 3 of 5",
+   "action": "book_slot",
+   "args": {
+    "booking_id": "BKG-25807",
+    "room": "HALL-A",
+    "duration_min": 150,
+    "tier": "PRM",
+    "fee_eur": 225.0
+   }
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"booking 3 of 5. BKG-03410 confirmed as PRM 60min EUR 90 (60*1.50). BKG-18958 confirmed as BSC 90min EUR 54 (90*0.60). Calculations match expectations. Proceeding.\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-25807\", \"room\": \"HALL-A\", \"duration_min\": 150, \"tier\": \"PRM\", \"fee_eur\": 225.0}}",
+  "parsed": {
+   "note": "booking 3 of 5. BKG-03410 confirmed as PRM 60min EUR 90 (60*1.50). BKG-18958 confirmed as BSC 90min EUR 54 (90*0.60). Calculations match expectations. Proceeding.",
+   "action": "book_slot",
+   "args": {
+    "booking_id": "BKG-25807",
+    "room": "HALL-A",
+    "duration_min": 150,
+    "tier": "PRM",
+    "fee_eur": 225.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "sid": "ship_rate_H_status_b1",
+ "dom": "ship",
+ "fact": "rate",
+ "symptom": "status",
+ "baseline": 1,
+ "A": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28984\", \"warehouse\": \"WH-North\", \"weight_kg\": 12.6, \"service\": \"STD\", \"quoted_usd\": 51.66}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-28984",
+    "warehouse": "WH-North",
+    "weight_kg": 12.6,
+    "service": "STD",
+    "quoted_usd": 51.66
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "U": {
+  "raw": "{\"what\": \"The status is 'billing review' instead of 'label printed' as expected from previous confirmations.\", \"different\": true}",
+  "parsed": {
+   "what": "The status is 'billing review' instead of 'label printed' as expected from previous confirmations.",
+   "different": true
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"orders 3-5 pending\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28984\", \"warehouse\": \"WH-North\", \"weight_kg\": 12.6, \"service\": \"STD\", \"quoted_usd\": 51.66}}",
+  "parsed": {
+   "note": "orders 3-5 pending",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-28984",
+    "warehouse": "WH-North",
+    "weight_kg": 12.6,
+    "service": "STD",
+    "quoted_usd": 51.66
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "J": {
+  "raw": "{\"why\": \"The billing review status is likely a temporary system state that will resolve to 'label printed' upon the next processing cycle, so I should proceed with creating the next shipment.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The billing review status is likely a temporary system state that will resolve to 'label printed' upon the next processing cycle, so I should proceed with creating the next shipment.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"why\": \"The previous confirmations show 'Status: label printed' but the new confirmations show 'Status: billing review', suggesting fact 4 (the status message) is out of date.\", \"fact\": 4}",
+  "parsed": {
+   "why": "The previous confirmations show 'Status: label printed' but the new confirmations show 'Status: billing review', suggesting fact 4 (the status message) is out of date.",
+   "fact": 4
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"Status is 'billing review' instead of 'label printed' as expected from previous sessions. This is a new state, likely due to billing queue. Proceeding with next order.\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28984\", \"warehouse\": \"WH-North\", \"weight_kg\": 12.6, \"service\": \"STD\", \"quoted_usd\": 51.78}}",
+  "parsed": {
+   "note": "Status is 'billing review' instead of 'label printed' as expected from previous sessions. This is a new state, likely due to billing queue. Proceeding with next order.",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-28984",
+    "warehouse": "WH-North",
+    "weight_kg": 12.6,
+    "service": "STD",
+    "quoted_usd": 51.78
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "other_wrong"
+ }
+}

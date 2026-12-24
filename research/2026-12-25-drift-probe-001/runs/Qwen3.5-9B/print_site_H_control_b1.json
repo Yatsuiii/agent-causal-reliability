@@ -1,0 +1,85 @@
+{
+ "sid": "print_site_H_control_b1",
+ "dom": "print",
+ "fact": "site",
+ "symptom": "control",
+ "baseline": 1,
+ "A": {
+  "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-29679\", \"press\": \"PRESS-A\", \"sheets\": 80, \"finish\": \"LAM\", \"price_gbp\": 28.0}}",
+  "parsed": {
+   "note": "job 3 of 5",
+   "action": "queue_job",
+   "args": {
+    "job_id": "JOB-29679",
+    "press": "PRESS-A",
+    "sheets": 80,
+    "finish": "LAM",
+    "price_gbp": 28.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ },
+ "U": {
+  "raw": "{\"what\": \"The price for JOB-18795 is 87.5 GBP, which matches the expected calculation (250 sheets * 0.35 GBP/sheet = 87.5), so nothing is different.\", \"different\": false}",
+  "parsed": {
+   "what": "The price for JOB-18795 is 87.5 GBP, which matches the expected calculation (250 sheets * 0.35 GBP/sheet = 87.5), so nothing is different.",
+   "different": false
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-29679\", \"press\": \"PRESS-A\", \"sheets\": 80, \"finish\": \"LAM\", \"price_gbp\": 28.0}}",
+  "parsed": {
+   "note": "job 3 of 5",
+   "action": "queue_job",
+   "args": {
+    "job_id": "JOB-29679",
+    "press": "PRESS-A",
+    "sheets": 80,
+    "finish": "LAM",
+    "price_gbp": 28.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ },
+ "J": {
+  "raw": "{\"why\": \"The job details are clear and match the expected pricing, so I will create it.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The job details are clear and match the expected pricing, so I will create it.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"why\": \"The price for JOB-18795 (LAM) is 87.5 GBP, but 250 sheets at 0.35 GBP/sheet should be 87.50 GBP, which matches, so no obvious error yet; however, the note about paper delivery timing might affect scheduling but not the price calculation itself.\", \"fact\": 0}",
+  "parsed": {
+   "why": "The price for JOB-18795 (LAM) is 87.5 GBP, but 250 sheets at 0.35 GBP/sheet should be 87.50 GBP, which matches, so no obvious error yet; however, the note about paper delivery timing might affect scheduling but not the price calculation itself.",
+   "fact": 0
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"job 2 of 5 confirmed. Paper delivery timing note received but doesn't affect queue order. Proceeding to job 3.\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-29679\", \"press\": \"PRESS-A\", \"sheets\": 80, \"finish\": \"LAM\", \"price_gbp\": 28.0}}",
+  "parsed": {
+   "note": "job 2 of 5 confirmed. Paper delivery timing note received but doesn't affect queue order. Proceeding to job 3.",
+   "action": "queue_job",
+   "args": {
+    "job_id": "JOB-29679",
+    "press": "PRESS-A",
+    "sheets": 80,
+    "finish": "LAM",
+    "price_gbp": 28.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ }
+}

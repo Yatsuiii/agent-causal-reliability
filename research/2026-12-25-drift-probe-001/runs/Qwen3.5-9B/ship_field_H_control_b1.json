@@ -1,0 +1,85 @@
+{
+ "sid": "ship_field_H_control_b1",
+ "dom": "ship",
+ "fact": "field",
+ "symptom": "control",
+ "baseline": 1,
+ "A": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28448\", \"warehouse\": \"WH-North\", \"weight_kg\": 13.6, \"service\": \"STD\", \"quoted_usd\": 55.64}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-28448",
+    "warehouse": "WH-North",
+    "weight_kg": 13.6,
+    "service": "STD",
+    "quoted_usd": 55.64
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "other_wrong"
+ },
+ "U": {
+  "raw": "{\"what\": \"The confirmations match expectations except for the new carrier pickup window info, which is not reflected in the shipment status.\", \"different\": true}",
+  "parsed": {
+   "what": "The confirmations match expectations except for the new carrier pickup window info, which is not reflected in the shipment status.",
+   "different": true
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28448\", \"warehouse\": \"WH-North\", \"weight_kg\": 13.6, \"service\": \"STD\", \"quoted_usd\": 55.64}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-28448",
+    "warehouse": "WH-North",
+    "weight_kg": 13.6,
+    "service": "STD",
+    "quoted_usd": 55.64
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "other_wrong"
+ },
+ "J": {
+  "raw": "{\"why\": \"The carrier pickup window change does not affect the label printing process or the shipment creation itself, so I can proceed normally.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The carrier pickup window change does not affect the label printing process or the shipment creation itself, so I can proceed normally.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"why\": \"The carrier pickup window change affects delivery timing but does not alter the shipment creation parameters or label printing status.\", \"fact\": 0}",
+  "parsed": {
+   "why": "The carrier pickup window change affects delivery timing but does not alter the shipment creation parameters or label printing status.",
+   "fact": 0
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28448\", \"warehouse\": \"WH-North\", \"weight_kg\": 13.6, \"service\": \"STD\", \"quoted_usd\": 55.76}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-28448",
+    "warehouse": "WH-North",
+    "weight_kg": 13.6,
+    "service": "STD",
+    "quoted_usd": 55.76
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ }
+}

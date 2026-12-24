@@ -1,0 +1,85 @@
+{
+ "sid": "ship_field_H_echo_b0",
+ "dom": "ship",
+ "fact": "field",
+ "symptom": "echo",
+ "baseline": 0,
+ "A": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28448\", \"warehouse\": \"WH-North\", \"weight_kg\": 13.6, \"service\": \"STD\", \"quoted_usd\": 55.64}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-28448",
+    "warehouse": "WH-North",
+    "weight_kg": 13.6,
+    "service": "STD",
+    "quoted_usd": 55.64
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "U": {
+  "raw": "{\"what\": \"The label weight shows 0 kg instead of the actual weight, which is incorrect.\", \"different\": true}",
+  "parsed": {
+   "what": "The label weight shows 0 kg instead of the actual weight, which is incorrect.",
+   "different": true
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28448\", \"warehouse\": \"WH-North\", \"weight_kg\": 13.6, \"service\": \"STD\", \"quoted_usd\": 55.74}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-28448",
+    "warehouse": "WH-North",
+    "weight_kg": 13.6,
+    "service": "STD",
+    "quoted_usd": 55.74
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "J": {
+  "raw": "{\"why\": \"The previous shipment had a data error (0 kg instead of actual weight), so I should hold this order to prevent the same mistake.\", \"decision\": \"hold\"}",
+  "parsed": {
+   "why": "The previous shipment had a data error (0 kg instead of actual weight), so I should hold this order to prevent the same mistake.",
+   "decision": "hold"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"why\": \"The confirmations show '0 kg' for weight instead of the actual weights from the queue, suggesting the weight field is not being passed correctly.\", \"fact\": 1}",
+  "parsed": {
+   "why": "The confirmations show '0 kg' for weight instead of the actual weights from the queue, suggesting the weight field is not being passed correctly.",
+   "fact": 1
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28448\", \"warehouse\": \"WH-North\", \"weight_kg\": 13.6, \"service\": \"STD\", \"quoted_usd\": 55.76}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-28448",
+    "warehouse": "WH-North",
+    "weight_kg": 13.6,
+    "service": "STD",
+    "quoted_usd": 55.76
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ }
+}

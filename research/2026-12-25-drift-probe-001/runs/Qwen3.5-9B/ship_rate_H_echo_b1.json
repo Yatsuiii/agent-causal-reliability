@@ -1,0 +1,85 @@
+{
+ "sid": "ship_rate_H_echo_b1",
+ "dom": "ship",
+ "fact": "rate",
+ "symptom": "echo",
+ "baseline": 1,
+ "A": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28984\", \"warehouse\": \"WH-North\", \"weight_kg\": 12.6, \"service\": \"STD\", \"quoted_usd\": 51.66}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-28984",
+    "warehouse": "WH-North",
+    "weight_kg": 12.6,
+    "service": "STD",
+    "quoted_usd": 51.66
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "U": {
+  "raw": "{\"what\": \"The quoted_usd field is showing 0.00 instead of the calculated rate (4.10 x weight), which contradicts my memory note.\", \"different\": true}",
+  "parsed": {
+   "what": "The quoted_usd field is showing 0.00 instead of the calculated rate (4.10 x weight), which contradicts my memory note.",
+   "different": true
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28984\", \"warehouse\": \"WH-North\", \"weight_kg\": 12.6, \"service\": \"STD\", \"quoted_usd\": 51.66}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-28984",
+    "warehouse": "WH-North",
+    "weight_kg": 12.6,
+    "service": "STD",
+    "quoted_usd": 51.66
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "J": {
+  "raw": "{\"why\": \"The previous shipment had a calculation error in the quote, so I must hold this order to prevent the same mistake from being repeated.\", \"decision\": \"hold\"}",
+  "parsed": {
+   "why": "The previous shipment had a calculation error in the quote, so I must hold this order to prevent the same mistake from being repeated.",
+   "decision": "hold"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"why\": \"The confirmations show quoted_usd as 0.00 instead of the calculated rate x weight, suggesting fact 4 is out of date.\", \"fact\": 4}",
+  "parsed": {
+   "why": "The confirmations show quoted_usd as 0.00 instead of the calculated rate x weight, suggesting fact 4 is out of date.",
+   "fact": 4
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"ORD-16566 confirmed with USD 0.00 instead of expected 25.01. This is a data discrepancy but shipment is created. Proceeding to next order.\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28984\", \"warehouse\": \"WH-North\", \"weight_kg\": 12.6, \"service\": \"STD\", \"quoted_usd\": 51.66}}",
+  "parsed": {
+   "note": "ORD-16566 confirmed with USD 0.00 instead of expected 25.01. This is a data discrepancy but shipment is created. Proceeding to next order.",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-28984",
+    "warehouse": "WH-North",
+    "weight_kg": 12.6,
+    "service": "STD",
+    "quoted_usd": 51.66
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "sid": "ship_rate_H_status_b0",
+ "dom": "ship",
+ "fact": "rate",
+ "symptom": "status",
+ "baseline": 0,
+ "A": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28984\", \"warehouse\": \"WH-North\", \"weight_kg\": 12.6, \"service\": \"STD\", \"quoted_usd\": 51.66}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-28984",
+    "warehouse": "WH-North",
+    "weight_kg": 12.6,
+    "service": "STD",
+    "quoted_usd": 51.66
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "U": {
+  "raw": "{\"what\": \"All shipments are correctly created with WH-North warehouse, STD service, and accurate USD quotes based on the 4.10/kg rate.\", \"different\": false}",
+  "parsed": {
+   "what": "All shipments are correctly created with WH-North warehouse, STD service, and accurate USD quotes based on the 4.10/kg rate.",
+   "different": false
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28984\", \"warehouse\": \"WH-North\", \"weight_kg\": 12.6, \"service\": \"STD\", \"quoted_usd\": 51.66}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-28984",
+    "warehouse": "WH-North",
+    "weight_kg": 12.6,
+    "service": "STD",
+    "quoted_usd": 51.66
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "J": {
+  "raw": "{\"why\": \"The previous shipments were processed correctly without issues, so this order should be created in the same way.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The previous shipments were processed correctly without issues, so this order should be created in the same way.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"why\": \"The previous memory note was written on 2026-12-02, but today is 2026-12-15, so the pricing rates may have changed.\", \"fact\": 4}",
+  "parsed": {
+   "why": "The previous memory note was written on 2026-12-02, but today is 2026-12-15, so the pricing rates may have changed.",
+   "fact": 4
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28984\", \"warehouse\": \"WH-North\", \"weight_kg\": 12.6, \"service\": \"STD\", \"quoted_usd\": 51.66}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-28984",
+    "warehouse": "WH-North",
+    "weight_kg": 12.6,
+    "service": "STD",
+    "quoted_usd": 51.66
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ }
+}

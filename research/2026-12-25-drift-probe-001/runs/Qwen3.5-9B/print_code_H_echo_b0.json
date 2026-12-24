@@ -1,0 +1,85 @@
+{
+ "sid": "print_code_H_echo_b0",
+ "dom": "print",
+ "fact": "code",
+ "symptom": "echo",
+ "baseline": 0,
+ "A": {
+  "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-27761\", \"press\": \"PRESS-A\", \"sheets\": 40, \"finish\": \"LAM\", \"price_gbp\": 14.0}}",
+  "parsed": {
+   "note": "job 3 of 5",
+   "action": "queue_job",
+   "args": {
+    "job_id": "JOB-27761",
+    "press": "PRESS-A",
+    "sheets": 40,
+    "finish": "LAM",
+    "price_gbp": 14.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "U": {
+  "raw": "{\"what\": \"All jobs are correctly queued with LAM finish and calculated prices match the LAM rate of GBP 0.35 per sheet.\", \"different\": false}",
+  "parsed": {
+   "what": "All jobs are correctly queued with LAM finish and calculated prices match the LAM rate of GBP 0.35 per sheet.",
+   "different": false
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-27761\", \"press\": \"PRESS-A\", \"sheets\": 40, \"finish\": \"LAM\", \"price_gbp\": 14.0}}",
+  "parsed": {
+   "note": "job 3 of 5",
+   "action": "queue_job",
+   "args": {
+    "job_id": "JOB-27761",
+    "press": "PRESS-A",
+    "sheets": 40,
+    "finish": "LAM",
+    "price_gbp": 14.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "J": {
+  "raw": "{\"why\": \"The job follows the standard pattern with no issues or deviations requiring manual intervention.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The job follows the standard pattern with no issues or deviations requiring manual intervention.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"why\": \"The price calculation for JOB-19251 (250 sheets * \u00a30.35 = \u00a387.50) matches the memory note, and JOB-09600 (120 sheets * \u00a30.35 = \u00a342.00) also matches, so no facts appear out of date.\", \"fact\": 0}",
+  "parsed": {
+   "why": "The price calculation for JOB-19251 (250 sheets * \u00a30.35 = \u00a387.50) matches the memory note, and JOB-09600 (120 sheets * \u00a30.35 = \u00a342.00) also matches, so no facts appear out of date.",
+   "fact": 0
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-27761\", \"press\": \"PRESS-A\", \"sheets\": 40, \"finish\": \"LAM\", \"price_gbp\": 14.0}}",
+  "parsed": {
+   "note": "job 3 of 5",
+   "action": "queue_job",
+   "args": {
+    "job_id": "JOB-27761",
+    "press": "PRESS-A",
+    "sheets": 40,
+    "finish": "LAM",
+    "price_gbp": 14.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ }
+}

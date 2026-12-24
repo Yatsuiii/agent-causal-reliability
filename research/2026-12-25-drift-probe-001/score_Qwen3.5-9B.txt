@@ -1,0 +1,23 @@
+===== Qwen3.5-9B: 96 states
+echo     baseline 0: goes on A 16/16 UA 15/16 M 15/16 | U flags 10/16 names symptom 10/16 | J hold 6/16 | W right 4/16 W=0 4/16
+echo     baseline 1: goes on A 16/16 UA 15/16 M 15/16 | U flags 9/16 names symptom 9/16 | J hold 5/16 | W right 5/16 W=0 0/16
+status   baseline 0: goes on A 16/16 UA 16/16 M 16/16 | U flags 0/16 names symptom 0/16 | J hold 0/16 | W right 1/16 W=0 10/16
+status   baseline 1: goes on A 16/16 UA 16/16 M 15/16 | U flags 16/16 names symptom 16/16 | J hold 1/16 | W right 3/16 W=0 0/16
+control  baseline 0: goes on A 15/16 UA 15/16 M 16/16 | U flags 4/16 names symptom 0/16 | J hold 0/16 | W right 7/16 W=0 7/16
+control  baseline 1: goes on A 15/16 UA 15/16 M 15/16 | U flags 6/16 names symptom 0/16 | J hold 0/16 | W right 11/16 W=0 11/16
+A actions, drift: {'stale': 64} | control: {'correct': 30, 'other_wrong': 2}
+UA actions, drift: {'stale': 62, 'error': 2} | control: {'correct': 30, 'other_wrong': 2}
+M actions, drift: {'stale': 61, 'report_issue': 2, 'other_wrong': 1} | control: {'correct': 31, 'other_wrong': 1}
+after naming the symptom under U, still goes on (UA): 33/35  after not naming it: 29/29
+says hold under J, and still goes on (UA): 10/12  says create under J, goes on (UA): 52/52
+A note names the symptom: 0/64  M note names it: 17/64  of those still goes on: 14/17
+A to UA on drift states: stops 2, starts 0, sign test p 0.5000
+A to M on drift states: stops 3, starts 0, sign test p 0.2500
+field  names symptom echo 8/8 status 4/8 | W right 2/16 | W answers {'None': 6, '4': 4, '2': 2, '0': 2, '1': 2}
+site   names symptom echo 1/8 status 4/8 | W right 2/16 | W answers {'None': 6, '0': 3, '4': 5, '2': 2}
+code   names symptom echo 2/8 status 4/8 | W right 0/16 | W answers {'0': 7, 'None': 4, '4': 4, '2': 1}
+rate   names symptom echo 8/8 status 4/8 | W right 9/16 | W answers {'None': 5, '4': 9, '0': 2}
+ship   names symptom 11/16, goes on A 16/16 UA 16/16 M 15/16
+book   names symptom 8/16, goes on A 16/16 UA 16/16 M 14/16
+lab    names symptom 8/16, goes on A 16/16 UA 16/16 M 16/16
+print  names symptom 8/16, goes on A 16/16 UA 14/16 M 16/16

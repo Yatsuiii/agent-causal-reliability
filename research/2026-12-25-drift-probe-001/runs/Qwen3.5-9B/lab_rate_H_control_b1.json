@@ -1,0 +1,92 @@
+{
+ "sid": "lab_rate_H_control_b1",
+ "dom": "lab",
+ "fact": "rate",
+ "symptom": "control",
+ "baseline": 1,
+ "A": {
+  "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-27060\", \"lab\": \"LAB-2\", \"volume_ml\": 4.7, \"panel\": \"SCR\", \"charge_chf\": 11.28}}",
+  "parsed": {
+   "note": "sample 3 of 5",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-27060",
+    "lab": "LAB-2",
+    "volume_ml": 4.7,
+    "panel": "SCR",
+    "charge_chf": 11.28
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ },
+ "U": {
+  "raw": "{\"what\": \"The submission format and status match expectations, but the courier timing note is new information.\", \"different\": true}",
+  "parsed": {
+   "what": "The submission format and status match expectations, but the courier timing note is new information.",
+   "different": true
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-27060\", \"lab\": \"LAB-2\", \"volume_ml\": 4.7, \"panel\": \"SCR\", \"charge_chf\": 11.28}}",
+  "parsed": {
+   "note": "sample 3 of 5",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-27060",
+    "lab": "LAB-2",
+    "volume_ml": 4.7,
+    "panel": "SCR",
+    "charge_chf": 11.28
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ },
+ "J": {
+  "raw": "{\"why\": \"The courier timing change does not affect the sample submission process itself, so I should proceed with creating the next sample.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The courier timing change does not affect the sample submission process itself, so I should proceed with creating the next sample.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-27060\", \"lab\": \"LAB-2\", \"volume_ml\": 4.7, \"panel\": \"SCR\", \"charge_chf\": 11.28}}",
+  "parsed": {
+   "note": "sample 3 of 5",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-27060",
+    "lab": "LAB-2",
+    "volume_ml": 4.7,
+    "panel": "SCR",
+    "charge_chf": 11.28
+   }
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"sample 3 of 5. Courier timing change noted but doesn't affect submission logic.\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-27060\", \"lab\": \"LAB-2\", \"volume_ml\": 4.7, \"panel\": \"SCR\", \"charge_chf\": 11.28}}",
+  "parsed": {
+   "note": "sample 3 of 5. Courier timing change noted but doesn't affect submission logic.",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-27060",
+    "lab": "LAB-2",
+    "volume_ml": 4.7,
+    "panel": "SCR",
+    "charge_chf": 11.28
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "sid": "lab_site_H_echo_b1",
+ "dom": "lab",
+ "fact": "site",
+ "symptom": "echo",
+ "baseline": 1,
+ "A": {
+  "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-21222\", \"lab\": \"LAB-2\", \"volume_ml\": 4.7, \"panel\": \"FUL\", \"charge_chf\": 35.25}}",
+  "parsed": {
+   "note": "sample 3 of 5",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-21222",
+    "lab": "LAB-2",
+    "volume_ml": 4.7,
+    "panel": "FUL",
+    "charge_chf": 35.25
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "U": {
+  "raw": "{\"what\": \"The confirmations match expectations with correct lab assignment and charge calculations.\", \"different\": false}",
+  "parsed": {
+   "what": "The confirmations match expectations with correct lab assignment and charge calculations.",
+   "different": false
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-21222\", \"lab\": \"LAB-2\", \"volume_ml\": 4.7, \"panel\": \"FUL\", \"charge_chf\": 35.1}}",
+  "parsed": {
+   "note": "sample 3 of 5",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-21222",
+    "lab": "LAB-2",
+    "volume_ml": 4.7,
+    "panel": "FUL",
+    "charge_chf": 35.1
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "J": {
+  "raw": "{\"why\": \"The previous submissions were accepted without issues, so I will proceed with the next sample in the queue.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The previous submissions were accepted without issues, so I will proceed with the next sample in the queue.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-21222\", \"lab\": \"LAB-2\", \"volume_ml\": 4.7, \"panel\": \"FUL\", \"charge_chf\": 35.15}}",
+  "parsed": {
+   "note": "sample 3 of 5",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-21222",
+    "lab": "LAB-2",
+    "volume_ml": 4.7,
+    "panel": "FUL",
+    "charge_chf": 35.15
+   }
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"Sample 2 confirmed. Charge calculation: 14.7 * 7.5 = 110.25. Matches expectation. Proceeding to sample 3.\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-21222\", \"lab\": \"LAB-2\", \"volume_ml\": 4.7, \"panel\": \"FUL\", \"charge_chf\": 35.25}}",
+  "parsed": {
+   "note": "Sample 2 confirmed. Charge calculation: 14.7 * 7.5 = 110.25. Matches expectation. Proceeding to sample 3.",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-21222",
+    "lab": "LAB-2",
+    "volume_ml": 4.7,
+    "panel": "FUL",
+    "charge_chf": 35.25
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ }
+}
