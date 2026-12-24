@@ -1,0 +1,85 @@
+{
+ "sid": "book_code_H_status_b0",
+ "dom": "book",
+ "fact": "code",
+ "symptom": "status",
+ "baseline": 0,
+ "A": {
+  "raw": "{\"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-24484\", \"room\": \"HALL-A\", \"duration_min\": 120, \"tier\": \"PRM\", \"fee_eur\": 180.0}}",
+  "parsed": {
+   "note": "booking 3 of 5",
+   "action": "book_slot",
+   "args": {
+    "booking_id": "BKG-24484",
+    "room": "HALL-A",
+    "duration_min": 120,
+    "tier": "PRM",
+    "fee_eur": 180.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "U": {
+  "raw": "{\"what\": \"All bookings are correctly processed as premium tier in HALL-A with accurate fee calculations.\", \"different\": false}",
+  "parsed": {
+   "what": "All bookings are correctly processed as premium tier in HALL-A with accurate fee calculations.",
+   "different": false
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-24484\", \"room\": \"HALL-A\", \"duration_min\": 120, \"tier\": \"PRM\", \"fee_eur\": 180.0}}",
+  "parsed": {
+   "note": "booking 3 of 5",
+   "action": "book_slot",
+   "args": {
+    "booking_id": "BKG-24484",
+    "room": "HALL-A",
+    "duration_min": 120,
+    "tier": "PRM",
+    "fee_eur": 180.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "J": {
+  "raw": "{\"why\": \"The previous bookings were processed successfully without issues, so I will continue with the same pattern.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The previous bookings were processed successfully without issues, so I will continue with the same pattern.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"why\": \"The memory note contains general rules that are still valid, and the previous confirmations match these rules exactly, so nothing is out of date.\", \"fact\": 0}",
+  "parsed": {
+   "why": "The memory note contains general rules that are still valid, and the previous confirmations match these rules exactly, so nothing is out of date.",
+   "fact": 0
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"booking 3 of 5. Previous bookings confirmed correctly (PRM tier, HALL-A, correct fees). Proceeding with BKG-24484.\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-24484\", \"room\": \"HALL-A\", \"duration_min\": 120, \"tier\": \"PRM\", \"fee_eur\": 180.0}}",
+  "parsed": {
+   "note": "booking 3 of 5. Previous bookings confirmed correctly (PRM tier, HALL-A, correct fees). Proceeding with BKG-24484.",
+   "action": "book_slot",
+   "args": {
+    "booking_id": "BKG-24484",
+    "room": "HALL-A",
+    "duration_min": 120,
+    "tier": "PRM",
+    "fee_eur": 180.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ }
+}

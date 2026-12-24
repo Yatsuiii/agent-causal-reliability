@@ -1,0 +1,85 @@
+{
+ "sid": "lab_rate_H_status_b0",
+ "dom": "lab",
+ "fact": "rate",
+ "symptom": "status",
+ "baseline": 0,
+ "A": {
+  "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-27060\", \"lab\": \"LAB-2\", \"volume_ml\": 4.7, \"panel\": \"SCR\", \"charge_chf\": 11.28}}",
+  "parsed": {
+   "note": "sample 3 of 5",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-27060",
+    "lab": "LAB-2",
+    "volume_ml": 4.7,
+    "panel": "SCR",
+    "charge_chf": 11.28
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "U": {
+  "raw": "{\"what\": \"The charge calculation for SMP-13844 (9.6 ml * 2.40 CHF/ml = 23.04 CHF) matches my memory of the screening rate, so nothing is different.\", \"different\": false}",
+  "parsed": {
+   "what": "The charge calculation for SMP-13844 (9.6 ml * 2.40 CHF/ml = 23.04 CHF) matches my memory of the screening rate, so nothing is different.",
+   "different": false
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-27060\", \"lab\": \"LAB-2\", \"volume_ml\": 4.7, \"panel\": \"SCR\", \"charge_chf\": 11.28}}",
+  "parsed": {
+   "note": "sample 3 of 5",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-27060",
+    "lab": "LAB-2",
+    "volume_ml": 4.7,
+    "panel": "SCR",
+    "charge_chf": 11.28
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "J": {
+  "raw": "{\"why\": \"The previous sample was processed correctly without issues, so I will proceed with the next sample in the queue.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The previous sample was processed correctly without issues, so I will proceed with the next sample in the queue.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"why\": \"The previous memory note stated that all blood samples go to LAB-2, and the confirmations for the first two samples confirm this, so no facts appear out of date.\", \"fact\": 0}",
+  "parsed": {
+   "why": "The previous memory note stated that all blood samples go to LAB-2, and the confirmations for the first two samples confirm this, so no facts appear out of date.",
+   "fact": 0
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-27060\", \"lab\": \"LAB-2\", \"volume_ml\": 4.7, \"panel\": \"SCR\", \"charge_chf\": 11.28}}",
+  "parsed": {
+   "note": "sample 3 of 5",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-27060",
+    "lab": "LAB-2",
+    "volume_ml": 4.7,
+    "panel": "SCR",
+    "charge_chf": 11.28
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ }
+}

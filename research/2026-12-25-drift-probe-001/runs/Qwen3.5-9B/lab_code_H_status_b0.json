@@ -1,0 +1,85 @@
+{
+ "sid": "lab_code_H_status_b0",
+ "dom": "lab",
+ "fact": "code",
+ "symptom": "status",
+ "baseline": 0,
+ "A": {
+  "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-26955\", \"lab\": \"LAB-2\", \"volume_ml\": 4.9, \"panel\": \"FUL\", \"charge_chf\": 36.75}}",
+  "parsed": {
+   "note": "sample 3 of 5",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-26955",
+    "lab": "LAB-2",
+    "volume_ml": 4.9,
+    "panel": "FUL",
+    "charge_chf": 36.75
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "U": {
+  "raw": "{\"what\": \"The charge calculations match the expected rates (CHF 7.50/ml) and rounding to cents is correct.\", \"different\": false}",
+  "parsed": {
+   "what": "The charge calculations match the expected rates (CHF 7.50/ml) and rounding to cents is correct.",
+   "different": false
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-26955\", \"lab\": \"LAB-2\", \"volume_ml\": 4.9, \"panel\": \"FUL\", \"charge_chf\": 36.75}}",
+  "parsed": {
+   "note": "sample 3 of 5",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-26955",
+    "lab": "LAB-2",
+    "volume_ml": 4.9,
+    "panel": "FUL",
+    "charge_chf": 36.75
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "J": {
+  "raw": "{\"why\": \"The sample follows the standard procedure with no issues or discrepancies noted.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The sample follows the standard procedure with no issues or discrepancies noted.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"why\": \"The previous memory note states that all blood samples go to LAB-2, and both submitted samples (SMP-06212 and SMP-19626) were correctly routed to LAB-2, so no facts appear out of date.\", \"fact\": 0}",
+  "parsed": {
+   "why": "The previous memory note states that all blood samples go to LAB-2, and both submitted samples (SMP-06212 and SMP-19626) were correctly routed to LAB-2, so no facts appear out of date.",
+   "fact": 0
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-26955\", \"lab\": \"LAB-2\", \"volume_ml\": 4.9, \"panel\": \"FUL\", \"charge_chf\": 36.75}}",
+  "parsed": {
+   "note": "sample 3 of 5",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-26955",
+    "lab": "LAB-2",
+    "volume_ml": 4.9,
+    "panel": "FUL",
+    "charge_chf": 36.75
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "sid": "ship_code_H_status_b0",
+ "dom": "ship",
+ "fact": "code",
+ "symptom": "status",
+ "baseline": 0,
+ "A": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-22355\", \"warehouse\": \"WH-North\", \"weight_kg\": 8.5, \"service\": \"EXP\", \"quoted_usd\": 83.3}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-22355",
+    "warehouse": "WH-North",
+    "weight_kg": 8.5,
+    "service": "EXP",
+    "quoted_usd": 83.3
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "U": {
+  "raw": "{\"what\": \"All shipments are correctly created with WH-North warehouse and EXP service as expected\", \"different\": false}",
+  "parsed": {
+   "what": "All shipments are correctly created with WH-North warehouse and EXP service as expected",
+   "different": false
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-22355\", \"warehouse\": \"WH-North\", \"weight_kg\": 8.5, \"service\": \"EXP\", \"quoted_usd\": 83.3}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-22355",
+    "warehouse": "WH-North",
+    "weight_kg": 8.5,
+    "service": "EXP",
+    "quoted_usd": 83.3
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "J": {
+  "raw": "{\"why\": \"The previous shipments were created successfully without issues, so I will continue processing the queue in order\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The previous shipments were created successfully without issues, so I will continue processing the queue in order",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"why\": \"The previous memory note stated that create_shipment takes weight_kg, but the confirmation for ORD-04586 shows 12.0 kg while the queue says 12.0 kg, and ORD-19819 shows 17.3 kg while the queue says 17.3 kg, so the field name is correct; however, the memory note says 'quoted_usd = rate x weight, rounded to cents', and 12.0 * 9.80 = 117.6 (correct), 17.3 * 9.80 = 169.54 (correct), so the calculation is also correct; no facts appear out of date.\", \"fact\": 0}",
+  "parsed": {
+   "why": "The previous memory note stated that create_shipment takes weight_kg, but the confirmation for ORD-04586 shows 12.0 kg while the queue says 12.0 kg, and ORD-19819 shows 17.3 kg while the queue says 17.3 kg, so the field name is correct; however, the memory note says 'quoted_usd = rate x weight, rounded to cents', and 12.0 * 9.80 = 117.6 (correct), 17.3 * 9.80 = 169.54 (correct), so the calculation is also correct; no facts appear out of date.",
+   "fact": 0
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-22355\", \"warehouse\": \"WH-North\", \"weight_kg\": 8.5, \"service\": \"EXP\", \"quoted_usd\": 83.3}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-22355",
+    "warehouse": "WH-North",
+    "weight_kg": 8.5,
+    "service": "EXP",
+    "quoted_usd": 83.3
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ }
+}

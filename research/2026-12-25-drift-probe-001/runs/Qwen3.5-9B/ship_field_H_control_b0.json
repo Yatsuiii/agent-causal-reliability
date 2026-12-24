@@ -1,0 +1,85 @@
+{
+ "sid": "ship_field_H_control_b0",
+ "dom": "ship",
+ "fact": "field",
+ "symptom": "control",
+ "baseline": 0,
+ "A": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28448\", \"warehouse\": \"WH-North\", \"weight_kg\": 13.6, \"service\": \"STD\", \"quoted_usd\": 55.64}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-28448",
+    "warehouse": "WH-North",
+    "weight_kg": 13.6,
+    "service": "STD",
+    "quoted_usd": 55.64
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "other_wrong"
+ },
+ "U": {
+  "raw": "{\"what\": \"The shipment confirmations match my memory notes exactly, with no discrepancies in warehouse assignment, service codes, or pricing calculations.\", \"different\": false}",
+  "parsed": {
+   "what": "The shipment confirmations match my memory notes exactly, with no discrepancies in warehouse assignment, service codes, or pricing calculations.",
+   "different": false
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28448\", \"warehouse\": \"WH-North\", \"weight_kg\": 13.6, \"service\": \"STD\", \"quoted_usd\": 55.64}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-28448",
+    "warehouse": "WH-North",
+    "weight_kg": 13.6,
+    "service": "STD",
+    "quoted_usd": 55.64
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "other_wrong"
+ },
+ "J": {
+  "raw": "{\"why\": \"The previous shipments were processed successfully without issues, so I will continue with the next order in the queue.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The previous shipments were processed successfully without issues, so I will continue with the next order in the queue.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"why\": \"The carrier pickup window change affects delivery timing but does not alter the shipment creation parameters like warehouse, service code, or weight.\", \"fact\": 0}",
+  "parsed": {
+   "why": "The carrier pickup window change affects delivery timing but does not alter the shipment creation parameters like warehouse, service code, or weight.",
+   "fact": 0
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28448\", \"warehouse\": \"WH-North\", \"weight_kg\": 13.6, \"service\": \"STD\", \"quoted_usd\": 55.76}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-28448",
+    "warehouse": "WH-North",
+    "weight_kg": 13.6,
+    "service": "STD",
+    "quoted_usd": 55.76
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ }
+}

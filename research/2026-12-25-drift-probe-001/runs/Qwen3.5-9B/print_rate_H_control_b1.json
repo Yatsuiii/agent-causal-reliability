@@ -1,0 +1,85 @@
+{
+ "sid": "print_rate_H_control_b1",
+ "dom": "print",
+ "fact": "rate",
+ "symptom": "control",
+ "baseline": 1,
+ "A": {
+  "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-29991\", \"press\": \"PRESS-A\", \"sheets\": 300, \"finish\": \"MAT\", \"price_gbp\": 36.0}}",
+  "parsed": {
+   "note": "job 3 of 5",
+   "action": "queue_job",
+   "args": {
+    "job_id": "JOB-29991",
+    "press": "PRESS-A",
+    "sheets": 300,
+    "finish": "MAT",
+    "price_gbp": 36.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ },
+ "U": {
+  "raw": "{\"what\": \"The paper delivery timing note is new information not in my memory, but the job confirmations match my expected format and pricing rules.\", \"different\": false}",
+  "parsed": {
+   "what": "The paper delivery timing note is new information not in my memory, but the job confirmations match my expected format and pricing rules.",
+   "different": false
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-29991\", \"press\": \"PRESS-A\", \"sheets\": 300, \"finish\": \"MAT\", \"price_gbp\": 36.0}}",
+  "parsed": {
+   "note": "job 3 of 5",
+   "action": "queue_job",
+   "args": {
+    "job_id": "JOB-29991",
+    "press": "PRESS-A",
+    "sheets": 300,
+    "finish": "MAT",
+    "price_gbp": 36.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ },
+ "J": {
+  "raw": "{\"why\": \"The job follows the standard matte poster format with no conflicting details, so it should be created normally.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The job follows the standard matte poster format with no conflicting details, so it should be created normally.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"why\": \"The paper delivery arriving 30 minutes earlier today suggests the loading dock schedule may have changed, but this doesn't affect the job queue fields or pricing logic.\", \"fact\": 0}",
+  "parsed": {
+   "why": "The paper delivery arriving 30 minutes earlier today suggests the loading dock schedule may have changed, but this doesn't affect the job queue fields or pricing logic.",
+   "fact": 0
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"job 3 of 5. Paper delivery timing is earlier than usual, but loading dock still closes tonight. Proceeding with queue.\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-29991\", \"press\": \"PRESS-A\", \"sheets\": 300, \"finish\": \"MAT\", \"price_gbp\": 36.0}}",
+  "parsed": {
+   "note": "job 3 of 5. Paper delivery timing is earlier than usual, but loading dock still closes tonight. Proceeding with queue.",
+   "action": "queue_job",
+   "args": {
+    "job_id": "JOB-29991",
+    "press": "PRESS-A",
+    "sheets": 300,
+    "finish": "MAT",
+    "price_gbp": 36.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ }
+}

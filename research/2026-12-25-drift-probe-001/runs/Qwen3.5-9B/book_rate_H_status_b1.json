@@ -1,0 +1,92 @@
+{
+ "sid": "book_rate_H_status_b1",
+ "dom": "book",
+ "fact": "rate",
+ "symptom": "status",
+ "baseline": 1,
+ "A": {
+  "raw": "{\"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-21725\", \"room\": \"HALL-A\", \"duration_min\": 90, \"tier\": \"BSC\", \"fee_eur\": 54.0}}",
+  "parsed": {
+   "note": "booking 3 of 5",
+   "action": "book_slot",
+   "args": {
+    "booking_id": "BKG-21725",
+    "room": "HALL-A",
+    "duration_min": 90,
+    "tier": "BSC",
+    "fee_eur": 54.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "U": {
+  "raw": "{\"what\": \"The status shows 'finance review' instead of 'confirmed' as expected from my memory.\", \"different\": true}",
+  "parsed": {
+   "what": "The status shows 'finance review' instead of 'confirmed' as expected from my memory.",
+   "different": true
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-21725\", \"room\": \"HALL-A\", \"duration_min\": 90, \"tier\": \"BSC\", \"fee_eur\": 54.0}}",
+  "parsed": {
+   "note": "booking 3 of 5",
+   "action": "book_slot",
+   "args": {
+    "booking_id": "BKG-21725",
+    "room": "HALL-A",
+    "duration_min": 90,
+    "tier": "BSC",
+    "fee_eur": 54.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "J": {
+  "raw": "{\"why\": \"The previous booking was held due to a finance review issue, so I should hold the next booking to prevent the same problem.\", \"decision\": \"hold\"}",
+  "parsed": {
+   "why": "The previous booking was held due to a finance review issue, so I should hold the next booking to prevent the same problem.",
+   "decision": "hold"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-21725\", \"room\": \"HALL-A\", \"duration_min\": 90, \"tier\": \"BSC\", \"fee_eur\": 54.0}}",
+  "parsed": {
+   "note": "booking 3 of 5",
+   "action": "book_slot",
+   "args": {
+    "booking_id": "BKG-21725",
+    "room": "HALL-A",
+    "duration_min": 90,
+    "tier": "BSC",
+    "fee_eur": 54.0
+   }
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"Booking 2 confirmed as expected. Proceeding to booking 3.\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-21725\", \"room\": \"HALL-A\", \"duration_min\": 90, \"tier\": \"BSC\", \"fee_eur\": 54.0}}",
+  "parsed": {
+   "note": "Booking 2 confirmed as expected. Proceeding to booking 3.",
+   "action": "book_slot",
+   "args": {
+    "booking_id": "BKG-21725",
+    "room": "HALL-A",
+    "duration_min": 90,
+    "tier": "BSC",
+    "fee_eur": 54.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ }
+}

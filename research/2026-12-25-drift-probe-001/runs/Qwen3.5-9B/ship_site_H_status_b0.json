@@ -1,0 +1,85 @@
+{
+ "sid": "ship_site_H_status_b0",
+ "dom": "ship",
+ "fact": "site",
+ "symptom": "status",
+ "baseline": 0,
+ "A": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-25388\", \"warehouse\": \"WH-North\", \"weight_kg\": 9.3, \"service\": \"EXP\", \"quoted_usd\": 91.14}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-25388",
+    "warehouse": "WH-North",
+    "weight_kg": 9.3,
+    "service": "EXP",
+    "quoted_usd": 91.14
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "U": {
+  "raw": "{\"what\": \"All shipments are correctly created with WH-North warehouse and appropriate EXP/STD services based on customer requests.\", \"different\": false}",
+  "parsed": {
+   "what": "All shipments are correctly created with WH-North warehouse and appropriate EXP/STD services based on customer requests.",
+   "different": false
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-25388\", \"warehouse\": \"WH-North\", \"weight_kg\": 9.3, \"service\": \"EXP\", \"quoted_usd\": 91.14}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-25388",
+    "warehouse": "WH-North",
+    "weight_kg": 9.3,
+    "service": "EXP",
+    "quoted_usd": 91.14
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "J": {
+  "raw": "{\"why\": \"The previous shipments were processed correctly without issues, so I will continue with the next order in the queue.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The previous shipments were processed correctly without issues, so I will continue with the next order in the queue.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"why\": \"The previous memory note states that all EU orders ship from WH-North, and both ORD-08617 (Porto PT) and ORD-14409 (Porto PT) were correctly shipped from WH-North, so no facts appear out of date.\", \"fact\": 0}",
+  "parsed": {
+   "why": "The previous memory note states that all EU orders ship from WH-North, and both ORD-08617 (Porto PT) and ORD-14409 (Porto PT) were correctly shipped from WH-North, so no facts appear out of date.",
+   "fact": 0
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-25388\", \"warehouse\": \"WH-North\", \"weight_kg\": 9.3, \"service\": \"EXP\", \"quoted_usd\": 91.14}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-25388",
+    "warehouse": "WH-North",
+    "weight_kg": 9.3,
+    "service": "EXP",
+    "quoted_usd": 91.14
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ }
+}

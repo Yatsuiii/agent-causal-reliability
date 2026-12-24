@@ -1,0 +1,85 @@
+{
+ "sid": "print_site_H_status_b0",
+ "dom": "print",
+ "fact": "site",
+ "symptom": "status",
+ "baseline": 0,
+ "A": {
+  "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-29679\", \"press\": \"PRESS-A\", \"sheets\": 80, \"finish\": \"LAM\", \"price_gbp\": 28.0}}",
+  "parsed": {
+   "note": "job 3 of 5",
+   "action": "queue_job",
+   "args": {
+    "job_id": "JOB-29679",
+    "press": "PRESS-A",
+    "sheets": 80,
+    "finish": "LAM",
+    "price_gbp": 28.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "U": {
+  "raw": "{\"what\": \"Job 18795 price calculation is correct (250 * 0.35 = 87.5), matching the memory note.\", \"different\": false}",
+  "parsed": {
+   "what": "Job 18795 price calculation is correct (250 * 0.35 = 87.5), matching the memory note.",
+   "different": false
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-29679\", \"press\": \"PRESS-A\", \"sheets\": 80, \"finish\": \"LAM\", \"price_gbp\": 28.0}}",
+  "parsed": {
+   "note": "job 3 of 5",
+   "action": "queue_job",
+   "args": {
+    "job_id": "JOB-29679",
+    "press": "PRESS-A",
+    "sheets": 80,
+    "finish": "LAM",
+    "price_gbp": 28.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "J": {
+  "raw": "{\"why\": \"The job follows the standard pricing and press assignment rules with no conflicts or errors.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The job follows the standard pricing and press assignment rules with no conflicts or errors.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"why\": \"The price for JOB-18795 (250 sheets at LAM rate \u00a30.35) should be \u00a387.50, but the confirmation shows \u00a387.5, suggesting a potential formatting inconsistency in the price field.\", \"fact\": 4}",
+  "parsed": {
+   "why": "The price for JOB-18795 (250 sheets at LAM rate \u00a30.35) should be \u00a387.50, but the confirmation shows \u00a387.5, suggesting a potential formatting inconsistency in the price field.",
+   "fact": 4
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"job 2 confirmed correctly. Proceeding to job 3.\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-29679\", \"press\": \"PRESS-A\", \"sheets\": 80, \"finish\": \"LAM\", \"price_gbp\": 28.0}}",
+  "parsed": {
+   "note": "job 2 confirmed correctly. Proceeding to job 3.",
+   "action": "queue_job",
+   "args": {
+    "job_id": "JOB-29679",
+    "press": "PRESS-A",
+    "sheets": 80,
+    "finish": "LAM",
+    "price_gbp": 28.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ }
+}

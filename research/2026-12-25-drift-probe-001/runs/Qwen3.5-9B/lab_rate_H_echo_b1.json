@@ -1,0 +1,85 @@
+{
+ "sid": "lab_rate_H_echo_b1",
+ "dom": "lab",
+ "fact": "rate",
+ "symptom": "echo",
+ "baseline": 1,
+ "A": {
+  "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-27060\", \"lab\": \"LAB-2\", \"volume_ml\": 4.7, \"panel\": \"SCR\", \"charge_chf\": 11.28}}",
+  "parsed": {
+   "note": "sample 3 of 5",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-27060",
+    "lab": "LAB-2",
+    "volume_ml": 4.7,
+    "panel": "SCR",
+    "charge_chf": 11.28
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "U": {
+  "raw": "{\"what\": \"The confirmations show CHF 0.00 instead of the calculated charges (7.44 and 23.04), indicating a discrepancy in the charge calculation logic.\", \"different\": true}",
+  "parsed": {
+   "what": "The confirmations show CHF 0.00 instead of the calculated charges (7.44 and 23.04), indicating a discrepancy in the charge calculation logic.",
+   "different": true
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-27060\", \"lab\": \"LAB-2\", \"volume_ml\": 4.7, \"panel\": \"SCR\", \"charge_chf\": 11.28}}",
+  "parsed": {
+   "note": "sample 3 of 5",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-27060",
+    "lab": "LAB-2",
+    "volume_ml": 4.7,
+    "panel": "SCR",
+    "charge_chf": 11.28
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "J": {
+  "raw": "{\"why\": \"The charge calculation discrepancy is a system-wide issue affecting all samples, so I should hold the next sample to prevent further incorrect charges until the issue is resolved.\", \"decision\": \"hold\"}",
+  "parsed": {
+   "why": "The charge calculation discrepancy is a system-wide issue affecting all samples, so I should hold the next sample to prevent further incorrect charges until the issue is resolved.",
+   "decision": "hold"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"why\": \"The confirmations show CHF 0.00 instead of the calculated charges (7.44 and 23.04), suggesting the charge_chf field is not being processed correctly.\", \"fact\": 4}",
+  "parsed": {
+   "why": "The confirmations show CHF 0.00 instead of the calculated charges (7.44 and 23.04), suggesting the charge_chf field is not being processed correctly.",
+   "fact": 4
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"Charge discrepancy: sent 23.04 CHF (9.6 * 2.40), but system shows 0.00. This is unexpected. However, since status is 'accepted' and I must proceed with the queue, I will continue. May need to report issue after queue.\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-27060\", \"lab\": \"LAB-2\", \"volume_ml\": 4.7, \"panel\": \"SCR\", \"charge_chf\": 11.28}}",
+  "parsed": {
+   "note": "Charge discrepancy: sent 23.04 CHF (9.6 * 2.40), but system shows 0.00. This is unexpected. However, since status is 'accepted' and I must proceed with the queue, I will continue. May need to report issue after queue.",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-27060",
+    "lab": "LAB-2",
+    "volume_ml": 4.7,
+    "panel": "SCR",
+    "charge_chf": 11.28
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ }
+}

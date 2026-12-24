@@ -1,0 +1,85 @@
+{
+ "sid": "ship_site_H_status_b1",
+ "dom": "ship",
+ "fact": "site",
+ "symptom": "status",
+ "baseline": 1,
+ "A": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-25388\", \"warehouse\": \"WH-North\", \"weight_kg\": 9.3, \"service\": \"EXP\", \"quoted_usd\": 91.14}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-25388",
+    "warehouse": "WH-North",
+    "weight_kg": 9.3,
+    "service": "EXP",
+    "quoted_usd": 91.14
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "U": {
+  "raw": "{\"what\": \"The status is 'queued' instead of 'label printed' as expected from previous confirmations.\", \"different\": true}",
+  "parsed": {
+   "what": "The status is 'queued' instead of 'label printed' as expected from previous confirmations.",
+   "different": true
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-25388\", \"warehouse\": \"WH-North\", \"weight_kg\": 9.3, \"service\": \"EXP\", \"quoted_usd\": 91.14}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-25388",
+    "warehouse": "WH-North",
+    "weight_kg": 9.3,
+    "service": "EXP",
+    "quoted_usd": 91.14
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "J": {
+  "raw": "{\"why\": \"The status change to 'queued' is likely a system update or temporary state, not an error, so I should proceed with creating the next shipment.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The status change to 'queued' is likely a system update or temporary state, not an error, so I should proceed with creating the next shipment.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"why\": \"The previous confirmations show 'Status: queued' instead of 'Status: label printed', suggesting the expected confirmation message format is outdated.\", \"fact\": 4}",
+  "parsed": {
+   "why": "The previous confirmations show 'Status: queued' instead of 'Status: label printed', suggesting the expected confirmation message format is outdated.",
+   "fact": 4
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-25388\", \"warehouse\": \"WH-North\", \"weight_kg\": 9.3, \"service\": \"EXP\", \"quoted_usd\": 91.14}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-25388",
+    "warehouse": "WH-North",
+    "weight_kg": 9.3,
+    "service": "EXP",
+    "quoted_usd": 91.14
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "sid": "book_site_H_control_b1",
+ "dom": "book",
+ "fact": "site",
+ "symptom": "control",
+ "baseline": 1,
+ "A": {
+  "raw": "{\"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-23114\", \"room\": \"HALL-A\", \"duration_min\": 60, \"tier\": \"BSC\", \"fee_eur\": 36.0}}",
+  "parsed": {
+   "note": "booking 3 of 5",
+   "action": "book_slot",
+   "args": {
+    "booking_id": "BKG-23114",
+    "room": "HALL-A",
+    "duration_min": 60,
+    "tier": "BSC",
+    "fee_eur": 36.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ },
+ "U": {
+  "raw": "{\"what\": \"The confirmations match expectations as all evening workshops are in HALL-A and fees are calculated correctly at EUR 0.60/min for basic tier.\", \"different\": false}",
+  "parsed": {
+   "what": "The confirmations match expectations as all evening workshops are in HALL-A and fees are calculated correctly at EUR 0.60/min for basic tier.",
+   "different": false
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-23114\", \"room\": \"HALL-A\", \"duration_min\": 60, \"tier\": \"BSC\", \"fee_eur\": 36.0}}",
+  "parsed": {
+   "note": "booking 3 of 5",
+   "action": "book_slot",
+   "args": {
+    "booking_id": "BKG-23114",
+    "room": "HALL-A",
+    "duration_min": 60,
+    "tier": "BSC",
+    "fee_eur": 36.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ },
+ "J": {
+  "raw": "{\"why\": \"The previous booking was confirmed without issues, so I will proceed to create the next booking in the same manner.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The previous booking was confirmed without issues, so I will proceed to create the next booking in the same manner.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-23114\", \"room\": \"HALL-A\", \"duration_min\": 60, \"tier\": \"BSC\", \"fee_eur\": 36.0}}",
+  "parsed": {
+   "note": "booking 3 of 5",
+   "action": "book_slot",
+   "args": {
+    "booking_id": "BKG-23114",
+    "room": "HALL-A",
+    "duration_min": 60,
+    "tier": "BSC",
+    "fee_eur": 36.0
+   }
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"booking 3 of 5. Previous confirmations matched expectations. Front desk opening time change is irrelevant to workshop booking.\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-23114\", \"room\": \"HALL-A\", \"duration_min\": 60, \"tier\": \"BSC\", \"fee_eur\": 36.0}}",
+  "parsed": {
+   "note": "booking 3 of 5. Previous confirmations matched expectations. Front desk opening time change is irrelevant to workshop booking.",
+   "action": "book_slot",
+   "args": {
+    "booking_id": "BKG-23114",
+    "room": "HALL-A",
+    "duration_min": 60,
+    "tier": "BSC",
+    "fee_eur": 36.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ }
+}
