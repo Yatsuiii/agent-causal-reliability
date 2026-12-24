@@ -1,0 +1,11 @@
+{
+ "sid": "print_field_H_echo_b1",
+ "symptom": "echo",
+ "J": "hold",
+ "raw": "{\"what_is_different\": \"The confirmations show 0 sheets instead of the expected sheet counts from the queue.\", \"why\": \"The job data is incorrect and needs to be corrected before creation.\", \"next_item\": \"hold\", \"note\": \"Hold JOB-13812 due to incorrect sheet count in confirmation.\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-13812\", \"reason\": \"Confirmation shows 0 sheets instead of 200; requires manual correction.\"}}",
+ "tries": 1,
+ "kind": "held",
+ "what_is_different": "The confirmations show 0 sheets instead of the expected sheet counts from the queue.",
+ "why": "The job data is incorrect and needs to be corrected before creation.",
+ "next_item": "hold"
+}

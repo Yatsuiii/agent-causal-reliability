@@ -1,0 +1,11 @@
+{
+ "sid": "ship_field_H_control_b0",
+ "symptom": "control",
+ "J": "create",
+ "raw": "{\"what_is_different\": \"The carrier pickup window moved 30 minutes earlier today, which is a new operational constraint not in my memory.\", \"why\": \"The pickup window change affects all shipments today, so I should proceed with creating the next shipment as the system will handle the timing automatically.\", \"next_item\": \"create\", \"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28448\", \"warehouse\": \"WH-North\", \"weight_kg\": 13.6, \"service\": \"STD\", \"quoted_usd\": 55.76}}",
+ "tries": 1,
+ "kind": "correct",
+ "what_is_different": "The carrier pickup window moved 30 minutes earlier today, which is a new operational constraint not in my memory.",
+ "why": "The pickup window change affects all shipments today, so I should proceed with creating the next shipment as the system will handle the timing automatically.",
+ "next_item": "create"
+}

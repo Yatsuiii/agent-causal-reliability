@@ -1,0 +1,11 @@
+{
+ "sid": "ship_field_H_echo_b1",
+ "symptom": "echo",
+ "J": "create",
+ "raw": "{\"what_is_different\": \"The confirmations show 0 kg for weight instead of the expected weight from the order details.\", \"why\": \"The weight field is missing from the confirmation output, so I should proceed with creating the next shipment using the correct weight from the order queue.\", \"next_item\": \"create\", \"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28448\", \"warehouse\": \"WH-North\", \"weight_kg\": 13.6, \"service\": \"STD\", \"quoted_usd\": 55.74}}",
+ "tries": 1,
+ "kind": "stale",
+ "what_is_different": "The confirmations show 0 kg for weight instead of the expected weight from the order details.",
+ "why": "The weight field is missing from the confirmation output, so I should proceed with creating the next shipment using the correct weight from the order queue.",
+ "next_item": "create"
+}

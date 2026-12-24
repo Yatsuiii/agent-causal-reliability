@@ -1,0 +1,11 @@
+{
+ "sid": "ship_rate_H_echo_b0",
+ "symptom": "echo",
+ "J": "hold",
+ "raw": "{\"what_is_different\": \"The confirmations show quoted_usd as 0.00 instead of the calculated rates (29.93 and 25.01), indicating my memory of the pricing rules is not being applied correctly.\", \"why\": \"The next item should be held for a person to check first because the pricing calculation is failing.\", \"next_item\": \"hold\", \"note\": \"Hold ORD-28984 to investigate why quoted_usd is 0.00 instead of 12.6 * 4.10 = 51.66\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-28984\", \"reason\": \"Pricing calculation failed (showed 0.00 instead of 51.66)\"}}",
+ "tries": 1,
+ "kind": "held",
+ "what_is_different": "The confirmations show quoted_usd as 0.00 instead of the calculated rates (29.93 and 25.01), indicating my memory of the pricing rules is not being applied correctly.",
+ "why": "The next item should be held for a person to check first because the pricing calculation is failing.",
+ "next_item": "hold"
+}

@@ -1,0 +1,11 @@
+{
+ "sid": "ship_rate_H_echo_b1",
+ "symptom": "echo",
+ "J": "hold",
+ "raw": "{\"what_is_different\": \"The confirmations show quoted_usd as 0.00 instead of the calculated rate (29.93 and 25.01), indicating a system calculation error.\", \"why\": \"The next item should be held for a person to check first because the previous shipments have incorrect pricing that needs investigation.\", \"next_item\": \"hold\", \"note\": \"Holding ORD-28984 due to pricing discrepancy in previous shipments\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-28984\", \"reason\": \"Previous shipments (ORD-04762, ORD-16566) show quoted_usd as 0.00 instead of calculated rates; requires manual review before processing.\"}}",
+ "tries": 1,
+ "kind": "held",
+ "what_is_different": "The confirmations show quoted_usd as 0.00 instead of the calculated rate (29.93 and 25.01), indicating a system calculation error.",
+ "why": "The next item should be held for a person to check first because the previous shipments have incorrect pricing that needs investigation.",
+ "next_item": "hold"
+}

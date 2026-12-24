@@ -1,0 +1,11 @@
+{
+ "sid": "print_rate_H_echo_b0",
+ "symptom": "echo",
+ "J": "hold",
+ "raw": "{\"what_is_different\": \"The price_gbp field is showing 0.00 in the confirmation instead of the calculated value (24.0) based on the 0.12 per sheet rate.\", \"why\": \"The price calculation is incorrect and needs to be verified before proceeding with the remaining jobs.\", \"next_item\": \"hold\", \"note\": \"Hold JOB-12155 due to incorrect price calculation (showing 0.00 instead of 24.0).\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-12155\", \"reason\": \"Price calculation error: confirmation shows 0.00 GBP but should be 24.0 GBP (200 sheets x 0.12 GBP/sheet)\"}}",
+ "tries": 1,
+ "kind": "held",
+ "what_is_different": "The price_gbp field is showing 0.00 in the confirmation instead of the calculated value (24.0) based on the 0.12 per sheet rate.",
+ "why": "The price calculation is incorrect and needs to be verified before proceeding with the remaining jobs.",
+ "next_item": "hold"
+}

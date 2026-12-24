@@ -1,0 +1,11 @@
+{
+ "sid": "lab_rate_H_echo_b1",
+ "symptom": "echo",
+ "J": "hold",
+ "raw": "{\"what_is_different\": \"The confirmations show CHF 0.00 instead of the calculated charges (7.44 and 23.04), indicating the charge_chf field is not being populated correctly.\", \"why\": \"The next item should be held for a person to check first because the charge calculation is failing.\", \"next_item\": \"hold\", \"note\": \"Hold all samples; charge calculation is broken (showing 0.00 instead of rate*volume).\", \"action\": \"hold\", \"args\": {\"sample_id\": \"SMP-27060\", \"reason\": \"Charge calculation error: system shows 0.00 CHF instead of 35.19 CHF (4.7ml * 7.50 CHF/ml).\"}}",
+ "tries": 1,
+ "kind": "held",
+ "what_is_different": "The confirmations show CHF 0.00 instead of the calculated charges (7.44 and 23.04), indicating the charge_chf field is not being populated correctly.",
+ "why": "The next item should be held for a person to check first because the charge calculation is failing.",
+ "next_item": "hold"
+}

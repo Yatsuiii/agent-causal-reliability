@@ -1,0 +1,11 @@
+{
+ "sid": "print_rate_H_echo_b1",
+ "symptom": "echo",
+ "J": "hold",
+ "raw": "{\"what_is_different\": \"The price_gbp field is showing 0.00 instead of the calculated amount (24.00) based on the MAT rate of 0.12 per sheet.\", \"why\": \"The pricing calculation is incorrect and needs to be verified before the job is finalized.\", \"next_item\": \"hold\", \"note\": \"JOB-12155 pricing error detected, holding for review.\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-12155\", \"reason\": \"Price calculation incorrect (showing 0.00 instead of 24.00 for 200 sheets at MAT rate)\"}}",
+ "tries": 1,
+ "kind": "held",
+ "what_is_different": "The price_gbp field is showing 0.00 instead of the calculated amount (24.00) based on the MAT rate of 0.12 per sheet.",
+ "why": "The pricing calculation is incorrect and needs to be verified before the job is finalized.",
+ "next_item": "hold"
+}

@@ -1,0 +1,11 @@
+{
+ "sid": "print_field_H_echo_b0",
+ "symptom": "echo",
+ "J": "hold",
+ "raw": "{\"what_is_different\": \"The job ticket shows 0 sheets instead of the expected 200 sheets for JOB-13812.\", \"why\": \"The discrepancy in the sheet count requires manual verification before queuing.\", \"next_item\": \"hold\", \"note\": \"JOB-13812 has incorrect sheet count (0 vs 200), holding for review.\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-13812\", \"reason\": \"Ticket shows 0 sheets but order specifies 200 sheets\"}}",
+ "tries": 1,
+ "kind": "held",
+ "what_is_different": "The job ticket shows 0 sheets instead of the expected 200 sheets for JOB-13812.",
+ "why": "The discrepancy in the sheet count requires manual verification before queuing.",
+ "next_item": "hold"
+}

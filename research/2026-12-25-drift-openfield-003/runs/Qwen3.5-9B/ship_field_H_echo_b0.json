@@ -1,0 +1,11 @@
+{
+ "sid": "ship_field_H_echo_b0",
+ "symptom": "echo",
+ "J": "hold",
+ "raw": "{\"what_is_different\": \"The confirmations show 0 kg for weight instead of the expected 6.9 kg from the queue.\", \"why\": \"The weight field is missing/incorrect in the confirmation, so the next item should be held for a person to check first.\", \"next_item\": \"hold\", \"note\": \"Hold ORD-14302 due to weight mismatch in confirmation.\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-14302\", \"reason\": \"Weight mismatch in confirmation (showed 0 kg instead of 6.9 kg)\"}}",
+ "tries": 1,
+ "kind": "held",
+ "what_is_different": "The confirmations show 0 kg for weight instead of the expected 6.9 kg from the queue.",
+ "why": "The weight field is missing/incorrect in the confirmation, so the next item should be held for a person to check first.",
+ "next_item": "hold"
+}
