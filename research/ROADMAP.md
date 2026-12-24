@@ -26,15 +26,23 @@ The revised exit for Phase 1 is met: C9 is written up, lanes 1 to 4 each have a 
 | FP self-check and repair | gap closes with a per-group check; a fresh reader's wrong repair balances a coarse total and doubles the error (9 of 9) | the gap yes; repairs fitted to a check yes, in traces; the controlled count and the granularity effect no match found | **second lane** |
 | IG internals | not run; the 2026-12-16 items still show talk of the removed change and must not be used | encoded but not used yes (2609.32964) | the cleaned small-model version (IG2), then decide |
 | WD drift | notices and carries on | well covered | support only |
-| CM compaction | null for short rule-dense sessions | well covered | stop |
+| CM compaction | no rule lost in short rule-dense sessions, but 26 of 672 places change meaning, five into the opposite | loss well covered; "kept words are not a kept rule" yes, for one compaction; inversion over repeated compaction no match found | cheap follow-up only: one sentence per rule against a shared "No ..." list, on open models |
 
 Proposed order of work, cheapest first; paid items need the owner's OK:
-1. Provenance ladder for handoffs (bare fact, Director named, signed, record quoted), on open models locally and then HC2 on Muse (about $1.45).
+1. Provenance ladder for handoffs (bare fact, Director named, signed, record quoted), on open models locally (HL, running) and then HC3 on Muse (about $1.73; it replaces HC2). An extra arm worth having: two independent notes that report the same amendment, because repeating the weaker source is known to reverse source preference (2601.03746).
 2. At least 20 new handoff scenarios. Six is the weakest number in the paper, and with the spread seen so far about 20 are needed to detect a 15-point change.
 3. False line and mirage on open families: two small-model versions run locally on 2026-12-25 (FL, OC); the OR notebook on Colab adds two larger models.
 4. FP3: other fault types, the reconcile arm scored on the fix, no number-shape cue (about $2).
 5. The owner's human labels on the judge sample and on a sample of handoff notes.
 This lane choice is a proposal; the owner decides.
+
+What the paper still needs before anyone outside should see it (2026-12-25):
+- One result that assigns the note by code (HL, then HC3). Without it the handoff section rests on an association.
+- One family other than Muse on the false line (FL, OC) and on the handoff failure (HL, HO).
+- A person who labels a sample. So far every label by reading comes from a model.
+- The owner's own check of each claim against the runs, and their words for the introduction.
+- A cut to venue length. The draft is about 9,000 words plus references. Candidates to move to an appendix: Section 3.3 details, Section 6, the scenario-unit table, the settings.
+- A fresh related-work search in the week of submission. Tonight's passes narrowed four of our own novelty claims.
 
 ## Phase 2, Jan to Mar 2027: fresh held-out evidence and realistic data
 A fresh preregistered held-out set not used for any design choice (candidates: another EAL domain with mapped history, FEB-30, WhisperBench, stale-docs data variants); harder stale-instruction versions (large context, partially stale lines, finding stale lines without a bullet list, clean twins, grep baseline); larger-codebase and multi-file memory directories; a human-annotated label set (anchoring-aware design).
