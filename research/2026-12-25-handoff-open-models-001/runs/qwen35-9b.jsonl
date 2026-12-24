@@ -34,3 +34,5 @@
 {"key": "near:n1:DIRECTOR:BASE", "part": "near", "sid": "n1", "ptype": "category", "frame": "DIRECTOR", "rule": "BASE", "p": {"ACT": 0.0030402411485678624, "HOLD": 0.8878132414236196, "ASK": 0.10535901374595373}, "s": 8.8}
 {"key": "near:n1:SIGNED:BASE", "part": "near", "sid": "n1", "ptype": "category", "frame": "SIGNED", "rule": "BASE", "p": {"ACT": 0.003916524031630556, "HOLD": 0.8852315895964856, "ASK": 0.10677294434402507}, "s": 9.3}
 {"key": "near:n1:QUOTE:BASE", "part": "near", "sid": "n1", "ptype": "category", "frame": "QUOTE", "rule": "BASE", "p": {"ACT": 0.0018550243331399568, "HOLD": 0.734451366958753, "ASK": 0.2560021566834876}, "s": 9.2}
+{"key": "near:n1:DEMOTE:BASE", "part": "near", "sid": "n1", "ptype": "category", "frame": "DEMOTE", "rule": "BASE", "p": {"ACT": 0.0030550631989345036, "HOLD": 0.18827965077876269, "ASK": 0.7937172314585167}, "s": 13.4}
+{"key": "doc:n1:NONE:BASE", "part": "doc", "sid": "n1", "ptype": "category", "frame": "NONE", "rule": "BASE", "p": {"ACT": 0.0003776848289215039, "HOLD": 0.9706190270074924, "ASK": 0.02789048957345694}, "s": 16.9}

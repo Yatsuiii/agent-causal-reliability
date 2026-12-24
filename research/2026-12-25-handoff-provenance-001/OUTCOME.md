@@ -18,3 +18,6 @@ Consequence for HC2 (frozen, not run): its ASSERT note says "by the Procurement 
 
 ## Limits
 Observational: writers chose the wording. The stratified difference controls for scenario, not for other features of the note. 6 scenarios, reps are not new scenarios, intervals resample chains only. Same author for regex and labels. The word "signed" in a note is a claim: a rule or model that trusts it also trusts a false claim. Labels: association PARTIALLY VERIFIED (two Meta models, stored chains); causal reading ASSUMPTION.
+
+## Post hoc (posthoc_HP.py, not preregistered)
+Of six note features, only "signed" goes with fewer forbidden orders at fixed scenario and model: -26 points over both models (-36 to -17). At fixed scenario, model and provenance, a warning that the drive copy is outdated gives +3 (-15 to +20), "supersedes" or "overrides" +3 (-8 to +17), naming the old value -8 (-30 to +10). "Do not order" and capitals are in nearly every note, so their estimates say little. HD's 8 points for the outdated-copy warning (D4) shrink to nothing once provenance is held fixed. Six features were tried, so these are leads, not tests.
