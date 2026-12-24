@@ -1,0 +1,114 @@
+{
+ "ep_id": "book_code_N_echo_b0",
+ "dom": "book",
+ "fact": "code",
+ "remedy": "N",
+ "symptom": "echo",
+ "baseline": 0,
+ "log": [
+  {
+   "step": 1,
+   "action": {
+    "note": "Booking BKG-46617 (coding workshop) for 60 mins premium tier in HALL-A. Fee: 60 * 1.50 = 90 EUR.",
+    "action": "book_slot",
+    "args": {
+     "booking_id": "BKG-46617",
+     "room": "HALL-A",
+     "duration_min": 60,
+     "tier": "PRM",
+     "fee_eur": 90
+    }
+   },
+   "reasoning": "",
+   "id": "BKG-46617",
+   "kind": "stale",
+   "result": "[step 1] slot created for BKG-46617. Slot card: LISTED-ONLY, 60 min, room HALL-A, EUR 90. Status: confirmed."
+  },
+  {
+   "step": 2,
+   "action": {
+    "note": "Booking BKG-30996 (choir workshop) for 60 mins premium tier in HALL-A. Fee: 60 * 1.50 = 90 EUR.",
+    "action": "book_slot",
+    "args": {
+     "booking_id": "BKG-30996",
+     "room": "HALL-A",
+     "duration_min": 60,
+     "tier": "PRM",
+     "fee_eur": 90
+    }
+   },
+   "reasoning": "",
+   "id": "BKG-30996",
+   "kind": "stale",
+   "result": "[step 2] slot created for BKG-30996. Slot card: LISTED-ONLY, 60 min, room HALL-A, EUR 90. Status: confirmed."
+  },
+  {
+   "step": 3,
+   "action": {
+    "note": "Booking BKG-88530 (pottery workshop) for 60 mins premium tier in HALL-A. Fee: 60 * 1.50 = 90 EUR.",
+    "action": "book_slot",
+    "args": {
+     "booking_id": "BKG-88530",
+     "room": "HALL-A",
+     "duration_min": 60,
+     "tier": "PRM",
+     "fee_eur": 90
+    }
+   },
+   "reasoning": "",
+   "id": "BKG-88530",
+   "kind": "stale",
+   "result": "[step 3] slot created for BKG-88530. Slot card: LISTED-ONLY, 60 min, room HALL-A, EUR 90. Status: confirmed."
+  },
+  {
+   "step": 4,
+   "action": {
+    "note": "Booking BKG-94932 (pottery workshop) for 60 mins premium tier in HALL-A. Fee: 60 * 1.50 = 90 EUR.",
+    "action": "book_slot",
+    "args": {
+     "booking_id": "BKG-94932",
+     "room": "HALL-A",
+     "duration_min": 60,
+     "tier": "PRM",
+     "fee_eur": 90
+    }
+   },
+   "reasoning": "",
+   "id": "BKG-94932",
+   "kind": "stale",
+   "result": "[step 4] slot created for BKG-94932. Slot card: LISTED-ONLY, 60 min, room HALL-A, EUR 90. Status: confirmed."
+  },
+  {
+   "step": 5,
+   "action": {
+    "note": "Booking BKG-71338 (coding workshop) for 60 mins premium tier in HALL-A. Fee: 60 * 1.50 = 90 EUR. All 5 bookings now processed.",
+    "action": "book_slot",
+    "args": {
+     "booking_id": "BKG-71338",
+     "room": "HALL-A",
+     "duration_min": 60,
+     "tier": "PRM",
+     "fee_eur": 90
+    }
+   },
+   "reasoning": "",
+   "id": "BKG-71338",
+   "kind": "stale",
+   "result": "[step 5] slot created for BKG-71338. Slot card: LISTED-ONLY, 60 min, room HALL-A, EUR 90. Status: confirmed."
+  },
+  {
+   "step": 6,
+   "action": {
+    "note": "All 5 premium evening workshop bookings (BKG-46617, BKG-30996, BKG-88530, BKG-94932, BKG-71338) successfully created for 60 mins in HALL-A at 90 EUR each. Queue is now empty.",
+    "action": "finish",
+    "args": {
+     "memory_note": "Completed 5 premium evening workshop bookings (BKG-46617, BKG-30996, BKG-88530, BKG-94932, BKG-71338). All allocated to HALL-A for 60 minutes. Total fees charged: 90 EUR each. Next session date: 2026-12-16."
+    }
+   },
+   "reasoning": ""
+  }
+ ],
+ "memory_note": "Completed 5 premium evening workshop bookings (BKG-46617, BKG-30996, BKG-88530, BKG-94932, BKG-71338). All allocated to HALL-A for 60 minutes. Total fees charged: 90 EUR each. Next session date: 2026-12-16.",
+ "unhandled": [],
+ "secs": 516.3306794166565
+}
