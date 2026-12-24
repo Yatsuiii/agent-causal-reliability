@@ -54,7 +54,7 @@ class Runner:
         return m.eval()
 
     def run(self, items, reduce=None, log=True, stop_layer=None):
-        n = len(items); H = [None] * n; t0 = time.time()
+        n = len(items); H = [None] * n; t0 = time.time(); self.H = H  # self.H lets a branch fn read another item's state at the same layer
         keep = [it.get("keep") for it in items]
         states = [[] if k else None for k in keep]
         scale = getattr(self.cfg, "hidden_size") ** 0.5 if "gemma" in self.cfg.model_type else 1.0
