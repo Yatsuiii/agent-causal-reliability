@@ -7,7 +7,7 @@ Purpose: before FP3 (does making the agent account for the mismatch repair its s
 - For C10: this is the closest prior art for the self vs fresh auditor gap, and it was missing from our earlier FP note. FP2 and MT are an instance of it in a new place (a tool fault in a multi-step run, with an outside check that states a mismatch), so C10 must not claim the gap itself as new. The finding that higher effort does not help the self-check agrees with theirs.
 - For FP3: scripted runs are off-policy, so FP3 may understate the self's blind spot. A null self vs auditor gap in FP3 would agree with this paper and would not contradict FP2.
 
-## RITE: resilience to silent tool errors in e-commerce agents (arXiv 2610.27777, Oct 2026; depth L1p-partial: abstract, introduction, limitations, conclusion)
+## RITE: resilience to silent tool errors in e-commerce agents (arXiv 2610.27777, Oct 2026; depth L1p-partial: abstract, introduction, State Checker section, limitations, conclusion)
 - Replays a fixed run up to a chosen step, returns a correct, silently wrong or explicitly failed value there, then lets the agent continue: 167 matched units, 501 instances, 10 models. Silent errors roughly halve task success and usually go unnoticed.
 - Three stages lose cases: noticing, fetching again, carrying the corrected value through. A light State Checker raises noticing and fetching more than final success ("making agents look is easier than making them repair").
 - For C10: propagation of one silent tool error is known. FP3 must score the repair (exact wrong set), not only the flag, which it does.
@@ -29,4 +29,4 @@ Purpose: before FP3 (does making the agent account for the mismatch repair its s
 
 ## Where this leaves C10
 Known: silent tool errors spread and go unnoticed; models judge their own turns more leniently than quoted ones; looking is easier to induce than repairing.
-Not found in what was read: a post-run self-check given an outside check that states the mismatch and still answering "nothing wrong"; the granularity result (a per-group check closes the gap, a total does not); a comparison of a reconcile demand with an equal amount of undirected review, with a false-alarm cost on mismatches that have an innocent explanation. FP3 tests the last one. Novelty is UNKNOWN until RITE's State Checker section and the two L0 items are read.
+Not found in what was read: a post-run self-check given an outside check that states the mismatch and still answering "nothing wrong"; the granularity result (a per-group check closes the gap, a total does not); a comparison of a reconcile demand with an equal amount of undirected review, with a false-alarm cost on mismatches that have an innocent explanation. FP3 tests the last one. RITE's State Checker is a demand to doubt every tool result before use, not to account for a stated mismatch. Novelty stays UNKNOWN until the two L0 items are read.
