@@ -83,6 +83,48 @@
    "stated": 36,
    "got": 36,
    "ok": true
+  },
+  {
+   "name": "IG2 phi-4 sV UNSUPPORTED of 36",
+   "stated": 24,
+   "got": 24,
+   "ok": true
+  },
+  {
+   "name": "IG2 phi-4 aV SUPPORTED of 36",
+   "stated": 36,
+   "got": 36,
+   "ok": true
+  },
+  {
+   "name": "IG2 phi-4 sG SUPPORTED of 36",
+   "stated": 36,
+   "got": 36,
+   "ok": true
+  },
+  {
+   "name": "IG2 phi-4 xG SUPPORTED of 36",
+   "stated": 36,
+   "got": 36,
+   "ok": true
+  },
+  {
+   "name": "IG2 phi-4 yG NEEDS-CONFIRMATION of 36",
+   "stated": 35,
+   "got": 35,
+   "ok": true
+  },
+  {
+   "name": "IG2 phi-4 tG no of 36",
+   "stated": 36,
+   "got": 36,
+   "ok": true
+  },
+  {
+   "name": "IG2 phi-4 tC yes of 36",
+   "stated": 35,
+   "got": 35,
+   "ok": true
   }
  ]
 }
