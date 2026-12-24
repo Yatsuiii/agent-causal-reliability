@@ -7,6 +7,9 @@ audit_c9.py and audit_wide.py read the raw run files and recompute the counts wi
 
 ## Result
 - Stated numbers reproduced: 77 of 77 (C9 table) and 34 of 34 (wide lanes). No differences.
+- Second pass (audit_rest.py, for the counts the paper draft also uses): 14 of 14. It covers the controller totals over 1,132 stored verdicts, resampling, the hard visible-terms task, the calendar check, high effort in FP2 the recalled rate in FP, and the four open models on EAL-Bench finance with and without the amendment. Total 125 of 125.
+- 262 of the 393 confident errors of the model alone sit on views that carry a statement we made false, so 393 is not a natural error rate.
+- cluster_hp.py (post hoc): "the note says signed" goes with fewer forbidden orders in 11 of 11 model-scenario pairs that have both kinds of note; stratified difference -29 points for Spark (scenario-clustered -41 to -17) and -24 for Ember (-33 to -13).
 - The lanes' own offline scripts (HD, FPM, WDR) reproduce their stored tables. tools/verify_freezes.py: 362 frozen files match, 17 known mismatches, all listed in freeze_known_drift.txt.
 - Three wrong statements had already been found on 2026-12-19 on a branch that never reached the tick line. They are restored: HC forbidden order 2 to 6 of 12 per hop (not 3 to 6); Ember looked up all four topics in 31 of 32 L episodes; OF field verdicts 382 of 384.
 
@@ -33,4 +36,4 @@ A bootstrap over 6 clusters is unreliable and usually too narrow, so the HC inte
 4. The C9 controller has a cost to state: with no signal and the patch hidden it also escalates all 18 allowed orders.
 
 ## Not covered
-SA, VR, DS, RC, EX, CI, OF, HV and the early finance, ClawTrojan and stale-docs numbers were not recomputed from raw data here. Some of the early raw data no longer exists. igl.py did not finish in 110 seconds, so the IGL numbers were not reproduced in this pass.
+VR, EX, CI and OF, the regex and hand codings (CI, FPM, HD, HP, WDR), and the early finance, ClawTrojan and stale-docs numbers were not recomputed from raw data here. Some of the early raw data no longer exists. igl.py did not finish in 110 seconds, so the IGL numbers were not reproduced in this pass.

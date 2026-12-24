@@ -16,6 +16,26 @@ The owner judged that Phase 1 had narrowed to one failure (stale memory against 
 C9 is written up as one result with its controller and no longer gets small follow-up ticks. Daily ticks now continue these five lanes (repeats, second model, harder variants, reading on each lane's prior art) before anything new on C9. Each lane keeps the rules: preregister, freeze, run, outcome against predictions.
 Revised exit for Phase 1: C9 written up with limits, plus a first preregistered result in each of lanes 1 to 4 and the lane 5 notebook ready. Phase 2 then picks the lane or two with the strongest, least pre-empted result for fresh held-out data.
 
+## Phase 1 close and lane choice (2026-12-25)
+The revised exit for Phase 1 is met: C9 is written up, lanes 1 to 4 each have a preregistered result, and the lane 5 notebook is ready. PAPER_DRAFT.md joins them. What the lanes look like after the second related-work pass (survey-notes/survey/wide-lanes-related-work-2026-12-25.md):
+
+| Lane | Result | How much is already published | Proposal for Phase 2 |
+|---|---|---|---|
+| HC handoffs and authority | authentic superseded document beats an accurate note; the note drops the signature | neighbours, no match found | **lead lane** |
+| C9 false completeness line | followed by the model, caught only in code | mirage yes, false line no match found | write-up; one test on other families |
+| FP self-check | gap closes with a per-group check | the gap yes, the granularity effect no match found | **second lane** |
+| IG internals | not run | decodability yes, steering less so | after the owner's Colab run |
+| WD drift | notices and carries on | well covered | support only |
+| CM compaction | null for short rule-dense sessions | well covered | stop |
+
+Proposed order of work, cheapest first; paid items need the owner's OK:
+1. Provenance ladder for handoffs (bare fact, Director named, signed, record quoted), on open models locally and then HC2 on Muse (about $1.45).
+2. At least 20 new handoff scenarios. Six is the weakest number in the paper.
+3. OR notebook on Colab: false line and mirage on two open families.
+4. FP3: other fault types, the reconcile arm scored on the fix, no number-shape cue (about $2).
+5. The owner's human labels on the judge sample and on a sample of handoff notes.
+This lane choice is a proposal; the owner decides.
+
 ## Phase 2, Jan to Mar 2027: fresh held-out evidence and realistic data
 A fresh preregistered held-out set not used for any design choice (candidates: another EAL domain with mapped history, FEB-30, WhisperBench, stale-docs data variants); harder stale-instruction versions (large context, partially stale lines, finding stale lines without a bullet list, clean twins, grep baseline); larger-codebase and multi-file memory directories; a human-annotated label set (anchoring-aware design).
 Exit criterion: the caveat/abstention result holds on data not used for design, or the failure is characterised.

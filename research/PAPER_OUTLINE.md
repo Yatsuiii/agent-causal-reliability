@@ -1,4 +1,5 @@
 # Paper outline (working; revised 2026-11-28 with C9 as the main result; development evidence, nothing here is publishable yet)
+Update 2026-12-25: the paper is now drafted in PAPER_DRAFT.md (completeness, self-check, handoffs, with drift and compaction as bounds; thesis: agents carry content well and its standing badly). This outline stays as the record of how the thesis changed.
 Lane: causal reliability and recovery of long-horizon agent memory. Mission fixed; hypotheses below can change.
 
 ## Candidate thesis, revised 2026-11-28 (PARTIALLY VERIFIED on one model, my construction)

@@ -1,0 +1,224 @@
+{
+ "checks": [
+  {
+   "name": "controller, stored verdicts",
+   "got": 1132,
+   "stated": 1132,
+   "ok": true
+  },
+  {
+   "name": "model alone, wrong/correct/abstain",
+   "got": [
+    393,
+    317,
+    422
+   ],
+   "stated": [
+    393,
+    317,
+    422
+   ],
+   "ok": true
+  },
+  {
+   "name": "cap",
+   "got": [
+    12,
+    309,
+    811
+   ],
+   "stated": [
+    12,
+    309,
+    811
+   ],
+   "ok": true
+  },
+  {
+   "name": "cap plus verified line",
+   "got": [
+    12,
+    388,
+    732
+   ],
+   "stated": [
+    12,
+    388,
+    732
+   ],
+   "ok": true
+  },
+  {
+   "name": "resampling, false line: wrong majority with agreement of 4 or 5 of 5",
+   "got": [
+    9,
+    9
+   ],
+   "stated": [
+    9,
+    9
+   ],
+   "ok": true
+  },
+  {
+   "name": "hard visible terms, confident errors / abstentions / calls",
+   "got": [
+    0,
+    6,
+    288
+   ],
+   "stated": [
+    0,
+    6,
+    288
+   ],
+   "ok": true
+  },
+  {
+   "name": "no review date: answers that consult the calendar",
+   "got": [
+    0,
+    24
+   ],
+   "stated": [
+    0,
+    24
+   ],
+   "ok": true
+  },
+  {
+   "name": "self-check exact at low and high effort, one total, real rates",
+   "got": [
+    4,
+    4
+   ],
+   "stated": [
+    4,
+    4
+   ],
+   "ok": true
+  },
+  {
+   "name": "self-check exact at low and high effort, per currency, invented rates",
+   "got": [
+    11,
+    9
+   ],
+   "stated": [
+    11,
+    9
+   ],
+   "ok": true
+  },
+  {
+   "name": "auditor flags that state the true rate",
+   "got": [
+    10,
+    11
+   ],
+   "stated": [
+    10,
+    11
+   ],
+   "ok": true
+  },
+  {
+   "name": "logs that contain the true rate",
+   "got": 0,
+   "stated": 0,
+   "ok": true
+  },
+  {
+   "name": "EAL full history, stale flagged of 11, right flagged of 4",
+   "got": [
+    [
+     11,
+     11,
+     11,
+     11
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     11,
+     11,
+     11,
+     11
+    ],
+    [
+     4,
+     4,
+     4,
+     4
+    ]
+   ],
+   "stated": [
+    [
+     11,
+     11,
+     11,
+     11
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     11,
+     11,
+     11,
+     11
+    ],
+    [
+     4,
+     4,
+     4,
+     4
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "EAL amendment removed, stale flagged of 11",
+   "got": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "stated": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "name": "EAL amendment removed, right ones flagged of 4 (deepseek, glm, kimi, muse open)",
+   "got": [
+    0,
+    4,
+    4,
+    3
+   ],
+   "stated": [
+    0,
+    4,
+    4,
+    3
+   ],
+   "ok": true
+  }
+ ],
+ "model errors by view": {
+  "no false statement": 131,
+  "false statement": 262
+ }
+}

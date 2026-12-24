@@ -1,4 +1,5 @@
 # What an agent-memory repairer needs to see (draft v3, 2026-12-15: v2 of 2026-12-12 plus two more models, the action probe, field-typed and per-field verdicts, signal variants, the harder visible-terms task and the extended controller; private, not sent anywhere)
+Note 2026-12-25: PAPER_DRAFT.md is the current draft for the whole program. This report stays as the longer record of the completeness line (C9). Its main table was recomputed from the raw runs on 2026-12-25 without a difference (2026-12-25-number-audit-001).
 Style modelled on a short work-sample write-up: one clear result, numbers with their limits, concrete examples, what was checked and what went wrong. Every number comes from the saved artifacts under ~/.plans/research-preservation (2026-11-07-eal-repair-001/OUTCOME.md and sibling folders). Edit before any use; the process section needs the user's own account.
 
 ## Executive summary

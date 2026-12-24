@@ -74,6 +74,9 @@ JOBS = [
     (R + "2026-12-24-drift-recognition-001", "wdr.py score"),
     (R + "2026-12-25-number-audit-001", "audit_c9.py"),
     (R + "2026-12-25-number-audit-001", "audit_wide.py"),
+    (R + "2026-12-25-number-audit-001", "audit_rest.py"),
+    (R + "2026-12-25-number-audit-001", "cluster_hp.py"),
+    (R + "2026-12-25-handoff-provenance-001", "code_HP.py"),
 ]
 
 
