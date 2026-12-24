@@ -17,3 +17,4 @@ Purpose: bound novelty for FP, HC, WD, CM before their first runs. Every number 
 Next reading: Who&When and SOAP done 2026-12-16 (see self-check-vs-fresh-auditor-fp.md); still open COMPINT (CM), STALE and DRIFTBENCH (WD), 2607.09678 (HC) to L1p before any write-up.
 Update 2026-12-18: STALE, DriftBench, 2607.09678, 2611.18642 and COMPINT read past L0; see drift-relay-compaction-prior-art-wd-hc-cm.md (C11 gap holds, C12 convergent with STALE on recognition without action, C13 null explained by short rule-dense sessions).
 Update 2026-12-24: Governance Decay, Compaction Cliff and MAST read past L0; see compaction-regime-and-authority-cues.md (C13's length-only explanation withdrawn; C11 gap holds, MAST has no authority-conflict mode).
+Update 2026-12-25: second pass over all lanes, about 40 papers; C10 self-vs-fresh gap is a replication, C12 is well covered, C11 gap holds; see [wide-lanes-related-work-2026-12-25.md](wide-lanes-related-work-2026-12-25.md).

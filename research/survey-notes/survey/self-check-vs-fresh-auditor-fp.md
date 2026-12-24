@@ -28,3 +28,5 @@ Purpose: bound C10 (an agent's own check misses a subtle tool fault that a fresh
 
 ## Where this leaves C10
 Known: separate attributors (Who&When), self-correction blind spot within one context (Self-Correction Bench), fresh critics help coding agents (2610.34577). Not found: a same-weights, same-log comparison of in-context self-diagnosis vs fresh audit under a controlled tool fault, and the FPX confound (the auditor's advantage came from memorised true values). FP2 should (1) make the true value unknowable from priors, (2) add a reasoning-effort arm, (3) keep same weights and same log.
+
+**Correction 2026-12-25:** the 'Not found' statement above is wrong. Same-weights comparisons exist: 2603.04582, 2606.05976, 2610.11351 and 2603.12123. See wide-lanes-related-work-2026-12-25.md for what C10 can still claim (check granularity, silent procedure affirmation, memorised-value confound).

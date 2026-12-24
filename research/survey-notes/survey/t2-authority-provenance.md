@@ -99,3 +99,4 @@
 - 2026-12-16: handoff-chain authority weighting (HC): [wide-scope-lanes-prior-art.md](wide-scope-lanes-prior-art.md)
 - 2026-12-18 (daily tick): WD, HC and CM prior art past the snippet (STALE and DriftBench L1p-partial, multi-hop relays 2607.09678 L1p-summary, 2611.18642 L0+, COMPINT 2608.11242 L1p-partial): [drift-relay-compaction-prior-art-wd-hc-cm.md](drift-relay-compaction-prior-art-wd-hc-cm.md)
 - 2026-12-24 (daily tick): compaction loss without long contexts, and authority cues (Governance Decay 2606.22528 L1p, Compaction Cliff 2608.22752, MAST 2503.13657 and Memory Trust Gap 2609.01852 L1p-partial, 2609.11024 and 2605.27157 L0+): [compaction-regime-and-authority-cues.md](compaction-regime-and-authority-cues.md)
+- 2026-12-25: handoffs and authority (Who Speaks Who Authorizes Who Acts, Silence Is Endorsement, Signed but Not Safe, MasDrift, commit-time authorization, PCM): [wide-lanes-related-work-2026-12-25.md](wide-lanes-related-work-2026-12-25.md).

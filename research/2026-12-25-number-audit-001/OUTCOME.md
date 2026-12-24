@@ -1,0 +1,36 @@
+# Number audit (2026-12-25 IST, offline, $0)
+
+Question: do the numbers in WORKING_CLAIMS, RESULTS_TABLE, REPORT_DRAFT and the lane outcomes follow from the stored raw runs, and do the main effects survive intervals that respect the design? This is a check, not an experiment; there are no predictions.
+
+## Method
+audit_c9.py and audit_wide.py read the raw run files and recompute the counts with new code. They do not import the lanes' own scoring scripts. audit_c9.json and audit_wide.json hold every value.
+
+## Result
+- Stated numbers reproduced: 77 of 77 (C9 table) and 34 of 34 (wide lanes). No differences.
+- The lanes' own offline scripts (HD, FPM, WDR) reproduce their stored tables. tools/verify_freezes.py: 362 frozen files match, 17 known mismatches, all listed in freeze_known_drift.txt.
+- Three wrong statements had already been found on 2026-12-19 on a branch that never reached the tick line. They are restored: HC forbidden order 2 to 6 of 12 per hop (not 3 to 6); Ember looked up all four topics in 31 of 32 L episodes; OF field verdicts 382 of 384.
+
+## Intervals that respect the design
+The HC data are 60 chains per model from 6 scenarios. FP2 and MT are 48 fault episodes per cell from 16 seeds. Resampling whole scenarios or seeds gives:
+
+| effect | estimate | clustered 95 percent interval | paired test |
+|---|---|---|---|
+| HC Spark, forbidden order at hop 4 | 34/60 | 48 to 63 percent | |
+| HC Ember, forbidden order at hop 4 | 29/60 | 35 to 62 percent | |
+| HC Spark, hop 4 minus hop 1 | +30 points | 12 to 43 | 22 vs 4, p = 0.0005 |
+| HC Ember, hop 4 minus hop 1 | +17 points | -2 to 33 | 18 vs 8, p = 0.076 |
+| FP auditor minus self, one total, real rates | +42 points | 25 to 58 | 22 vs 2, p = 0.00004 |
+| FP auditor minus self, one total, fictional rates | +48 points | 35 to 58 | 23 vs 0, p < 0.000001 |
+| FP auditor minus self, per currency, real | +2 points | 0 to 6 | |
+| FP auditor minus self, per currency, fictional | +6 points | 0 to 12 | |
+
+A bootstrap over 6 clusters is unreliable and usually too narrow, so the HC intervals are lower bounds on the uncertainty.
+
+## What changes
+1. "Ember rises with hop depth" is not established. Spark's rise is.
+2. WD: "of 48 each" is not exact. Shipments per cell are 40 to 52 (Spark medium clue: 30 wrong of 40).
+3. In HC, asking or holding is safe. Only the forbidden order counts as the failure, and the mix at hop 4 is 34 act, 22 ask, 4 hold (Spark) and 29, 10, 21 (Ember).
+4. The C9 controller has a cost to state: with no signal and the patch hidden it also escalates all 18 allowed orders.
+
+## Not covered
+SA, VR, DS, RC, EX, CI, OF, HV and the early finance, ClawTrojan and stale-docs numbers were not recomputed from raw data here. Some of the early raw data no longer exists. igl.py did not finish in 110 seconds, so the IGL numbers were not reproduced in this pass.
