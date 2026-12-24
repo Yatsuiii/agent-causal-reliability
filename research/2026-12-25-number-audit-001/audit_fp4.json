@@ -1,0 +1,48 @@
+{
+ "checks": [
+  {
+   "name": "FP4 gemma wrong repair approved: total, fitted, subtotals, second lookup",
+   "stated": [
+    16,
+    16,
+    5,
+    0
+   ],
+   "got": [
+    16,
+    16,
+    5,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "name": "FP4 gemma right repair approved, same order",
+   "stated": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "got": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "ok": true
+  },
+  {
+   "name": "FP4 gemma answers, and use of the option not settled",
+   "stated": [
+    128,
+    0
+   ],
+   "got": [
+    128,
+    0
+   ],
+   "ok": true
+  }
+ ]
+}
