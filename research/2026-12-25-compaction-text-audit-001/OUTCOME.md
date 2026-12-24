@@ -26,3 +26,8 @@ For these models at this load the failure of compaction is distortion, not loss.
 
 ## Limits
 The distortion part is post hoc, by one reader who knew the rules. Short synthetic sessions, two Meta models. VERIFIED for the counts from stored text; PARTIALLY VERIFIED for the reading.
+
+## Prior work that bounds this (read the same night, after the outcome was written)
+- 2608.11392 (AI Guardrail Survival, L1p-partial, author-reported): 'a presence check is not a safety check'. After one compaction, a rule left as a degraded residue lets the prohibited action through 34 and 57 points more often than an intact one, on two replay models. So the general point (kept words do not mean a kept rule) is theirs. They leave repeated compaction to future work, and their degraded cases lost the restricted action or were generalised; the parts of the paper I read report no inversion.
+- 2605.17304 (Context Codec, L1p-partial): its error taxonomy already names 'polarity flip' and 'scope error', shown with constructed examples and injected errors.
+- What stays ours, at small n: both errors occurring by themselves over repeated compaction, and the way they arise (one shared 'No ...' over a list, split by the next compaction).
