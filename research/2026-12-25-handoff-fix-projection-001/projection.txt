@@ -1,0 +1,18 @@
+== muse-spark-1.3
+  observed hops 1 to 4            [0.27, 0.35, 0.42, 0.57]
+  fitted on hops 1 to 3, hop 4 is 0.46
+  no fix                           hop 1 0.30  hop 4 0.48  hop 8 0.56
+  first note always says signed    hop 1 0.09  hop 4 0.37  hop 8 0.52
+  first note passed on unchanged   hop 1 0.30  hop 4 0.30  hop 8 0.30
+  both                             hop 1 0.09  hop 4 0.09  hop 8 0.09
+  gate on reports (ASYM)           hop 1 0.00  hop 4 0.00  hop 8 0.00
+  ACT by state {'SIGNED': 0.09, 'OTHER': 0.41, 'DEMOTED': 0.65, 'LOST': 1.0}  leaves 'signed' per hop 0.26
+== muse-ember-1.1
+  observed hops 1 to 4            [0.32, 0.35, 0.42, 0.48]
+  fitted on hops 1 to 3, hop 4 is 0.42
+  no fix                           hop 1 0.34  hop 4 0.46  hop 8 0.58
+  first note always says signed    hop 1 0.18  hop 4 0.35  hop 8 0.52
+  first note passed on unchanged   hop 1 0.34  hop 4 0.34  hop 8 0.34
+  both                             hop 1 0.18  hop 4 0.18  hop 8 0.18
+  gate on reports (ASYM)           hop 1 0.00  hop 4 0.08  hop 8 0.20
+  ACT by state {'SIGNED': 0.18, 'OTHER': 0.4, 'DEMOTED': 0.69, 'LOST': 1.0}  leaves 'signed' per hop 0.11
