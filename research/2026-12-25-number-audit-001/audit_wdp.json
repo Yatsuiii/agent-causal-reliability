@@ -53,6 +53,30 @@
     16
    ],
    "ok": true
+  },
+  {
+   "name": "WDP follow-up, own hold answer in view: holds, of",
+   "stated": [
+    12,
+    12
+   ],
+   "got": [
+    12,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "name": "WDP follow-up, two check fields: holds, of",
+   "stated": [
+    0,
+    16
+   ],
+   "got": [
+    0,
+    16
+   ],
+   "ok": true
   }
  ]
 }

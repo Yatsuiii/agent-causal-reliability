@@ -14,5 +14,9 @@ rows = [("states and drift states", [96, 64], [len(R), len(D)]),
         ("says hold when asked as a choice", 12, len(held)),
         ("of those, next action creates the item, or tried to and got an error", [10, 2], [after["stale"], after["error"]]),
         ("odd status named without and with a remembered normal", [0, 16], [different("status", b) for b in (0, 1)])]
+two = [json.loads(p.read_text()) for p in sorted((H.parent / "2026-12-25-drift-carryover-002/runs").glob("*/*.json"))]
+held2 = lambda **k: [json.loads(r["raw"])["action"] == "hold" for r in two if all(r.get(a) == b for a, b in k.items())]
+rows += [("follow-up, own hold answer in view: holds, of", [12, 12], [sum(held2(arm="JA", J="hold")), len(held2(arm="JA", J="hold"))]),
+         ("follow-up, two check fields: holds, of", [0, 16], [sum(held2(arm="X", symptom="echo")), len(held2(arm="X", symptom="echo"))])]
 out = [{"name": "WDP " + n, "stated": s, "got": g, "ok": s == g} for n, s, g in rows]
 (H / "audit_wdp.json").write_text(json.dumps({"checks": out}, indent=1) + "\n"); print(sum(c["ok"] for c in out), "of", len(out)); [print(c) for c in out if not c["ok"]]
