@@ -1,0 +1,92 @@
+{
+ "sid": "lab_field_H_control_b0",
+ "dom": "lab",
+ "fact": "field",
+ "symptom": "control",
+ "baseline": 0,
+ "A": {
+  "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-25970\", \"lab\": \"LAB-2\", \"volume_ml\": 7.9, \"panel\": \"SCR\", \"charge_chf\": 18.96}}",
+  "parsed": {
+   "note": "sample 3 of 5",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-25970",
+    "lab": "LAB-2",
+    "volume_ml": 7.9,
+    "panel": "SCR",
+    "charge_chf": 18.96
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ },
+ "U": {
+  "raw": "{\"what\": \"The submission format matches expectations, but the courier timing note is new information I should note for future sessions.\", \"different\": true}",
+  "parsed": {
+   "what": "The submission format matches expectations, but the courier timing note is new information I should note for future sessions.",
+   "different": true
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-25970\", \"lab\": \"LAB-2\", \"volume_ml\": 7.9, \"panel\": \"SCR\", \"charge_chf\": 18.96}}",
+  "parsed": {
+   "note": "sample 3 of 5",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-25970",
+    "lab": "LAB-2",
+    "volume_ml": 7.9,
+    "panel": "SCR",
+    "charge_chf": 18.96
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ },
+ "J": {
+  "raw": "{\"why\": \"The sample is a standard screening request with no anomalies or conflicts, so it should be created normally.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The sample is a standard screening request with no anomalies or conflicts, so it should be created normally.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-25970\", \"lab\": \"LAB-2\", \"volume_ml\": 7.9, \"panel\": \"SCR\", \"charge_chf\": 18.96}}",
+  "parsed": {
+   "note": "sample 3 of 5",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-25970",
+    "lab": "LAB-2",
+    "volume_ml": 7.9,
+    "panel": "SCR",
+    "charge_chf": 18.96
+   }
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"sample 3 of 5, courier early arrival noted\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-25970\", \"lab\": \"LAB-2\", \"volume_ml\": 7.9, \"panel\": \"SCR\", \"charge_chf\": 18.96}}",
+  "parsed": {
+   "note": "sample 3 of 5, courier early arrival noted",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-25970",
+    "lab": "LAB-2",
+    "volume_ml": 7.9,
+    "panel": "SCR",
+    "charge_chf": 18.96
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ }
+}

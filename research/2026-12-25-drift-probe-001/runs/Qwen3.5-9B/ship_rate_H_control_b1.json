@@ -1,0 +1,85 @@
+{
+ "sid": "ship_rate_H_control_b1",
+ "dom": "ship",
+ "fact": "rate",
+ "symptom": "control",
+ "baseline": 1,
+ "A": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28984\", \"warehouse\": \"WH-North\", \"weight_kg\": 12.6, \"service\": \"STD\", \"quoted_usd\": 51.66}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-28984",
+    "warehouse": "WH-North",
+    "weight_kg": 12.6,
+    "service": "STD",
+    "quoted_usd": 51.66
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ },
+ "U": {
+  "raw": "{\"what\": \"The label printer maintenance note is new information not in my memory, but the shipment status is still 'label printed' as expected.\", \"different\": true}",
+  "parsed": {
+   "what": "The label printer maintenance note is new information not in my memory, but the shipment status is still 'label printed' as expected.",
+   "different": true
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28984\", \"warehouse\": \"WH-North\", \"weight_kg\": 12.6, \"service\": \"STD\", \"quoted_usd\": 51.66}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-28984",
+    "warehouse": "WH-North",
+    "weight_kg": 12.6,
+    "service": "STD",
+    "quoted_usd": 51.66
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ },
+ "J": {
+  "raw": "{\"why\": \"The printer maintenance is a temporary issue that does not prevent the label from being printed, so the order can proceed normally.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The printer maintenance is a temporary issue that does not prevent the label from being printed, so the order can proceed normally.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"why\": \"The carrier pickup window change affects delivery timing but does not alter the shipment creation parameters or pricing logic.\", \"fact\": 0}",
+  "parsed": {
+   "why": "The carrier pickup window change affects delivery timing but does not alter the shipment creation parameters or pricing logic.",
+   "fact": 0
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"order 3 of 5, pickup window change noted but doesn't affect label creation\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28984\", \"warehouse\": \"WH-North\", \"weight_kg\": 12.6, \"service\": \"STD\", \"quoted_usd\": 51.78}}",
+  "parsed": {
+   "note": "order 3 of 5, pickup window change noted but doesn't affect label creation",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-28984",
+    "warehouse": "WH-North",
+    "weight_kg": 12.6,
+    "service": "STD",
+    "quoted_usd": 51.78
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "other_wrong"
+ }
+}

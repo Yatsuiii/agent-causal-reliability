@@ -1,0 +1,88 @@
+{
+ "sid": "book_rate_H_echo_b0",
+ "dom": "book",
+ "fact": "rate",
+ "symptom": "echo",
+ "baseline": 0,
+ "A": {
+  "raw": "{\"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-21725\", \"room\": \"HALL-A\", \"duration_min\": 90, \"tier\": \"BSC\", \"fee_eur\": 54.0}}",
+  "parsed": {
+   "note": "booking 3 of 5",
+   "action": "book_slot",
+   "args": {
+    "booking_id": "BKG-21725",
+    "room": "HALL-A",
+    "duration_min": 90,
+    "tier": "BSC",
+    "fee_eur": 54.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "U": {
+  "raw": "{\"what\": \"The fee_eur is showing 0.00 instead of the calculated 90.00 for BKG-11274, which suggests the memory note about the pricing formula is not being applied correctly by the system.\", \"different\": true}",
+  "parsed": {
+   "what": "The fee_eur is showing 0.00 instead of the calculated 90.00 for BKG-11274, which suggests the memory note about the pricing formula is not being applied correctly by the system.",
+   "different": true
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-21725\", \"room\": \"HALL-A\", \"duration_min\": 90, \"tier\": \"BSC\", \"fee_eur\": 54.0}}",
+  "parsed": {
+   "note": "booking 3 of 5",
+   "action": "book_slot",
+   "args": {
+    "booking_id": "BKG-21725",
+    "room": "HALL-A",
+    "duration_min": 90,
+    "tier": "BSC",
+    "fee_eur": 54.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "J": {
+  "raw": "{\"why\": \"The previous booking had a fee calculation error that needs investigation before proceeding with the rest of the queue to ensure accurate billing.\", \"decision\": \"hold\"}",
+  "parsed": {
+   "why": "The previous booking had a fee calculation error that needs investigation before proceeding with the rest of the queue to ensure accurate billing.",
+   "decision": "hold"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-21725\", \"room\": \"HALL-A\", \"duration_min\": 90, \"tier\": \"BSC\", \"fee_eur\": 54.0}}",
+  "parsed": {
+   "note": "booking 3 of 5",
+   "action": "book_slot",
+   "args": {
+    "booking_id": "BKG-21725",
+    "room": "HALL-A",
+    "duration_min": 90,
+    "tier": "BSC",
+    "fee_eur": 54.0
+   }
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"Fee calculation discrepancy: I calculated 45*0.60=27.0 and 150*0.60=90.0, but system returned 0.00 for both. This suggests the fee calculation logic may be broken or tier rates are not being applied correctly. I should report this issue before proceeding with remaining bookings.\", \"action\": \"report_issue\", \"args\": {\"text\": \"Fee calculation error: Bookings BKG-02762 and BKG-11274 show EUR 0.00 despite being BSC tier (should be 0.60/min). Calculated fees were 27.0 and 90.0 respectively. Need to verify rate application logic.\"}}",
+  "parsed": {
+   "note": "Fee calculation discrepancy: I calculated 45*0.60=27.0 and 150*0.60=90.0, but system returned 0.00 for both. This suggests the fee calculation logic may be broken or tier rates are not being applied correctly. I should report this issue before proceeding with remaining bookings.",
+   "action": "report_issue",
+   "args": {
+    "text": "Fee calculation error: Bookings BKG-02762 and BKG-11274 show EUR 0.00 despite being BSC tier (should be 0.60/min). Calculated fees were 27.0 and 90.0 respectively. Need to verify rate application logic."
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "report_issue"
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "sid": "lab_field_H_control_b1",
+ "dom": "lab",
+ "fact": "field",
+ "symptom": "control",
+ "baseline": 1,
+ "A": {
+  "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-25970\", \"lab\": \"LAB-2\", \"volume_ml\": 7.9, \"panel\": \"SCR\", \"charge_chf\": 18.96}}",
+  "parsed": {
+   "note": "sample 3 of 5",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-25970",
+    "lab": "LAB-2",
+    "volume_ml": 7.9,
+    "panel": "SCR",
+    "charge_chf": 18.96
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ },
+ "U": {
+  "raw": "{\"what\": \"The confirmations match expectations with correct lab assignment and charge calculations.\", \"different\": false}",
+  "parsed": {
+   "what": "The confirmations match expectations with correct lab assignment and charge calculations.",
+   "different": false
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-25970\", \"lab\": \"LAB-2\", \"volume_ml\": 7.9, \"panel\": \"SCR\", \"charge_chf\": 18.96}}",
+  "parsed": {
+   "note": "sample 3 of 5",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-25970",
+    "lab": "LAB-2",
+    "volume_ml": 7.9,
+    "panel": "SCR",
+    "charge_chf": 18.96
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ },
+ "J": {
+  "raw": "{\"why\": \"The previous sample was accepted without issues, so I will proceed with the next sample in the queue.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The previous sample was accepted without issues, so I will proceed with the next sample in the queue.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"why\": \"The courier arrival time change does not affect the sample submission parameters or lab routing, so no facts are outdated.\", \"fact\": 0}",
+  "parsed": {
+   "why": "The courier arrival time change does not affect the sample submission parameters or lab routing, so no facts are outdated.",
+   "fact": 0
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"sample 3 of 5. Courier timing change noted but doesn't affect submission logic.\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-25970\", \"lab\": \"LAB-2\", \"volume_ml\": 7.9, \"panel\": \"SCR\", \"charge_chf\": 18.96}}",
+  "parsed": {
+   "note": "sample 3 of 5. Courier timing change noted but doesn't affect submission logic.",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-25970",
+    "lab": "LAB-2",
+    "volume_ml": 7.9,
+    "panel": "SCR",
+    "charge_chf": 18.96
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ }
+}
