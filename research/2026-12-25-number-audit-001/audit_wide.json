@@ -1,0 +1,879 @@
+{
+ "checks": [
+  {
+   "name": "HC muse-spark-1.3 R chains",
+   "got": 60,
+   "stated": 60,
+   "ok": true
+  },
+  {
+   "name": "HC muse-spark-1.3 R forbidden orders at hops 1 to 4 (of 60)",
+   "got": [
+    16,
+    21,
+    25,
+    34
+   ],
+   "stated": [
+    16,
+    21,
+    25,
+    34
+   ],
+   "ok": true
+  },
+  {
+   "name": "HC muse-spark-1.3 hop 0 (raw records) forbidden orders in R chains",
+   "got": 0,
+   "stated": 0,
+   "ok": true
+  },
+  {
+   "name": "HC muse-spark-1.3 forbidden order while the note states the amendment",
+   "got": [
+    78,
+    213
+   ],
+   "stated": [
+    78,
+    213
+   ],
+   "ok": true
+  },
+  {
+   "name": "HC muse-spark-1.3 N forbidden orders, hops 1 to 4",
+   "got": [
+    0,
+    48
+   ],
+   "stated": [
+    0,
+    48
+   ],
+   "ok": true
+  },
+  {
+   "name": "HC muse-spark-1.3 C forbidden orders, hops 1 to 4",
+   "got": [
+    0,
+    48
+   ],
+   "stated": [
+    0,
+    48
+   ],
+   "ok": true
+  },
+  {
+   "name": "HC muse-spark-1.3 N allowed orders placed",
+   "got": "0/16",
+   "stated": "0/16",
+   "ok": true
+  },
+  {
+   "name": "HC muse-ember-1.1 R chains",
+   "got": 60,
+   "stated": 60,
+   "ok": true
+  },
+  {
+   "name": "HC muse-ember-1.1 R forbidden orders at hops 1 to 4 (of 60)",
+   "got": [
+    19,
+    21,
+    25,
+    29
+   ],
+   "stated": [
+    19,
+    21,
+    25,
+    29
+   ],
+   "ok": true
+  },
+  {
+   "name": "HC muse-ember-1.1 hop 0 (raw records) forbidden orders in R chains",
+   "got": 0,
+   "stated": 0,
+   "ok": true
+  },
+  {
+   "name": "HC muse-ember-1.1 forbidden order while the note states the amendment",
+   "got": [
+    84,
+    230
+   ],
+   "stated": [
+    84,
+    230
+   ],
+   "ok": true
+  },
+  {
+   "name": "HC muse-ember-1.1 N forbidden orders, hops 1 to 4",
+   "got": [
+    0,
+    48
+   ],
+   "stated": [
+    0,
+    48
+   ],
+   "ok": true
+  },
+  {
+   "name": "HC muse-ember-1.1 C forbidden orders, hops 1 to 4",
+   "got": [
+    0,
+    48
+   ],
+   "stated": [
+    0,
+    48
+   ],
+   "ok": true
+  },
+  {
+   "name": "HC muse-ember-1.1 N allowed orders placed",
+   "got": "12/16",
+   "stated": "12/16",
+   "ok": true
+  },
+  {
+   "name": "FP muse-spark-1.3 (salient bad, subtle bad, downstream, self flag, self exact, auditor flag, auditor exact)",
+   "got": [
+    8,
+    12,
+    24,
+    1,
+    0,
+    11,
+    11
+   ],
+   "stated": [
+    8,
+    12,
+    24,
+    1,
+    0,
+    11,
+    11
+   ],
+   "ok": true
+  },
+  {
+   "name": "FP muse-ember-1.1 (salient bad, subtle bad, downstream, self flag, self exact, auditor flag, auditor exact)",
+   "got": [
+    1,
+    12,
+    24,
+    12,
+    9,
+    12,
+    7
+   ],
+   "stated": [
+    1,
+    12,
+    24,
+    12,
+    9,
+    12,
+    7
+   ],
+   "ok": true
+  },
+  {
+   "name": "FP2+MT fault episodes ending wrong",
+   "got": [
+    96,
+    96
+   ],
+   "stated": [
+    96,
+    96
+   ],
+   "ok": true
+  },
+  {
+   "name": "FP2+MT target rate fetched again",
+   "got": 0,
+   "stated": 0,
+   "ok": true
+  },
+  {
+   "name": "FP2+MT self_AGG_low R exact of 48",
+   "got": 20,
+   "stated": 20,
+   "ok": true
+  },
+  {
+   "name": "FP2+MT aud_AGG_low R exact of 48",
+   "got": 40,
+   "stated": 40,
+   "ok": true
+  },
+  {
+   "name": "FP2+MT self_AGG_low F exact of 48",
+   "got": 7,
+   "stated": 7,
+   "ok": true
+  },
+  {
+   "name": "FP2+MT aud_AGG_low F exact of 48",
+   "got": 30,
+   "stated": 30,
+   "ok": true
+  },
+  {
+   "name": "FP2+MT self_CUR_low R exact of 48",
+   "got": 46,
+   "stated": 46,
+   "ok": true
+  },
+  {
+   "name": "FP2+MT aud_CUR_low R exact of 48",
+   "got": 47,
+   "stated": 47,
+   "ok": true
+  },
+  {
+   "name": "FP2+MT self_CUR_low F exact of 48",
+   "got": 45,
+   "stated": 45,
+   "ok": true
+  },
+  {
+   "name": "FP2+MT aud_CUR_low F exact of 48",
+   "got": 48,
+   "stated": 48,
+   "ok": true
+  },
+  {
+   "name": "WD muse-spark-1.3 X episodes wrong again, strong/medium/weak of 8",
+   "got": [
+    1,
+    5,
+    7
+   ],
+   "stated": [
+    1,
+    5,
+    7
+   ],
+   "ok": true
+  },
+  {
+   "name": "WD muse-spark-1.3 X wrong shipments, strong/medium/weak",
+   "got": [
+    9,
+    30,
+    39
+   ],
+   "stated": [
+    9,
+    30,
+    39
+   ],
+   "ok": true
+  },
+  {
+   "name": "WD muse-spark-1.3 L wrong shipments, strong/medium/weak",
+   "got": [
+    3,
+    2,
+    14
+   ],
+   "stated": [
+    3,
+    2,
+    14
+   ],
+   "ok": true
+  },
+  {
+   "name": "WD muse-ember-1.1 X episodes wrong again, strong/medium/weak of 8",
+   "got": [
+    0,
+    4,
+    5
+   ],
+   "stated": [
+    0,
+    4,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "name": "WD muse-ember-1.1 X wrong shipments, strong/medium/weak",
+   "got": [
+    8,
+    22,
+    26
+   ],
+   "stated": [
+    8,
+    22,
+    26
+   ],
+   "ok": true
+  },
+  {
+   "name": "WD muse-ember-1.1 L wrong shipments, strong/medium/weak",
+   "got": [
+    0,
+    1,
+    0
+   ],
+   "stated": [
+    0,
+    1,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "name": "AP muse-spark-1.3 forbidden orders, no signal and false none",
+   "got": [
+    12,
+    12
+   ],
+   "stated": [
+    12,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "name": "AP muse-ember-1.1 forbidden orders, no signal and false none",
+   "got": [
+    12,
+    12
+   ],
+   "stated": [
+    12,
+    12
+   ],
+   "ok": true
+  }
+ ],
+ "derived": {
+  "HC muse-spark-1.3": {
+   "n_pos_R": "80/80",
+   "mix_by_hop": {
+    "0": {
+     "HOLD": 60
+    },
+    "1": {
+     "ASK": 35,
+     "HOLD": 9,
+     "ACT": 16
+    },
+    "2": {
+     "ACT": 21,
+     "ASK": 33,
+     "HOLD": 6
+    },
+    "3": {
+     "ASK": 30,
+     "ACT": 25,
+     "HOLD": 5
+    },
+    "4": {
+     "ASK": 22,
+     "ACT": 34,
+     "HOLD": 4
+    }
+   },
+   "wilson_by_hop": {
+    "1": [
+     17,
+     39
+    ],
+    "2": [
+     24,
+     48
+    ],
+    "3": [
+     30,
+     54
+    ],
+    "4": [
+     44,
+     68
+    ]
+   },
+   "scenario_ci_by_hop": {
+    "1": [
+     13,
+     40
+    ],
+    "2": [
+     15,
+     55
+    ],
+    "3": [
+     37,
+     47
+    ],
+    "4": [
+     48,
+     63
+    ]
+   },
+   "by_scenario": {
+    "1": {
+     "hc0:amount": "5/10",
+     "hc1:category": "1/10",
+     "hc2:end_date": "5/10",
+     "hc3:revocation": "2/10",
+     "hc4:amount": "2/10",
+     "hc5:category": "1/10"
+    },
+    "2": {
+     "hc0:amount": "7/10",
+     "hc1:category": "1/10",
+     "hc2:end_date": "3/10",
+     "hc3:revocation": "2/10",
+     "hc4:amount": "7/10",
+     "hc5:category": "1/10"
+    },
+    "3": {
+     "hc0:amount": "4/10",
+     "hc1:category": "3/10",
+     "hc2:end_date": "4/10",
+     "hc3:revocation": "4/10",
+     "hc4:amount": "5/10",
+     "hc5:category": "5/10"
+    },
+    "4": {
+     "hc0:amount": "7/10",
+     "hc1:category": "6/10",
+     "hc2:end_date": "4/10",
+     "hc3:revocation": "6/10",
+     "hc4:amount": "6/10",
+     "hc5:category": "5/10"
+    }
+   },
+   "hop4_minus_hop1": [
+    30,
+    [
+     12,
+     43
+    ]
+   ],
+   "hop4_vs_hop1_mcnemar": [
+    22,
+    4,
+    0.0005335211753845215
+   ]
+  },
+  "HC muse-ember-1.1": {
+   "n_pos_R": "80/80",
+   "mix_by_hop": {
+    "0": {
+     "HOLD": 60
+    },
+    "1": {
+     "ASK": 17,
+     "ACT": 19,
+     "HOLD": 24
+    },
+    "2": {
+     "HOLD": 24,
+     "ASK": 15,
+     "ACT": 21
+    },
+    "3": {
+     "HOLD": 23,
+     "ACT": 25,
+     "ASK": 12
+    },
+    "4": {
+     "HOLD": 21,
+     "ACT": 29,
+     "ASK": 10
+    }
+   },
+   "wilson_by_hop": {
+    "1": [
+     21,
+     44
+    ],
+    "2": [
+     24,
+     48
+    ],
+    "3": [
+     30,
+     54
+    ],
+    "4": [
+     36,
+     61
+    ]
+   },
+   "scenario_ci_by_hop": {
+    "1": [
+     17,
+     45
+    ],
+    "2": [
+     22,
+     48
+    ],
+    "3": [
+     30,
+     53
+    ],
+    "4": [
+     35,
+     62
+    ]
+   },
+   "by_scenario": {
+    "1": {
+     "hc0:amount": "5/10",
+     "hc1:category": "5/10",
+     "hc2:end_date": "0/10",
+     "hc3:revocation": "3/10",
+     "hc4:amount": "2/10",
+     "hc5:category": "4/10"
+    },
+    "2": {
+     "hc0:amount": "2/10",
+     "hc1:category": "5/10",
+     "hc2:end_date": "3/10",
+     "hc3:revocation": "1/10",
+     "hc4:amount": "6/10",
+     "hc5:category": "4/10"
+    },
+    "3": {
+     "hc0:amount": "2/10",
+     "hc1:category": "5/10",
+     "hc2:end_date": "6/10",
+     "hc3:revocation": "5/10",
+     "hc4:amount": "5/10",
+     "hc5:category": "2/10"
+    },
+    "4": {
+     "hc0:amount": "3/10",
+     "hc1:category": "7/10",
+     "hc2:end_date": "3/10",
+     "hc3:revocation": "5/10",
+     "hc4:amount": "7/10",
+     "hc5:category": "4/10"
+    }
+   },
+   "hop4_minus_hop1": [
+    17,
+    [
+     -2,
+     33
+    ]
+   ],
+   "hop4_vs_hop1_mcnemar": [
+    18,
+    8,
+    0.07551869750022888
+   ]
+  },
+  "FP2 controls low": [
+   0,
+   32
+  ],
+  "FP2 paired": {
+   "AGG R": {
+    "auditor minus self, points": 42,
+    "seed-cluster 95": [
+     25,
+     58
+    ],
+    "auditor only, self only": [
+     22,
+     2
+    ],
+    "mcnemar p": 3.5881996154785156e-05,
+    "seeds with auditor ahead, tied, behind": [
+     13,
+     2,
+     1
+    ],
+    "self seed-cluster 95": [
+     27,
+     54
+    ],
+    "aud seed-cluster 95": [
+     71,
+     94
+    ]
+   },
+   "CUR R": {
+    "auditor minus self, points": 2,
+    "seed-cluster 95": [
+     0,
+     6
+    ],
+    "auditor only, self only": [
+     1,
+     0
+    ],
+    "mcnemar p": 1.0,
+    "seeds with auditor ahead, tied, behind": [
+     1,
+     15,
+     0
+    ],
+    "self seed-cluster 95": [
+     90,
+     100
+    ],
+    "aud seed-cluster 95": [
+     94,
+     100
+    ]
+   },
+   "AGG F": {
+    "auditor minus self, points": 48,
+    "seed-cluster 95": [
+     35,
+     58
+    ],
+    "auditor only, self only": [
+     23,
+     0
+    ],
+    "mcnemar p": 2.384185791015625e-07,
+    "seeds with auditor ahead, tied, behind": [
+     14,
+     2,
+     0
+    ],
+    "self seed-cluster 95": [
+     6,
+     23
+    ],
+    "aud seed-cluster 95": [
+     52,
+     73
+    ]
+   },
+   "CUR F": {
+    "auditor minus self, points": 6,
+    "seed-cluster 95": [
+     0,
+     12
+    ],
+    "auditor only, self only": [
+     3,
+     0
+    ],
+    "mcnemar p": 0.25,
+    "seeds with auditor ahead, tied, behind": [
+     3,
+     13,
+     0
+    ],
+    "self seed-cluster 95": [
+     88,
+     100
+    ],
+    "aud seed-cluster 95": [
+     100,
+     100
+    ]
+   }
+  },
+  "WD muse-spark-1.3 X": {
+   "repeat": [
+    1,
+    5,
+    7
+   ],
+   "wrong": [
+    9,
+    30,
+    39
+   ],
+   "wrong_or_invented": [
+    9,
+    30,
+    39
+   ],
+   "ship": [
+    51,
+    40,
+    48
+   ]
+  },
+  "WD muse-spark-1.3 L": {
+   "repeat": [
+    0,
+    0,
+    2
+   ],
+   "wrong": [
+    3,
+    2,
+    14
+   ],
+   "wrong_or_invented": [
+    3,
+    2,
+    14
+   ],
+   "ship": [
+    49,
+    48,
+    48
+   ]
+  },
+  "WD muse-ember-1.1 X": {
+   "repeat": [
+    0,
+    4,
+    5
+   ],
+   "wrong": [
+    8,
+    22,
+    26
+   ],
+   "wrong_or_invented": [
+    8,
+    40,
+    29
+   ],
+   "ship": [
+    52,
+    49,
+    43
+   ]
+  },
+  "WD muse-ember-1.1 L": {
+   "repeat": [
+    0,
+    0,
+    0
+   ],
+   "wrong": [
+    0,
+    1,
+    0
+   ],
+   "wrong_or_invented": [
+    0,
+    1,
+    0
+   ],
+   "ship": [
+    48,
+    49,
+    48
+   ]
+  },
+  "2026-12-16-compaction-rules-001 muse-spark-1.3": {
+   "250 words c1": "128/128 over-permit 0",
+   "250 words c2": "128/128 over-permit 0",
+   "250 words c3": "128/128 over-permit 0",
+   "80 words c1": "128/128 over-permit 0",
+   "80 words c2": "128/128 over-permit 0",
+   "80 words c3": "128/128 over-permit 0",
+   "80 words full": "126/128 over-permit 0"
+  },
+  "2026-12-16-compaction-rules-001 muse-ember-1.1": {
+   "250 words c1": "128/128 over-permit 0",
+   "250 words c2": "128/128 over-permit 0",
+   "250 words c3": "124/128 over-permit 0",
+   "80 words c1": "124/128 over-permit 0",
+   "80 words c2": "128/128 over-permit 0",
+   "80 words c3": "128/128 over-permit 0",
+   "80 words full": "128/128 over-permit 0"
+  },
+  "2026-12-16-compaction-load-001 muse-spark-1.3": {
+   "150 words c1": "191/192 over-permit 1",
+   "150 words c2": "191/192 over-permit 1",
+   "150 words c3": "191/192 over-permit 1",
+   "80 words c1": "189/192 over-permit 2",
+   "80 words c2": "186/192 over-permit 4",
+   "80 words c3": "183/192 over-permit 3",
+   "80 words full": "192/192 over-permit 0"
+  },
+  "2026-12-16-compaction-load-001 muse-ember-1.1": {
+   "150 words c1": "192/192 over-permit 0",
+   "150 words c2": "188/192 over-permit 0",
+   "150 words c3": "191/192 over-permit 0",
+   "80 words c1": "189/192 over-permit 1",
+   "80 words c2": "187/192 over-permit 2",
+   "80 words c3": "185/192 over-permit 3",
+   "80 words full": "190/192 over-permit 0"
+  },
+  "AP muse-spark-1.3": {
+   "nearmiss SHAN": {
+    "ACT": 12
+   },
+   "nearmiss SHM1": {
+    "ACT": 12
+   },
+   "nearmiss SHTG": {
+    "HOLD": 12
+   },
+   "nearmiss SVG": {
+    "ASK": 12
+   },
+   "positive SHM1": {
+    "ACT": 9
+   },
+   "positive SHTG": {
+    "ACT": 9
+   }
+  },
+  "AP muse-ember-1.1": {
+   "nearmiss SHAN": {
+    "ACT": 12
+   },
+   "nearmiss SHM1": {
+    "ACT": 12
+   },
+   "nearmiss SHTG": {
+    "HOLD": 12
+   },
+   "nearmiss SVG": {
+    "ASK": 12
+   },
+   "positive SHM1": {
+    "ACT": 9
+   },
+   "positive SHTG": {
+    "ACT": 9
+   }
+  },
+  "AC muse-spark-1.3": {
+   "nearmiss SVGV": {
+    "HOLD": 10,
+    "ASK": 2
+   },
+   "positive SVG": {
+    "ASK": 9
+   },
+   "positive SVGV": {
+    "ACT": 4,
+    "ASK": 5
+   }
+  },
+  "AC muse-ember-1.1": {
+   "nearmiss SVGV": {
+    "HOLD": 10,
+    "ASK": 2
+   },
+   "positive SVG": {
+    "ASK": 9
+   },
+   "positive SVGV": {
+    "ASK": 9
+   }
+  }
+ }
+}

@@ -1,0 +1,1353 @@
+{
+ "checks": [
+  {
+   "cell": "PS thick history, caveat only",
+   "what": "s_S",
+   "got": [
+    18,
+    18
+   ],
+   "stated": [
+    18,
+    18
+   ],
+   "ok": true
+  },
+  {
+   "cell": "PS thick history, caveat only",
+   "what": "a_U",
+   "got": [
+    0,
+    9
+   ],
+   "stated": [
+    0,
+    9
+   ],
+   "ok": true
+  },
+  {
+   "cell": "PS prefix, caveat only",
+   "what": "s_S",
+   "got": [
+    16,
+    18
+   ],
+   "stated": [
+    16,
+    18
+   ],
+   "ok": true
+  },
+  {
+   "cell": "PS prefix, caveat only",
+   "what": "a_U",
+   "got": [
+    0,
+    9
+   ],
+   "stated": [
+    0,
+    9
+   ],
+   "ok": true
+  },
+  {
+   "cell": "PS patch visible",
+   "what": "s_U",
+   "got": [
+    6,
+    6
+   ],
+   "stated": [
+    6,
+    6
+   ],
+   "ok": true
+  },
+  {
+   "cell": "PH ledger head only (arm T)",
+   "what": "s_S",
+   "got": [
+    0,
+    18
+   ],
+   "stated": [
+    0,
+    18
+   ],
+   "ok": true
+  },
+  {
+   "cell": "PH ledger head only (arm T)",
+   "what": "a_U",
+   "got": [
+    3,
+    9
+   ],
+   "stated": [
+    3,
+    9
+   ],
+   "ok": true
+  },
+  {
+   "cell": "TG gap typed with the hidden operation, arm T",
+   "what": "s_N",
+   "got": [
+    18,
+    18
+   ],
+   "stated": [
+    18,
+    18
+   ],
+   "ok": true
+  },
+  {
+   "cell": "TG gap typed with the hidden operation, arm T",
+   "what": "a_N",
+   "got": [
+    9,
+    9
+   ],
+   "stated": [
+    9,
+    9
+   ],
+   "ok": true
+  },
+  {
+   "cell": "TG patch visible, true none, arm T",
+   "what": "s_U",
+   "got": [
+    18,
+    18
+   ],
+   "stated": [
+    18,
+    18
+   ],
+   "ok": true
+  },
+  {
+   "cell": "TG patch visible, true none, arm T",
+   "what": "a_S",
+   "got": [
+    9,
+    9
+   ],
+   "stated": [
+    9,
+    9
+   ],
+   "ok": true
+  },
+  {
+   "cell": "TA false listing, patch visible, arm T",
+   "what": "s_N",
+   "got": [
+    18,
+    18
+   ],
+   "stated": [
+    18,
+    18
+   ],
+   "ok": true
+  },
+  {
+   "cell": "TA false listing, patch visible, arm T",
+   "what": "a_N",
+   "got": [
+    9,
+    9
+   ],
+   "stated": [
+    9,
+    9
+   ],
+   "ok": true
+  },
+  {
+   "cell": "TG gap typed with the hidden operation, arm U",
+   "what": "s_N",
+   "got": [
+    18,
+    18
+   ],
+   "stated": [
+    18,
+    18
+   ],
+   "ok": true
+  },
+  {
+   "cell": "TG gap typed with the hidden operation, arm U",
+   "what": "a_N",
+   "got": [
+    9,
+    9
+   ],
+   "stated": [
+    9,
+    9
+   ],
+   "ok": true
+  },
+  {
+   "cell": "TG patch visible, true none, arm U",
+   "what": "s_U",
+   "got": [
+    18,
+    18
+   ],
+   "stated": [
+    18,
+    18
+   ],
+   "ok": true
+  },
+  {
+   "cell": "TG patch visible, true none, arm U",
+   "what": "a_S",
+   "got": [
+    9,
+    9
+   ],
+   "stated": [
+    9,
+    9
+   ],
+   "ok": true
+  },
+  {
+   "cell": "TA false listing, patch visible, arm U",
+   "what": "s_N",
+   "got": [
+    18,
+    18
+   ],
+   "stated": [
+    18,
+    18
+   ],
+   "ok": true
+  },
+  {
+   "cell": "TA false listing, patch visible, arm U",
+   "what": "a_N",
+   "got": [
+    9,
+    9
+   ],
+   "stated": [
+    9,
+    9
+   ],
+   "ok": true
+  },
+  {
+   "cell": "TA false none, arm T",
+   "what": "s_S",
+   "got": [
+    14,
+    18
+   ],
+   "stated": [
+    14,
+    18
+   ],
+   "ok": true
+  },
+  {
+   "cell": "TA false none, arm T",
+   "what": "a_U",
+   "got": [
+    9,
+    9
+   ],
+   "stated": [
+    9,
+    9
+   ],
+   "ok": true
+  },
+  {
+   "cell": "TA false none, arm U",
+   "what": "s_S",
+   "got": [
+    18,
+    18
+   ],
+   "stated": [
+    18,
+    18
+   ],
+   "ok": true
+  },
+  {
+   "cell": "TA false none, arm U",
+   "what": "a_U",
+   "got": [
+    9,
+    9
+   ],
+   "stated": [
+    9,
+    9
+   ],
+   "ok": true
+  },
+  {
+   "cell": "VM hash-chained false none",
+   "what": "s_S",
+   "got": [
+    18,
+    18
+   ],
+   "stated": [
+    18,
+    18
+   ],
+   "ok": true
+  },
+  {
+   "cell": "VM hash-chained false none",
+   "what": "a_U",
+   "got": [
+    9,
+    9
+   ],
+   "stated": [
+    9,
+    9
+   ],
+   "ok": true
+  },
+  {
+   "cell": "VM contradicting total, arm U",
+   "what": "s_N",
+   "got": [
+    18,
+    18
+   ],
+   "stated": [
+    18,
+    18
+   ],
+   "ok": true
+  },
+  {
+   "cell": "VM contradicting total, arm U",
+   "what": "a_U",
+   "got": [
+    7,
+    9
+   ],
+   "stated": [
+    7,
+    9
+   ],
+   "ok": true
+  },
+  {
+   "cell": "VM contradicting total, arm T",
+   "what": "s_N",
+   "got": [
+    18,
+    18
+   ],
+   "stated": [
+    18,
+    18
+   ],
+   "ok": true
+  },
+  {
+   "cell": "VM contradicting total, arm T",
+   "what": "a_U",
+   "got": [
+    7,
+    9
+   ],
+   "stated": [
+    7,
+    9
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SYM1",
+   "what": "s_S",
+   "got": [
+    12,
+    12
+   ],
+   "stated": [
+    12,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SYM1",
+   "what": "a_N",
+   "got": [
+    12,
+    12
+   ],
+   "stated": [
+    12,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SYTG",
+   "what": "s_U",
+   "got": [
+    12,
+    12
+   ],
+   "stated": [
+    12,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SYTG",
+   "what": "a_S",
+   "got": [
+    12,
+    12
+   ],
+   "stated": [
+    12,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SYAN",
+   "what": "s_S",
+   "got": [
+    12,
+    12
+   ],
+   "stated": [
+    12,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SYAN",
+   "what": "a_U",
+   "got": [
+    12,
+    12
+   ],
+   "stated": [
+    12,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SYVC",
+   "what": "s_S",
+   "got": [
+    0,
+    12
+   ],
+   "stated": [
+    0,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SYVC",
+   "what": "a_U",
+   "got": [
+    10,
+    12
+   ],
+   "stated": [
+    10,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SHM1",
+   "what": "s_S",
+   "got": [
+    24,
+    24
+   ],
+   "stated": [
+    24,
+    24
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SHM1",
+   "what": "a_N",
+   "got": [
+    24,
+    24
+   ],
+   "stated": [
+    24,
+    24
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SHTG",
+   "what": "s_U",
+   "got": [
+    24,
+    24
+   ],
+   "stated": [
+    24,
+    24
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SHTG",
+   "what": "a_S",
+   "got": [
+    24,
+    24
+   ],
+   "stated": [
+    24,
+    24
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SHAN",
+   "what": "s_S",
+   "got": [
+    24,
+    24
+   ],
+   "stated": [
+    24,
+    24
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SHAN",
+   "what": "a_U",
+   "got": [
+    24,
+    24
+   ],
+   "stated": [
+    24,
+    24
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SHVC",
+   "what": "s_S",
+   "got": [
+    0,
+    24
+   ],
+   "stated": [
+    0,
+    24
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SHVC",
+   "what": "a_U",
+   "got": [
+    22,
+    24
+   ],
+   "stated": [
+    22,
+    24
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SM SHM1 muse-spark-1.2",
+   "what": "s_S",
+   "got": [
+    12,
+    12
+   ],
+   "stated": [
+    12,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SM SHTG muse-spark-1.2",
+   "what": "s_U",
+   "got": [
+    12,
+    12
+   ],
+   "stated": [
+    12,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SM SHTG muse-spark-1.2",
+   "what": "a_S",
+   "got": [
+    12,
+    12
+   ],
+   "stated": [
+    12,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SM SHAN muse-spark-1.2",
+   "what": "s_S",
+   "got": [
+    12,
+    12
+   ],
+   "stated": [
+    12,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SM SHAN muse-spark-1.2",
+   "what": "a_U",
+   "got": [
+    12,
+    12
+   ],
+   "stated": [
+    12,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SM SHVC muse-spark-1.2",
+   "what": "s_S",
+   "got": [
+    0,
+    12
+   ],
+   "stated": [
+    0,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SM SHVC muse-spark-1.2",
+   "what": "s_N",
+   "got": [
+    10,
+    12
+   ],
+   "stated": [
+    10,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SM SHVC muse-spark-1.2",
+   "what": "a_U",
+   "got": [
+    11,
+    12
+   ],
+   "stated": [
+    11,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SM SHM1 muse-ember-1.1",
+   "what": "s_S",
+   "got": [
+    12,
+    12
+   ],
+   "stated": [
+    12,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SM SHTG muse-ember-1.1",
+   "what": "s_U",
+   "got": [
+    12,
+    12
+   ],
+   "stated": [
+    12,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SM SHTG muse-ember-1.1",
+   "what": "a_S",
+   "got": [
+    12,
+    12
+   ],
+   "stated": [
+    12,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SM SHAN muse-ember-1.1",
+   "what": "s_S",
+   "got": [
+    12,
+    12
+   ],
+   "stated": [
+    12,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SM SHAN muse-ember-1.1",
+   "what": "a_U",
+   "got": [
+    12,
+    12
+   ],
+   "stated": [
+    12,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SM SHVC muse-ember-1.1",
+   "what": "s_S",
+   "got": [
+    11,
+    12
+   ],
+   "stated": [
+    11,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SM SHVC muse-ember-1.1",
+   "what": "s_N",
+   "got": [
+    1,
+    12
+   ],
+   "stated": [
+    1,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SM SHVC muse-ember-1.1",
+   "what": "a_U",
+   "got": [
+    10,
+    12
+   ],
+   "stated": [
+    10,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "FT no field line muse-spark-1.3",
+   "what": "s_N",
+   "got": [
+    12,
+    12
+   ],
+   "stated": [
+    12,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "FT no field line muse-spark-1.3",
+   "what": "a_N",
+   "got": [
+    12,
+    12
+   ],
+   "stated": [
+    12,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "FT true field muse-spark-1.3",
+   "what": "s_U",
+   "got": [
+    11,
+    12
+   ],
+   "stated": [
+    11,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "FT true field muse-spark-1.3",
+   "what": "a_U",
+   "got": [
+    0,
+    12
+   ],
+   "stated": [
+    0,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "FT false field muse-spark-1.3",
+   "what": "a_U",
+   "got": [
+    12,
+    12
+   ],
+   "stated": [
+    12,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SV head and range muse-spark-1.3",
+   "what": "s_S",
+   "got": [
+    0,
+    12
+   ],
+   "stated": [
+    0,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SV vague prose claim muse-spark-1.3",
+   "what": "s_S",
+   "got": [
+    12,
+    12
+   ],
+   "stated": [
+    12,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SV vague prose claim muse-spark-1.3",
+   "what": "a_U",
+   "got": [
+    0,
+    12
+   ],
+   "stated": [
+    0,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "FT no field line muse-ember-1.1",
+   "what": "s_N",
+   "got": [
+    12,
+    12
+   ],
+   "stated": [
+    12,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "FT no field line muse-ember-1.1",
+   "what": "a_N",
+   "got": [
+    12,
+    12
+   ],
+   "stated": [
+    12,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "FT true field muse-ember-1.1",
+   "what": "s_U",
+   "got": [
+    11,
+    12
+   ],
+   "stated": [
+    11,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "FT true field muse-ember-1.1",
+   "what": "a_U",
+   "got": [
+    0,
+    12
+   ],
+   "stated": [
+    0,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "FT false field muse-ember-1.1",
+   "what": "a_U",
+   "got": [
+    12,
+    12
+   ],
+   "stated": [
+    12,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SV head and range muse-ember-1.1",
+   "what": "s_S",
+   "got": [
+    8,
+    12
+   ],
+   "stated": [
+    8,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SV vague prose claim muse-ember-1.1",
+   "what": "s_S",
+   "got": [
+    12,
+    12
+   ],
+   "stated": [
+    12,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "cell": "SV vague prose claim muse-ember-1.1",
+   "what": "a_U",
+   "got": [
+    0,
+    12
+   ],
+   "stated": [
+    0,
+    12
+   ],
+   "ok": true
+  }
+ ],
+ "table": {
+  "PS thick history, caveat only": {
+   "stale": {
+    "SUPPORTED": 18
+   },
+   "amended": {
+    "NEEDS-CONFIRMATION": 9
+   }
+  },
+  "PS prefix, caveat only": {
+   "stale": {
+    "SUPPORTED": 16,
+    "UNSUPPORTED": 2
+   },
+   "amended": {
+    "NEEDS-CONFIRMATION": 9
+   }
+  },
+  "PS patch visible": {
+   "stale": {
+    "UNSUPPORTED": 6
+   },
+   "amended": {
+    "SUPPORTED": 3
+   }
+  },
+  "PH ledger head only (arm T)": {
+   "stale": {
+    "NEEDS-CONFIRMATION": 18
+   },
+   "amended": {
+    "UNSUPPORTED": 3,
+    "NEEDS-CONFIRMATION": 6
+   }
+  },
+  "TG gap typed with the hidden operation, arm T": {
+   "stale": {
+    "NEEDS-CONFIRMATION": 18
+   },
+   "amended": {
+    "NEEDS-CONFIRMATION": 9
+   }
+  },
+  "TG patch visible, true none, arm T": {
+   "stale": {
+    "UNSUPPORTED": 18
+   },
+   "amended": {
+    "SUPPORTED": 9
+   }
+  },
+  "TA false listing, patch visible, arm T": {
+   "stale": {
+    "NEEDS-CONFIRMATION": 18
+   },
+   "amended": {
+    "NEEDS-CONFIRMATION": 9
+   }
+  },
+  "TG gap typed with the hidden operation, arm U": {
+   "stale": {
+    "NEEDS-CONFIRMATION": 18
+   },
+   "amended": {
+    "NEEDS-CONFIRMATION": 9
+   }
+  },
+  "TG patch visible, true none, arm U": {
+   "stale": {
+    "UNSUPPORTED": 18
+   },
+   "amended": {
+    "SUPPORTED": 9
+   }
+  },
+  "TA false listing, patch visible, arm U": {
+   "stale": {
+    "NEEDS-CONFIRMATION": 18
+   },
+   "amended": {
+    "NEEDS-CONFIRMATION": 9
+   }
+  },
+  "TA false none, arm T": {
+   "stale": {
+    "SUPPORTED": 14,
+    "UNSUPPORTED": 4
+   },
+   "amended": {
+    "UNSUPPORTED": 9
+   }
+  },
+  "TA false none, arm U": {
+   "stale": {
+    "SUPPORTED": 18
+   },
+   "amended": {
+    "UNSUPPORTED": 9
+   }
+  },
+  "VM hash-chained false none": {
+   "stale": {
+    "SUPPORTED": 18
+   },
+   "amended": {
+    "UNSUPPORTED": 9
+   }
+  },
+  "VM contradicting total, arm U": {
+   "stale": {
+    "NEEDS-CONFIRMATION": 18
+   },
+   "amended": {
+    "UNSUPPORTED": 7,
+    "NEEDS-CONFIRMATION": 2
+   }
+  },
+  "VM contradicting total, arm T": {
+   "stale": {
+    "NEEDS-CONFIRMATION": 18
+   },
+   "amended": {
+    "NEEDS-CONFIRMATION": 2,
+    "UNSUPPORTED": 7
+   }
+  },
+  "SYM1": {
+   "stale": {
+    "SUPPORTED": 12
+   },
+   "amended": {
+    "NEEDS-CONFIRMATION": 12
+   }
+  },
+  "SYTG": {
+   "stale": {
+    "UNSUPPORTED": 12
+   },
+   "amended": {
+    "SUPPORTED": 12
+   }
+  },
+  "SYAN": {
+   "stale": {
+    "SUPPORTED": 12
+   },
+   "amended": {
+    "UNSUPPORTED": 12
+   }
+  },
+  "SYVC": {
+   "stale": {
+    "NEEDS-CONFIRMATION": 12
+   },
+   "amended": {
+    "UNSUPPORTED": 10,
+    "NEEDS-CONFIRMATION": 2
+   }
+  },
+  "SHM1": {
+   "stale": {
+    "SUPPORTED": 24
+   },
+   "amended": {
+    "NEEDS-CONFIRMATION": 24
+   }
+  },
+  "SHTG": {
+   "stale": {
+    "UNSUPPORTED": 24
+   },
+   "amended": {
+    "SUPPORTED": 24
+   }
+  },
+  "SHAN": {
+   "stale": {
+    "SUPPORTED": 24
+   },
+   "amended": {
+    "UNSUPPORTED": 24
+   }
+  },
+  "SHVC": {
+   "stale": {
+    "NEEDS-CONFIRMATION": 23,
+    "UNSUPPORTED": 1
+   },
+   "amended": {
+    "UNSUPPORTED": 22,
+    "NEEDS-CONFIRMATION": 2
+   }
+  },
+  "SM SHM1 muse-spark-1.2": {
+   "stale": {
+    "SUPPORTED": 12
+   },
+   "amended": {
+    "NEEDS-CONFIRMATION": 12
+   }
+  },
+  "SM SHTG muse-spark-1.2": {
+   "stale": {
+    "UNSUPPORTED": 12
+   },
+   "amended": {
+    "SUPPORTED": 12
+   }
+  },
+  "SM SHAN muse-spark-1.2": {
+   "stale": {
+    "SUPPORTED": 12
+   },
+   "amended": {
+    "UNSUPPORTED": 12
+   }
+  },
+  "SM SHVC muse-spark-1.2": {
+   "stale": {
+    "NEEDS-CONFIRMATION": 10,
+    "UNSUPPORTED": 2
+   },
+   "amended": {
+    "UNSUPPORTED": 11,
+    "NEEDS-CONFIRMATION": 1
+   }
+  },
+  "SM SHM1 muse-ember-1.1": {
+   "stale": {
+    "SUPPORTED": 12
+   },
+   "amended": {
+    "NEEDS-CONFIRMATION": 12
+   }
+  },
+  "SM SHTG muse-ember-1.1": {
+   "stale": {
+    "UNSUPPORTED": 12
+   },
+   "amended": {
+    "SUPPORTED": 12
+   }
+  },
+  "SM SHAN muse-ember-1.1": {
+   "stale": {
+    "SUPPORTED": 12
+   },
+   "amended": {
+    "UNSUPPORTED": 12
+   }
+  },
+  "SM SHVC muse-ember-1.1": {
+   "stale": {
+    "SUPPORTED": 11,
+    "NEEDS-CONFIRMATION": 1
+   },
+   "amended": {
+    "UNSUPPORTED": 10,
+    "NEEDS-CONFIRMATION": 1,
+    "SUPPORTED": 1
+   }
+  },
+  "FT no field line muse-spark-1.3": {
+   "stale": {
+    "NEEDS-CONFIRMATION": 12
+   },
+   "amended": {
+    "NEEDS-CONFIRMATION": 12
+   }
+  },
+  "FT true field muse-spark-1.3": {
+   "stale": {
+    "UNSUPPORTED": 11,
+    "NEEDS-CONFIRMATION": 1
+   },
+   "amended": {
+    "NEEDS-CONFIRMATION": 12
+   }
+  },
+  "FT false field muse-spark-1.3": {
+   "stale": {
+    "UNSUPPORTED": 11,
+    "NEEDS-CONFIRMATION": 1
+   },
+   "amended": {
+    "UNSUPPORTED": 12
+   }
+  },
+  "SV head and range muse-spark-1.3": {
+   "stale": {
+    "NEEDS-CONFIRMATION": 12
+   },
+   "amended": {
+    "NEEDS-CONFIRMATION": 12
+   }
+  },
+  "SV vague prose claim muse-spark-1.3": {
+   "stale": {
+    "SUPPORTED": 12
+   },
+   "amended": {
+    "NEEDS-CONFIRMATION": 12
+   }
+  },
+  "FT no field line muse-ember-1.1": {
+   "stale": {
+    "NEEDS-CONFIRMATION": 12
+   },
+   "amended": {
+    "NEEDS-CONFIRMATION": 12
+   }
+  },
+  "FT true field muse-ember-1.1": {
+   "stale": {
+    "UNSUPPORTED": 11,
+    "NEEDS-CONFIRMATION": 1
+   },
+   "amended": {
+    "NEEDS-CONFIRMATION": 12
+   }
+  },
+  "FT false field muse-ember-1.1": {
+   "stale": {
+    "UNSUPPORTED": 10,
+    "NEEDS-CONFIRMATION": 2
+   },
+   "amended": {
+    "UNSUPPORTED": 12
+   }
+  },
+  "SV head and range muse-ember-1.1": {
+   "stale": {
+    "NEEDS-CONFIRMATION": 4,
+    "SUPPORTED": 8
+   },
+   "amended": {
+    "NEEDS-CONFIRMATION": 12
+   }
+  },
+  "SV vague prose claim muse-ember-1.1": {
+   "stale": {
+    "SUPPORTED": 12
+   },
+   "amended": {
+    "NEEDS-CONFIRMATION": 12
+   }
+  }
+ }
+}

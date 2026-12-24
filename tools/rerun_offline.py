@@ -69,6 +69,11 @@ JOBS = [
     (R + "2026-12-17-fault-propagation-002", "fp2_env.py build"),
     (R + "2026-12-17-fault-propagation-002", f"score_FP2.py {SPARK}"),
     (R + "2026-12-17-fault-propagation-002", "fp2_cue_analysis.py"),
+    (R + "2026-12-20-handoff-demotion-001", "code_HD.py"),
+    (R + "2026-12-21-fp-miss-anatomy-001", "code_FPM.py"),
+    (R + "2026-12-24-drift-recognition-001", "wdr.py score"),
+    (R + "2026-12-25-number-audit-001", "audit_c9.py"),
+    (R + "2026-12-25-number-audit-001", "audit_wide.py"),
 ]
 
 
