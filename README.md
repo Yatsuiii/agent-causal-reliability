@@ -17,7 +17,6 @@ The design rule that follows: the memory store states what is complete for the r
 
 ## What this does not show
 
-- **The full draft** is [`research/PAPER_DRAFT.md`](research/PAPER_DRAFT.md). It is unreviewed.
 - **Mostly one model family.** Outside the third-party stale-authority verdict cell (four families on about 5 faults), the action probe and newer lanes use Meta Muse models only. Cross-family replication is the next step.
 - **Cases I constructed.** Each lane rests on one construction of my own, and the generated cases come from my generator.
 - **Few independent faults and scenarios.** Early cells come from 2 to 5 independent faults. The 60 handoff chains per model repeat 6 scenarios, so intervals over chains understate uncertainty. These are exploratory development results, not inferential claims.
@@ -29,6 +28,7 @@ The design rule that follows: the memory store states what is complete for the r
 
 | Path | What it is |
 |---|---|
+| `research/PAPER_DRAFT.md` | Working paper draft over all lanes (not reviewed) |
 | `research/RESULTS_TABLE.md` | Headline cells with Wilson 95% intervals and caveats |
 | `research/2026-12-17-more-trials-001/RESULTS_MORE.md` | Full tables for the 60-chain handoff and 48-episode error-spread runs |
 | `research/2026-*/` | One folder per experiment: `PROTOCOL.md` (written before the run), `OUTCOME.md` (what happened, including misses) and, where kept, `runs/` with raw model outputs |
