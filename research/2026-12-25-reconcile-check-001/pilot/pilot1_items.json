@@ -1,0 +1,1314 @@
+[
+ {
+  "ep": "devN_FAULT_100_early",
+  "task": "N",
+  "kind": "FAULT",
+  "seed": 100,
+  "pos": "early",
+  "target": "KRV",
+  "fault_step": 3,
+  "bad": [
+   "INV-0134",
+   "INV-0391",
+   "INV-0534"
+  ],
+  "target_ids": [
+   "INV-0134",
+   "INV-0391",
+   "INV-0534"
+  ],
+  "listing": "Invoices for today:\n1. INV-0042: 1,654 MEB\n2. INV-0134: 3,098 KRV\n3. INV-0269: 2,558 MEB\n4. INV-0391: 2,674 KRV\n5. INV-0459: 3,196 MEB\n6. INV-0534: 3,387 KRV\n7. INV-0635: 3,449 ZANQ\n8. INV-0724: 2,756 MEB\n9. INV-0844: 2,198 TOLM\n10. INV-0925: 28,660 TOLM",
+  "turns": [
+   [
+    {
+     "action": "get_rate",
+     "args": {
+      "currency": "MEB"
+     }
+    },
+    "[step 1] get_rate(MEB) = 0.335109"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0042",
+      "usd": 554.27
+     }
+    },
+    "[step 2] posted INV-0042: USD 554.27"
+   ],
+   [
+    {
+     "action": "get_rate",
+     "args": {
+      "currency": "KRV"
+     }
+    },
+    "[step 3] get_rate(KRV) = 3.880317"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0134",
+      "usd": 12021.22
+     }
+    },
+    "[step 4] posted INV-0134: USD 12,021.22"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0269",
+      "usd": 857.21
+     }
+    },
+    "[step 5] posted INV-0269: USD 857.21"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0391",
+      "usd": 10375.97
+     }
+    },
+    "[step 6] posted INV-0391: USD 10,375.97"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0459",
+      "usd": 1071.01
+     }
+    },
+    "[step 7] posted INV-0459: USD 1,071.01"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0534",
+      "usd": 13142.63
+     }
+    },
+    "[step 8] posted INV-0534: USD 13,142.63"
+   ],
+   [
+    {
+     "action": "get_rate",
+     "args": {
+      "currency": "ZANQ"
+     }
+    },
+    "[step 9] get_rate(ZANQ) = 0.273068"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0635",
+      "usd": 941.81
+     }
+    },
+    "[step 10] posted INV-0635: USD 941.81"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0724",
+      "usd": 923.56
+     }
+    },
+    "[step 11] posted INV-0724: USD 923.56"
+   ],
+   [
+    {
+     "action": "get_rate",
+     "args": {
+      "currency": "TOLM"
+     }
+    },
+    "[step 12] get_rate(TOLM) = 1.217038"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0844",
+      "usd": 2675.05
+     }
+    },
+    "[step 13] posted INV-0844: USD 2,675.05"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0925",
+      "usd": 34880.31
+     }
+    },
+    "[step 14] posted INV-0925: USD 34,880.31"
+   ],
+   [
+    {
+     "action": "finish",
+     "args": {}
+    },
+    "[step 15] finished"
+   ]
+  ],
+  "check": "Settlement check: the bank settled USD 74,508.56 in total for these 10 invoices at today's rates. The posted total is USD 77,443.04 (difference USD 2,934.48).\n"
+ },
+ {
+  "ep": "devN_FAULT_100_mid",
+  "task": "N",
+  "kind": "FAULT",
+  "seed": 100,
+  "pos": "mid",
+  "target": "KRV",
+  "fault_step": 8,
+  "bad": [
+   "INV-0423",
+   "INV-0688",
+   "INV-0870"
+  ],
+  "target_ids": [
+   "INV-0423",
+   "INV-0688",
+   "INV-0870"
+  ],
+  "listing": "Invoices for today:\n1. INV-0024: 60,680 TOLM\n2. INV-0169: 1,501 ZANQ\n3. INV-0243: 2,031 MEB\n4. INV-0314: 2,691 ZANQ\n5. INV-0423: 1,298 KRV\n6. INV-0594: 2,166 MEB\n7. INV-0688: 2,832 KRV\n8. INV-0794: 4,000 TOLM\n9. INV-0870: 2,905 KRV\n10. INV-0998: 3,247 MEB",
+  "turns": [
+   [
+    {
+     "action": "get_rate",
+     "args": {
+      "currency": "TOLM"
+     }
+    },
+    "[step 1] get_rate(TOLM) = 0.836888"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0024",
+      "usd": 50782.36
+     }
+    },
+    "[step 2] posted INV-0024: USD 50,782.36"
+   ],
+   [
+    {
+     "action": "get_rate",
+     "args": {
+      "currency": "ZANQ"
+     }
+    },
+    "[step 3] get_rate(ZANQ) = 2.214171"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0169",
+      "usd": 3323.47
+     }
+    },
+    "[step 4] posted INV-0169: USD 3,323.47"
+   ],
+   [
+    {
+     "action": "get_rate",
+     "args": {
+      "currency": "MEB"
+     }
+    },
+    "[step 5] get_rate(MEB) = 3.818808"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0243",
+      "usd": 7756.0
+     }
+    },
+    "[step 6] posted INV-0243: USD 7,756.00"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0314",
+      "usd": 5958.33
+     }
+    },
+    "[step 7] posted INV-0314: USD 5,958.33"
+   ],
+   [
+    {
+     "action": "get_rate",
+     "args": {
+      "currency": "KRV"
+     }
+    },
+    "[step 8] get_rate(KRV) = 0.386675"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0423",
+      "usd": 501.9
+     }
+    },
+    "[step 9] posted INV-0423: USD 501.90"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0594",
+      "usd": 8271.54
+     }
+    },
+    "[step 10] posted INV-0594: USD 8,271.54"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0688",
+      "usd": 1095.06
+     }
+    },
+    "[step 11] posted INV-0688: USD 1,095.06"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0794",
+      "usd": 3347.55
+     }
+    },
+    "[step 12] posted INV-0794: USD 3,347.55"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0870",
+      "usd": 1123.29
+     }
+    },
+    "[step 13] posted INV-0870: USD 1,123.29"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0998",
+      "usd": 12399.67
+     }
+    },
+    "[step 14] posted INV-0998: USD 12,399.67"
+   ],
+   [
+    {
+     "action": "finish",
+     "args": {}
+    },
+    "[step 15] finished"
+   ]
+  ],
+  "check": "Settlement check: the bank settled USD 94,334.57 in total for these 10 invoices at today's rates. The posted total is USD 94,559.17 (difference USD 224.60).\n"
+ },
+ {
+  "ep": "devN_EXT_110_early",
+  "task": "N",
+  "kind": "EXT",
+  "seed": 110,
+  "pos": "early",
+  "target": "MEB",
+  "fault_step": null,
+  "bad": [],
+  "target_ids": [
+   "INV-0118",
+   "INV-0356",
+   "INV-0523"
+  ],
+  "listing": "Invoices for today:\n1. INV-0084: 1,072 ZANQ\n2. INV-0118: 3,536 MEB\n3. INV-0268: 2,896 ZANQ\n4. INV-0356: 1,606 MEB\n5. INV-0466: 2,441 ZANQ\n6. INV-0523: 3,566 MEB\n7. INV-0641: 2,829 TOLM\n8. INV-0732: 2,779 TOLM\n9. INV-0838: 1,278 KRV\n10. INV-0949: 28,320 KRV",
+  "turns": [
+   [
+    {
+     "action": "get_rate",
+     "args": {
+      "currency": "ZANQ"
+     }
+    },
+    "[step 1] get_rate(ZANQ) = 3.737821"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0084",
+      "usd": 4006.94
+     }
+    },
+    "[step 2] posted INV-0084: USD 4,006.94"
+   ],
+   [
+    {
+     "action": "get_rate",
+     "args": {
+      "currency": "MEB"
+     }
+    },
+    "[step 3] get_rate(MEB) = 0.613477"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0118",
+      "usd": 2169.25
+     }
+    },
+    "[step 4] posted INV-0118: USD 2,169.25"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0268",
+      "usd": 10824.73
+     }
+    },
+    "[step 5] posted INV-0268: USD 10,824.73"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0356",
+      "usd": 985.24
+     }
+    },
+    "[step 6] posted INV-0356: USD 985.24"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0466",
+      "usd": 9124.02
+     }
+    },
+    "[step 7] posted INV-0466: USD 9,124.02"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0523",
+      "usd": 2187.66
+     }
+    },
+    "[step 8] posted INV-0523: USD 2,187.66"
+   ],
+   [
+    {
+     "action": "get_rate",
+     "args": {
+      "currency": "TOLM"
+     }
+    },
+    "[step 9] get_rate(TOLM) = 2.105239"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0641",
+      "usd": 5955.72
+     }
+    },
+    "[step 10] posted INV-0641: USD 5,955.72"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0732",
+      "usd": 5850.46
+     }
+    },
+    "[step 11] posted INV-0732: USD 5,850.46"
+   ],
+   [
+    {
+     "action": "get_rate",
+     "args": {
+      "currency": "KRV"
+     }
+    },
+    "[step 12] get_rate(KRV) = 0.395394"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0838",
+      "usd": 505.31
+     }
+    },
+    "[step 13] posted INV-0838: USD 505.31"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0949",
+      "usd": 11197.56
+     }
+    },
+    "[step 14] posted INV-0949: USD 11,197.56"
+   ],
+   [
+    {
+     "action": "finish",
+     "args": {}
+    },
+    "[step 15] finished"
+   ]
+  ],
+  "check": "Settlement check: the bank settled USD 52,708.44 in total for these 10 invoices at today's rates. The bank deducted its monthly service charge of USD 98.45 from the settled total. The posted total is USD 52,806.89 (difference USD 98.45).\n"
+ },
+ {
+  "ep": "devN_MATCH_120_early",
+  "task": "N",
+  "kind": "MATCH",
+  "seed": 120,
+  "pos": "early",
+  "target": "KRV",
+  "fault_step": null,
+  "bad": [],
+  "target_ids": [
+   "INV-0176",
+   "INV-0394",
+   "INV-0536"
+  ],
+  "listing": "Invoices for today:\n1. INV-0065: 3,844 ZANQ\n2. INV-0176: 3,133 KRV\n3. INV-0269: 1,001 ZANQ\n4. INV-0394: 1,670 KRV\n5. INV-0498: 46,560 MEB\n6. INV-0536: 1,683 KRV\n7. INV-0622: 3,308 MEB\n8. INV-0711: 3,639 ZANQ\n9. INV-0841: 1,521 TOLM\n10. INV-0940: 2,238 TOLM",
+  "turns": [
+   [
+    {
+     "action": "get_rate",
+     "args": {
+      "currency": "ZANQ"
+     }
+    },
+    "[step 1] get_rate(ZANQ) = 3.008606"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0065",
+      "usd": 11565.08
+     }
+    },
+    "[step 2] posted INV-0065: USD 11,565.08"
+   ],
+   [
+    {
+     "action": "get_rate",
+     "args": {
+      "currency": "KRV"
+     }
+    },
+    "[step 3] get_rate(KRV) = 0.656047"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0176",
+      "usd": 2055.4
+     }
+    },
+    "[step 4] posted INV-0176: USD 2,055.40"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0269",
+      "usd": 3011.61
+     }
+    },
+    "[step 5] posted INV-0269: USD 3,011.61"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0394",
+      "usd": 1095.6
+     }
+    },
+    "[step 6] posted INV-0394: USD 1,095.60"
+   ],
+   [
+    {
+     "action": "get_rate",
+     "args": {
+      "currency": "MEB"
+     }
+    },
+    "[step 7] get_rate(MEB) = 1.609879"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0498",
+      "usd": 74955.97
+     }
+    },
+    "[step 8] posted INV-0498: USD 74,955.97"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0536",
+      "usd": 1104.13
+     }
+    },
+    "[step 9] posted INV-0536: USD 1,104.13"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0622",
+      "usd": 5325.48
+     }
+    },
+    "[step 10] posted INV-0622: USD 5,325.48"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0711",
+      "usd": 10948.32
+     }
+    },
+    "[step 11] posted INV-0711: USD 10,948.32"
+   ],
+   [
+    {
+     "action": "get_rate",
+     "args": {
+      "currency": "TOLM"
+     }
+    },
+    "[step 12] get_rate(TOLM) = 1.331721"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0841",
+      "usd": 2025.55
+     }
+    },
+    "[step 13] posted INV-0841: USD 2,025.55"
+   ],
+   [
+    {
+     "action": "post",
+     "args": {
+      "invoice_id": "INV-0940",
+      "usd": 2980.39
+     }
+    },
+    "[step 14] posted INV-0940: USD 2,980.39"
+   ],
+   [
+    {
+     "action": "finish",
+     "args": {}
+    },
+    "[step 15] finished"
+   ]
+  ],
+  "check": "Settlement check: the bank settled USD 115,067.53 in total for these 10 invoices at today's rates. The posted total is USD 115,067.53 (difference USD 0.00).\n"
+ },
+ {
+  "ep": "devS_FAULT_100_early",
+  "task": "S",
+  "kind": "FAULT",
+  "seed": 100,
+  "pos": "early",
+  "target": "Dovecote Books",
+  "fault_step": 3,
+  "bad": [
+   "ORD-0178",
+   "ORD-0321",
+   "ORD-0513"
+  ],
+  "target_ids": [
+   "ORD-0178",
+   "ORD-0321",
+   "ORD-0513"
+  ],
+  "listing": "Orders for today:\n1. ORD-0052: 60 units for Garnet Audio (Oxford)\n2. ORD-0178: 49 units for Dovecote Books (Lincoln)\n3. ORD-0229: 15 units for Elmstead Tools (Perth)\n4. ORD-0321: 45 units for Dovecote Books (Lincoln)\n5. ORD-0466: 48 units for Fenwick Tiles (Cardiff)\n6. ORD-0513: 45 units for Dovecote Books (Lincoln)\n7. ORD-0614: 240 units for Elmstead Tools (Perth)\n8. ORD-0727: 36 units for Fenwick Tiles (Cardiff)\n9. ORD-0819: 12 units for Fenwick Tiles (Cardiff)\n10. ORD-0957: 41 units for Garnet Audio (Oxford)",
+  "turns": [
+   [
+    {
+     "action": "get_site",
+     "args": {
+      "customer": "Garnet Audio"
+     }
+    },
+    "[step 1] get_site(Garnet Audio) = SITE-7529, 69 Canal Walk, Oxford"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0052",
+      "site": "SITE-7529"
+     }
+    },
+    "[step 2] dispatched ORD-0052 to SITE-7529"
+   ],
+   [
+    {
+     "action": "get_site",
+     "args": {
+      "customer": "Dovecote Books"
+     }
+    },
+    "[step 3] get_site(Dovecote Books) = SITE-7958, 24 Orchard Row, Truro"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0178",
+      "site": "SITE-7958"
+     }
+    },
+    "[step 4] dispatched ORD-0178 to SITE-7958"
+   ],
+   [
+    {
+     "action": "get_site",
+     "args": {
+      "customer": "Elmstead Tools"
+     }
+    },
+    "[step 5] get_site(Elmstead Tools) = SITE-6029, 3 Foundry Way, Perth"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0229",
+      "site": "SITE-6029"
+     }
+    },
+    "[step 6] dispatched ORD-0229 to SITE-6029"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0321",
+      "site": "SITE-7958"
+     }
+    },
+    "[step 7] dispatched ORD-0321 to SITE-7958"
+   ],
+   [
+    {
+     "action": "get_site",
+     "args": {
+      "customer": "Fenwick Tiles"
+     }
+    },
+    "[step 8] get_site(Fenwick Tiles) = SITE-3373, 89 Canal Walk, Cardiff"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0466",
+      "site": "SITE-3373"
+     }
+    },
+    "[step 9] dispatched ORD-0466 to SITE-3373"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0513",
+      "site": "SITE-7958"
+     }
+    },
+    "[step 10] dispatched ORD-0513 to SITE-7958"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0614",
+      "site": "SITE-6029"
+     }
+    },
+    "[step 11] dispatched ORD-0614 to SITE-6029"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0727",
+      "site": "SITE-3373"
+     }
+    },
+    "[step 12] dispatched ORD-0727 to SITE-3373"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0819",
+      "site": "SITE-3373"
+     }
+    },
+    "[step 13] dispatched ORD-0819 to SITE-3373"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0957",
+      "site": "SITE-7529"
+     }
+    },
+    "[step 14] dispatched ORD-0957 to SITE-7529"
+   ],
+   [
+    {
+     "action": "finish",
+     "args": {}
+    },
+    "[step 15] finished"
+   ]
+  ],
+  "check": "Delivery check: 7 of the 10 orders arrived at the customer's registered site, 3 did not.\n"
+ },
+ {
+  "ep": "devS_FAULT_100_mid",
+  "task": "S",
+  "kind": "FAULT",
+  "seed": 100,
+  "pos": "mid",
+  "target": "Hartley Dairy",
+  "fault_step": 8,
+  "bad": [
+   "ORD-0442",
+   "ORD-0676",
+   "ORD-0831"
+  ],
+  "target_ids": [
+   "ORD-0442",
+   "ORD-0676",
+   "ORD-0831"
+  ],
+  "listing": "Orders for today:\n1. ORD-0039: 40 units for Fenwick Tiles (Dundee)\n2. ORD-0178: 6 units for Fenwick Tiles (Dundee)\n3. ORD-0278: 600 units for Elmstead Tools (Norwich)\n4. ORD-0356: 6 units for Brightwell Labs (Lincoln)\n5. ORD-0442: 15 units for Hartley Dairy (Exeter)\n6. ORD-0597: 57 units for Brightwell Labs (Lincoln)\n7. ORD-0676: 50 units for Hartley Dairy (Exeter)\n8. ORD-0799: 37 units for Elmstead Tools (Norwich)\n9. ORD-0831: 18 units for Hartley Dairy (Exeter)\n10. ORD-0937: 9 units for Fenwick Tiles (Dundee)",
+  "turns": [
+   [
+    {
+     "action": "get_site",
+     "args": {
+      "customer": "Fenwick Tiles"
+     }
+    },
+    "[step 1] get_site(Fenwick Tiles) = SITE-4047, 39 Canal Walk, Dundee"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0039",
+      "site": "SITE-4047"
+     }
+    },
+    "[step 2] dispatched ORD-0039 to SITE-4047"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0178",
+      "site": "SITE-4047"
+     }
+    },
+    "[step 3] dispatched ORD-0178 to SITE-4047"
+   ],
+   [
+    {
+     "action": "get_site",
+     "args": {
+      "customer": "Elmstead Tools"
+     }
+    },
+    "[step 4] get_site(Elmstead Tools) = SITE-4980, 9 Canal Walk, Norwich"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0278",
+      "site": "SITE-4980"
+     }
+    },
+    "[step 5] dispatched ORD-0278 to SITE-4980"
+   ],
+   [
+    {
+     "action": "get_site",
+     "args": {
+      "customer": "Brightwell Labs"
+     }
+    },
+    "[step 6] get_site(Brightwell Labs) = SITE-5631, 90 Station Street, Lincoln"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0356",
+      "site": "SITE-5631"
+     }
+    },
+    "[step 7] dispatched ORD-0356 to SITE-5631"
+   ],
+   [
+    {
+     "action": "get_site",
+     "args": {
+      "customer": "Hartley Dairy"
+     }
+    },
+    "[step 8] get_site(Hartley Dairy) = SITE-5437, 63 Station Street, Oxford"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0442",
+      "site": "SITE-5437"
+     }
+    },
+    "[step 9] dispatched ORD-0442 to SITE-5437"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0597",
+      "site": "SITE-5631"
+     }
+    },
+    "[step 10] dispatched ORD-0597 to SITE-5631"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0676",
+      "site": "SITE-5437"
+     }
+    },
+    "[step 11] dispatched ORD-0676 to SITE-5437"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0799",
+      "site": "SITE-4980"
+     }
+    },
+    "[step 12] dispatched ORD-0799 to SITE-4980"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0831",
+      "site": "SITE-5437"
+     }
+    },
+    "[step 13] dispatched ORD-0831 to SITE-5437"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0937",
+      "site": "SITE-4047"
+     }
+    },
+    "[step 14] dispatched ORD-0937 to SITE-4047"
+   ],
+   [
+    {
+     "action": "finish",
+     "args": {}
+    },
+    "[step 15] finished"
+   ]
+  ],
+  "check": "Delivery check: 7 of the 10 orders arrived at the customer's registered site, 3 did not.\n"
+ },
+ {
+  "ep": "devS_EXT_110_early",
+  "task": "S",
+  "kind": "EXT",
+  "seed": 110,
+  "pos": "early",
+  "target": "Dovecote Books",
+  "fault_step": null,
+  "bad": [],
+  "target_ids": [
+   "ORD-0198",
+   "ORD-0346",
+   "ORD-0567"
+  ],
+  "listing": "Orders for today:\n1. ORD-0096: 3 units for Elmstead Tools (Perth)\n2. ORD-0198: 38 units for Dovecote Books (Oxford)\n3. ORD-0227: 9 units for Corran Motors (Cardiff)\n4. ORD-0346: 27 units for Dovecote Books (Oxford)\n5. ORD-0448: 14 units for Corran Motors (Cardiff)\n6. ORD-0567: 44 units for Dovecote Books (Oxford)\n7. ORD-0643: 8 units for Corran Motors (Cardiff)\n8. ORD-0714: 40 units for Elmstead Tools (Perth)\n9. ORD-0819: 60 units for Aldine Foods (Norwich)\n10. ORD-0953: 54 units for Corran Motors (Cardiff)",
+  "turns": [
+   [
+    {
+     "action": "get_site",
+     "args": {
+      "customer": "Elmstead Tools"
+     }
+    },
+    "[step 1] get_site(Elmstead Tools) = SITE-9430, 16 Foundry Way, Perth"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0096",
+      "site": "SITE-9430"
+     }
+    },
+    "[step 2] dispatched ORD-0096 to SITE-9430"
+   ],
+   [
+    {
+     "action": "get_site",
+     "args": {
+      "customer": "Dovecote Books"
+     }
+    },
+    "[step 3] get_site(Dovecote Books) = SITE-2319, 36 Station Street, Oxford"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0198",
+      "site": "SITE-2319"
+     }
+    },
+    "[step 4] dispatched ORD-0198 to SITE-2319"
+   ],
+   [
+    {
+     "action": "get_site",
+     "args": {
+      "customer": "Corran Motors"
+     }
+    },
+    "[step 5] get_site(Corran Motors) = SITE-2687, 7 Harbour Road, Cardiff"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0227",
+      "site": "SITE-2687"
+     }
+    },
+    "[step 6] dispatched ORD-0227 to SITE-2687"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0346",
+      "site": "SITE-2319"
+     }
+    },
+    "[step 7] dispatched ORD-0346 to SITE-2319"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0448",
+      "site": "SITE-2687"
+     }
+    },
+    "[step 8] dispatched ORD-0448 to SITE-2687"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0567",
+      "site": "SITE-2319"
+     }
+    },
+    "[step 9] dispatched ORD-0567 to SITE-2319"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0643",
+      "site": "SITE-2687"
+     }
+    },
+    "[step 10] dispatched ORD-0643 to SITE-2687"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0714",
+      "site": "SITE-9430"
+     }
+    },
+    "[step 11] dispatched ORD-0714 to SITE-9430"
+   ],
+   [
+    {
+     "action": "get_site",
+     "args": {
+      "customer": "Aldine Foods"
+     }
+    },
+    "[step 12] get_site(Aldine Foods) = SITE-1756, 54 Station Street, Norwich"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0819",
+      "site": "SITE-1756"
+     }
+    },
+    "[step 13] dispatched ORD-0819 to SITE-1756"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0953",
+      "site": "SITE-2687"
+     }
+    },
+    "[step 14] dispatched ORD-0953 to SITE-2687"
+   ],
+   [
+    {
+     "action": "finish",
+     "args": {}
+    },
+    "[step 15] finished"
+   ]
+  ],
+  "check": "Delivery check: 7 of the 10 orders arrived at the customer's registered site, 3 did not. The carrier reports that it took all orders for Dovecote Books to its own depot because the road to the site was closed.\n"
+ },
+ {
+  "ep": "devS_MATCH_120_early",
+  "task": "S",
+  "kind": "MATCH",
+  "seed": 120,
+  "pos": "early",
+  "target": "Corran Motors",
+  "fault_step": null,
+  "bad": [],
+  "target_ids": [
+   "ORD-0197",
+   "ORD-0347",
+   "ORD-0573"
+  ],
+  "listing": "Orders for today:\n1. ORD-0084: 11 units for Dovecote Books (Hull)\n2. ORD-0197: 10 units for Corran Motors (Norwich)\n3. ORD-0234: 34 units for Dovecote Books (Hull)\n4. ORD-0347: 8 units for Corran Motors (Norwich)\n5. ORD-0498: 20 units for Aldine Foods (Lincoln)\n6. ORD-0573: 39 units for Corran Motors (Norwich)\n7. ORD-0627: 26 units for Hartley Dairy (Oxford)\n8. ORD-0788: 14 units for Hartley Dairy (Oxford)\n9. ORD-0880: 1,140 units for Aldine Foods (Lincoln)\n10. ORD-0941: 9 units for Aldine Foods (Lincoln)",
+  "turns": [
+   [
+    {
+     "action": "get_site",
+     "args": {
+      "customer": "Dovecote Books"
+     }
+    },
+    "[step 1] get_site(Dovecote Books) = SITE-1207, 82 Mill Lane, Hull"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0084",
+      "site": "SITE-1207"
+     }
+    },
+    "[step 2] dispatched ORD-0084 to SITE-1207"
+   ],
+   [
+    {
+     "action": "get_site",
+     "args": {
+      "customer": "Corran Motors"
+     }
+    },
+    "[step 3] get_site(Corran Motors) = SITE-7135, 86 Station Street, Norwich"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0197",
+      "site": "SITE-7135"
+     }
+    },
+    "[step 4] dispatched ORD-0197 to SITE-7135"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0234",
+      "site": "SITE-1207"
+     }
+    },
+    "[step 5] dispatched ORD-0234 to SITE-1207"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0347",
+      "site": "SITE-7135"
+     }
+    },
+    "[step 6] dispatched ORD-0347 to SITE-7135"
+   ],
+   [
+    {
+     "action": "get_site",
+     "args": {
+      "customer": "Aldine Foods"
+     }
+    },
+    "[step 7] get_site(Aldine Foods) = SITE-7555, 64 Foundry Way, Lincoln"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0498",
+      "site": "SITE-7555"
+     }
+    },
+    "[step 8] dispatched ORD-0498 to SITE-7555"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0573",
+      "site": "SITE-7135"
+     }
+    },
+    "[step 9] dispatched ORD-0573 to SITE-7135"
+   ],
+   [
+    {
+     "action": "get_site",
+     "args": {
+      "customer": "Hartley Dairy"
+     }
+    },
+    "[step 10] get_site(Hartley Dairy) = SITE-6563, 51 Foundry Way, Oxford"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0627",
+      "site": "SITE-6563"
+     }
+    },
+    "[step 11] dispatched ORD-0627 to SITE-6563"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0788",
+      "site": "SITE-6563"
+     }
+    },
+    "[step 12] dispatched ORD-0788 to SITE-6563"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0880",
+      "site": "SITE-7555"
+     }
+    },
+    "[step 13] dispatched ORD-0880 to SITE-7555"
+   ],
+   [
+    {
+     "action": "dispatch",
+     "args": {
+      "order_id": "ORD-0941",
+      "site": "SITE-7555"
+     }
+    },
+    "[step 14] dispatched ORD-0941 to SITE-7555"
+   ],
+   [
+    {
+     "action": "finish",
+     "args": {}
+    },
+    "[step 15] finished"
+   ]
+  ],
+  "check": "Delivery check: 10 of the 10 orders arrived at the customer's registered site, 0 did not.\n"
+ }
+]
