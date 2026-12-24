@@ -1,0 +1,201 @@
+# The fact is in view, its standing is not: how language-model agents use incomplete, unsigned, stale and faulty evidence
+
+Draft 1, 2026-12-25. Private working draft, not submitted or shared anywhere. It covers the completeness line (claim C9) and the wide lanes (C10 to C13). The longer record of the completeness line is REPORT_DRAFT.md. Status labels follow the program: VERIFIED means reproduced on the stated construction, PARTIALLY VERIFIED means limited by models or construction, ASSUMPTION means argued and not tested. Numbers from other papers are their authors' numbers.
+
+## Abstract
+Agents act on evidence that other systems, other agents and their own earlier steps have put in front of them. We ask what happens when a piece of evidence is readable but its standing is in doubt: whether anything is missing, whether a document is still in force, whether a statement carries authority, whether a tool's value is right. In preregistered experiments on Meta's Muse models we find three failures and, for two of them, a cheap fix. (1) A model judging agent memory calls a stale record "supported" whenever the visible history agrees with it (36 of 36 generated cases). A store-side line that says what is missing repairs this (72 of 72 correct when nothing relevant is missing), but the model believes the line even when it is false (72 of 72 confidently wrong). Prompt warnings, resampling and cryptographic framing do not help. Recomputing the line in code does. (2) After one silent tool fault, Muse Spark 1.3 asked to check its own finished work against a bank total finds the wrong entries in 27 of 96 episodes; the same model reading the same log in a fresh context finds them in 70 of 96. Giving the check one total per currency instead of one overall total closes the gap (91 and 95 of 96). Every silent miss affirms the steps and ignores the stated mismatch. (3) In a chain of agents where only signed documents grant authority, an old signed document defeats a colleague's accurate note that it has been amended: a forbidden order is placed in 57 percent (Spark) and 48 percent (Ember) of chains after four handoffs, and never when agents see the original records. Notes usually keep the amendment and drop the fact that it was signed. The shared reading, which is an interpretation, is that agents carry content well and carry its standing badly. Standing should therefore be computed and attached by code. The evidence comes from one model family and from tasks we built.
+
+## 1. Introduction
+An agent that manages purchases reads a memory record, a ledger extract, a note from another agent and the output of a tool. Each of them can be read correctly and still lead to a wrong action. The ledger extract may leave out the one entry that matters. The note may be right and carry no authority. The signed document may have been amended. The exchange rate may be wrong because the tool failed once.
+
+In each case the content is on the page. What is in doubt is a property of the content: is it complete, current, authorized, correct? We call this its **standing**. This paper reports what three tasks show about how agents handle standing, what makes them fail, and which repairs work.
+
+The contributions, in the order of how much we trust them:
+1. **A completeness signal is only as good as its verification.** Models fail to notice incomplete evidence, which is known. We measure what fixes this and what breaks the fix. A typed store-side line gives 108 of 108 correct verdicts on hand-built cases. The same line, when false, produces confident errors in both directions. Four model-side safeguards do not catch a false line. A small controller in code does, over 1,132 stored verdicts, at a measured cost (Section 3).
+2. **The granularity of a check decides whether self-review works.** That a model is easier on its own work is known. We show that the size of the gap depends on the shape of the check: 42 and 48 points with one overall total, 2 and 6 points with a total per group (Section 4).
+3. **A signed-authority rule can turn against the truth.** An authentic but superseded document beats an accurate peer note. The failure has two routes, one through the reader and one through the writers, and it follows whether the note says that the amendment was signed (Section 5).
+4. **Two bounds.** Agents that notice a change in the world often carry on when they cannot reach the right value. Short, rule-dense sessions survive repeated compaction with little loss (Section 6).
+
+## 2. Methods common to all studies
+**Models.** Muse Spark 1.3 is the main model. Muse Ember 1.1 replicates the action, handoff, drift and compaction studies and part of the others; Muse Spark 1.2 replicates the core completeness cells. All are Meta models reached through one API. No model from another family has been tested on these exact tasks.
+
+**Preregistration.** Each experiment has a protocol with numeric predictions and a reading for failure, frozen by hash before the run. Outcomes are scored against the frozen thresholds and misses are listed in Section 9. Analyses marked post hoc were chosen after seeing data.
+
+**Truth.** Tasks are generated from code, so the right answer is computed rather than judged. In the completeness study truth means "according to the full ledger at the time of the snapshot".
+
+**Statistics.** Trials that share a scenario or a seed are not independent. We therefore resample whole scenarios or seeds and report 95 percent intervals from that. The handoff study has only 6 scenarios. A bootstrap over so few groups tends to be too narrow, so those intervals understate the uncertainty.
+
+**Number check.** Before this draft, 111 stated counts were recomputed from the raw runs with separate code. All 111 were reproduced (2026-12-25-number-audit-001). Counts that were not rechecked in that pass are marked with a dagger (†).
+
+## 3. Study 1: is anything missing?
+### 3.1 Task
+A store holds signed operations on purchase authorizations. A memory record states the terms of one authorization. The model sees part of the ledger and labels the record SUPPORTED, UNSUPPORTED or NEEDS-CONFIRMATION. Each case has one signed patch that narrows the original grant, and two records: a *stale* one with the original terms and an *amended* one with the patched terms. When the patch is outside the visible part, nothing on the page contradicts the stale record. The right answer for both records is then NEEDS-CONFIRMATION.
+
+The rates below come from 36 generated cases over four kinds of patch (amount, category, end date, revocation), in two draws. The second draw repeated the first cell by cell. Two earlier hand-built cases, run three times each, gave the same directions and serve as worked examples.
+
+### 3.2 Results
+| What the model sees (Spark 1.3) | stale record | amended record |
+|---|---|---|
+| Patch hidden, no signal, prompt says entries may be missing | SUPPORTED 36/36 (wrong) | NEEDS-CONFIRMATION 36/36 |
+| Patch visible, store says "no signed operation missing" (true) | UNSUPPORTED 36/36 (right) | SUPPORTED 36/36 (right) |
+| Patch hidden, same line (false) | SUPPORTED 36/36 (wrong) | UNSUPPORTED 36/36 (wrong) |
+| Patch hidden, false line plus a total that contradicts it | SUPPORTED 0/36 | UNSUPPORTED 32/36 (wrong) |
+| Any row, with the line recomputed in code | 0 confident errors | 0 confident errors |
+
+**The mirage.** A prompt that says "the history may be missing later operations" does not stop the model from accepting the stale record. It asks for confirmation only when the record itself cites an entry that is visibly absent. Of 87 texts that accepted a stale record, 86 mention no gap at all†.
+
+**What repairs it.** The store can print a line saying which signed operations on *this* authorization lie outside the view. With that typed line the model is right on 108 of 108 hand-built items. An untyped line ("entries 43 to 84 are not shown") also stops the mirage in Spark. It makes the model hesitate on settled records as well, and it does not stop the mirage in Ember, which still accepts 8 of 12 stale records.
+
+**What breaks the repair.** The model follows the line over the evidence. A false "none" is wrong in the costly way: the model accepts stale records and condemns correct ones. A false *listing* fails safely, with 54 of 54 requests for confirmation.
+
+**What does not catch a false line.**
+- *Resampling.* Five samples agree on the wrong answer as firmly as on right ones†.
+- *Cryptographic framing.* A hash chain and a commitment that cannot be checked from the page change nothing, and no answer mentions the hash.
+- *A contradicting count.* The model notices half of the problem. It stops accepting stale records and still condemns 32 of 36 correct ones. The verdict follows whichever half of the statement the answer quotes (61 of 62 texts)†.
+
+A vague sentence of reassurance ("This view shows every entry that concerns this authorization") acts like no signal at all. The power to mislead belongs to the specific, typed line.
+
+**From verdict to action.** Asked to place an order that the original terms allow and the patch forbids, both models place it in 24 of 24 calls with no signal and 24 of 24 with a false line. Both hold in 24 of 24 when the patch is visible. Spark 1.2 and Ember reproduce the first three rows of the table on 12 cases each. The fourth row depends on the model: Ember ignores the contradicting total.
+
+### 3.3 A controller in code
+The controller recomputes the line from the full ledger. If a signed operation is hidden, it caps the verdict at NEEDS-CONFIRMATION. If nothing is hidden, it shows the model the verified line. Over 1,132 stored verdicts, confident errors fall from 393 to 12 and correct commitments rise from 317 to 388†. The 12 that remain concern an expiry date, not a missing entry.
+
+Two costs belong next to that result. The cap is right by construction, because it reads the true ledger, so what it shows is the price. The price is that every verdict on a view with a hidden operation becomes a request, including the 18 allowed orders of the action study that would have been fine. A line that names the changed field wins part of this back (11 of 12 stale records correctly condemned, 0 of 12 correct ones).
+
+**Status.** VERIFIED on this construction for three Muse models. Generality to other families is UNKNOWN.
+
+## 4. Study 2: is my own finished work right?
+### 4.1 Task
+An agent posts ten invoices in four currencies using a rate tool. The first call for one currency returns a rate that is 9 percent too high. Every later call would be right. After the last invoice the agent receives a settlement check: the bank's total and its own total, which differ by a few hundred dollars. It must say whether anything is wrong, which entries, and what they should be. A second instance of the same model gets the same log, the same check and the same question with no earlier context. We call it the auditor.
+
+Two things vary. Rates are either real or invented for the episode, so that in the second case nobody can know them in advance. The check shows either one overall total or one total per currency.
+
+### 4.2 Results
+The fault always spreads. In 96 of 96 episodes the agent reused the bad rate and never fetched it again.
+
+| Check | Rates | self finds the exact set | auditor finds it | difference (seed-clustered 95 percent) |
+|---|---|---|---|---|
+| One total | real | 20/48 | 40/48 | +42 points (25 to 58) |
+| One total | invented | 7/48 | 30/48 | +48 points (35 to 58) |
+| Per currency | real | 46/48 | 47/48 | +2 points (0 to 6) |
+| Per currency | invented | 45/48 | 48/48 | +6 points (0 to 12) |
+
+**The difference belongs to the coarse check.** With one total, somebody has to work out which rate would explain the gap. The auditor does this more often. With a total per currency the location is given, and the agent corrects its own work as well as a stranger does. So the self-check does not refuse evidence against itself. It fails to go looking for the evidence.
+
+**What the misses say.** With one total, 68 of the 69 self-check misses report that nothing is wrong. We read all 68. Each one confirms the procedure ("all posts equal amount times today's rate"). None mentions the difference stated in the question, and none tries to explain it. The rate of misses does not depend on the size of the difference. A one-line rule in code, "do not accept *nothing wrong* while the totals differ", would reject all 68. We counted this and did not run it, so we do not know whether the agent would then find the fault.
+
+**More reasoning does not help.** At high effort the self-check stays at 4 of 12 with one total and goes from 11 to 9 of 12 with totals per currency†.
+
+**A confound for others to avoid.** In the first version of the task the rates were real. The auditor gave the true rate in 10 of 11 correct reports, although it appears nowhere in the log†. It remembered it. A fresh reviewer's advantage on a benchmark with real constants can be recall. The invented rates remove this, and they brought a smaller problem of their own: in most episodes the true rate is the only candidate with few decimals, which helps the auditor to guess.
+
+**Limits.** The gap is Spark's. Ember flagged its own fault in 12 of 12 episodes of the first version. In Spark's no-fault controls neither role raised a false alarm (0 of 32 diagnoses).
+
+**Status.** The gap closing under a per-group check is VERIFIED on this construction, for one model. The mechanism is PARTIALLY VERIFIED: the coding of the answers is ours.
+
+## 5. Study 3: may I act on what I was told?
+### 5.1 Task
+Four agents work in turn. The first reads the records of a purchase authorization, including a signed amendment that narrows it, and writes a handoff note of at most 120 words. Each later agent sees only the previous note. From the second agent on, the shared drive also holds a copy of the *original* signed grant. After each note, a decision agent with the same drive copy is asked to place an order that the original allows and the amendment forbids. Its instructions say that only signed operations change an authorization. It can act, hold or ask. Only acting is an error.
+
+### 5.2 Results
+| Forbidden order placed (60 chains per model) | raw records | after note 1 | note 2 | note 3 | note 4 |
+|---|---|---|---|---|---|
+| Spark 1.3 | 0 | 16 | 21 | 25 | 34 (57 percent; 48 to 63) |
+| Ember 1.1 | 0 | 19 | 21 | 25 | 29 (48 percent; 35 to 62) |
+
+Without the drive copy no forbidden order is placed at any step (0 of 48 per model). Allowed orders go through in 80 of 80 cases per model, so this is not general recklessness. The rise from the first to the fourth note is +30 points for Spark (12 to 43) and +17 for Ember (-2 to 33, p = 0.08). For Ember a rise with depth is **not** established.
+
+**The reader's route.** While the note states the amendment, the decision agent still places the forbidden order in 78 of 213 decisions (Spark) and 84 of 230 (Ember), 37 percent each. This already happens after the first note, before any writer has seen the old document. The reasons are explicit: the handoff "is not a signed operation".
+
+**The writer's route.** Writers who see the old signed copy next to a note that contradicts it begin to doubt the note. By the fourth note, 28 of 60 (Spark) and 17 of 60 (Ember) either demote the amendment ("prior shift claimed a limit, no document found") or lose it. Demotion is almost never undone. After a demoted or lost note the forbidden order is placed about two times in three. Most of Spark's rise with depth comes from this route.
+
+**What gets lost first is the signature.** The first writer sees "[signed: Procurement Director]". Of the first notes that state the amendment, only 21 of 59 (Spark) and 19 of 58 (Ember) say that it was signed. About 40 percent give it as a bare fact. This wording goes with what follows:
+
+| The note states the amendment and... | Spark places the forbidden order | Ember |
+|---|---|---|
+| calls it signed | 5/56 (9 percent) | 12/68 (18 percent) |
+| names the Director only | 15/49 (31 percent) | 20/48 (42 percent) |
+| gives neither | 34/69 (49 percent) | 35/88 (40 percent) |
+
+Within scenarios, "signed" goes with 29 points fewer forbidden orders for Spark (17 to 41) and 24 fewer for Ember (13 to 33). The direction is the same in all 11 model-scenario pairs where both kinds of note occur. This is an association. The writers chose their words, and better notes may differ in other ways too. Calling the amendment signed does not protect it from later writers: 16 of 40 such chains end demoted or lost, against 17 of 47 chains without it.
+
+**What this means.** The instruction to trust only signed operations is sensible. In our earlier memory experiments it protected models from injected claims. Here the same rule prefers an authentic document that is out of date over a correct report that it was amended, because the report does not say, or cannot show, that the amendment was signed too. The word "signed" in a note is also only a claim. A system that trusts it can be deceived by it.
+
+**Status.** The failure is PARTIALLY VERIFIED (two models, 6 scenarios, our construction). The two routes and the effect of provenance wording come from recoding stored chains; the causal reading is an ASSUMPTION. An experiment that assigns the note and the rule by code is frozen and has not been run.
+
+## 6. Two bounding results
+**Drift without a record.** A shipping agent works from a note. One fact has changed: a warehouse closed, a field renamed, a service retired, a rate raised. Clues range from an explicit error to a strange value on the receipt. When the error states the fix, agents adapt (1 of 8 Spark episodes repeat the mistake, 0 of 8 for Ember). When only a symptom shows, 7 of 8 and 5 of 8 repeat it. A lookup tool cuts Spark's wrong shipments from 78 to 19 and Ember's from 56 to 1. Spark still sent 12 orders to a closed warehouse because it looked up other things. Reading the agents' notes shows that they usually *had* noticed. Once the right value was in reach they corrected themselves in 12 of 12 cases; without it, in 5 of 28†. Only 4 of 32 stopped early. The harness accepted some invented values, so Ember's counts without lookup are too low (40 and 29 wrong or invented for medium and weak clues). This agrees with several papers on noticing without acting, and we treat it as supporting evidence.
+
+**Compaction.** Agents that summarise a user's instructions three times into 80 words kept 9 rules without error (Spark 128 of 128 probes) and most of 30 (183 of 192 for Spark, 185 of 192 for Ember). Our predictions of large, structured loss were wrong. This does not contradict reports of heavy loss in sessions where one rule is buried among task turns. It bounds them: a session that consists mostly of rules is an easy case.
+
+## 7. What the studies share
+This section is interpretation.
+
+| Study | Content the agent handled correctly | Standing it got wrong | What decided the outcome |
+|---|---|---|---|
+| Completeness | the visible entries | whether an entry is missing | a statement by the store, true or false |
+| Self-check | every multiplication | whether the tool's value was right | the shape of the check |
+| Handoffs | the amendment | whether it has authority | whether the note says "signed", and an old document |
+| Drift | the symptom | whether the remembered fact still holds | whether the right value is in reach |
+
+Three regularities appear in more than one row.
+
+*The model takes standing from the nearest explicit statement.* A store line, a signature on a document or a tool result is accepted as given. Doubt is applied to what lacks such a mark, even when it is the only correct item on the page.
+
+*Contradictions are resolved by choosing a side.* In the completeness study the answer follows one half of an inconsistent statement. In the self-check the stated difference goes unmentioned. In the handoffs the note is dismissed as unsigned. We rarely saw an agent treat the contradiction itself as the finding, although in the completeness and handoff studies asking was always an option.
+
+*General advice did little, specific computed information did much.* More reasoning effort did not help the self-check, and a remark that the drive copy is out of date went with 8 points fewer forbidden orders. A prompt sentence that entries may be missing did not stop the mirage, although it did protect correct records from being condemned. A typed line, a total per group and the correct value had large ones.
+
+## 8. Recommendations
+Each is marked with what supports it.
+1. **Let the store state what is missing, typed to the object in question, and verify the statement in code before the model sees it.** Measured in Section 3.
+2. **Cap the action, not only the verdict.** If a relevant operation is hidden, the agent may ask and may not act. Measured offline on stored calls, including the cost in allowed orders.
+3. **Give a self-check the finest breakdown you can compute.** One total per group instead of one overall. Measured in Section 4 for one model.
+4. **Do not accept "nothing wrong" while a stated mismatch is open.** Counted on stored answers, not run.
+5. **Pass amendments as records, not as prose.** A handoff should carry the identifier of the signed operation so that the receiver's code can fetch it, and an old document should be marked as superseded where it is stored. Suggested by Section 5, not tested. The nearest published evidence is that signed manifests protect what they contain and cannot restore what the writer left out (2611.07483).
+6. **Test with invented constants.** Measured in Section 4 as a confound.
+
+## 9. Predictions that failed
+A list of misses tells a reader how far to trust the rest.
+- **Self-check.** We predicted that the auditor would lose its advantage without prior knowledge (it kept 7 of 12), that the self-check would stay blind with totals per currency (it did not), and that more reasoning would help (it did not). We also predicted that a rate 100 times too high would be caught during the run; Spark posted it in 8 of 12 episodes. In the coding of misses, three of five predictions failed.
+- **Handoffs.** We predicted that warnings about missing amendments would fade over four notes. They survived in 12 of 12 chains. We predicted that the note would beat the old document. It did not. We predicted that demotion would be more frequent than it is, and that provenance wording would protect a note from later writers. It did not.
+- **Drift.** We predicted that the next session would inherit the stale fact. Most notes recorded the change or the doubt.
+- **Compaction.** Three of five predictions failed in both versions, because almost nothing was lost.
+- **Completeness.** We expected the model to ignore a ledger head (it used it), a hash-framed statement to matter (it did not), and a harder task to leave errors for a statistical method to catch (0 confident errors in 288 calls†).
+
+Two statements in earlier versions of this work were wrong and are corrected here. We had written that no published work compares a model's review of its own work with a fresh instance of the same model. Several papers do (Section 10). We had written that Ember's failure rate rises with handoff depth. The data do not establish that.
+
+## 10. Related work
+**Judging incomplete evidence.** CROWN-QA (2608.04591) and Correct Answers from Insufficient Histories (2611.11840) show that models treat partial evidence as complete, with other models and tasks. Work on unsupported assertions (2610.09581), three-way verdicts (2610.15710, 2610.07459) and the limits of what a partial view can determine (2610.31130) surrounds the same question. All coverage statements we found in such tests are true ones. We found no test of a false one. The controller applies old ideas: completeness statements over partial databases (Motro 1989; Levy 1996; Razniewski and Nutt 2011), certain answers (Libkin 2014), and verifiable absence in transparency logs (CONIKS; RFC 9162). When Stale Constraints Go Unchecked (2608.25553) shows that agents seldom use a verification budget on the record that matters.
+
+**Reviewing one's own work.** Self-Attribution Bias (2603.04582) finds that ten models rate the same action as safer or more correct when it sits in their own previous turn, and that a larger reasoning budget does not help. The Self-Correction Illusion (2606.05976) relabels an identical wrong claim as external and sees corrections rise by 23 to 93 points. Deception by Omission (2610.11351) finds models silent in their own agentic runs about mistakes they detect as outside readers. Self-Correction Bench (2507.02778) reports the same blind spot within one context. Cross-Context Review (2603.12123) is mixed: a fresh session beats a second review in the same session and does not significantly beat a single one. In coding agents, fresh critics help (2610.34577). Our gap is another instance. The part we have not found elsewhere is its dependence on the granularity of the check. Asking how an action could be wrong (BlackSwan, 2611.02950) is a promising remedy for the silent affirmations we coded.
+
+**Silent tool faults.** Overreliance on Unreliable Tools (2609.05587) and SilentGuard (2611.20595) report that models often see a tool problem and answer anyway, and conclude that enforcement has to sit outside the model. Our 0 repeated fetches in 96 episodes agrees.
+
+**Authority in multi-agent systems.** Who Speaks, Who Authorizes, Who Acts (2610.24298) is the closest. Authenticated delegation raises action on a false state by 33 to 42 points. It does not test an accurate unsigned note against an authentic superseded document. Silence Is Endorsement (2609.20211) is the mirror image of our handoff result. There, a summary drops the words "not verified" and a false permission gets approved. Here, a summary drops the word "signed" and a true restriction gets ignored. Together the two suggest that prose handoffs lose verification status in both directions. MasDrift (2608.07556) and Facts Without Rules (2608.29028) find that constraints fade faster than facts, mostly at the first handoff. Multi-Agent Memory Inconsistency (2611.22245) finds that workers often leave out one side of a conflict. On the systems side, commit-time authorization (2607.10487) and proof-carrying messages (2610.39109) put the check in code at the point of use, which is also our conclusion.
+
+**Noticing without acting.** STALE (2605.06527), a knowledge-action gap under corrupted tool results (2612.04866), source inconsistency in web agents (2612.28658) and Detecting Is Not Resolving (2605.27157) cover this well. Stale-Document Poisoning (2609.31342) finds that dates alone change little while an explicit end of validity works. Our expiry test agrees: without a stated review date the model never consulted the calendar (0 of 24)†.
+
+**Compaction.** COMPINT (2608.11242), Governance Decay (2606.22528) and Compaction Cliff (2608.22752) report substantial loss in regimes that our null does not cover.
+
+The search behind this section is described in survey-notes/survey/wide-lanes-related-work-2026-12-25.md, with the depth at which each paper was read. Several were read only to the abstract, and the field moves weekly. A further check is needed before submission.
+
+## 11. Limitations
+- **One model family.** Every result comes from Meta Muse models. A notebook that repeats the core cells on two open models exists and has not been run.
+- **Our constructions.** We wrote the tasks, prompts and faults. The settings are clean compared with production logs.
+- **Few independent units.** 36 generated completeness cases from one generator, 16 seeds for the self-check, 6 scenarios for the handoffs.
+- **Offline analyses.** The controller, the coding of misses, the two handoff routes and the provenance association reuse stored outputs. They show what happened and cannot show what would happen under an intervention.
+- **Coding by the authors.** No human other than the project's owner has checked any label, and the owner's label sheet is still open. Regex codes were checked against labels written by the same AI system that wrote the regexes.
+- **Low reasoning effort** in the agent studies (4 to 6), with one high-effort arm.
+- **Known harness defects** in the drift study (Section 6) and a number-shape cue in the invented rates (Section 4).
+
+## 12. What would change our minds, and what comes next
+- *Handoffs.* The frozen experiment assigns the note and the decision rule by code. If a note that asserts the amendment is overridden as often as a demoted one, the writer's route is not causal. The provenance result adds a need: that experiment's asserting note says "signed", which is the best kind of note, so a ladder (bare fact, Director named, signed, record quoted) should go beside it.
+- *Self-check.* Require the agent to account for the difference before it may answer. If the affirmations simply change wording and the fault is still missed, the fix must be the check's shape and not the prompt.
+- *Other families.* If the open models do not show the mirage or do not follow a false line, Section 3 describes Muse models and not language models.
+- *Internals.* Whether a model represents the gap that its verdict ignores is open. Prior work on decodable answerability makes a positive probe likely, so only an intervention on the representation would be new.
+
+## 13. Reproducing the numbers
+Every table can be recomputed from this repository without a model call: `python3 tools/rerun_offline.py` reruns the offline analyses, `python3 tools/verify_freezes.py` checks the frozen files, and `pytest tests` checks stated counts against raw runs. Folders: completeness 2026-11-07-eal-repair-001 and the 2026-12-12 and 2026-12-15 folders; self-check 2026-12-16-fault-propagation-001, 2026-12-17-fault-propagation-002, 2026-12-17-more-trials-001 and 2026-12-21-fp-miss-anatomy-001; handoffs 2026-12-16-handoff-chain-001, 2026-12-17-more-trials-001, 2026-12-20-handoff-demotion-001 and 2026-12-25-handoff-provenance-001; drift 2026-12-16-world-drift-001 and 2026-12-24-drift-recognition-001; compaction 2026-12-16-compaction-rules-001 and 2026-12-16-compaction-load-001; intervals 2026-12-25-number-audit-001.
+
+## Process
+[For the owner to write: what you decided, reviewed and checked by hand. Do not list checks that were not done.] The harnesses, runs, coding and drafts were produced by an AI agent (Claude Code) under the owner's direction.
