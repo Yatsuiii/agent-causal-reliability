@@ -1,0 +1,31 @@
+# FP5 outcome (run 2026-12-25 IST, free local models, $0)
+FREEZE_FP5.sha256 was committed before the first call.
+
+## Gemma 4 26B (96 of 96 answers, 0 unparsed; score_gemma.txt)
+V1 and V2 met; V3 and V4 not met. V3 was the prediction the experiment was built for.
+
+| arm (total-only check, 2 to 4 currencies fit) | invented culprit, self | auditor | together |
+|---|---|---|---|
+| PLAIN | 9/12 | 12/12 | 21/24 |
+| ALT: first list every currency that could explain it | 11/12 | 12/12 | 23/24 |
+| FITS: code lists the fitting currencies and says the check cannot tell them apart | 11/12 | 12/12 | 23/24 |
+| UNIQUE: code leaves one currency; exact set named | 9/12 | 4/12 | 13/24 |
+
+- V3 not met (23 against at most 7): stating the ambiguity outright does not reduce the guessing. No stated cause in any arm mentions that several currencies fit (text search, 0 of 96); one FITS answer says that nothing is wrong.
+- V2 met: with ALT, 23 of 24 answers list two or more currencies, and 16 of 24 list exactly the fitting ones, and the verdict still names one. The model can produce the alternatives and does not use them.
+- V4 not met (13 against at least 18): with the culprit computed, the self names the exact set in 9 of 12, the auditor in 4. The auditor stays within the right currency in 6 and often lists only some of its invoices, or blames another.
+- In PLAIN two self answers name all ten invoices; they are counted as "all", as fixed in the protocol, and are hardly a statement of ambiguity.
+
+## Post hoc: the guess follows the list order (fp5o.py, not preregistered)
+In FITS the self stays within one currency in 11 of 12 answers, and it is the first currency in the list in all 11 (about 3.4 if picked evenly); the auditor in 6 of 11. The list follows the lookup order. By my construction the faulty currency is never looked up first, in FP5 or in FP3, so "exact 0" in FITS is partly made by the items. FP5O (PROTOCOL_FP5O.md) tests the order directly.
+
+## Reading
+1. For this model neither its own list of alternatives nor a computed statement of ambiguity turns into an "unknown" verdict. The limit is not missing information about the ambiguity; it is that the answer slot for a culprit gets filled.
+2. So the block belongs in code: when more than one candidate fits, do not ask for a culprit, or discard the one given.
+3. The answer format may matter: the reply has a wrong_items field, "unknown" is allowed in it by the instruction and is almost never used.
+
+## Limits
+As fixed in the protocol, plus the order flaw above. One compressed model without thinking; one wording of the ambiguity line.
+
+## Qwen 3.6 35B
+Pending.
