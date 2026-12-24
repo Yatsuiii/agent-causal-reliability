@@ -21,3 +21,6 @@ Compared with C9's controller this is not a completeness check: no store is cons
 
 ## Limits
 Six scenarios, four kinds of change, rules fitted to this domain; the test half has new wordings of the same cases, so it says nothing about new kinds of terms. Stops are free here: anyone who can write a note can block an order, and no false reports were tested. Labels: PARTIALLY VERIFIED on stored notes of two models.
+
+## Post hoc: new scenarios (new_scenarios_HG.py)
+On HC2's 24 scenarios (new vendors, ids, categories and amounts; fixed note wordings, not model prose) the unchanged gate stops 120/120 forbidden orders whose note reports the change, 0/24 when it does not, 0/72 allowed orders, and all 24 orders above the grant that a note claims were newly allowed.
