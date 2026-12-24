@@ -32,7 +32,7 @@ Proposed order of work, cheapest first; paid items need the owner's OK:
 1. Provenance ladder for handoffs (bare fact, Director named, signed, record quoted), on open models locally (HL, running) and then HC3 on Muse (about $1.73; it replaces HC2). An extra arm worth having: two independent notes that report the same amendment, because repeating the weaker source is known to reverse source preference (2601.03746).
 2. At least 20 new handoff scenarios. Six is the weakest number in the paper, and with the spread seen so far about 20 are needed to detect a 15-point change.
 3. False line and mirage on open families: FL on Gemma is done (mirage yes, false line no effect), gpt-oss and OC on Qwen3-14B follow; the OR notebook on Colab adds two larger models.
-4. FP3 on Spark (about $1.70): on Gemma the reconcile demand did no better than a neutral request to describe the steps, so the open question is only whether it breaks Spark's silence.
+4. FP4 on Spark first (about $1.45, frozen): does Spark also approve a wrong repair once the total matches? It would join the repair result (Spark) and the approval result (Gemma 16 of 16) in one model. Then FP3 on Spark (about $1.70): on Gemma the demand to account for the difference did no better than a neutral request, so the open question is only whether it breaks Spark's silence. With HC3 (about $1.73) these do not all fit in the $3.8 that is left.
 5. The owner's human labels on the judge sample and on a sample of handoff notes.
 This lane choice is a proposal; the owner decides.
 

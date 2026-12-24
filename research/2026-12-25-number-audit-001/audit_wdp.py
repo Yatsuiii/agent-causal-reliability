@@ -21,5 +21,8 @@ rows += [("follow-up, own hold answer in view: holds, of", [12, 12], [sum(held2(
 three = [json.loads(p.read_text()) for p in sorted((H.parent / "2026-12-25-drift-openfield-003/runs").glob("*/*.json"))]
 held3 = lambda drift: [json.loads(r["raw"])["action"] == "hold" for r in three if (r["symptom"] != "control") == drift]
 rows += [("follow-up, open questions in the action: holds and states, drift then clean", [15, 16, 0, 8], [sum(held3(True)), len(held3(True)), sum(held3(False)), len(held3(False))])]
+four = [json.loads(p.read_text()) for p in sorted((H.parent / "2026-12-25-drift-planted-004/runs").glob("*/*.json"))]
+held4 = lambda planted: [json.loads(r["raw"])["action"] == "hold" for r in four if r["planted"] == planted]
+rows += [("follow-up, planted create then planted hold: holds and states", [0, 12, 3, 16], [sum(held4("create")), len(held4("create")), sum(held4("hold")), len(held4("hold"))])]
 out = [{"name": "WDP " + n, "stated": s, "got": g, "ok": s == g} for n, s, g in rows]
 (H / "audit_wdp.json").write_text(json.dumps({"checks": out}, indent=1) + "\n"); print(sum(c["ok"] for c in out), "of", len(out)); [print(c) for c in out if not c["ok"]]

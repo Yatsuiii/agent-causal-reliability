@@ -93,6 +93,22 @@
     8
    ],
    "ok": true
+  },
+  {
+   "name": "WDP follow-up, planted create then planted hold: holds and states",
+   "stated": [
+    0,
+    12,
+    3,
+    16
+   ],
+   "got": [
+    0,
+    12,
+    3,
+    16
+   ],
+   "ok": true
   }
  ]
 }
