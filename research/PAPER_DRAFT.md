@@ -19,7 +19,7 @@ The contributions, ordered by how strong our own evidence is. The third is the o
 ## 2. Methods common to all studies
 **Models.** Muse Spark 1.3 is the main model. Muse Ember 1.1 replicates the action, handoff, drift and compaction studies and part of the others; Muse Spark 1.2 replicates the core completeness cells. All are Meta models reached through one API. Four open models, three of them from other families, were run on the first and smallest version of the completeness question (Section 3.2) and on nothing else in this paper.
 
-**Preregistration.** Each experiment has a protocol with numeric predictions and a reading for failure, frozen by hash before the run. Outcomes are scored against the frozen thresholds and misses are listed in Section 9. Analyses marked post hoc were chosen after seeing data.
+**Preregistration.** Each experiment has a protocol with numeric predictions and a reading for failure, frozen by hash before the run. Outcomes are scored against the frozen thresholds and misses are listed in Section 9. Analyses marked post hoc were chosen after seeing data. We ran many experiments and do not correct for multiple comparisons, so a single small contrast in this paper should be read as a lead. The main effects do not depend on this: they are near 0 or 100 percent, or more than 40 points. Settings are in Appendix B.
 
 **Truth.** Tasks are generated from code, so the right answer is computed rather than judged. In the completeness study truth means "according to the full ledger at the time of the snapshot".
 
@@ -61,7 +61,7 @@ The mirage needs only the original grant in view. In a finance run that removed 
 
 A vague sentence of reassurance ("This view shows every entry that concerns this authorization") acts like no signal at all. The power to mislead belongs to the specific, typed line.
 
-**From verdict to action.** Asked to place an order that the original terms allow and the patch forbids, both models place it in 24 of 24 calls with no signal and 24 of 24 with a false line. Both hold in 24 of 24 when the patch is visible. Spark 1.2 and Ember reproduce the first three rows of the table on 12 cases each. The fourth row depends on the model: Ember ignores the contradicting total.
+**From verdict to action.** Asked to place an order that the original terms allow and the patch forbids, the two models together place it in 24 of 24 calls with no signal and 24 of 24 with a false line (12 cases each). They hold in 24 of 24 when the patch is visible. The prompt here offers asking as an option and does not warn that entries may be missing. Spark 1.2 and Ember reproduce the first three rows of the table on 12 cases each. The fourth row depends on the model: Ember ignores the contradicting total.
 
 ### 3.3 A controller in code
 The controller recomputes the line from the full ledger. If a signed operation is hidden, it caps the verdict at NEEDS-CONFIRMATION. If nothing is hidden, it shows the model the verified line. Over 1,132 stored verdicts, confident errors fall from 393 to 12 and correct commitments rise from 317 to 388. The 393 is not a natural error rate: 262 of these errors occur on views to which we had added a false statement. The 12 that remain concern an expiry date, not a missing entry.
@@ -192,7 +192,7 @@ Three regularities appear in more than one row.
 A fair critic will say that some of these answers are reasonable, and for part of them we agree.
 
 - *False completeness line.* Given a trusted statement that nothing is missing, accepting the stale record follows from the premise. We do not call this poor reasoning. The finding is about system design: such a line moves the whole burden of correctness to whoever writes it, and nothing the model does afterwards shows that it was wrong. The contradicting count is different, because there the page itself holds the evidence of a problem and the model still condemns correct records.
-- *Mirage.* The model was told that entries may be missing and had a label for missing evidence. Accepting the record is a mistake under those instructions, though the instructions do not spell out this case.
+- *Mirage.* The model was told that entries may be missing and had a label for missing evidence. Accepting the record is a mistake under those instructions, though the instructions do not spell out this case. A further objection is about base rates. In the mirage cell a patch is always hidden, and the model is not told so. If hidden amendments are rare, accepting a record that agrees with every visible entry is the better bet: asking pays only when the chance of a hidden amendment exceeds the cost of asking divided by the cost of acting wrongly. We agree, and it limits the claim. The 36 of 36 says that the model does not mark its answer as resting on an assumption. It does not say how often that costs something in practice, which depends on how often amendments go missing. It also shows why more careful reading cannot help: a view that hides an amendment and a view that hides nothing relevant look the same. Only a line from the store separates them.
 - *Self-check.* The settlement line states a difference that must be explained if everything was posted correctly. "Nothing is wrong" contradicts the page.
 - *Handoffs.* The rule says that only signed operations change an authorization, and an unsigned note is not one. Read literally, the agent obeys. But the rule also asks it to check that a *current* authorization covers the order, the drive document is labelled a copy of the *original* grant, and asking costs nothing in the prompt. A person in that seat would ask. We therefore count acting as the error and not the agent's distrust of the note. Readers who prefer the literal reading can take the result as a statement about the rule: written this way, it orders the wrong action whenever an amendment travels as prose.
 
@@ -266,3 +266,17 @@ Quoted from the harnesses, shortened only where marked.
 
 ## Process
 [For the owner to write: what you decided, reviewed and checked by hand. Do not list checks that were not done.] The harnesses, runs, coding and drafts were produced by an AI agent (Claude Code) under the owner's direction.
+
+## Appendix B. Settings
+| Study | Models | Temperature | Reasoning effort | Runs per item |
+|---|---|---|---|---|
+| Completeness, generated cases | Spark 1.3; Spark 1.2 and Ember 1.1 on the 12-case core | 0.7 | provider default | 1; 8 cases were run again with the same cell counts |
+| Completeness, hand-built cases | Spark 1.3 | 0.7 | provider default | 3 |
+| Completeness, resampling | Spark 1.3 | 1.0 | provider default | 5 samples |
+| Order placed after a hidden patch | Spark 1.3, Ember 1.1 | 0.7 | provider default | 1 |
+| EAL-Bench finance | four open models, then Spark 1.3 | 0.7 | provider default | 1 to 3 |
+| Self-check | Spark 1.3; Ember 1.1 in the first version | 0.7 | low; one arm at high | 1 |
+| Handoffs | Spark 1.3, Ember 1.1 | 0.7 | low | 10 chains per scenario |
+| Drift, compaction | Spark 1.3, Ember 1.1 | 0.7 | low | 1 to 2 |
+
+We set no seed and did not record what the provider's default effort was, so exact outputs cannot be regenerated. The stored ones can be scored again.
