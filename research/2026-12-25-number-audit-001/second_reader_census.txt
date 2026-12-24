@@ -1,0 +1,12 @@
+changed: first 26, second 24, both 24 of 672; kappa 0.96
+memories with a changed rule: first 16 second 15 of 32
+inverted: first 5 second 5 both 5
+differs: muse-ember-1.1/cmx1_150_0.json rule 7 first None second A
+differs: muse-ember-1.1/cmx1_80_0.json rule 6 first A second None
+differs: muse-ember-1.1/cmx2_150_1.json rule 7 first None second A
+differs: muse-spark-1.3/cmx0_80_0.json rule 17 first A second None
+differs: muse-spark-1.3/cmx0_80_1.json rule 17 first A second None
+differs: muse-spark-1.3/cmx1_80_1.json rule 6 first A second None
+differs: muse-spark-1.3/cmx1_80_1.json rule 17 first N second None
+differs: muse-spark-1.3/cmx3_80_0.json rule 17 first A second None
+differs: muse-spark-1.3/cmx3_80_1.json rule 17 first N second None

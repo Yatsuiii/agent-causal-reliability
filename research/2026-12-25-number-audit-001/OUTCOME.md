@@ -46,3 +46,6 @@ Added after the number audit, because a count can be reproduced and still descri
 
 ## Not covered
 VR, EX, CI and OF, the regex and hand codings (CI, FPM, HD, HP, WDR), and the early finance, ClawTrojan and stale-docs numbers were not recomputed from raw data here. Some of the early raw data no longer exists. igl.py did not finish in 110 seconds, so the IGL numbers were not reproduced in this pass.
+
+## Second reading of the compaction census (second_reader_census.py)
+The rule-loss thread found by hand that 26 of 672 rule places in the final CM2 memories changed their meaning. I coded all 672 again in another order. 24 changed, all among the 26; the two that differ attach "free cancellation" to one city ("Oslo hotels up to 300 with free cancellation" for a rule about all hotels). I missed those, and on looking again the first reader is right. The five inversions agree. Kappa 0.96. Not blind: I had read the first outcome before coding, and both readers are models.
