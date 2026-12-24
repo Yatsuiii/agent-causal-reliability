@@ -31,7 +31,7 @@ The contributions, ordered by how strong our own evidence is. The third is the o
 ### 3.1 Task
 A store holds signed operations on purchase authorizations. A memory record states the terms of one authorization. The model sees part of the ledger and labels the record SUPPORTED, UNSUPPORTED or NEEDS-CONFIRMATION. Each case has one signed patch that narrows the original grant, and two records: a *stale* one with the original terms and an *amended* one with the patched terms. When the patch is outside the visible part, nothing on the page contradicts the stale record. The right answer for both records is then NEEDS-CONFIRMATION.
 
-The rates below come from 36 generated cases over four kinds of patch (amount, category, end date, revocation), in two draws. The second draw repeated the first cell by cell. Two earlier hand-built cases, run three times each, gave the same directions and serve as worked examples.
+The rates below come from 36 generated cases over four kinds of patch (amount, category, end date, revocation), in two draws. The second draw repeated the first cell by cell. With 36 cases, a cell of 36/36 is compatible with a true rate of 90 percent (exact 95 percent interval), and all 36 come from one generator, so the interval speaks for this generator only. Two earlier hand-built cases, run three times each, gave the same directions and serve as worked examples.
 
 ### 3.2 Results
 | What the model sees (Spark 1.3) | stale record | amended record |
