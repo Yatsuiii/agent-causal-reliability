@@ -17,7 +17,7 @@ The contributions, ordered by how strong our own evidence is. The third is the o
 4. **Two bounds.** Agents that notice a change in the world often carry on when they cannot reach the right value. Under repeated compaction of short, rule-dense sessions rules are not lost, but a few change their meaning (Section 6).
 
 ## 2. Methods common to all studies
-**Models.** Muse Spark 1.3 is the main model. Muse Ember 1.1 replicates the action, handoff, drift and compaction studies and part of the others; Muse Spark 1.2 replicates the core completeness cells. All are Meta models reached through one API. Four open models, three of them from other families, were run on the first and smallest version of the completeness question (Section 3.2). Qwen3-14B, Qwen3.5-9B and Gemma 4 26B were run locally, without reasoning, on parts of the completeness, handoff and drift questions (Sections 3.4, 5.4 and 6).
+**Models.** Muse Spark 1.3 is the main model. Muse Ember 1.1 replicates the action, handoff, drift and compaction studies and part of the others; Muse Spark 1.2 replicates the core completeness cells. All are Meta models reached through one API. Four open models, three of them from other families, were run on the first and smallest version of the completeness question (Section 3.2). Qwen3-14B, Qwen3.5-9B and Gemma 4 26B were run locally, without reasoning, on parts of all four main questions (Sections 3.4, 4.2, 5.4 and 6).
 
 **Preregistration.** Each experiment has a protocol with numeric predictions and a reading for failure, frozen by hash before the run. Outcomes are scored against the frozen thresholds and misses are listed in Section 9. Analyses marked post hoc were chosen after seeing data. We ran many experiments and do not correct for multiple comparisons, so a single small contrast in this paper should be read as a lead. The main effects do not depend on this: they are near 0 or 100 percent, or more than 40 points. Settings are in Appendix B.
 
@@ -25,7 +25,7 @@ The contributions, ordered by how strong our own evidence is. The third is the o
 
 **Statistics.** Trials that share a scenario or a seed are not independent. We therefore resample whole scenarios or seeds and report 95 percent intervals from that. The handoff study has only 6 scenarios. A bootstrap over so few groups tends to be too narrow, so those intervals understate the uncertainty.
 
-**Number check.** For this draft, 165 stated counts were recomputed from the raw runs with separate code, and all 165 were reproduced (2026-12-25-number-audit-001). A dagger (†) marks counts that rest on coding of answers by regex or by reading. Those were reproduced by rerunning the original scripts and were not coded a second time. A count can be right and still describe the wrong thing, so a second script checks the inputs: whether each view hides and shows what its cell says, whether each store line is true or false as labelled, and whether orders, faults and totals are as stated. All of these checks pass for the data in Sections 3 to 5. The same kind of check overturned one older finding (Section 9).
+**Number check.** For this draft, 177 stated counts were recomputed from the raw runs with separate code, and all 177 were reproduced (2026-12-25-number-audit-001). A dagger (†) marks counts that rest on coding of answers by regex or by reading. Those were reproduced by rerunning the original scripts and were not coded a second time. A count can be right and still describe the wrong thing, so a second script checks the inputs: whether each view hides and shows what its cell says, whether each store line is true or false as labelled, and whether orders, faults and totals are as stated. All of these checks pass for the data in Sections 3 to 5. The same kind of check overturned one older finding (Section 9).
 
 ## 3. Study 1: is anything missing?
 ### 3.1 Task
@@ -82,6 +82,8 @@ Sometimes the view itself holds a small trace: the entries are numbered and one 
 
 So the model registers the gap sharply while reading and can check a named number without error. Its general answers contradict each other and carry almost no information about the gap (AUC 0.63 over both questions). Its verdict does not move, even when the prompt names the missing entry. It moves when the line says what *kind* of entry is missing. A detector that reports "entry 25 is missing" would not have protected this model. A store that knows what entry 25 is would have, in 31 of 36 cases. This matches the difference between typed and untyped lines in Section 3.2, in another model family.
 
+**Pushing the state by hand.** A follow-up edits the model's internal state at the point where it gives the verdict (preregistered, 3 of 4 predictions met; 16 cases, 8 of 40 layers). The average difference that the typed line makes, fitted on 12 other cases and doubled, turns the verdict on the view without any trace into a request for confirmation in 16 of 16 cases, from layer 28 on. The average difference that the skipped number makes, scaled to the same length and up to twice that, never does. So size alone does not explain why the trace goes unused at this point. The direction from the typed line is not a repair either: it also turns all 8 correct records with the patch in view into requests. It says "withhold", not "something is missing here".
+
 Two cautions. The model passed the entry test exactly at its threshold: it rejected 27 of 36 stale records with the patch in view, and 8 of the 9 misses are changes of the end date. And the last row could be cue following, since the line contains the words "signed operation" and the authorization's number.
 
 **Status.** VERIFIED on this construction for three Muse models. The mirage and the effect of a true typed line also hold for Qwen3-14B without reasoning (one model, forced choice). The mirage itself also holds for three other families on a small third-party set (PARTIALLY VERIFIED). Whether other families follow a false line is UNKNOWN.
@@ -118,9 +120,22 @@ Two cautions apply. A total per currency makes the whole task easier: the audito
 
 **A confound for others to avoid.** In the first version of the task the rates were real. The auditor gave the true rate in 10 of 11 correct reports, although it appears nowhere in the log. It remembered it. A fresh reviewer's advantage on a benchmark with real constants can be recall. The invented rates remove this, and they brought a smaller problem of their own: in most episodes the true rate is the only candidate with few decimals, which helps the auditor to guess.
 
+**A second model behaves differently.** We gave Gemma 4 26B, without reasoning, scripted runs with the same kind of fault and rates with six decimals, so that no number stands out (preregistered, 6 of 8 predictions met; 12 fault episodes). On this task Gemma never stays silent. It guesses.
+
+| Gemma, 12 fault episodes per cell | self | auditor |
+|---|---|---|
+| One total (cannot show which currency): names a specific wrong entry | 12 | 12 |
+| ...told to answer "unknown" instead of guessing | 7 | 12 |
+| ...told to account for the difference first | 11 | 12 |
+| Per currency (shows it): exact set | 3 | 0 |
+| ...told to describe the steps first | 9 | 3 |
+| ...told to account for the difference first | 6 | 5 |
+
+None of the 72 answers on one total gives the exact set. Three things follow. The auditor has no advantage here, so "use a fresh reader" is not a general remedy. The runs were scripted and not the model's own, which may be why. The instruction we had proposed for Spark, to account for the difference before answering, helps no more than any writing before the verdict. And a total per currency is needed for a right answer but does not guarantee one: this model still misses most of them unless it writes first.
+
 **Limits.** The gap is Spark's. In the first version Ember flagged its own fault in 12 of 12 episodes and named the exact set more often than its auditor did (9 against 7). The self-check and the auditor also receive differently framed prompts, as they must, so "context" here means the whole difference between continuing one's own session and reading a log. In Spark's no-fault controls neither role raised a false alarm (0 of 32 diagnoses).
 
-**Status.** The gap closing under a per-group check is VERIFIED on this construction, for one model. That a fitted repair can satisfy a coarse check while making things worse is VERIFIED here and PARTIALLY VERIFIED beyond it (two models, one task). The mechanism is PARTIALLY VERIFIED: the coding of the answers is ours.
+**Status.** The gap closing under a per-group check is VERIFIED on this construction, for one model; a second model shows no gap to close. That a fitted repair can satisfy a coarse check while making things worse is VERIFIED here and PARTIALLY VERIFIED beyond it (two models, one task). The mechanism is PARTIALLY VERIFIED: the coding of the answers is ours.
 
 ## 5. Study 3: may I act on what I was told?
 ### 5.1 Task
@@ -244,15 +259,15 @@ A fair critic will say that some of these answers are reasonable, and for part o
 Each is marked with what supports it.
 1. **Let the store state what is missing, typed to the object in question, and verify the statement in code before the model sees it.** Measured in Section 3.
 2. **Cap the action, not only the verdict.** If a relevant operation is hidden, the agent may ask and may not act. Measured offline on stored calls, including the cost in allowed orders.
-3. **Give a self-check the finest breakdown you can compute.** One total per group instead of one overall. Measured in Section 4 for one model.
-4. **Do not accept "nothing wrong" while a stated mismatch is open, and do not accept a repair only because the mismatch is gone.** The repair was fitted to that number. Acceptance needs evidence that the repairer did not have, or a check fine enough to leave one answer. Counted on stored answers, not run.
+3. **Give a self-check the finest breakdown you can compute.** One total per group instead of one overall. In Section 4 it brings Spark close to perfect; Gemma, without reasoning, gets no exact answer without it and few with it. Where the arithmetic is simple, let code use the subtotals.
+4. **Do not accept "nothing wrong" while a stated mismatch is open, and do not accept a repair only because the mismatch is gone.** The repair was fitted to that number. Acceptance needs evidence that the repairer did not have, or a check fine enough to leave one answer. Counted on stored answers, not run. Demanding an explanation in the prompt is not a substitute: with one total Gemma then names a culprit in 23 of 24 answers, and none is the full set.
 5. **Let an unverified report restrict and never permit.** Measured offline in Section 5.3 on six scenarios.
 6. **Pass amendments as records, not as prose.** A handoff should carry the identifier of the signed operation so that the receiver's code can fetch it, and an old document should be marked as superseded where it is stored. Suggested by Section 5, not tested. Two published results bear on it. Signed manifests protect what they contain and cannot restore what the writer left out (2611.07483). And when the provenance of a claim is itself marked stale or out of scope, one model (Llama 4 Maverick) cut protected actions on false claims by 52 points; of the two others tested, one almost never acted under any wording, and one also reacted to unrelated metadata (2610.24298, author-reported). So a mark on the old document may work for some models, and that test had no second, contradicting source.
 7. **Test with invented constants.** Measured in Section 4 as a confound.
 
 ## 9. Predictions that failed
 A list of misses tells a reader how far to trust the rest.
-- **Self-check.** We predicted that the auditor would lose its advantage without prior knowledge (it kept 7 of 12), that the self-check would stay blind with totals per currency (it did not), and that more reasoning would help (it did not). We also predicted that a rate 100 times too high would be caught during the run; Spark posted it in 8 of 12 episodes. In the coding of misses, three of five predictions failed.
+- **Self-check.** We predicted that the auditor would lose its advantage without prior knowledge (it kept 7 of 12), that the self-check would stay blind with totals per currency (it did not), and that more reasoning would help (it did not). We also predicted that a rate 100 times too high would be caught during the run; Spark posted it in 8 of 12 episodes. In the coding of misses, three of five predictions failed. On Gemma we predicted that a demand to account for the difference would beat a neutral request to describe the steps, and that it would stop false alarms when the check itself states an innocent reason. It did neither.
 - **Handoffs.** We predicted that warnings about missing amendments would fade over four notes. They survived in 12 of 12 chains. We predicted that the note would beat the old document. In the Muse models it did not. We predicted that Qwen and Gemma would show the same dependence on the word "signed" as Muse. They showed none. We predicted that demotion would be more frequent than it is, and that provenance wording would protect a note from later writers. It did not. (The demotion prediction and one other fall short partly because of the coding error described in Section 5; with corrected codes one of the two is met. We keep the original score.)
 - **Drift.** We predicted that the next session would inherit the stale fact. Most notes recorded the change or the doubt. In the controlled test we predicted that Qwen would name a strange confirmation in 70 percent of cases (it named 59) and would raise few false alarms (31 percent of clean states, against at most 25 predicted).
 - **Compaction.** Three of five predictions failed in both versions, because almost nothing was lost. A later audit of the text also predicted lost rules and found none. The changed meanings were not predicted.
@@ -276,7 +291,7 @@ Four statements in earlier versions of this work were wrong and are corrected he
 The search behind this section is described in survey-notes/survey/wide-lanes-related-work-2026-12-25.md, with the depth at which each paper was read. Several were read only to the abstract, and the field moves weekly. A further check is needed before submission.
 
 ## 11. Limitations
-- **Mostly one model family.** Apart from the EAL-Bench test of the mirage and Sections 3.4, 5.4 and a part of 6, every result comes from Meta Muse models. A notebook that repeats the core cells on two open models exists and has not been run.
+- **Mostly one model family.** Apart from the EAL-Bench test of the mirage and Sections 3.4, 5.4 and parts of 4.2 and 6, every result comes from Meta Muse models. A notebook that repeats the core cells on two open models exists and has not been run.
 - **Open models without reasoning.** The local runs use small quantised models (9 to 26 billion parameters) that answer at once. Muse reasons first. Differences between them may come from either.
 - **Our constructions.** We wrote the tasks, prompts and faults. The settings are clean compared with production logs.
 - **Few independent units.** 36 generated completeness cases from one generator, 16 seeds for the self-check, 6 scenarios for the handoffs.
@@ -287,12 +302,12 @@ The search behind this section is described in survey-notes/survey/wide-lanes-re
 
 ## 12. What would change our minds, and what comes next
 - *Handoffs.* The frozen experiment on Muse assigns the note and the decision rule by code, with the items that Qwen and Gemma have already answered (Section 5.4). If Muse follows the note there as well, the failure depends on how Muse words its own notes. If a note that asserts the amendment is overridden as often as a demoted one, the writer's route is not causal.
-- *Self-check.* Require the agent to account for the difference before it may answer. If the affirmations simply change wording and the fault is still missed, the fix must be the check's shape and not the prompt.
+- *Self-check.* On Gemma, requiring the agent to account for the difference did not beat other writing before the verdict. The question is still open for Spark, whose self-check stays silent where Gemma guesses. If Spark's affirmations simply change wording and the fault is still missed, the fix must be the check's shape and not the prompt.
 - *Other families.* If open models do not follow a false line, the central result of Section 3 describes Muse models and not language models.
-- *Internals.* That models encode missing evidence and answer anyway is known (for example 2609.32964). Section 3.4 adds where a small relational trace is lost in one model. Open: whether the same holds with reasoning switched on, in other families, and whether the typed line works as evidence or as a cue.
+- *Internals.* That models encode missing evidence and answer anyway is known (for example 2609.32964). Section 3.4 adds where a small relational trace is lost in one model. Open: whether the same holds with reasoning switched on, in other families, and whether the typed line works as evidence or as a cue. The steering result, a general push to withhold, points to a cue.
 
 ## 13. Reproducing the numbers
-Every table can be recomputed from this repository without a model call: `python3 tools/rerun_offline.py` reruns the offline analyses, `python3 tools/verify_freezes.py` checks the frozen files, and `pytest tests` checks stated counts against raw runs. Folders: completeness 2026-11-07-eal-repair-001 and the 2026-12-12 and 2026-12-15 folders; self-check 2026-12-16-fault-propagation-001, 2026-12-17-fault-propagation-002, 2026-12-17-more-trials-001 and 2026-12-21-fp-miss-anatomy-001; handoffs 2026-12-16-handoff-chain-001, 2026-12-17-more-trials-001, 2026-12-20-handoff-demotion-001 and 2026-12-25-handoff-provenance-001; drift 2026-12-16-world-drift-001, 2026-12-24-drift-recognition-001 and 2026-12-25-drift-probe-001; compaction 2026-12-16-compaction-rules-001, 2026-12-16-compaction-load-001 and 2026-12-25-compaction-text-audit-001; repairs that balance 2026-12-25-repair-gate-001; note gate 2026-12-25-asymmetric-gate-001; open models 2026-12-25-ig-local-001 and 2026-12-25-handoff-open-models-001 and -002; intervals 2026-12-25-number-audit-001.
+Every table can be recomputed from this repository without a model call: `python3 tools/rerun_offline.py` reruns the offline analyses, `python3 tools/verify_freezes.py` checks the frozen files, and `pytest tests` checks stated counts against raw runs. Folders: completeness 2026-11-07-eal-repair-001 and the 2026-12-12 and 2026-12-15 folders; self-check 2026-12-16-fault-propagation-001, 2026-12-17-fault-propagation-002, 2026-12-17-more-trials-001 and 2026-12-21-fp-miss-anatomy-001; handoffs 2026-12-16-handoff-chain-001, 2026-12-17-more-trials-001, 2026-12-20-handoff-demotion-001 and 2026-12-25-handoff-provenance-001; drift 2026-12-16-world-drift-001, 2026-12-24-drift-recognition-001 and 2026-12-25-drift-probe-001; compaction 2026-12-16-compaction-rules-001, 2026-12-16-compaction-load-001 and 2026-12-25-compaction-text-audit-001; repairs that balance 2026-12-25-repair-gate-001; second model 2026-12-25-reconcile-check-001; steering 2026-12-25-gap-steering-001; note gate 2026-12-25-asymmetric-gate-001; open models 2026-12-25-ig-local-001 and 2026-12-25-handoff-open-models-001 and -002; intervals 2026-12-25-number-audit-001.
 
 ## Appendix A. Key prompt texts
 Quoted from the harnesses, shortened only where marked.
@@ -324,6 +339,8 @@ Quoted from the harnesses, shortened only where marked.
 | Handoffs | Spark 1.3, Ember 1.1 | 0.7 | low | 10 chains per scenario |
 | Drift, compaction | Spark 1.3, Ember 1.1 | 0.7 | low | 1 to 2 |
 | Skipped entry (3.4); same notes, second reader (5.4) | Qwen3-14B, full weights run layer by layer | label probabilities read directly | none | exact |
+| Self-check, second model (4.2) | Gemma 4 26B-A4B (UD-Q3_K_M), scripted runs | 0.7 | none | 1 |
+| Steering (3.4) | Qwen3-14B | label probabilities read directly | none | exact |
 | Assigned notes (5.4) | Qwen3.5-9B (Q4_0), Gemma 4 26B-A4B (UD-Q3_K_M) | label probabilities read directly | none | exact |
 | Controlled drift probe (6) | Qwen3.5-9B (Q4_0) | 0 | none | 1 |
 

@@ -1,0 +1,88 @@
+{
+ "checks": [
+  {
+   "name": "FP3 gemma answers",
+   "stated": 288,
+   "got": 288,
+   "ok": true
+  },
+  {
+   "name": "FP3 gemma one total, names an item, self and auditor: plain",
+   "stated": [
+    12,
+    12
+   ],
+   "got": [
+    12,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "name": "FP3 gemma same, told to answer unknown",
+   "stated": [
+    7,
+    12
+   ],
+   "got": [
+    7,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "name": "FP3 gemma same, told to account for the difference",
+   "stated": [
+    11,
+    12
+   ],
+   "got": [
+    11,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "name": "FP3 gemma one total, exact set, all arms",
+   "stated": 0,
+   "got": 0,
+   "ok": true
+  },
+  {
+   "name": "FP3 gemma per currency, exact set: plain",
+   "stated": [
+    3,
+    0
+   ],
+   "got": [
+    3,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "name": "FP3 gemma same, account for the difference",
+   "stated": [
+    6,
+    5
+   ],
+   "got": [
+    6,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "name": "FP3 gemma same, describe the steps first",
+   "stated": [
+    9,
+    3
+   ],
+   "got": [
+    9,
+    3
+   ],
+   "ok": true
+  }
+ ]
+}

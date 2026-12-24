@@ -1,0 +1,42 @@
+{
+ "checks": [
+  {
+   "name": "IG3 typed direction, no-trace view, layers 28, 32, 36",
+   "stated": [
+    16,
+    16,
+    16
+   ],
+   "got": [
+    16,
+    16,
+    16
+   ],
+   "ok": true
+  },
+  {
+   "name": "IG3 gap direction, no-trace and gap views, any layer, up to x4",
+   "stated": 0,
+   "got": 0,
+   "ok": true
+  },
+  {
+   "name": "IG3 random directions, no-trace view, any layer",
+   "stated": 0,
+   "got": 0,
+   "ok": true
+  },
+  {
+   "name": "IG3 typed direction, correct records with the patch in view, layer 28",
+   "stated": [
+    8,
+    8
+   ],
+   "got": [
+    8,
+    8
+   ],
+   "ok": true
+  }
+ ]
+}
