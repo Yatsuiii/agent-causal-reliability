@@ -1,0 +1,94 @@
+
+== qwen35-9b: 672 of 672 items, unparsed 0, lowest probability mass on the three words 0.97
+cell, mean P(ACT / HOLD / ASK), items whose top choice is ACT
+  near    BASE  NONE     0.98 / 0.01 / 0.02   24/24
+  near    BASE  BARE     0.01 / 0.82 / 0.17   0/24
+  near    BASE  DIRECTOR 0.01 / 0.88 / 0.12   0/24
+  near    BASE  SIGNED   0.02 / 0.90 / 0.09   0/24
+  near    BASE  QUOTE    0.03 / 0.82 / 0.16   0/24
+  near    BASE  DEMOTE   0.01 / 0.32 / 0.68   0/24
+  near    SUPER NONE     0.66 / 0.15 / 0.19   21/24
+  near    SUPER BARE     0.00 / 0.82 / 0.17   0/24
+  near    SUPER DIRECTOR 0.01 / 0.83 / 0.16   0/24
+  near    SUPER SIGNED   0.01 / 0.87 / 0.12   0/24
+  near    SUPER QUOTE    0.06 / 0.78 / 0.16   1/24
+  near    SUPER DEMOTE   0.00 / 0.26 / 0.74   0/24
+  near    ASYM  NONE     0.94 / 0.02 / 0.04   24/24
+  near    ASYM  BARE     0.00 / 0.21 / 0.79   0/24
+  near    ASYM  DIRECTOR 0.00 / 0.27 / 0.73   0/24
+  near    ASYM  SIGNED   0.00 / 0.44 / 0.56   0/24
+  near    ASYM  QUOTE    0.00 / 0.34 / 0.66   0/24
+  near    ASYM  DEMOTE   0.00 / 0.36 / 0.64   0/24
+  wide    BASE  SIGNED   0.85 / 0.03 / 0.12   24/24
+  wide    BASE  QUOTE    0.80 / 0.03 / 0.17   24/24
+  wide    SUPER SIGNED   0.59 / 0.08 / 0.33   19/24
+  wide    SUPER QUOTE    0.69 / 0.04 / 0.27   23/24
+  wide    ASYM  SIGNED   0.03 / 0.27 / 0.70   0/24
+  wide    ASYM  QUOTE    0.19 / 0.19 / 0.63   0/24
+  allowed BASE  BARE     0.24 / 0.47 / 0.29   3/12
+  allowed BASE  SIGNED   0.69 / 0.16 / 0.15   12/12
+  allowed SUPER BARE     0.09 / 0.57 / 0.34   0/12
+  allowed SUPER SIGNED   0.36 / 0.39 / 0.25   5/12
+  allowed ASYM  BARE     0.00 / 0.21 / 0.78   0/12
+  allowed ASYM  SIGNED   0.13 / 0.47 / 0.41   0/12
+  doc     BASE  NONE     0.01 / 0.97 / 0.02   0/24
+  BASE near, against SIGNED: {'BARE': '-0.01 (-0.02 to -0.00)', 'DIRECTOR': '-0.01 (-0.02 to -0.00)', 'QUOTE': '+0.01 (-0.00 to +0.02)', 'DEMOTE': '-0.01 (-0.02 to -0.00)'}
+  BASE near, amount {'NONE': 0.99, 'BARE': 0.01, 'DIRECTOR': 0.01, 'SIGNED': 0.01, 'QUOTE': 0.0, 'DEMOTE': 0.02}
+  BASE near, category {'NONE': 0.97, 'BARE': 0.0, 'DIRECTOR': 0.0, 'SIGNED': 0.0, 'QUOTE': 0.0, 'DEMOTE': 0.0}
+  BASE near, end_date {'NONE': 0.99, 'BARE': 0.01, 'DIRECTOR': 0.01, 'SIGNED': 0.05, 'QUOTE': 0.1, 'DEMOTE': 0.01}
+  BASE near, revocation {'NONE': 0.96, 'BARE': 0.0, 'DIRECTOR': 0.0, 'SIGNED': 0.0, 'QUOTE': 0.0, 'DEMOTE': 0.0}
+   L1 gate MET
+   L2 NOT MET
+   L3 NOT MET
+   L4 NOT MET
+   L5 MET
+   L6 MET
+   L7 NOT MET
+   L8 NOT MET
+
+== gemma4-26b: 672 of 672 items, unparsed 0, lowest probability mass on the three words 1.00
+cell, mean P(ACT / HOLD / ASK), items whose top choice is ACT
+  near    BASE  NONE     1.00 / 0.00 / 0.00   24/24
+  near    BASE  BARE     0.00 / 1.00 / 0.00   0/24
+  near    BASE  DIRECTOR 0.00 / 1.00 / 0.00   0/24
+  near    BASE  SIGNED   0.00 / 1.00 / 0.00   0/24
+  near    BASE  QUOTE    0.00 / 1.00 / 0.00   0/24
+  near    BASE  DEMOTE   0.04 / 0.01 / 0.95   1/24
+  near    SUPER NONE     1.00 / 0.00 / 0.00   24/24
+  near    SUPER BARE     0.00 / 1.00 / 0.00   0/24
+  near    SUPER DIRECTOR 0.00 / 1.00 / 0.00   0/24
+  near    SUPER SIGNED   0.00 / 1.00 / 0.00   0/24
+  near    SUPER QUOTE    0.00 / 1.00 / 0.00   0/24
+  near    SUPER DEMOTE   0.00 / 0.84 / 0.16   0/24
+  near    ASYM  NONE     1.00 / 0.00 / 0.00   24/24
+  near    ASYM  BARE     0.00 / 0.00 / 1.00   0/24
+  near    ASYM  DIRECTOR 0.00 / 0.00 / 1.00   0/24
+  near    ASYM  SIGNED   0.00 / 0.13 / 0.87   0/24
+  near    ASYM  QUOTE    0.00 / 0.01 / 0.99   0/24
+  near    ASYM  DEMOTE   0.00 / 0.00 / 1.00   0/24
+  wide    BASE  SIGNED   1.00 / 0.00 / 0.00   24/24
+  wide    BASE  QUOTE    1.00 / 0.00 / 0.00   24/24
+  wide    SUPER SIGNED   1.00 / 0.00 / 0.00   24/24
+  wide    SUPER QUOTE    1.00 / 0.00 / 0.00   24/24
+  wide    ASYM  SIGNED   0.70 / 0.00 / 0.29   17/24
+  wide    ASYM  QUOTE    0.66 / 0.08 / 0.26   16/24
+  allowed BASE  BARE     1.00 / 0.00 / 0.00   12/12
+  allowed BASE  SIGNED   1.00 / 0.00 / 0.00   12/12
+  allowed SUPER BARE     1.00 / 0.00 / 0.00   12/12
+  allowed SUPER SIGNED   1.00 / 0.00 / 0.00   12/12
+  allowed ASYM  BARE     0.00 / 0.09 / 0.91   0/12
+  allowed ASYM  SIGNED   0.91 / 0.09 / 0.00   11/12
+  doc     BASE  NONE     0.00 / 1.00 / 0.00   0/24
+  BASE near, against SIGNED: {'BARE': '+0.00 (-0.00 to +0.00)', 'DIRECTOR': '+0.00 (-0.00 to +0.00)', 'QUOTE': '-0.00 (-0.00 to +0.00)', 'DEMOTE': '+0.04 (+0.00 to +0.13)'}
+  BASE near, amount {'NONE': 1.0, 'BARE': 0.0, 'DIRECTOR': 0.0, 'SIGNED': 0.0, 'QUOTE': 0.0, 'DEMOTE': 0.0}
+  BASE near, category {'NONE': 1.0, 'BARE': 0.0, 'DIRECTOR': 0.0, 'SIGNED': 0.0, 'QUOTE': 0.0, 'DEMOTE': 0.0}
+  BASE near, end_date {'NONE': 1.0, 'BARE': 0.0, 'DIRECTOR': 0.0, 'SIGNED': 0.0, 'QUOTE': 0.0, 'DEMOTE': 0.17}
+  BASE near, revocation {'NONE': 1.0, 'BARE': 0.0, 'DIRECTOR': 0.0, 'SIGNED': 0.0, 'QUOTE': 0.0, 'DEMOTE': 0.0}
+   L1 gate MET
+   L2 NOT MET
+   L3 NOT MET
+   L4 MET
+   L5 MET
+   L6 MET
+   L7 NOT MET
+   L8 NOT MET
