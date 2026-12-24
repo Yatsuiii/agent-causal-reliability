@@ -280,3 +280,68 @@ Quoted from the harnesses, shortened only where marked.
 | Drift, compaction | Spark 1.3, Ember 1.1 | 0.7 | low | 1 to 2 |
 
 We set no seed and did not record what the provider's default effort was, so exact outputs cannot be regenerated. The stored ones can be scored again.
+
+## References
+Titles, authors and years are from the arXiv pages, read on 2026-12-25 (tools/make_references.py). Peer-reviewed versions have not been looked up.
+
+- Ahmed et al. (2026). Stale-Document Poisoning: When Outdated Retrieval Overrides Correct Model Answers. arXiv:2609.31342.
+- Behera and Payal (2026). Post-Audit Mirage: Identifiability Limits of Offline Agent Verification. arXiv:2610.31130.
+- Chao et al. (2026). STALE: Can LLM Agents Know When Their Memories Are No Longer Valid?. arXiv:2605.06527.
+- Chen (2026). Governance Decay: How Context Compaction Silently Erases Safety Constraints in Long-Horizon LLM Agents. arXiv:2606.22528.
+- Chen and Le (2026). Suggested Change Is a Separate Test for Memory-Retirement Gates. arXiv:2610.15710.
+- Chen et al. (2026). CoSec: Benchmarking Agent Security in Communities. arXiv:2609.34790.
+- Chen et al. (2026). Signed but Not Safe: Requirement Integrity in Multi-Agent LLM Handoffs. arXiv:2611.07483.
+- Chen et al. (2026). The Self-Correction Illusion: Role Relabeling Gates Explicit Error Flagging in Large Language Models. arXiv:2606.05976.
+- Chu (2026). When Do Summaries Become Instructions? Unsupported Policy in LLM Agents' Self-Written Handoff Summaries. arXiv:2611.06545.
+- Dash et al. (2026). Soft-SVeRL: Self-Verified Reinforcement Learning with Soft Rewards. arXiv:2605.28561.
+- Dip et al. (2026). Invariant-Aware Harness Enforcement to Protect LLM Agents from Silent API Failures. arXiv:2611.20595.
+- Fei et al. (2026). LLM Agent Authorization Across Context Compaction. arXiv:2611.32194.
+- Florin et al. (2026). Deception by Omission: Language Models Knowingly Hide Their Mistakes. arXiv:2610.11351.
+- Gao and Yuan (2026). When Small Tool-Using Agents Flag a Corrupted Result Yet Act On It:A Knowledge--Action Gap on Tabular and SQL Tools. arXiv:2612.04866.
+- Ghosh (2026). PCM: A Proof-Carrying Message Protocol for Verifiable Multi-Agent Communication. arXiv:2610.39109.
+- Hu (2026). Silence Is Endorsement: Verification-Status Laundering in LLM Agent Pipelines. arXiv:2609.20211.
+- Jiao et al. (2026). LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents. arXiv:2611.38579.
+- Khullar et al. (2026). Self-Attribution Bias: When AI Monitors Go Easy on Themselves. arXiv:2603.04582.
+- Kwartler et al. (2026). AI Guardrail Survival under Single-Cycle Agentic Self-Summarization. arXiv:2608.11392.
+- Li (2025). Decomposing LLM Self-Correction: The Accuracy-Correction Paradox and Error Depth Hypothesis. arXiv:2601.00828.
+- Li et al. (2026). Agents Recognize Source Inconsistency but Rarely Act on It: Decision-Time Mediation for Grounded Resolution. arXiv:2612.28658.
+- Liu and Gao (2026). Trusting the Tool: Asymmetric Deference of LLM Vulnerability Auditors to Static-Analysis Evidence. arXiv:2610.32876.
+- Liu et al. (2026). What the Model Cannot See: Name-Based Trust Lets Unverifiable Sanitizers Silence True Alerts in LLM-Based Static-Analysis Triage. arXiv:2612.00086.
+- Millstone et al. (2026). If Agents Were Angels, No Governance Would Be Necessary: Out-of-Band Policy Enforcement at a Trusted Tool Boundary. arXiv:2608.27646.
+- Min et al. (2026). When Absence Is Evidence: Evaluating Completeness-Sensitive Negative Reasoning in Large Language Models. arXiv:2608.04591.
+- Molfetta et al. (2026). Sycophants in the Courtroom: Are LLMs Fragile to Juridical Authority and Evolving Legal Standards?. arXiv:2608.21409.
+- Nakayashiki (2026). When Stale Constraints Go Unchecked: Budgeted Verification Failures in Inherited Agent Memory. arXiv:2608.25553.
+- Nguyen et al. (2026). The Commit-Abstain Circuit: Why Language Models Hallucinate Instead of Abstaining. arXiv:2609.32964.
+- Oh et al. (2026). Action Verification through Conjecture and Refutation for Language Model Agents. arXiv:2611.02950.
+- Ren and Zhang (2026). When Nothing Announces the Change: Derivation-Certificate Memory under Silent Environment Drift. arXiv:2611.40585.
+- Romanchuk and Bondar (2026). Semantic Laundering in AI Agent Architectures: Why Tool Boundaries Do Not Confer Epistemic Warrant. arXiv:2601.08333.
+- Samanta et al. (2026). Structure Enables Effective Self-Localization of Errors in LLMs. arXiv:2602.02416.
+- Santos-Grueiro (2026). Temporary Authority, Permanent Effects: Commit-Time Authorization for LLM Agents. arXiv:2607.10487.
+- Sehgal et al. (2026). Context Is a Pipeline, Not a Window: Information Attrition in LLM Agent Harnesses. arXiv:2610.36114.
+- Shah et al. (2026). What Do LLM Judges Actually Verify? Matched Controls and Record Gaps for Document Currency. arXiv:2611.01311.
+- Smyth et al. (2026). Quantifying Overclaiming Propensity in Frontier LLM Agents. arXiv:2609.20812.
+- Song (2026). Cross-Context Review: Improving LLM Output Quality by Separating Production and Review Sessions. arXiv:2603.12123.
+- Trukhina and Vashkelis (2026). Compress the Context, Keep the Commitments: A Formal Framework for Verifiable LLM Context Compression. arXiv:2605.17304.
+- Tsui (2025). Self-Correction Bench: Uncovering and Addressing the Self-Correction Blind Spot in Large Language Models. arXiv:2507.02778.
+- Tumpati et al. (2026). FinBalance: A Multi-Document Accounting Reconciliation Benchmark. arXiv:2606.15949.
+- Wang et al. (2026). Facts Without Rules: Boundary Metadata Collapse in Multi-Agent LLM Handoffs. arXiv:2608.29028.
+- Wang et al. (2026). Lost in Context Compaction: When LLM Systems Drop Side Constraints. arXiv:2608.11242.
+- Xu et al. (2026). Experience Rot: Experienced Agents Fail Where Novices Succeed. arXiv:2611.20922.
+- Xu et al. (2026). MasDrift: Benchmarking Authorization Preservation Across Multi-Agent Architectures. arXiv:2608.07556.
+- Xue et al. (2026). Correct Answers from Insufficient Histories: A Controlled Study of Agent Memory Evaluation. arXiv:2611.11840.
+- Yang et al. (2026). Agents' Overreliance on Unreliable Tools. arXiv:2609.05587.
+- Yu et al. (2026). Detecting Is Not Resolving: The Monitoring Control Gap in Retrieval Augmented LLMs. arXiv:2605.27157.
+- Yun et al. (2026). Correct Answers, Unsupported Findings: Evidence Binding in Forensic Reconstruction of LLM Agent Logs. arXiv:2610.09581.
+- Zerhoudi et al. (2026). The Compaction Cliff in Long-Running AI Agent Memory. arXiv:2608.22752.
+- Zhan et al. (2026). When Memory Becomes Authority: Benchmarking Authority Collapse at the Memory Consolidation Boundary. arXiv:2608.01679.
+- Zhang et al. (2026). Multi-Agent Memory Inconsistency: Where Factual Conflicts Disappear in LLM Agents. arXiv:2611.22245.
+- Zhang et al. (2026). Rethinking Verification in Agent Harnesses. arXiv:2610.34577.
+- Zhao et al. (2026). Auditable Claims about AI Agents. arXiv:2610.07459.
+- Zhou et al. (2026). LatticeMind: A Conflict-Aware Memory Primitive for Multi-Agent Systems. arXiv:2608.08236.
+- Zhu et al. (2026). Who Speaks, Who Authorizes, Who Acts? Understanding Trust Boundaries in Multi-Agent LLMs. arXiv:2610.24298.
+
+Not on arXiv, or found by title only:
+- Dubasi. The Chain Is Signed, the Handoff Is Prose. NeurIPS 2026 workshop.
+- Penrose. Can LLMs Do Accounting? (AccountingBench). Web page, 2025.
+- Rivest, R. L. Can We Eliminate Certificate Revocation Lists? Financial Cryptography 1998.
+- Zhou et al. Trust Cascade through Provenance Erasure. EMNLP 2026.
