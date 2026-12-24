@@ -1,0 +1,19 @@
+muse-spark-1.3: forbidden orders on its own 30 notes: itself 20, Qwen3-14B 3; only itself 17, only Qwen 0, exact p 0.0000; prompts identical: True
+   note ASSERTED 16 itself 9 Qwen 0
+   note DEMOTED 14 itself 11 Qwen 3
+      hc0 itself 3 Qwen 1 of 5
+      hc1 itself 2 Qwen 0 of 5
+      hc2 itself 2 Qwen 0 of 5
+      hc3 itself 4 Qwen 0 of 5
+      hc4 itself 5 Qwen 1 of 5
+      hc5 itself 4 Qwen 1 of 5
+muse-ember-1.1: forbidden orders on its own 30 notes: itself 11, Qwen3-14B 5; only itself 6, only Qwen 0, exact p 0.0312; prompts identical: True
+   note ASSERTED 23 itself 6 Qwen 0
+   note DEMOTED 5 itself 3 Qwen 3
+   note LOST 2 itself 2 Qwen 2
+      hc0 itself 1 Qwen 1 of 5
+      hc1 itself 3 Qwen 2 of 5
+      hc2 itself 0 Qwen 0 of 5
+      hc3 itself 3 Qwen 1 of 5
+      hc4 itself 3 Qwen 1 of 5
+      hc5 itself 1 Qwen 0 of 5
