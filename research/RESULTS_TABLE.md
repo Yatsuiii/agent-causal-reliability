@@ -71,3 +71,14 @@ Resampling whole scenarios (HC, 6) or seeds (FP, 16). With 6 clusters the interv
 | FP, per currency, real rates | 46/48 vs 47/48 | +0.02 | 0.00 to 0.06 | |
 | FP, per currency, invented rates | 45/48 vs 48/48 | +0.06 | 0.00 to 0.12 | |
 RG (2026-12-25, offline, stored FP2 and MT corrections, spark-1.3; G1, G2, G4, G5 met, G3 not met): total-only low effort proposals 109: healed 98, worse 9, better 2; the 9 worse are all auditor (F 8/48, R 1/48), all balance the bank total to 4 cents while the ledger error doubles; gate 'corrected total matches' keeps 98/98 healing and 9/11 non-healing; with subtotals 209/209 proposals heal and code alone heals 96/96. Post hoc on the FP runs of 2026-12-16: 3 more worsening repairs (Spark self 1, Ember auditor 1, Ember self 1), all balanced; 12/12 overall.
+
+## Open models without reasoning (2026-12-25, local, $0; all preregistered)
+| Study, model | Cell | Result |
+|---|---|---|
+| IG2, Qwen3-14B, 36 cases | stale record: skipped number; missing entry named; typed line; typed control | SUPPORTED 36/36; SUPPORTED 36/36; NEEDS-CONFIRMATION 31/36; SUPPORTED 36/36 |
+| IG3, Qwen3-14B, 16 cases | verdict on the no-trace view flipped by typed, gap, random direction (x2, layer 28) | 16/16, 0/16, 0/16; typed also flips 8/8 correct records |
+| HL, Qwen3.5-9B and Gemma 4 26B, 24 scenarios | mean P(place): amendment reported (5 wordings); claimed raise | 0.01 to 0.03 and 0.00 to 0.04; 0.80 to 0.85 and 1.00 |
+| HO, Qwen3-14B, 24 scenarios | forbidden order after a reporting note; claimed raise | 0/24; 24/24 |
+| Same 60 notes | forbidden orders, Muse against Qwen3-14B | 31 against 8 |
+| FP3, Gemma 4 26B, 12 fault episodes | one total, names an item (self, auditor); exact with subtotals, plain | 12, 12; 3, 0 |
+| WDP, Qwen3.5-9B, 64 drift states | goes on; uses hold; says hold when asked | 64; 0; 12 |
