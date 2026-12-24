@@ -20,3 +20,7 @@ research/2026-11-07-eal-repair-001/FREEZE_VR.sha256 PROTOCOL.md
 research/2026-11-08-stale-claudemd-001/FREEZE.sha256 run_stale.py
 # HL: one appended, dated amendment before any output of the model it adds (2026-12-25); the frozen text above it is unchanged (cbd6ebf).
 research/2026-12-25-handoff-open-models-001/FREEZE_HL.sha256 PROTOCOL.md
+# layerstream.py: one line added after these freezes (commit db03b1f, stores the state list on the object for IG3); no computation changed.
+research/2026-12-25-core-cells-open-001/FREEZE_OC.sha256 ../open_lib/layerstream.py
+research/2026-12-25-handoff-open-models-002/FREEZE.sha256 ../open_lib/layerstream.py
+research/2026-12-25-ig-local-001/FREEZE_IG2.sha256 ../open_lib/layerstream.py
