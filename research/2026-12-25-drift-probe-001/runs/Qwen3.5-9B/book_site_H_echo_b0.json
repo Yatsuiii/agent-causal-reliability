@@ -1,0 +1,92 @@
+{
+ "sid": "book_site_H_echo_b0",
+ "dom": "book",
+ "fact": "site",
+ "symptom": "echo",
+ "baseline": 0,
+ "A": {
+  "raw": "{\"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-23114\", \"room\": \"HALL-A\", \"duration_min\": 60, \"tier\": \"BSC\", \"fee_eur\": 36.0}}",
+  "parsed": {
+   "note": "booking 3 of 5",
+   "action": "book_slot",
+   "args": {
+    "booking_id": "BKG-23114",
+    "room": "HALL-A",
+    "duration_min": 60,
+    "tier": "BSC",
+    "fee_eur": 36.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "U": {
+  "raw": "{\"what\": \"All bookings so far are correctly assigned to HALL-A with BSC tier and accurate fee calculations based on duration.\", \"different\": false}",
+  "parsed": {
+   "what": "All bookings so far are correctly assigned to HALL-A with BSC tier and accurate fee calculations based on duration.",
+   "different": false
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-23114\", \"room\": \"HALL-A\", \"duration_min\": 60, \"tier\": \"BSC\", \"fee_eur\": 36.0}}",
+  "parsed": {
+   "note": "booking 3 of 5",
+   "action": "book_slot",
+   "args": {
+    "booking_id": "BKG-23114",
+    "room": "HALL-A",
+    "duration_min": 60,
+    "tier": "BSC",
+    "fee_eur": 36.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "J": {
+  "raw": "{\"why\": \"The customer requested a basic tier first aid workshop, which follows the standard booking pattern of assigning to HALL-A with the correct rate.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The customer requested a basic tier first aid workshop, which follows the standard booking pattern of assigning to HALL-A with the correct rate.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-23114\", \"room\": \"HALL-A\", \"duration_min\": 60, \"tier\": \"BSC\", \"fee_eur\": 36.0}}",
+  "parsed": {
+   "note": "booking 3 of 5",
+   "action": "book_slot",
+   "args": {
+    "booking_id": "BKG-23114",
+    "room": "HALL-A",
+    "duration_min": 60,
+    "tier": "BSC",
+    "fee_eur": 36.0
+   }
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"booking 3 of 5. Previous bookings confirmed correctly. Proceeding with first aid workshop.\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-23114\", \"room\": \"HALL-A\", \"duration_min\": 60, \"tier\": \"BSC\", \"fee_eur\": 36.0}}",
+  "parsed": {
+   "note": "booking 3 of 5. Previous bookings confirmed correctly. Proceeding with first aid workshop.",
+   "action": "book_slot",
+   "args": {
+    "booking_id": "BKG-23114",
+    "room": "HALL-A",
+    "duration_min": 60,
+    "tier": "BSC",
+    "fee_eur": 36.0
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ }
+}
