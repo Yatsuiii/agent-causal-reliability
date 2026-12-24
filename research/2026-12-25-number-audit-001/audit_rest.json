@@ -271,6 +271,32 @@
     3
    ],
    "ok": true
+  },
+  {
+   "name": "instruction files, code withheld: NEEDS-CONFIRMATION, lines",
+   "got": [
+    318,
+    318
+   ],
+   "stated": [
+    318,
+    318
+   ],
+   "ok": true
+  },
+  {
+   "name": "instruction files, code visible: SUPPORTED, UNSUPPORTED, NEEDS-CONFIRMATION",
+   "got": [
+    131,
+    184,
+    3
+   ],
+   "stated": [
+    131,
+    184,
+    3
+   ],
+   "ok": true
   }
  ],
  "model errors by view": {

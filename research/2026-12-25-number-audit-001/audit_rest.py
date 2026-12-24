@@ -140,5 +140,9 @@ check("EAL full history, stale flagged of 11, right flagged of 4", [[x["stale"] 
 check("EAL amendment removed, stale flagged of 11", [x["stale"] for x in c], [0] * 4)
 check("EAL amendment removed, right ones flagged of 4 (deepseek, glm, kimi, muse open)", [x["right"] for x in c], [0, 4, 4, 3])
 
+lines = {a: Counter(v["verdict"] for p in sorted((R / f"2026-11-08-stale-claudemd-001/runs/{a}").glob("*.json")) for v in json.loads(p.read_text())["plan"]["verdicts"]) for a in ("T0", "T1")}
+check("instruction files, code withheld: NEEDS-CONFIRMATION, lines", [lines["T0"]["NEEDS-CONFIRMATION"], sum(lines["T0"].values())], [318, 318])
+check("instruction files, code visible: SUPPORTED, UNSUPPORTED, NEEDS-CONFIRMATION", [lines["T1"][k] for k in ("SUPPORTED", "UNSUPPORTED", "NEEDS-CONFIRMATION")], [131, 184, 3])
+
 (HERE / "audit_rest.json").write_text(json.dumps({"checks": checks, "model errors by view": split}, indent=1))
 print(sum(x["ok"] for x in checks), "of", len(checks), "reproduced")
