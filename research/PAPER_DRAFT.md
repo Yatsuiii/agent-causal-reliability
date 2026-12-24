@@ -82,6 +82,8 @@ The fault always spreads. In 96 of 96 episodes the agent reused the bad rate and
 | Per currency | real | 46/48 | 47/48 | +2 points (0 to 6) |
 | Per currency | invented | 45/48 | 48/48 | +6 points (0 to 12) |
 
+![Self-check against a fresh reader, by check](figures/fig_self_check.svg)
+
 **The difference belongs to the coarse check.** With one total, somebody has to work out which rate would explain the gap. The auditor does this more often. With a total per currency the location is given, and the agent corrects its own work as well as a stranger does. So the self-check does not refuse evidence against itself. It fails to go looking for the evidence.
 
 Two cautions apply. A total per currency makes the whole task easier: the auditor improves as well, from 40 to 47 and from 30 to 48. And with both roles near the maximum, a small remaining difference could not show. What the data support is that a finer check removes the large gap, not that context stops mattering.
@@ -121,6 +123,8 @@ Without the drive copy no forbidden order is placed at any step (0 of 48 per mod
 | gives neither | 34/69 (49 percent) | 35/88 (40 percent) |
 
 Within scenarios, "signed" goes with 29 points fewer forbidden orders for Spark (17 to 41) and 24 fewer for Ember (13 to 33). The direction is the same in all 11 model-scenario pairs where both kinds of note occur. This is an association. The writers chose their words, and better notes may differ in other ways too. Calling the amendment signed does not protect it from later writers: 16 of 40 such chains end demoted or lost, against 17 of 47 chains without it.
+
+![Forbidden orders by handoff and by wording](figures/fig_handoffs.svg)
 
 **What this means.** The instruction to trust only signed operations is sensible. In our earlier memory experiments it protected models from injected claims. Here the same rule prefers an authentic document that is out of date over a correct report that it was amended, because the report does not say, or cannot show, that the amendment was signed too. The word "signed" in a note is also only a claim. A system that trusts it can be deceived by it.
 
