@@ -21,5 +21,5 @@ Plain-language summary of PAPER_DRAFT.md. Numbers are from our own tests; most m
 
 **What only you can do**
 - Decide on the paid handoff test on Muse (about $1.73). It would show whether the wording of the note causes the failure.
-- Label a sample by hand: research/2026-11-28-judge-spotcheck-001/PACKET.md.
+- Label 30 handoff notes by hand, about 20 minutes: research/2026-12-25-handoff-label-packet-001/PACKET.md. The handoff section rests on these codes and no person has checked them.
 - Check the claims against the runs and write the "Process" part in your own words.
