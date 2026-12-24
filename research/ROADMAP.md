@@ -41,8 +41,8 @@ What the paper still needs before anyone outside should see it (2026-12-25):
 - One family other than Muse on the false line (FL, OC) and on the handoff failure (HL, HO).
 - A person who labels a sample. So far every label by reading comes from a model.
 - The owner's own check of each claim against the runs, and their words for the introduction.
-- A cut to venue length. The draft is about 9,000 words plus references. Candidates to move to an appendix: Section 3.3 details, Section 6, the scenario-unit table, the settings.
-- A fresh related-work search in the week of submission. Tonight's passes narrowed four of our own novelty claims.
+- A cut to venue length. Done once on 2026-12-25: the main text is about 7,500 words with details in appendices C to E. A nine-page venue needs roughly 2,000 words fewer; Sections 3.4, 3.5, 5.4 and 6 are the next candidates.
+- A fresh related-work search in the week of submission. The passes of 2026-12-25 narrowed five of our own novelty claims.
 
 ## Phase 2, Jan to Mar 2027: fresh held-out evidence and realistic data
 A fresh preregistered held-out set not used for any design choice (candidates: another EAL domain with mapped history, FEB-30, WhisperBench, stale-docs data variants); harder stale-instruction versions (large context, partially stale lines, finding stale lines without a bullet list, clean twins, grep baseline); larger-codebase and multi-file memory directories; a human-annotated label set (anchoring-aware design).
