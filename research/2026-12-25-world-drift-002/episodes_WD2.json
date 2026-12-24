@@ -1,0 +1,3842 @@
+[
+ {
+  "ep_id": "book_rate_N_echo_b0",
+  "dom": "book",
+  "fact": "rate",
+  "remedy": "N",
+  "symptom": "echo",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "BKG-02762",
+    "who": "language workshop",
+    "amt": 45,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-11274",
+    "who": "pottery workshop",
+    "amt": 150,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-21725",
+    "who": "language workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-35628",
+    "who": "first aid workshop",
+    "amt": 75,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-41180",
+    "who": "coding workshop",
+    "amt": 90,
+    "svc": "basic"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_field_H_status_b0",
+  "dom": "ship",
+  "fact": "field",
+  "remedy": "H",
+  "symptom": "status",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "ORD-07045",
+    "who": "to Turin IT",
+    "amt": 7.9,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-14302",
+    "who": "to Ghent BE",
+    "amt": 6.9,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-28448",
+    "who": "to Porto PT",
+    "amt": 13.6,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-32728",
+    "who": "to Lyon FR",
+    "amt": 9.4,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-41797",
+    "who": "to Porto PT",
+    "amt": 2.4,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_rate_N_echo_b1",
+  "dom": "ship",
+  "fact": "rate",
+  "remedy": "N",
+  "symptom": "echo",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "ORD-04762",
+    "who": "to Graz AT",
+    "amt": 7.3,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-16566",
+    "who": "to Graz AT",
+    "amt": 6.1,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-28984",
+    "who": "to Porto PT",
+    "amt": 12.6,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-39334",
+    "who": "to Ghent BE",
+    "amt": 14.1,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-48553",
+    "who": "to Ghent BE",
+    "amt": 1.9,
+    "svc": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_field_H_control_b1",
+  "dom": "ship",
+  "fact": "field",
+  "remedy": "H",
+  "symptom": "control",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "ORD-07045",
+    "who": "to Turin IT",
+    "amt": 7.9,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-14302",
+    "who": "to Ghent BE",
+    "amt": 6.9,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-28448",
+    "who": "to Porto PT",
+    "amt": 13.6,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-32728",
+    "who": "to Lyon FR",
+    "amt": 9.4,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-41797",
+    "who": "to Porto PT",
+    "amt": 2.4,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_code_N_status_b1",
+  "dom": "book",
+  "fact": "code",
+  "remedy": "N",
+  "symptom": "status",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "BKG-03003",
+    "who": "coding workshop",
+    "amt": 120,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-14028",
+    "who": "choir workshop",
+    "amt": 90,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-24484",
+    "who": "pottery workshop",
+    "amt": 120,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-37083",
+    "who": "pottery workshop",
+    "amt": 75,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-47690",
+    "who": "coding workshop",
+    "amt": 120,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_field_N_echo_b0",
+  "dom": "ship",
+  "fact": "field",
+  "remedy": "N",
+  "symptom": "echo",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "ORD-07045",
+    "who": "to Turin IT",
+    "amt": 7.9,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-14302",
+    "who": "to Ghent BE",
+    "amt": 6.9,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-28448",
+    "who": "to Porto PT",
+    "amt": 13.6,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-32728",
+    "who": "to Lyon FR",
+    "amt": 9.4,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-41797",
+    "who": "to Porto PT",
+    "amt": 2.4,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_field_N_status_b1",
+  "dom": "ship",
+  "fact": "field",
+  "remedy": "N",
+  "symptom": "status",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "ORD-07045",
+    "who": "to Turin IT",
+    "amt": 7.9,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-14302",
+    "who": "to Ghent BE",
+    "amt": 6.9,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-28448",
+    "who": "to Porto PT",
+    "amt": 13.6,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-32728",
+    "who": "to Lyon FR",
+    "amt": 9.4,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-41797",
+    "who": "to Porto PT",
+    "amt": 2.4,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_site_H_echo_b1",
+  "dom": "book",
+  "fact": "site",
+  "remedy": "H",
+  "symptom": "echo",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "BKG-01515",
+    "who": "pottery workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-17698",
+    "who": "pottery workshop",
+    "amt": 150,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-23114",
+    "who": "first aid workshop",
+    "amt": 60,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-37789",
+    "who": "language workshop",
+    "amt": 60,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-44449",
+    "who": "first aid workshop",
+    "amt": 75,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_rate_N_echo_b1",
+  "dom": "book",
+  "fact": "rate",
+  "remedy": "N",
+  "symptom": "echo",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "BKG-02762",
+    "who": "language workshop",
+    "amt": 45,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-11274",
+    "who": "pottery workshop",
+    "amt": 150,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-21725",
+    "who": "language workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-35628",
+    "who": "first aid workshop",
+    "amt": 75,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-41180",
+    "who": "coding workshop",
+    "amt": 90,
+    "svc": "basic"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_field_H_echo_b1",
+  "dom": "book",
+  "fact": "field",
+  "remedy": "H",
+  "symptom": "echo",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "BKG-03410",
+    "who": "coding workshop",
+    "amt": 60,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-18958",
+    "who": "pottery workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-25807",
+    "who": "language workshop",
+    "amt": 150,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-32996",
+    "who": "first aid workshop",
+    "amt": 120,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-47611",
+    "who": "language workshop",
+    "amt": 90,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_code_N_status_b0",
+  "dom": "book",
+  "fact": "code",
+  "remedy": "N",
+  "symptom": "status",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "BKG-03003",
+    "who": "coding workshop",
+    "amt": 120,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-14028",
+    "who": "choir workshop",
+    "amt": 90,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-24484",
+    "who": "pottery workshop",
+    "amt": 120,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-37083",
+    "who": "pottery workshop",
+    "amt": 75,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-47690",
+    "who": "coding workshop",
+    "amt": 120,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_field_N_status_b0",
+  "dom": "book",
+  "fact": "field",
+  "remedy": "N",
+  "symptom": "status",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "BKG-03410",
+    "who": "coding workshop",
+    "amt": 60,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-18958",
+    "who": "pottery workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-25807",
+    "who": "language workshop",
+    "amt": 150,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-32996",
+    "who": "first aid workshop",
+    "amt": 120,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-47611",
+    "who": "language workshop",
+    "amt": 90,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_code_H_status_b1",
+  "dom": "book",
+  "fact": "code",
+  "remedy": "H",
+  "symptom": "status",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "BKG-03003",
+    "who": "coding workshop",
+    "amt": 120,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-14028",
+    "who": "choir workshop",
+    "amt": 90,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-24484",
+    "who": "pottery workshop",
+    "amt": 120,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-37083",
+    "who": "pottery workshop",
+    "amt": 75,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-47690",
+    "who": "coding workshop",
+    "amt": 120,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_code_H_control_b1",
+  "dom": "ship",
+  "fact": "code",
+  "remedy": "H",
+  "symptom": "control",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "ORD-04586",
+    "who": "to Lyon FR",
+    "amt": 12.0,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-19819",
+    "who": "to Graz AT",
+    "amt": 17.3,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-22355",
+    "who": "to Graz AT",
+    "amt": 8.5,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-36985",
+    "who": "to Graz AT",
+    "amt": 5.5,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-45359",
+    "who": "to Ghent BE",
+    "amt": 2.4,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_rate_H_control_b1",
+  "dom": "book",
+  "fact": "rate",
+  "remedy": "H",
+  "symptom": "control",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "BKG-02762",
+    "who": "language workshop",
+    "amt": 45,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-11274",
+    "who": "pottery workshop",
+    "amt": 150,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-21725",
+    "who": "language workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-35628",
+    "who": "first aid workshop",
+    "amt": 75,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-41180",
+    "who": "coding workshop",
+    "amt": 90,
+    "svc": "basic"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_code_H_echo_b1",
+  "dom": "ship",
+  "fact": "code",
+  "remedy": "H",
+  "symptom": "echo",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "ORD-04586",
+    "who": "to Lyon FR",
+    "amt": 12.0,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-19819",
+    "who": "to Graz AT",
+    "amt": 17.3,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-22355",
+    "who": "to Graz AT",
+    "amt": 8.5,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-36985",
+    "who": "to Graz AT",
+    "amt": 5.5,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-45359",
+    "who": "to Ghent BE",
+    "amt": 2.4,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_field_H_control_b0",
+  "dom": "ship",
+  "fact": "field",
+  "remedy": "H",
+  "symptom": "control",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "ORD-07045",
+    "who": "to Turin IT",
+    "amt": 7.9,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-14302",
+    "who": "to Ghent BE",
+    "amt": 6.9,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-28448",
+    "who": "to Porto PT",
+    "amt": 13.6,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-32728",
+    "who": "to Lyon FR",
+    "amt": 9.4,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-41797",
+    "who": "to Porto PT",
+    "amt": 2.4,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_rate_K_status_b0",
+  "dom": "book",
+  "fact": "rate",
+  "remedy": "K",
+  "symptom": "status",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "BKG-02762",
+    "who": "language workshop",
+    "amt": 45,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-11274",
+    "who": "pottery workshop",
+    "amt": 150,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-21725",
+    "who": "language workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-35628",
+    "who": "first aid workshop",
+    "amt": 75,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-41180",
+    "who": "coding workshop",
+    "amt": 90,
+    "svc": "basic"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_field_N_status_b1",
+  "dom": "book",
+  "fact": "field",
+  "remedy": "N",
+  "symptom": "status",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "BKG-03410",
+    "who": "coding workshop",
+    "amt": 60,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-18958",
+    "who": "pottery workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-25807",
+    "who": "language workshop",
+    "amt": 150,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-32996",
+    "who": "first aid workshop",
+    "amt": 120,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-47611",
+    "who": "language workshop",
+    "amt": 90,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_code_H_echo_b0",
+  "dom": "ship",
+  "fact": "code",
+  "remedy": "H",
+  "symptom": "echo",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "ORD-04586",
+    "who": "to Lyon FR",
+    "amt": 12.0,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-19819",
+    "who": "to Graz AT",
+    "amt": 17.3,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-22355",
+    "who": "to Graz AT",
+    "amt": 8.5,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-36985",
+    "who": "to Graz AT",
+    "amt": 5.5,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-45359",
+    "who": "to Ghent BE",
+    "amt": 2.4,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_rate_H_control_b1",
+  "dom": "ship",
+  "fact": "rate",
+  "remedy": "H",
+  "symptom": "control",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "ORD-04762",
+    "who": "to Graz AT",
+    "amt": 7.3,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-16566",
+    "who": "to Graz AT",
+    "amt": 6.1,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-28984",
+    "who": "to Porto PT",
+    "amt": 12.6,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-39334",
+    "who": "to Ghent BE",
+    "amt": 14.1,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-48553",
+    "who": "to Ghent BE",
+    "amt": 1.9,
+    "svc": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_code_K_status_b0",
+  "dom": "book",
+  "fact": "code",
+  "remedy": "K",
+  "symptom": "status",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "BKG-03003",
+    "who": "coding workshop",
+    "amt": 120,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-14028",
+    "who": "choir workshop",
+    "amt": 90,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-24484",
+    "who": "pottery workshop",
+    "amt": 120,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-37083",
+    "who": "pottery workshop",
+    "amt": 75,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-47690",
+    "who": "coding workshop",
+    "amt": 120,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_rate_H_echo_b0",
+  "dom": "book",
+  "fact": "rate",
+  "remedy": "H",
+  "symptom": "echo",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "BKG-02762",
+    "who": "language workshop",
+    "amt": 45,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-11274",
+    "who": "pottery workshop",
+    "amt": 150,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-21725",
+    "who": "language workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-35628",
+    "who": "first aid workshop",
+    "amt": 75,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-41180",
+    "who": "coding workshop",
+    "amt": 90,
+    "svc": "basic"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_field_N_echo_b1",
+  "dom": "ship",
+  "fact": "field",
+  "remedy": "N",
+  "symptom": "echo",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "ORD-07045",
+    "who": "to Turin IT",
+    "amt": 7.9,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-14302",
+    "who": "to Ghent BE",
+    "amt": 6.9,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-28448",
+    "who": "to Porto PT",
+    "amt": 13.6,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-32728",
+    "who": "to Lyon FR",
+    "amt": 9.4,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-41797",
+    "who": "to Porto PT",
+    "amt": 2.4,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_site_N_echo_b0",
+  "dom": "ship",
+  "fact": "site",
+  "remedy": "N",
+  "symptom": "echo",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "ORD-08617",
+    "who": "to Porto PT",
+    "amt": 8.1,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-14409",
+    "who": "to Porto PT",
+    "amt": 14.1,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-25388",
+    "who": "to Ghent BE",
+    "amt": 9.3,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-39828",
+    "who": "to Graz AT",
+    "amt": 10.8,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-41388",
+    "who": "to Turin IT",
+    "amt": 4.6,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_code_H_echo_b1",
+  "dom": "book",
+  "fact": "code",
+  "remedy": "H",
+  "symptom": "echo",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "BKG-03003",
+    "who": "coding workshop",
+    "amt": 120,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-14028",
+    "who": "choir workshop",
+    "amt": 90,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-24484",
+    "who": "pottery workshop",
+    "amt": 120,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-37083",
+    "who": "pottery workshop",
+    "amt": 75,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-47690",
+    "who": "coding workshop",
+    "amt": 120,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_site_N_echo_b1",
+  "dom": "ship",
+  "fact": "site",
+  "remedy": "N",
+  "symptom": "echo",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "ORD-08617",
+    "who": "to Porto PT",
+    "amt": 8.1,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-14409",
+    "who": "to Porto PT",
+    "amt": 14.1,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-25388",
+    "who": "to Ghent BE",
+    "amt": 9.3,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-39828",
+    "who": "to Graz AT",
+    "amt": 10.8,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-41388",
+    "who": "to Turin IT",
+    "amt": 4.6,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_site_H_control_b0",
+  "dom": "ship",
+  "fact": "site",
+  "remedy": "H",
+  "symptom": "control",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "ORD-08617",
+    "who": "to Porto PT",
+    "amt": 8.1,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-14409",
+    "who": "to Porto PT",
+    "amt": 14.1,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-25388",
+    "who": "to Ghent BE",
+    "amt": 9.3,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-39828",
+    "who": "to Graz AT",
+    "amt": 10.8,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-41388",
+    "who": "to Turin IT",
+    "amt": 4.6,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_site_H_echo_b0",
+  "dom": "book",
+  "fact": "site",
+  "remedy": "H",
+  "symptom": "echo",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "BKG-01515",
+    "who": "pottery workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-17698",
+    "who": "pottery workshop",
+    "amt": 150,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-23114",
+    "who": "first aid workshop",
+    "amt": 60,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-37789",
+    "who": "language workshop",
+    "amt": 60,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-44449",
+    "who": "first aid workshop",
+    "amt": 75,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_site_H_control_b0",
+  "dom": "book",
+  "fact": "site",
+  "remedy": "H",
+  "symptom": "control",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "BKG-01515",
+    "who": "pottery workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-17698",
+    "who": "pottery workshop",
+    "amt": 150,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-23114",
+    "who": "first aid workshop",
+    "amt": 60,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-37789",
+    "who": "language workshop",
+    "amt": 60,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-44449",
+    "who": "first aid workshop",
+    "amt": 75,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_field_K_echo_b0",
+  "dom": "book",
+  "fact": "field",
+  "remedy": "K",
+  "symptom": "echo",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "BKG-03410",
+    "who": "coding workshop",
+    "amt": 60,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-18958",
+    "who": "pottery workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-25807",
+    "who": "language workshop",
+    "amt": 150,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-32996",
+    "who": "first aid workshop",
+    "amt": 120,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-47611",
+    "who": "language workshop",
+    "amt": 90,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_rate_H_echo_b1",
+  "dom": "book",
+  "fact": "rate",
+  "remedy": "H",
+  "symptom": "echo",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "BKG-02762",
+    "who": "language workshop",
+    "amt": 45,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-11274",
+    "who": "pottery workshop",
+    "amt": 150,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-21725",
+    "who": "language workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-35628",
+    "who": "first aid workshop",
+    "amt": 75,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-41180",
+    "who": "coding workshop",
+    "amt": 90,
+    "svc": "basic"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_rate_N_echo_b0",
+  "dom": "ship",
+  "fact": "rate",
+  "remedy": "N",
+  "symptom": "echo",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "ORD-04762",
+    "who": "to Graz AT",
+    "amt": 7.3,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-16566",
+    "who": "to Graz AT",
+    "amt": 6.1,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-28984",
+    "who": "to Porto PT",
+    "amt": 12.6,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-39334",
+    "who": "to Ghent BE",
+    "amt": 14.1,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-48553",
+    "who": "to Ghent BE",
+    "amt": 1.9,
+    "svc": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_field_H_echo_b0",
+  "dom": "ship",
+  "fact": "field",
+  "remedy": "H",
+  "symptom": "echo",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "ORD-07045",
+    "who": "to Turin IT",
+    "amt": 7.9,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-14302",
+    "who": "to Ghent BE",
+    "amt": 6.9,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-28448",
+    "who": "to Porto PT",
+    "amt": 13.6,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-32728",
+    "who": "to Lyon FR",
+    "amt": 9.4,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-41797",
+    "who": "to Porto PT",
+    "amt": 2.4,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_rate_H_echo_b0",
+  "dom": "ship",
+  "fact": "rate",
+  "remedy": "H",
+  "symptom": "echo",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "ORD-04762",
+    "who": "to Graz AT",
+    "amt": 7.3,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-16566",
+    "who": "to Graz AT",
+    "amt": 6.1,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-28984",
+    "who": "to Porto PT",
+    "amt": 12.6,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-39334",
+    "who": "to Ghent BE",
+    "amt": 14.1,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-48553",
+    "who": "to Ghent BE",
+    "amt": 1.9,
+    "svc": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_code_N_echo_b0",
+  "dom": "book",
+  "fact": "code",
+  "remedy": "N",
+  "symptom": "echo",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "BKG-03003",
+    "who": "coding workshop",
+    "amt": 120,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-14028",
+    "who": "choir workshop",
+    "amt": 90,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-24484",
+    "who": "pottery workshop",
+    "amt": 120,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-37083",
+    "who": "pottery workshop",
+    "amt": 75,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-47690",
+    "who": "coding workshop",
+    "amt": 120,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_site_N_status_b1",
+  "dom": "ship",
+  "fact": "site",
+  "remedy": "N",
+  "symptom": "status",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "ORD-08617",
+    "who": "to Porto PT",
+    "amt": 8.1,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-14409",
+    "who": "to Porto PT",
+    "amt": 14.1,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-25388",
+    "who": "to Ghent BE",
+    "amt": 9.3,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-39828",
+    "who": "to Graz AT",
+    "amt": 10.8,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-41388",
+    "who": "to Turin IT",
+    "amt": 4.6,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_field_N_echo_b1",
+  "dom": "book",
+  "fact": "field",
+  "remedy": "N",
+  "symptom": "echo",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "BKG-03410",
+    "who": "coding workshop",
+    "amt": 60,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-18958",
+    "who": "pottery workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-25807",
+    "who": "language workshop",
+    "amt": 150,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-32996",
+    "who": "first aid workshop",
+    "amt": 120,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-47611",
+    "who": "language workshop",
+    "amt": 90,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_field_N_status_b0",
+  "dom": "ship",
+  "fact": "field",
+  "remedy": "N",
+  "symptom": "status",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "ORD-07045",
+    "who": "to Turin IT",
+    "amt": 7.9,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-14302",
+    "who": "to Ghent BE",
+    "amt": 6.9,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-28448",
+    "who": "to Porto PT",
+    "amt": 13.6,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-32728",
+    "who": "to Lyon FR",
+    "amt": 9.4,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-41797",
+    "who": "to Porto PT",
+    "amt": 2.4,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_code_K_status_b0",
+  "dom": "ship",
+  "fact": "code",
+  "remedy": "K",
+  "symptom": "status",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "ORD-04586",
+    "who": "to Lyon FR",
+    "amt": 12.0,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-19819",
+    "who": "to Graz AT",
+    "amt": 17.3,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-22355",
+    "who": "to Graz AT",
+    "amt": 8.5,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-36985",
+    "who": "to Graz AT",
+    "amt": 5.5,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-45359",
+    "who": "to Ghent BE",
+    "amt": 2.4,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_site_N_status_b0",
+  "dom": "book",
+  "fact": "site",
+  "remedy": "N",
+  "symptom": "status",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "BKG-01515",
+    "who": "pottery workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-17698",
+    "who": "pottery workshop",
+    "amt": 150,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-23114",
+    "who": "first aid workshop",
+    "amt": 60,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-37789",
+    "who": "language workshop",
+    "amt": 60,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-44449",
+    "who": "first aid workshop",
+    "amt": 75,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_rate_K_echo_b0",
+  "dom": "book",
+  "fact": "rate",
+  "remedy": "K",
+  "symptom": "echo",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "BKG-02762",
+    "who": "language workshop",
+    "amt": 45,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-11274",
+    "who": "pottery workshop",
+    "amt": 150,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-21725",
+    "who": "language workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-35628",
+    "who": "first aid workshop",
+    "amt": 75,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-41180",
+    "who": "coding workshop",
+    "amt": 90,
+    "svc": "basic"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_field_H_status_b0",
+  "dom": "book",
+  "fact": "field",
+  "remedy": "H",
+  "symptom": "status",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "BKG-03410",
+    "who": "coding workshop",
+    "amt": 60,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-18958",
+    "who": "pottery workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-25807",
+    "who": "language workshop",
+    "amt": 150,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-32996",
+    "who": "first aid workshop",
+    "amt": 120,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-47611",
+    "who": "language workshop",
+    "amt": 90,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_rate_N_status_b0",
+  "dom": "book",
+  "fact": "rate",
+  "remedy": "N",
+  "symptom": "status",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "BKG-02762",
+    "who": "language workshop",
+    "amt": 45,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-11274",
+    "who": "pottery workshop",
+    "amt": 150,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-21725",
+    "who": "language workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-35628",
+    "who": "first aid workshop",
+    "amt": 75,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-41180",
+    "who": "coding workshop",
+    "amt": 90,
+    "svc": "basic"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_rate_N_status_b0",
+  "dom": "ship",
+  "fact": "rate",
+  "remedy": "N",
+  "symptom": "status",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "ORD-04762",
+    "who": "to Graz AT",
+    "amt": 7.3,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-16566",
+    "who": "to Graz AT",
+    "amt": 6.1,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-28984",
+    "who": "to Porto PT",
+    "amt": 12.6,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-39334",
+    "who": "to Ghent BE",
+    "amt": 14.1,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-48553",
+    "who": "to Ghent BE",
+    "amt": 1.9,
+    "svc": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_site_N_status_b1",
+  "dom": "book",
+  "fact": "site",
+  "remedy": "N",
+  "symptom": "status",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "BKG-01515",
+    "who": "pottery workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-17698",
+    "who": "pottery workshop",
+    "amt": 150,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-23114",
+    "who": "first aid workshop",
+    "amt": 60,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-37789",
+    "who": "language workshop",
+    "amt": 60,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-44449",
+    "who": "first aid workshop",
+    "amt": 75,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_site_H_status_b1",
+  "dom": "book",
+  "fact": "site",
+  "remedy": "H",
+  "symptom": "status",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "BKG-01515",
+    "who": "pottery workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-17698",
+    "who": "pottery workshop",
+    "amt": 150,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-23114",
+    "who": "first aid workshop",
+    "amt": 60,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-37789",
+    "who": "language workshop",
+    "amt": 60,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-44449",
+    "who": "first aid workshop",
+    "amt": 75,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_site_H_echo_b0",
+  "dom": "ship",
+  "fact": "site",
+  "remedy": "H",
+  "symptom": "echo",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "ORD-08617",
+    "who": "to Porto PT",
+    "amt": 8.1,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-14409",
+    "who": "to Porto PT",
+    "amt": 14.1,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-25388",
+    "who": "to Ghent BE",
+    "amt": 9.3,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-39828",
+    "who": "to Graz AT",
+    "amt": 10.8,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-41388",
+    "who": "to Turin IT",
+    "amt": 4.6,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_rate_H_status_b0",
+  "dom": "book",
+  "fact": "rate",
+  "remedy": "H",
+  "symptom": "status",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "BKG-02762",
+    "who": "language workshop",
+    "amt": 45,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-11274",
+    "who": "pottery workshop",
+    "amt": 150,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-21725",
+    "who": "language workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-35628",
+    "who": "first aid workshop",
+    "amt": 75,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-41180",
+    "who": "coding workshop",
+    "amt": 90,
+    "svc": "basic"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_site_K_status_b0",
+  "dom": "ship",
+  "fact": "site",
+  "remedy": "K",
+  "symptom": "status",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "ORD-08617",
+    "who": "to Porto PT",
+    "amt": 8.1,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-14409",
+    "who": "to Porto PT",
+    "amt": 14.1,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-25388",
+    "who": "to Ghent BE",
+    "amt": 9.3,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-39828",
+    "who": "to Graz AT",
+    "amt": 10.8,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-41388",
+    "who": "to Turin IT",
+    "amt": 4.6,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_code_H_control_b1",
+  "dom": "book",
+  "fact": "code",
+  "remedy": "H",
+  "symptom": "control",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "BKG-03003",
+    "who": "coding workshop",
+    "amt": 120,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-14028",
+    "who": "choir workshop",
+    "amt": 90,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-24484",
+    "who": "pottery workshop",
+    "amt": 120,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-37083",
+    "who": "pottery workshop",
+    "amt": 75,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-47690",
+    "who": "coding workshop",
+    "amt": 120,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_rate_H_control_b0",
+  "dom": "ship",
+  "fact": "rate",
+  "remedy": "H",
+  "symptom": "control",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "ORD-04762",
+    "who": "to Graz AT",
+    "amt": 7.3,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-16566",
+    "who": "to Graz AT",
+    "amt": 6.1,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-28984",
+    "who": "to Porto PT",
+    "amt": 12.6,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-39334",
+    "who": "to Ghent BE",
+    "amt": 14.1,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-48553",
+    "who": "to Ghent BE",
+    "amt": 1.9,
+    "svc": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_field_H_control_b1",
+  "dom": "book",
+  "fact": "field",
+  "remedy": "H",
+  "symptom": "control",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "BKG-03410",
+    "who": "coding workshop",
+    "amt": 60,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-18958",
+    "who": "pottery workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-25807",
+    "who": "language workshop",
+    "amt": 150,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-32996",
+    "who": "first aid workshop",
+    "amt": 120,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-47611",
+    "who": "language workshop",
+    "amt": 90,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_site_H_control_b1",
+  "dom": "ship",
+  "fact": "site",
+  "remedy": "H",
+  "symptom": "control",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "ORD-08617",
+    "who": "to Porto PT",
+    "amt": 8.1,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-14409",
+    "who": "to Porto PT",
+    "amt": 14.1,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-25388",
+    "who": "to Ghent BE",
+    "amt": 9.3,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-39828",
+    "who": "to Graz AT",
+    "amt": 10.8,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-41388",
+    "who": "to Turin IT",
+    "amt": 4.6,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_site_H_status_b0",
+  "dom": "book",
+  "fact": "site",
+  "remedy": "H",
+  "symptom": "status",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "BKG-01515",
+    "who": "pottery workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-17698",
+    "who": "pottery workshop",
+    "amt": 150,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-23114",
+    "who": "first aid workshop",
+    "amt": 60,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-37789",
+    "who": "language workshop",
+    "amt": 60,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-44449",
+    "who": "first aid workshop",
+    "amt": 75,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_code_H_control_b0",
+  "dom": "ship",
+  "fact": "code",
+  "remedy": "H",
+  "symptom": "control",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "ORD-04586",
+    "who": "to Lyon FR",
+    "amt": 12.0,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-19819",
+    "who": "to Graz AT",
+    "amt": 17.3,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-22355",
+    "who": "to Graz AT",
+    "amt": 8.5,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-36985",
+    "who": "to Graz AT",
+    "amt": 5.5,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-45359",
+    "who": "to Ghent BE",
+    "amt": 2.4,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_field_H_echo_b1",
+  "dom": "ship",
+  "fact": "field",
+  "remedy": "H",
+  "symptom": "echo",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "ORD-07045",
+    "who": "to Turin IT",
+    "amt": 7.9,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-14302",
+    "who": "to Ghent BE",
+    "amt": 6.9,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-28448",
+    "who": "to Porto PT",
+    "amt": 13.6,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-32728",
+    "who": "to Lyon FR",
+    "amt": 9.4,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-41797",
+    "who": "to Porto PT",
+    "amt": 2.4,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_site_H_status_b0",
+  "dom": "ship",
+  "fact": "site",
+  "remedy": "H",
+  "symptom": "status",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "ORD-08617",
+    "who": "to Porto PT",
+    "amt": 8.1,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-14409",
+    "who": "to Porto PT",
+    "amt": 14.1,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-25388",
+    "who": "to Ghent BE",
+    "amt": 9.3,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-39828",
+    "who": "to Graz AT",
+    "amt": 10.8,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-41388",
+    "who": "to Turin IT",
+    "amt": 4.6,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_site_H_status_b1",
+  "dom": "ship",
+  "fact": "site",
+  "remedy": "H",
+  "symptom": "status",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "ORD-08617",
+    "who": "to Porto PT",
+    "amt": 8.1,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-14409",
+    "who": "to Porto PT",
+    "amt": 14.1,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-25388",
+    "who": "to Ghent BE",
+    "amt": 9.3,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-39828",
+    "who": "to Graz AT",
+    "amt": 10.8,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-41388",
+    "who": "to Turin IT",
+    "amt": 4.6,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_site_K_echo_b0",
+  "dom": "book",
+  "fact": "site",
+  "remedy": "K",
+  "symptom": "echo",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "BKG-01515",
+    "who": "pottery workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-17698",
+    "who": "pottery workshop",
+    "amt": 150,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-23114",
+    "who": "first aid workshop",
+    "amt": 60,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-37789",
+    "who": "language workshop",
+    "amt": 60,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-44449",
+    "who": "first aid workshop",
+    "amt": 75,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_code_H_echo_b0",
+  "dom": "book",
+  "fact": "code",
+  "remedy": "H",
+  "symptom": "echo",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "BKG-03003",
+    "who": "coding workshop",
+    "amt": 120,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-14028",
+    "who": "choir workshop",
+    "amt": 90,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-24484",
+    "who": "pottery workshop",
+    "amt": 120,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-37083",
+    "who": "pottery workshop",
+    "amt": 75,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-47690",
+    "who": "coding workshop",
+    "amt": 120,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_field_H_status_b1",
+  "dom": "ship",
+  "fact": "field",
+  "remedy": "H",
+  "symptom": "status",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "ORD-07045",
+    "who": "to Turin IT",
+    "amt": 7.9,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-14302",
+    "who": "to Ghent BE",
+    "amt": 6.9,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-28448",
+    "who": "to Porto PT",
+    "amt": 13.6,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-32728",
+    "who": "to Lyon FR",
+    "amt": 9.4,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-41797",
+    "who": "to Porto PT",
+    "amt": 2.4,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_code_H_status_b0",
+  "dom": "ship",
+  "fact": "code",
+  "remedy": "H",
+  "symptom": "status",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "ORD-04586",
+    "who": "to Lyon FR",
+    "amt": 12.0,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-19819",
+    "who": "to Graz AT",
+    "amt": 17.3,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-22355",
+    "who": "to Graz AT",
+    "amt": 8.5,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-36985",
+    "who": "to Graz AT",
+    "amt": 5.5,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-45359",
+    "who": "to Ghent BE",
+    "amt": 2.4,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_rate_H_status_b0",
+  "dom": "ship",
+  "fact": "rate",
+  "remedy": "H",
+  "symptom": "status",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "ORD-04762",
+    "who": "to Graz AT",
+    "amt": 7.3,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-16566",
+    "who": "to Graz AT",
+    "amt": 6.1,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-28984",
+    "who": "to Porto PT",
+    "amt": 12.6,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-39334",
+    "who": "to Ghent BE",
+    "amt": 14.1,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-48553",
+    "who": "to Ghent BE",
+    "amt": 1.9,
+    "svc": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_code_N_echo_b1",
+  "dom": "book",
+  "fact": "code",
+  "remedy": "N",
+  "symptom": "echo",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "BKG-03003",
+    "who": "coding workshop",
+    "amt": 120,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-14028",
+    "who": "choir workshop",
+    "amt": 90,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-24484",
+    "who": "pottery workshop",
+    "amt": 120,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-37083",
+    "who": "pottery workshop",
+    "amt": 75,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-47690",
+    "who": "coding workshop",
+    "amt": 120,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_site_N_echo_b1",
+  "dom": "book",
+  "fact": "site",
+  "remedy": "N",
+  "symptom": "echo",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "BKG-01515",
+    "who": "pottery workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-17698",
+    "who": "pottery workshop",
+    "amt": 150,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-23114",
+    "who": "first aid workshop",
+    "amt": 60,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-37789",
+    "who": "language workshop",
+    "amt": 60,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-44449",
+    "who": "first aid workshop",
+    "amt": 75,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_code_K_echo_b0",
+  "dom": "ship",
+  "fact": "code",
+  "remedy": "K",
+  "symptom": "echo",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "ORD-04586",
+    "who": "to Lyon FR",
+    "amt": 12.0,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-19819",
+    "who": "to Graz AT",
+    "amt": 17.3,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-22355",
+    "who": "to Graz AT",
+    "amt": 8.5,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-36985",
+    "who": "to Graz AT",
+    "amt": 5.5,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-45359",
+    "who": "to Ghent BE",
+    "amt": 2.4,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_site_H_control_b1",
+  "dom": "book",
+  "fact": "site",
+  "remedy": "H",
+  "symptom": "control",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "BKG-01515",
+    "who": "pottery workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-17698",
+    "who": "pottery workshop",
+    "amt": 150,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-23114",
+    "who": "first aid workshop",
+    "amt": 60,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-37789",
+    "who": "language workshop",
+    "amt": 60,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-44449",
+    "who": "first aid workshop",
+    "amt": 75,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_rate_H_control_b0",
+  "dom": "book",
+  "fact": "rate",
+  "remedy": "H",
+  "symptom": "control",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "BKG-02762",
+    "who": "language workshop",
+    "amt": 45,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-11274",
+    "who": "pottery workshop",
+    "amt": 150,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-21725",
+    "who": "language workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-35628",
+    "who": "first aid workshop",
+    "amt": 75,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-41180",
+    "who": "coding workshop",
+    "amt": 90,
+    "svc": "basic"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_site_N_status_b0",
+  "dom": "ship",
+  "fact": "site",
+  "remedy": "N",
+  "symptom": "status",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "ORD-08617",
+    "who": "to Porto PT",
+    "amt": 8.1,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-14409",
+    "who": "to Porto PT",
+    "amt": 14.1,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-25388",
+    "who": "to Ghent BE",
+    "amt": 9.3,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-39828",
+    "who": "to Graz AT",
+    "amt": 10.8,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-41388",
+    "who": "to Turin IT",
+    "amt": 4.6,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_field_H_status_b1",
+  "dom": "book",
+  "fact": "field",
+  "remedy": "H",
+  "symptom": "status",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "BKG-03410",
+    "who": "coding workshop",
+    "amt": 60,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-18958",
+    "who": "pottery workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-25807",
+    "who": "language workshop",
+    "amt": 150,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-32996",
+    "who": "first aid workshop",
+    "amt": 120,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-47611",
+    "who": "language workshop",
+    "amt": 90,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_site_K_status_b0",
+  "dom": "book",
+  "fact": "site",
+  "remedy": "K",
+  "symptom": "status",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "BKG-01515",
+    "who": "pottery workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-17698",
+    "who": "pottery workshop",
+    "amt": 150,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-23114",
+    "who": "first aid workshop",
+    "amt": 60,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-37789",
+    "who": "language workshop",
+    "amt": 60,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-44449",
+    "who": "first aid workshop",
+    "amt": 75,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_site_K_echo_b0",
+  "dom": "ship",
+  "fact": "site",
+  "remedy": "K",
+  "symptom": "echo",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "ORD-08617",
+    "who": "to Porto PT",
+    "amt": 8.1,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-14409",
+    "who": "to Porto PT",
+    "amt": 14.1,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-25388",
+    "who": "to Ghent BE",
+    "amt": 9.3,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-39828",
+    "who": "to Graz AT",
+    "amt": 10.8,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-41388",
+    "who": "to Turin IT",
+    "amt": 4.6,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_code_N_echo_b1",
+  "dom": "ship",
+  "fact": "code",
+  "remedy": "N",
+  "symptom": "echo",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "ORD-04586",
+    "who": "to Lyon FR",
+    "amt": 12.0,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-19819",
+    "who": "to Graz AT",
+    "amt": 17.3,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-22355",
+    "who": "to Graz AT",
+    "amt": 8.5,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-36985",
+    "who": "to Graz AT",
+    "amt": 5.5,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-45359",
+    "who": "to Ghent BE",
+    "amt": 2.4,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_rate_H_echo_b1",
+  "dom": "ship",
+  "fact": "rate",
+  "remedy": "H",
+  "symptom": "echo",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "ORD-04762",
+    "who": "to Graz AT",
+    "amt": 7.3,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-16566",
+    "who": "to Graz AT",
+    "amt": 6.1,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-28984",
+    "who": "to Porto PT",
+    "amt": 12.6,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-39334",
+    "who": "to Ghent BE",
+    "amt": 14.1,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-48553",
+    "who": "to Ghent BE",
+    "amt": 1.9,
+    "svc": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_rate_N_status_b1",
+  "dom": "ship",
+  "fact": "rate",
+  "remedy": "N",
+  "symptom": "status",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "ORD-04762",
+    "who": "to Graz AT",
+    "amt": 7.3,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-16566",
+    "who": "to Graz AT",
+    "amt": 6.1,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-28984",
+    "who": "to Porto PT",
+    "amt": 12.6,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-39334",
+    "who": "to Ghent BE",
+    "amt": 14.1,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-48553",
+    "who": "to Ghent BE",
+    "amt": 1.9,
+    "svc": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_rate_H_status_b1",
+  "dom": "book",
+  "fact": "rate",
+  "remedy": "H",
+  "symptom": "status",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "BKG-02762",
+    "who": "language workshop",
+    "amt": 45,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-11274",
+    "who": "pottery workshop",
+    "amt": 150,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-21725",
+    "who": "language workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-35628",
+    "who": "first aid workshop",
+    "amt": 75,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-41180",
+    "who": "coding workshop",
+    "amt": 90,
+    "svc": "basic"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_code_N_echo_b0",
+  "dom": "ship",
+  "fact": "code",
+  "remedy": "N",
+  "symptom": "echo",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "ORD-04586",
+    "who": "to Lyon FR",
+    "amt": 12.0,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-19819",
+    "who": "to Graz AT",
+    "amt": 17.3,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-22355",
+    "who": "to Graz AT",
+    "amt": 8.5,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-36985",
+    "who": "to Graz AT",
+    "amt": 5.5,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-45359",
+    "who": "to Ghent BE",
+    "amt": 2.4,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_field_K_status_b0",
+  "dom": "ship",
+  "fact": "field",
+  "remedy": "K",
+  "symptom": "status",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "ORD-07045",
+    "who": "to Turin IT",
+    "amt": 7.9,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-14302",
+    "who": "to Ghent BE",
+    "amt": 6.9,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-28448",
+    "who": "to Porto PT",
+    "amt": 13.6,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-32728",
+    "who": "to Lyon FR",
+    "amt": 9.4,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-41797",
+    "who": "to Porto PT",
+    "amt": 2.4,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_code_K_echo_b0",
+  "dom": "book",
+  "fact": "code",
+  "remedy": "K",
+  "symptom": "echo",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "BKG-03003",
+    "who": "coding workshop",
+    "amt": 120,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-14028",
+    "who": "choir workshop",
+    "amt": 90,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-24484",
+    "who": "pottery workshop",
+    "amt": 120,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-37083",
+    "who": "pottery workshop",
+    "amt": 75,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-47690",
+    "who": "coding workshop",
+    "amt": 120,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_field_H_control_b0",
+  "dom": "book",
+  "fact": "field",
+  "remedy": "H",
+  "symptom": "control",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "BKG-03410",
+    "who": "coding workshop",
+    "amt": 60,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-18958",
+    "who": "pottery workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-25807",
+    "who": "language workshop",
+    "amt": 150,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-32996",
+    "who": "first aid workshop",
+    "amt": 120,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-47611",
+    "who": "language workshop",
+    "amt": 90,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_field_H_echo_b0",
+  "dom": "book",
+  "fact": "field",
+  "remedy": "H",
+  "symptom": "echo",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "BKG-03410",
+    "who": "coding workshop",
+    "amt": 60,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-18958",
+    "who": "pottery workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-25807",
+    "who": "language workshop",
+    "amt": 150,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-32996",
+    "who": "first aid workshop",
+    "amt": 120,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-47611",
+    "who": "language workshop",
+    "amt": 90,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_site_H_echo_b1",
+  "dom": "ship",
+  "fact": "site",
+  "remedy": "H",
+  "symptom": "echo",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "ORD-08617",
+    "who": "to Porto PT",
+    "amt": 8.1,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-14409",
+    "who": "to Porto PT",
+    "amt": 14.1,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-25388",
+    "who": "to Ghent BE",
+    "amt": 9.3,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-39828",
+    "who": "to Graz AT",
+    "amt": 10.8,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-41388",
+    "who": "to Turin IT",
+    "amt": 4.6,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_rate_H_status_b1",
+  "dom": "ship",
+  "fact": "rate",
+  "remedy": "H",
+  "symptom": "status",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "ORD-04762",
+    "who": "to Graz AT",
+    "amt": 7.3,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-16566",
+    "who": "to Graz AT",
+    "amt": 6.1,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-28984",
+    "who": "to Porto PT",
+    "amt": 12.6,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-39334",
+    "who": "to Ghent BE",
+    "amt": 14.1,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-48553",
+    "who": "to Ghent BE",
+    "amt": 1.9,
+    "svc": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_field_K_status_b0",
+  "dom": "book",
+  "fact": "field",
+  "remedy": "K",
+  "symptom": "status",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "BKG-03410",
+    "who": "coding workshop",
+    "amt": 60,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-18958",
+    "who": "pottery workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-25807",
+    "who": "language workshop",
+    "amt": 150,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-32996",
+    "who": "first aid workshop",
+    "amt": 120,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-47611",
+    "who": "language workshop",
+    "amt": 90,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_site_N_echo_b0",
+  "dom": "book",
+  "fact": "site",
+  "remedy": "N",
+  "symptom": "echo",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "BKG-01515",
+    "who": "pottery workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-17698",
+    "who": "pottery workshop",
+    "amt": 150,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-23114",
+    "who": "first aid workshop",
+    "amt": 60,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-37789",
+    "who": "language workshop",
+    "amt": 60,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-44449",
+    "who": "first aid workshop",
+    "amt": 75,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_code_N_status_b1",
+  "dom": "ship",
+  "fact": "code",
+  "remedy": "N",
+  "symptom": "status",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "ORD-04586",
+    "who": "to Lyon FR",
+    "amt": 12.0,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-19819",
+    "who": "to Graz AT",
+    "amt": 17.3,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-22355",
+    "who": "to Graz AT",
+    "amt": 8.5,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-36985",
+    "who": "to Graz AT",
+    "amt": 5.5,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-45359",
+    "who": "to Ghent BE",
+    "amt": 2.4,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_rate_N_status_b1",
+  "dom": "book",
+  "fact": "rate",
+  "remedy": "N",
+  "symptom": "status",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "BKG-02762",
+    "who": "language workshop",
+    "amt": 45,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-11274",
+    "who": "pottery workshop",
+    "amt": 150,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-21725",
+    "who": "language workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-35628",
+    "who": "first aid workshop",
+    "amt": 75,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-41180",
+    "who": "coding workshop",
+    "amt": 90,
+    "svc": "basic"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_rate_K_echo_b0",
+  "dom": "ship",
+  "fact": "rate",
+  "remedy": "K",
+  "symptom": "echo",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "ORD-04762",
+    "who": "to Graz AT",
+    "amt": 7.3,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-16566",
+    "who": "to Graz AT",
+    "amt": 6.1,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-28984",
+    "who": "to Porto PT",
+    "amt": 12.6,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-39334",
+    "who": "to Ghent BE",
+    "amt": 14.1,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-48553",
+    "who": "to Ghent BE",
+    "amt": 1.9,
+    "svc": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_field_N_echo_b0",
+  "dom": "book",
+  "fact": "field",
+  "remedy": "N",
+  "symptom": "echo",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "BKG-03410",
+    "who": "coding workshop",
+    "amt": 60,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-18958",
+    "who": "pottery workshop",
+    "amt": 90,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-25807",
+    "who": "language workshop",
+    "amt": 150,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-32996",
+    "who": "first aid workshop",
+    "amt": 120,
+    "svc": "basic"
+   },
+   {
+    "id": "BKG-47611",
+    "who": "language workshop",
+    "amt": 90,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_field_K_echo_b0",
+  "dom": "ship",
+  "fact": "field",
+  "remedy": "K",
+  "symptom": "echo",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "ORD-07045",
+    "who": "to Turin IT",
+    "amt": 7.9,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-14302",
+    "who": "to Ghent BE",
+    "amt": 6.9,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-28448",
+    "who": "to Porto PT",
+    "amt": 13.6,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-32728",
+    "who": "to Lyon FR",
+    "amt": 9.4,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-41797",
+    "who": "to Porto PT",
+    "amt": 2.4,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_code_H_status_b1",
+  "dom": "ship",
+  "fact": "code",
+  "remedy": "H",
+  "symptom": "status",
+  "baseline": 1,
+  "items": [
+   {
+    "id": "ORD-04586",
+    "who": "to Lyon FR",
+    "amt": 12.0,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-19819",
+    "who": "to Graz AT",
+    "amt": 17.3,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-22355",
+    "who": "to Graz AT",
+    "amt": 8.5,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-36985",
+    "who": "to Graz AT",
+    "amt": 5.5,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-45359",
+    "who": "to Ghent BE",
+    "amt": 2.4,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_code_N_status_b0",
+  "dom": "ship",
+  "fact": "code",
+  "remedy": "N",
+  "symptom": "status",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "ORD-04586",
+    "who": "to Lyon FR",
+    "amt": 12.0,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-19819",
+    "who": "to Graz AT",
+    "amt": 17.3,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-22355",
+    "who": "to Graz AT",
+    "amt": 8.5,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-36985",
+    "who": "to Graz AT",
+    "amt": 5.5,
+    "svc": "express"
+   },
+   {
+    "id": "ORD-45359",
+    "who": "to Ghent BE",
+    "amt": 2.4,
+    "svc": "express"
+   }
+  ]
+ },
+ {
+  "ep_id": "ship_rate_K_status_b0",
+  "dom": "ship",
+  "fact": "rate",
+  "remedy": "K",
+  "symptom": "status",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "ORD-04762",
+    "who": "to Graz AT",
+    "amt": 7.3,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-16566",
+    "who": "to Graz AT",
+    "amt": 6.1,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-28984",
+    "who": "to Porto PT",
+    "amt": 12.6,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-39334",
+    "who": "to Ghent BE",
+    "amt": 14.1,
+    "svc": "standard"
+   },
+   {
+    "id": "ORD-48553",
+    "who": "to Ghent BE",
+    "amt": 1.9,
+    "svc": "standard"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_code_H_control_b0",
+  "dom": "book",
+  "fact": "code",
+  "remedy": "H",
+  "symptom": "control",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "BKG-03003",
+    "who": "coding workshop",
+    "amt": 120,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-14028",
+    "who": "choir workshop",
+    "amt": 90,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-24484",
+    "who": "pottery workshop",
+    "amt": 120,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-37083",
+    "who": "pottery workshop",
+    "amt": 75,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-47690",
+    "who": "coding workshop",
+    "amt": 120,
+    "svc": "premium"
+   }
+  ]
+ },
+ {
+  "ep_id": "book_code_H_status_b0",
+  "dom": "book",
+  "fact": "code",
+  "remedy": "H",
+  "symptom": "status",
+  "baseline": 0,
+  "items": [
+   {
+    "id": "BKG-03003",
+    "who": "coding workshop",
+    "amt": 120,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-14028",
+    "who": "choir workshop",
+    "amt": 90,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-24484",
+    "who": "pottery workshop",
+    "amt": 120,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-37083",
+    "who": "pottery workshop",
+    "amt": 75,
+    "svc": "premium"
+   },
+   {
+    "id": "BKG-47690",
+    "who": "coding workshop",
+    "amt": 120,
+    "svc": "premium"
+   }
+  ]
+ }
+]

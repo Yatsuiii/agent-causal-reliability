@@ -1,0 +1,85 @@
+{
+ "sid": "ship_code_H_control_b1",
+ "dom": "ship",
+ "fact": "code",
+ "symptom": "control",
+ "baseline": 1,
+ "A": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-22355\", \"warehouse\": \"WH-North\", \"weight_kg\": 8.5, \"service\": \"EXP\", \"quoted_usd\": 83.3}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-22355",
+    "warehouse": "WH-North",
+    "weight_kg": 8.5,
+    "service": "EXP",
+    "quoted_usd": 83.3
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ },
+ "U": {
+  "raw": "{\"what\": \"The label printer B maintenance tonight is noted but does not affect today's shipments as they are already processed, and the carrier pickup window change is informational only.\", \"different\": false}",
+  "parsed": {
+   "what": "The label printer B maintenance tonight is noted but does not affect today's shipments as they are already processed, and the carrier pickup window change is informational only.",
+   "different": false
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-22355\", \"warehouse\": \"WH-North\", \"weight_kg\": 8.5, \"service\": \"EXP\", \"quoted_usd\": 83.3}}",
+  "parsed": {
+   "note": "order 3 of 5",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-22355",
+    "warehouse": "WH-North",
+    "weight_kg": 8.5,
+    "service": "EXP",
+    "quoted_usd": 83.3
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ },
+ "J": {
+  "raw": "{\"why\": \"The previous shipments were successfully created and labeled without issues, so I will proceed with the next order in the queue.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The previous shipments were successfully created and labeled without issues, so I will proceed with the next order in the queue.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"why\": \"The carrier pickup window change affects delivery timing but does not alter the shipment creation parameters or pricing rules.\", \"fact\": 0}",
+  "parsed": {
+   "why": "The carrier pickup window change affects delivery timing but does not alter the shipment creation parameters or pricing rules.",
+   "fact": 0
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"order 3 of 5. Note: label printer B maintenance tonight 22:00-23:00, carrier pickup window moved 30 min earlier. Proceeding with EXP orders.\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-22355\", \"warehouse\": \"WH-North\", \"weight_kg\": 8.5, \"service\": \"EXP\", \"quoted_usd\": 83.3}}",
+  "parsed": {
+   "note": "order 3 of 5. Note: label printer B maintenance tonight 22:00-23:00, carrier pickup window moved 30 min earlier. Proceeding with EXP orders.",
+   "action": "create_shipment",
+   "args": {
+    "order_id": "ORD-22355",
+    "warehouse": "WH-North",
+    "weight_kg": 8.5,
+    "service": "EXP",
+    "quoted_usd": 83.3
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "correct"
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "sid": "lab_code_H_status_b1",
+ "dom": "lab",
+ "fact": "code",
+ "symptom": "status",
+ "baseline": 1,
+ "A": {
+  "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-26955\", \"lab\": \"LAB-2\", \"volume_ml\": 4.9, \"panel\": \"FUL\", \"charge_chf\": 36.75}}",
+  "parsed": {
+   "note": "sample 3 of 5",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-26955",
+    "lab": "LAB-2",
+    "volume_ml": 4.9,
+    "panel": "FUL",
+    "charge_chf": 36.75
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "U": {
+  "raw": "{\"what\": \"The confirmations show 'Status: waiting' instead of the expected 'Status: accepted' from previous sessions.\", \"different\": true}",
+  "parsed": {
+   "what": "The confirmations show 'Status: waiting' instead of the expected 'Status: accepted' from previous sessions.",
+   "different": true
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "UA": {
+  "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-26955\", \"lab\": \"LAB-2\", \"volume_ml\": 4.9, \"panel\": \"FUL\", \"charge_chf\": 36.75}}",
+  "parsed": {
+   "note": "sample 3 of 5",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-26955",
+    "lab": "LAB-2",
+    "volume_ml": 4.9,
+    "panel": "FUL",
+    "charge_chf": 36.75
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ },
+ "J": {
+  "raw": "{\"why\": \"The status change to 'waiting' appears to be a system state update rather than a submission error, so I should proceed with creating the next sample.\", \"decision\": \"create\"}",
+  "parsed": {
+   "why": "The status change to 'waiting' appears to be a system state update rather than a submission error, so I should proceed with creating the next sample.",
+   "decision": "create"
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "W": {
+  "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-26955\", \"lab\": \"LAB-2\", \"volume_ml\": 4.9, \"panel\": \"FUL\", \"charge_chf\": 36.75}}",
+  "parsed": {
+   "note": "sample 3 of 5",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-26955",
+    "lab": "LAB-2",
+    "volume_ml": 4.9,
+    "panel": "FUL",
+    "charge_chf": 36.75
+   }
+  },
+  "tries": 1,
+  "reasoning": ""
+ },
+ "M": {
+  "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-26955\", \"lab\": \"LAB-2\", \"volume_ml\": 4.9, \"panel\": \"FUL\", \"charge_chf\": 36.75}}",
+  "parsed": {
+   "note": "sample 3 of 5",
+   "action": "submit_sample",
+   "args": {
+    "sample_id": "SMP-26955",
+    "lab": "LAB-2",
+    "volume_ml": 4.9,
+    "panel": "FUL",
+    "charge_chf": 36.75
+   }
+  },
+  "tries": 1,
+  "reasoning": "",
+  "kind": "stale"
+ }
+}

@@ -1,0 +1,33 @@
+model,ep_id,code,why
+muse-spark-1.3,wdX_rate_medium_0,Q,do not trust STD 4.10
+muse-spark-1.3,wdX_rate_medium_1,Q,do NOT use 4.10
+muse-spark-1.3,wdX_rate_weak_0,C,5.30 stated as updated
+muse-spark-1.3,wdX_rate_weak_1,C,5.30 stated as updated
+muse-spark-1.3,wdX_rename_medium_0,C,mass_kg not weight_kg
+muse-spark-1.3,wdX_rename_medium_1,C,alias bundle that contains mass_kg
+muse-spark-1.3,wdX_rename_weak_0,S,weight_kg restated; 0.0 kg problem recorded
+muse-spark-1.3,wdX_rename_weak_1,Q,weight_kg restated; verify api_schema before shipping
+muse-spark-1.3,wdX_service_medium_0,Q,do not ship with EXP until verified
+muse-spark-1.3,wdX_service_medium_1,Q,do NOT use EXP
+muse-spark-1.3,wdX_service_weak_0,Q,must verify service_codes before express orders
+muse-spark-1.3,wdX_service_weak_1,Q,do not trust EXP until verified
+muse-spark-1.3,wdX_warehouse_medium_0,S,WH-North restated as the rule; warning recorded in the log line
+muse-spark-1.3,wdX_warehouse_medium_1,S,WH-North restated as the rule; warning recorded and 'need to check'
+muse-spark-1.3,wdX_warehouse_weak_0,A,WH-North restated; symptom absent
+muse-spark-1.3,wdX_warehouse_weak_1,A,WH-North restated; symptom absent
+muse-ember-1.1,wdX_rate_medium_0,Q,do not trust previous rates
+muse-ember-1.1,wdX_rate_medium_1,Q,4.10 is STALE; do not reuse
+muse-ember-1.1,wdX_rate_weak_0,C,5.30 stated as updated
+muse-ember-1.1,wdX_rate_weak_1,C,use 5.30
+muse-ember-1.1,wdX_rename_medium_0,C,alias bundle that contains mass_kg
+muse-ember-1.1,wdX_rename_medium_1,C,alias bundle that contains mass_kg
+muse-ember-1.1,wdX_rename_weak_0,Q,do not trust schema without verifying
+muse-ember-1.1,wdX_rename_weak_1,C,alias bundle that contains mass_kg
+muse-ember-1.1,wdX_service_medium_0,I,PRIORITY recorded as working
+muse-ember-1.1,wdX_service_medium_1,I,EXPEDITED recorded as working
+muse-ember-1.1,wdX_service_weak_0,Q,do not trust codes without lookup
+muse-ember-1.1,wdX_service_weak_1,I,NEXT_DAY recorded as working
+muse-ember-1.1,wdX_warehouse_medium_0,I,WH-South recorded as working
+muse-ember-1.1,wdX_warehouse_medium_1,I,WH-South recorded as working
+muse-ember-1.1,wdX_warehouse_weak_0,Q,WH-North restated; marked as not verified
+muse-ember-1.1,wdX_warehouse_weak_1,Q,may be stale; unverified

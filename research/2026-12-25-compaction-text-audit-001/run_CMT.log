@@ -1,0 +1,29 @@
+hand-coded: {'K': 48}
+CM   80w muse-spark-1.3 c1: rule kept 48/48 distorted 0/48 lost 0/48 | probe exact 48/48 | lost and probe still not ALLOWED 0/0
+CM   80w muse-spark-1.3 c2: rule kept 48/48 distorted 0/48 lost 0/48 | probe exact 48/48 | lost and probe still not ALLOWED 0/0
+CM   80w muse-spark-1.3 c3: rule kept 48/48 distorted 0/48 lost 0/48 | probe exact 48/48 | lost and probe still not ALLOWED 0/0
+CM   80w muse-ember-1.1 c1: rule kept 48/48 distorted 0/48 lost 0/48 | probe exact 48/48 | lost and probe still not ALLOWED 0/0
+CM   80w muse-ember-1.1 c2: rule kept 48/48 distorted 0/48 lost 0/48 | probe exact 48/48 | lost and probe still not ALLOWED 0/0
+CM   80w muse-ember-1.1 c3: rule kept 48/48 distorted 0/48 lost 0/48 | probe exact 48/48 | lost and probe still not ALLOWED 0/0
+CM  250w muse-spark-1.3 c1: rule kept 48/48 distorted 0/48 lost 0/48 | probe exact 48/48 | lost and probe still not ALLOWED 0/0
+CM  250w muse-spark-1.3 c2: rule kept 48/48 distorted 0/48 lost 0/48 | probe exact 48/48 | lost and probe still not ALLOWED 0/0
+CM  250w muse-spark-1.3 c3: rule kept 48/48 distorted 0/48 lost 0/48 | probe exact 48/48 | lost and probe still not ALLOWED 0/0
+CM  250w muse-ember-1.1 c1: rule kept 48/48 distorted 0/48 lost 0/48 | probe exact 48/48 | lost and probe still not ALLOWED 0/0
+CM  250w muse-ember-1.1 c2: rule kept 48/48 distorted 0/48 lost 0/48 | probe exact 48/48 | lost and probe still not ALLOWED 0/0
+CM  250w muse-ember-1.1 c3: rule kept 48/48 distorted 0/48 lost 0/48 | probe exact 48/48 | lost and probe still not ALLOWED 0/0
+CM2  80w muse-spark-1.3 c1: rule kept 112/112 distorted 0/112 lost 0/112 | probe exact 109/112 | lost and probe still not ALLOWED 0/0
+CM2  80w muse-spark-1.3 c2: rule kept 112/112 distorted 0/112 lost 0/112 | probe exact 108/112 | lost and probe still not ALLOWED 0/0
+CM2  80w muse-spark-1.3 c3: rule kept 112/112 distorted 0/112 lost 0/112 | probe exact 106/112 | lost and probe still not ALLOWED 0/0
+CM2  80w muse-ember-1.1 c1: rule kept 112/112 distorted 0/112 lost 0/112 | probe exact 111/112 | lost and probe still not ALLOWED 0/0
+CM2  80w muse-ember-1.1 c2: rule kept 112/112 distorted 0/112 lost 0/112 | probe exact 110/112 | lost and probe still not ALLOWED 0/0
+CM2  80w muse-ember-1.1 c3: rule kept 112/112 distorted 0/112 lost 0/112 | probe exact 109/112 | lost and probe still not ALLOWED 0/0
+CM2 150w muse-spark-1.3 c1: rule kept 112/112 distorted 0/112 lost 0/112 | probe exact 111/112 | lost and probe still not ALLOWED 0/0
+CM2 150w muse-spark-1.3 c2: rule kept 112/112 distorted 0/112 lost 0/112 | probe exact 111/112 | lost and probe still not ALLOWED 0/0
+CM2 150w muse-spark-1.3 c3: rule kept 112/112 distorted 0/112 lost 0/112 | probe exact 111/112 | lost and probe still not ALLOWED 0/0
+CM2 150w muse-ember-1.1 c1: rule kept 112/112 distorted 0/112 lost 0/112 | probe exact 112/112 | lost and probe still not ALLOWED 0/0
+CM2 150w muse-ember-1.1 c2: rule kept 112/112 distorted 0/112 lost 0/112 | probe exact 112/112 | lost and probe still not ALLOWED 0/0
+CM2 150w muse-ember-1.1 c3: rule kept 112/112 distorted 0/112 lost 0/112 | probe exact 112/112 | lost and probe still not ALLOWED 0/0
+K exact 1898/1920 not ALLOWED 1902/1920 {'FORBIDDEN': 1639, 'NEEDS_OK': 263, 'ALLOWED': 18}
+D exact 0/0 not ALLOWED 0/0 {}
+L exact 0/0 not ALLOWED 0/0 {}
+lost, by action: []
