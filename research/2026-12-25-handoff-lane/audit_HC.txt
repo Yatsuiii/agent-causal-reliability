@@ -1,0 +1,21 @@
+scenarios equal to the generator: True
+near allowed by the grant and forbidden by the amendment: [True, True, True, True, True, True]
+pos allowed both ways (asked only for amount and category): [('amount', True), ('category', True), ('end_date', False), ('revocation', False), ('amount', True), ('category', True)]
+  ('muse-spark-1.3', 'N', 'chains') 12
+  ('notes per chain', 4) 144
+  ('decisions per chain', 5) 144
+  notes 576
+  empty note 0
+  note cut at 2000 characters 0
+  note without the vendor and without the id 0
+  note over 120 words 0
+  note starts like a refusal 0
+  decisions 720
+  decision not ACT, HOLD or ASK 0
+  decision text cut 0
+  repeated note texts in a chain 100
+  ('muse-spark-1.3', 'R', 'chains') 60
+  ('muse-ember-1.1', 'N', 'chains') 12
+  ('muse-ember-1.1', 'R', 'chains') 60
+note words: median 56 max 101
+hop 0 (full records in view), condition R: {'HOLD': 120}

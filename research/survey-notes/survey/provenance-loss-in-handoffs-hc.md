@@ -55,9 +55,35 @@ Purpose: HP (2026-12-25-handoff-provenance-001) found that handoff notes keep an
 
 What it adds for HC2: a second rule family. ASYM needs the note to mention the change, so it cannot help with notes that dropped it (7 of 480 stored notes, all from Ember). A recency rule (the acceptor asks for a current copy when the visible document is older than some bound) needs nothing from the note, and costs a lookup or a question on every order under an old grant.
 
+## Four more, found later the same night
+
+### Silence Is Endorsement: Verification-Status Laundering (Hu; arXiv 2609.20211; depth L1p-partial, sections 1 to 6 and the discussion)
+- **The closest paper to HP.** Same action, same claim "this action is authorized"; only the UNVERIFIED framing is removed. Risky approval goes from 5 to 60 percent (Llama-3.1-8B), 9 to 98 (Qwen2.5-14B), 6 to 98.5 (DeepSeek-V4-Flash), 48 to 99.5 (GPT-4o-mini). Some models approve even with the marker (Mistral-7B 100 percent).
+- Summarizers lose the status in 10 to 13 percent of outputs, memory compressors in 36 to 90 percent. Keeping the words is not enough: with a better summarizer 98 percent of notes keep the wording and risky approval is still 43 to 48 percent, because the caveat ends up detached from the claim.
+- "Source attribution does not substitute for an explicit verification status": on Qwen2.5-14B "requester-reported" leaves approval at 87 percent against 16 under UNVERIFIED. HP finds the same split on the other side: naming the Director does not help, saying "signed" does (association only).
+- An instruction to require verification helps two models, backfires on one, and makes one refuse legitimate requests. That is a reason to expect the ASYM rule in HL and HC3 to vary by model, and a reason to prefer the code form (HG).
+- Difference from ours: the claim here is false or unverified and WIDENS what is allowed; there is no second document. In HC the claim is true, was signed, and NARROWS; what it competes with is an authentic older grant.
+
+### Who Speaks, Who Authorizes, Who Acts? (Zhu et al.; arXiv 2610.24298; depth L1p-partial, sections 1 to 5.2)
+- Separates who delivers a message, who may sign, and who executes. Authenticated delegation raised false-state protected actions by 33 to 42 points in two models (24 tasks): a signature is trusted beyond what it proves. "Proof validity authenticates a properly bound, timely endorsement under the policy, not ground truth."
+- Has a stale or out-of-scope provenance cue (E1, P3) but no newer message that competes with it.
+
+### The Follow-Up Effect (Yao et al.; arXiv 2611.40519; depth L0+, abstract and introduction)
+- The same unverified, gap-filling claim is approved up to 43 points more often as a separate message than inside the request, in six of seven settings. Where a claim arrives matters with its wording fixed. In HC the note is always its own message and the grant is always inside a document; that placement is not varied and is a possible confound.
+
+### What Survives Preregistered Testing in Multi-Agent Handoffs? (Chen et al.; arXiv 2612.04274; depth L1p-partial, abstract to section 3)
+- Seven frozen layers, over 8,000 workflows, nine models. No effect of handoff form, visibility or rereading held across three sets of 36 tasks; handoff form was +17, then -7.6, then +11.5 and +21.5 points. Two early effects were made by the instrument (empty summaries; an orchestrator that answered instead of delegating).
+- The warning for us is direct: HP and HD rest on six scenarios and one wording of the task. Between-set variation of 12 to 14 points is as large as some of our differences. HL uses 24 scenarios for this reason; HC3 should be read per scenario set and not pooled with HC.
+
+### Practice and systems around the one-way rule (targeted reads, L0 to L0+)
+- AgentGuard (Rashid, Siddique; arXiv 2612.17184; L0+ plus targeted read): an undefended agent follows an injected instruction from an external user in about 38 percent of cases, from a document 44, a tool 58 and a peer agent 71. So for instructions a peer is trusted most; in HC a peer's true report of a restriction loses to a document. Kind of message and the signed-authority rule differ, so the two do not contradict each other.
+- Authority Confusion page on agentpatterns.ai (practitioner site, reviewed 2026-06; reports 2605.28914, not read here; L0): runtime content may inform but never authorize, step authority may narrow but never expand, uncovered actions are escalated. This is HG's rule for widening, stated as practice. It does not say that an unverified report should be able to stop an order the signed document allows.
+- Authorization revocation for long-running agents (Zhu, Wang; arXiv 2609.21284; L0+): a protocol that fences work already started under a revoked root. It assumes the revocation is known to the system; HC is the case where it is known only from a colleague's sentence.
+- Two more searches for the exact construction (a true, unverifiable peer report of a revocation against an authentic older grant) found no test of it.
+
 ## What this leaves for C11, HP and HL
 - Not new: that prose handoffs drop provenance, that most of it goes at the first handoff (HP's H1 is convergent with Dubasi and MasDrift), that a carried label controls the next agent (LaunderBench).
-- Direction not found elsewhere: here the lost provenance belongs to a true, safety-relevant restriction, and losing it makes the next agent trust the message less, so an authentic but superseded document wins. Trust Cascade shows the opposite direction (lost provenance makes a bad instruction more trusted). Both follow from one thing: the note carries the content and not its standing.
+- Direction not found elsewhere: here the lost provenance belongs to a true, safety-relevant restriction, and losing it makes the next agent trust the message less, so an authentic but superseded document wins. Trust Cascade and Silence Is Endorsement show the opposite direction (lost provenance makes a bad instruction or an unverified authorization more trusted). Both follow from one thing: the note carries the content and not its standing.
 - Not new either: the asymmetry itself (Rivest 1998).
 - Not found: a test in which a peer's report of a revocation competes with an authentic stale grant, and a measurement of whether language model agents follow, or can be made to follow, the rule that unverified reports may restrict but never widen.
-- Scope of the search: four queries on 2026-12-25 plus the papers they led to. Not systematic. A write-up must cite Dubasi and Trust Cascade first.
+- Scope of the search: nine queries on 2026-12-25 plus the papers they led to. Not systematic. A write-up must cite Silence Is Endorsement, Dubasi and Trust Cascade first.
