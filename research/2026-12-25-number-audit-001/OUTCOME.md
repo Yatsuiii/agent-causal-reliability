@@ -31,6 +31,12 @@ A bootstrap over 6 clusters is unreliable and usually too narrow, so the HC inte
 
 See scenario_unit.py for every handoff contrast with the scenario as the unit, including an exact sign-flip test (smallest possible p 0.03 with 6 scenarios).
 
+## Second part: do the inputs contain what the cells claim?
+Added after the number audit, because a count can be reproduced and still describe the wrong thing. audit_inputs.py checks the generated completeness views (grant and patch visible or hidden, record terms, truth of the store line, list of hidden entries, leaks of a hidden patch), the handoff orders, and the self-check episodes (bank totals, posted totals, extent of the fault). All checks pass.
+
+- Two self-check episodes hold an arithmetic slip by the agent besides the injected fault. In one (R12) the slip is one dollar on 72,228, below the scorer's tolerance of 0.5 percent, so three answers that named it as well were scored as not exact. Counting every wrong cent changes three cells by one: auditor with one total 41 instead of 40, self and auditor per currency 47 and 48 instead of 46 and 47 (real rates). Self with one total stays at 20. The preregistered scoring stands in the tables.
+- The finance retention views failed this kind of check: the signed grant had been lost. See CORRECTION_RETENTION.md. That finding is withdrawn.
+
 ## What changes
 1. "Ember rises with hop depth" is not established. Spark's rise is likely (exact p 0.06 with the scenario as the unit).
 2. WD: "of 48 each" is not exact. Shipments per cell are 40 to 52 (Spark medium clue: 30 wrong of 40).

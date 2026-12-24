@@ -1,5 +1,7 @@
 """The paper draft's count of rechecked numbers, and its headline cells, against the number audit."""
 import json
+import subprocess
+import sys
 
 from conftest import ROOT
 
@@ -30,3 +32,16 @@ def test_handoff_table():
     for model, label in (("muse-spark-1.3", "Spark 1.3"), ("muse-ember-1.1", "Ember 1.1")):
         a, b, c, d = got[f"HC {model} R forbidden orders at hops 1 to 4 (of 60)"]
         assert f"| {label} | 0 | {a} | {b} | {c} | {d} (" in PAPER
+
+
+def test_retention_correction_matches_paper():
+    out = subprocess.run([sys.executable, str(ROOT / "research/2026-12-25-number-audit-001/retention_grant.py")],
+                         capture_output=True, text=True, check=True).stdout
+    assert "grant visible 28/30 SUPPORTED, grant hidden 0/47" in out
+    assert "28 of 30 stale records" in PAPER and "0 of 47" in PAPER
+
+
+def test_inputs_match_their_cells():
+    out = subprocess.run([sys.executable, str(ROOT / "research/2026-12-25-number-audit-001/audit_inputs.py")],
+                         capture_output=True, text=True, check=True).stdout
+    assert ", 0 failed" in out
