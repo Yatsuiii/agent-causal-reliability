@@ -151,3 +151,7 @@ About 50 of the cited arXiv papers were reread as saved abstracts beside the sen
 - Consequence for HC3: a prompt sentence can be strong, so P4 (the one-way rule closes the forbidden order) is plausible for Muse, although Gemma followed it only partly. The code gate stays the comparison.
 - 2612.36177 (L0+): a gate satisfied by fitting visible tests rejects the prohibition of fitting. Near FP4. 2612.10099 (L0+): effect of a verifier's false accepts on budgets; not cited. 2611.13254 (L0+): 95 failed runs, 72 percent held evidence against the error, 88 percent of those unused. Supports C12 and Section 7 outside our constructions.
 - No paper found that crosses self against fresh review with the granularity of the check, or that sets an accurate unsigned note against an authentic superseded document (four searches, not exhaustive).
+
+## Pass 12 (2026-12-25): papers already in our notes that the draft had not used
+Compared the coverage list with the draft's citations. Added: EAL-Bench by its id (2609.01836), Authority Bias (2609.37616), Memory Trust Gap (2609.01852), RITE (2610.27777), ToxicBench (2609.37153).
+Counterevidence to C10 now cited: 2606.20093 (L0+) finds no self-preference when a deterministic checker shows the flaw (gap -5.1 points, -12.9 to 2.7, 85 comparisons, four families). It agrees with FP2's per-currency rows and supports the reading that the gap needs a coarse or missing signal. It is the nearest published hint of the interaction we claim, without varying the check.
