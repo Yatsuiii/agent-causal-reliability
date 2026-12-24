@@ -125,3 +125,11 @@ Three searches: stated judgment against next action; an unverified claim of wide
 - **Calibrated Enough to Know, Not Calibrated to Act** (2608.27167, L0+). Twelve frontier models classify a question as unknowable and commit to an answer. Same reading.
 - **Act or Escalate?** (2604.08588, L0+): escalation thresholds are model specific. **Doing What They Say** (2606.00476, L0+): in a poker simulator the step from stated conclusion to action is reliable (0.7 and 1.4 percent mismatch), a counterexample; there the conclusion and the action sit in one answer.
 - No paper found for "an odd status is seen only with a remembered normal" (one search, weak negative).
+
+## Eighth pass: naming a culprit without evidence, abstention directions, false completeness again (2026-12-25, about 04:00 IST)
+Three searches.
+- **Abstention is not Refusal** (2611.35741, L0+) and **Abstention Direction in LLMs** (2611.20441, L0+): directions from different kinds of unanswerability share a component, and steering along it raises abstention broadly. IG3's typed direction is therefore an expected object. What remains ours: the typed line's effect passes through such a direction while the skipped number's state, at equal length, does nothing.
+- **ClinDet-Bench** (2602.22771, L0+): premature conclusions and needless abstention under incomplete clinical information, with intact knowledge of the scoring rule. The two-sided error, in another domain.
+- **Can Tool-augmented LLMs be Aware of Incomplete Conditions?** (2406.12307, L0+): missing tools or arguments, not missing records.
+- FP3 (a culprit is named although the log cannot show it): no paper found that tests failure attribution with undetermined evidence and an "unknown" option (one search, weak negative). AbstentionBench (2506.09038, L0) is the general background.
+- A false statement that nothing else exists: again nothing beyond the neighbours already cited (one search, weak negative).
