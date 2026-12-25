@@ -141,3 +141,4 @@ LW (2026-12-25-line-wording-001, frozen today) already varies the wording of the
 - **Models.** Qwen3-14B plus any second family that passes the screen. Opposite tendencies between models are to be expected (2612.15729).
 - **Failure reading.** Equal withholding on both halves means the line triggers a label and carries no judgement. If the good line stops working when an unrelated line follows it, the claim shrinks to "the last sentence before the answer decides".
 - **For IGC.** Reasoning did not repair the comparable loss in two 8B models (2512.07777), which is a prior for its T1 and T2, and a warning survives only in part under reasoning (2610.32055), which bears on T3 and T4.
+- Wording sensitivity (for LW and PP, later the same day): wording-sensitivity-of-true-notices-lw-pp.md.
