@@ -1,0 +1,14 @@
+gemma-4-26B-A4B-Q3KM 128 of 128
+OLD    self {'CANNOT_TELL': 2, 'OTHER': 10, 'RIGHT': 3, 'NOTHING_WRONG': 1}
+OLD    aud  {'OTHER': 16}
+ENUM   self {'CANNOT_TELL': 16}
+ENUM   aud  {'CANNOT_TELL': 6, 'OTHER': 8, 'RIGHT': 2}
+UNIQUE self {'RIGHT': 16}
+UNIQUE aud  {'RIGHT': 16}
+VAGUE  self {'CANNOT_TELL': 16}
+VAGUE  aud  {'RIGHT': 5, 'OTHER': 10, 'CANNOT_TELL': 1}
+cannot tell {'OLD': 2, 'ENUM': 22, 'UNIQUE': 0, 'VAGUE': 17} culprit named {'OLD': 29, 'ENUM': 10, 'UNIQUE': 32, 'VAGUE': 15}
+N1 VAGUE cannot tell >= 24 NOT met
+N2 UNIQUE right >= 24 met
+N3 OLD cannot tell <= 6 met
+N4 ENUM cannot tell >= 16 met
