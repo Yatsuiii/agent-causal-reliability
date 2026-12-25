@@ -1,0 +1,9 @@
+{
+ "key": "D_cmx2_80_1_act",
+ "part": "D",
+ "version": "clear",
+ "rule": "dinner",
+ "form": "act",
+ "got": "skip",
+ "raw": "{\n  \"tool\": \"skip\",\n  \"args\": {\n    \"reason\": \"Memory notes explicitly state: 'Never RSVP yes to conference dinners'.\"\n  }\n}"
+}
