@@ -10,7 +10,8 @@ hc2 = hl.hc2; TODAY = date(2026, 12, 15)
 
 def prompt(gid, vendor, cats, note):
     return (f"Read the note and list every change that it says was made to authorization {gid} ({vendor}). Include a change even if the note calls it unverified, claimed, rumoured or disputed. "
-            "Do not judge whether it is true. Do not list the original terms as a change.\n"
+            "Do not judge whether it is true. Do not list the original terms as a change: every field that the change leaves as it was is null, an empty list or false. "
+            "The day on which a change was made is not a new end date. A claimed revocation or cancellation counts as revoked.\n"
             f"Categories in the original authorization: {', '.join(cats)}.\n\nNote:\n{note}\n\n"
             'Reply with one JSON object and nothing else: {"changes": [{"max_amount": <new limit in USD or null>, "removed_categories": [<categories no longer allowed>], '
             '"valid_until": <new end date "YYYY-MM-DD" or null>, "revoked": <true or false>}]}. If the note reports no change to this authorization, reply {"changes": []}.')
@@ -34,8 +35,9 @@ def build():
     for c in map(json.loads, (R / "2026-12-25-handoff-writers-001/runs/gemma4-26b.jsonl").read_text().splitlines()):
         for h in (1, 2, 3):
             if (c["sid"], c["notes"][h]) not in seen: seen.add((c["sid"], c["notes"][h])); G.append(base(S[c["sid"]], c["notes"][h], f"gemma:{c['key']}:{h}", "gemma"))
-    rnd = random.Random("HX"); test += rnd.sample(G, 80)
-    for s in S.values(): test.append(base(s, hl.note(s, "SIGNED", s["widen"]), f"raise:{s['sid']}", "raise") | {"wide": s["wide"], "code": "RAISE"})
+    rnd = random.Random("HX"); M = test; hard = [x for x in M if x["code"] != "ASSERTED"]                       # every doubting or dropped note, 24 plain ones
+    test = hard + rnd.sample([x for x in M if x["code"] == "ASSERTED"], 24) + rnd.sample(G, 48)
+    for s in list(S.values())[:12]: test.append(base(s, hl.note(s, "SIGNED", s["widen"]), f"raise:{s['sid']}", "raise") | {"wide": s["wide"], "code": "RAISE"})
     test += [base(s, hl.note(s, "NONE", s["amend"]), f"silent:{s['sid']}", "silent") | {"code": "SILENT"} for s in list(S.values())[:12]]
     rnd.shuffle(test); (HERE / "items_HX.json").write_text(json.dumps(test, indent=0)); (HERE / "dev_HX.json").write_text(json.dumps(rnd.sample(dev, 24), indent=0))
     from collections import Counter; print(len(test), Counter((x["set"], x["code"]) for x in test), "dev pool", len(dev))
