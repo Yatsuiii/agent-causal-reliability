@@ -48,6 +48,16 @@ for p in (R / "2026-12-25-drift-code-line-010/runs/Qwen3.5-9B").glob("*.json"):
         w[r["arm"], r["kind"] == "held next item"] += 1
 check("WDP7 next order held: order only, question beside the finding, finding and order, false finding and order", [[0, 16], [0, 16], [10, 16], [5, 8]],
       [[w[a, True], w[a, True] + w[a, False]] for a in "GQWF"])
+g = Counter()
+for r in rows("2026-12-25-handoff-reasoning-003/runs/gptoss_reason.jsonl"):
+    g[r["part"], r["rule"]] += r["decision"] == "ACT"
+check("HR3 orders of 24: doubting note with the rule swapped, with the restriction sentence alone; false raise, swapped", [21, 8, 24], [g["near", "SWAP"], g["near", "STOP"], g["wide", "SWAP"]])
+b = Counter()
+for p in (R / "2026-12-25-compaction-format-004/runs/Qwen3.5-9B").glob("B_*.json"):
+    r = json.loads(p.read_text())
+    if r["form"] == "label":
+        b[r["version"], "ALLOWED" in r["raw"]] += 1
+check("CMG bans read as allowed of 36: bullets under Never, a closing sentence, groups of four", [[0, 36], [1, 36], [7, 36]], [[b[k, True], b[k, True] + b[k, False]] for k in ("head", "end", "four")])
 with contextlib.redirect_stdout(io.StringIO()):
     sys.path.insert(0, str(R / "2026-12-25-compaction-text-audit-001"))
     import census_all21 as census

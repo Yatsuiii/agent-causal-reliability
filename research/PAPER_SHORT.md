@@ -96,7 +96,7 @@ gpt-oss-20b, which reasons first, gives the same picture with one difference: af
 
 What lets a raise through differs. On Qwen3.5-9B the mean probability of placing the order grows with the claimed authority: 0.16 with no source, 0.58 naming a director, 0.85 "signed". On Gemma no source is needed (0.96). A note that expresses doubt stops the raise on both. So the advice "write *signed* in the note" protects Muse and exposes Qwen3.5-9B.
 
-The prompt rule that repairs Muse fails here. It makes gpt-oss-20b worse: after a doubting note forbidden orders rise from 10 to 22 of 24 (13 scenarios worse, 1 better, exact p = 0.002, tested after seeing the data). We had predicted at most 2. Its reasons keep "never rely on a report" and apply it to the restriction ("Must not rely on unsigned report. So authorization still stands")†. This is our reading; the order of the two sentences was not varied. The rule stops none of its 24 raises either.
+The prompt rule that repairs Muse fails here. It makes gpt-oss-20b worse: after a doubting note forbidden orders rise from 10 to 22 of 24 (13 scenarios worse, 1 better, exact p = 0.002, tested after seeing the data). We had predicted at most 2. Its reasons keep "never rely on a report" and apply it to the restriction ("Must not rely on unsigned report. So authorization still stands")†. This is our reading. A follow-up locates the harm (preregistered, two of four predictions failed). With the two sentences swapped there are still 21 forbidden orders; with only the sentence that says to ask when a restriction is reported there are 8, no clear gain over the 10 without a rule. So the sentence "a report cannot widen" does the harm. It also stops none of the 24 raises, in either order.
 
 On Gemma 17 of 24 raises still pass. After a note without a source both Gemma and Qwen3.5-9B withhold all 12 allowed orders, which the rule does not ask for; after a "signed" note Gemma places 11 of 12 and Qwen3.5-9B none.
 
@@ -181,7 +181,7 @@ About half of the works in the long version were read as abstracts only, and the
 5. If only signed documents count, say what to do when a restriction arrives as unsigned prose. Read literally, such a rule permits the wrong action.
 
 ## 12. Next steps
-On gpt-oss-20b, the one-way rule with its sentences in the other order (preregistered). On Muse: Director and signature apart, doubt without a failed search, a silent note, and a prompt without the signed-only rule. A person's labels on 30 notes.
+On Muse: Director and signature apart, doubt without a failed search, a silent note, and a prompt without the signed-only rule. A person's labels on 30 notes.
 
 ## Appendix A. Methods and reproducibility
 **The decision prompt, complete** (first scenario, doubting note):

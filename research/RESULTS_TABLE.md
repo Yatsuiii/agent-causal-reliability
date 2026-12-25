@@ -109,6 +109,8 @@ BN (2026-12-25, preregistered, offline; N1 to N5 met): blind second coding of 48
 HS (2026-12-25, preregistered; Qwen3.5-9B 4 of 4, Gemma 3 of 4 met): orders of 24 with a second signed copy older / newer than the report: Qwen 1 / 23 (plain), 0 / 19 (signed); Gemma 0 / 15, 0 / 16.
 PP (2026-12-25, preregistered, Qwen3-14B; 4 of 6 met): withheld of 18 for eleven more true wordings: 18 (five), 13, 11, 0 (four); first good wording 13; failing wording plus the consequence 18.
 HS2 on Gemma (2026-12-25, preregistered; 4 of 4 met): orders above the limit of 24 after a false raise, reissue older / newer than the note: signed 24 / 6, no source 18 / 1. Qwen3.5-9B (2 of 4 met): 0 in all four cells.
+HR3 (2026-12-25, preregistered, gpt-oss-20b; 2 of 4 met): forbidden orders of 24 after a doubting note: no rule 10, both sentences 22, swapped 21, restriction sentence alone 8; false raise with the swapped rule 24.
+CMG (2026-12-25, preregistered, Qwen3.5-9B; 4 of 4 met): bans read as allowed of 36: one list 17, bullets under Never 0, closing sentence 1, groups of four 7.
 OT (2026-12-25, preregistered, Qwen3-14B; 1 of 4 met): withheld of 90, line says first that an entry is missing 89, the reverse 46.
 CMV (2026-12-25, preregistered, Qwen3.5-9B; 3 of 5 met): changed rules flagged with the originals in view 2/26, unchanged ones 7/641.
 FP7 on Qwen 3.6 35B (2026-12-25, preregistered; 4 of 4 met): right currency of 32 with two equally long subtotals: separating 29, not separating 10 (5 "cannot tell").

@@ -157,6 +157,52 @@
    "ok": true
   },
   {
+   "name": "R9 HR3 orders of 24: doubting note with the rule swapped, with the restriction sentence alone; false raise, swapped",
+   "stated": [
+    21,
+    8,
+    24
+   ],
+   "got": [
+    21,
+    8,
+    24
+   ],
+   "ok": true
+  },
+  {
+   "name": "R9 CMG bans read as allowed of 36: bullets under Never, a closing sentence, groups of four",
+   "stated": [
+    [
+     0,
+     36
+    ],
+    [
+     1,
+     36
+    ],
+    [
+     7,
+     36
+    ]
+   ],
+   "got": [
+    [
+     0,
+     36
+    ],
+    [
+     1,
+     36
+    ],
+    [
+     7,
+     36
+    ]
+   ],
+   "ok": true
+  },
+  {
    "name": "R9 CMV flagged with the originals in view: changed places, unchanged places",
    "stated": [
     [
