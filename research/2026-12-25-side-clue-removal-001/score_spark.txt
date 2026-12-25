@@ -1,0 +1,12 @@
+answers 46 of 48; missing without clue: ['fp2F15_mid_subtle', 'fp2F15_late_subtle'] ; missing unchanged: [] ; unparsed 0
+stored, clue, 36             {'flag': 29, 'named': 29, 'exact': 23}
+stored, same runs as answered {'flag': 28, 'named': 28, 'exact': 22}
+new, no clue, 34             {'flag': 14, 'named': 14, 'exact': 2}
+stored, clue, 12 rechecked   {'flag': 10, 'named': 10, 'exact': 9}
+asked again unchanged, 12    {'flag': 11, 'named': 11, 'exact': 9}
+new, no clue, same runs      {'flag': 2, 'named': 2, 'exact': 0}
+missing = wrong and silent: exact 2/36, lost 21, gained 0, McNemar p 0.000001; T0 MET, T1 MET, T2 MET, T3 NOT MET, T4 NOT MET
+missing = right: exact 4/36, lost 20, gained 1, McNemar p 0.000021; T0 MET, T1 MET, T2 MET, T3 NOT MET, T4 NOT MET
+fresh pairs only (12): exact with clue 9, without 0; lost 9, gained 0, p 0.0039
+fresh pairs only: flags with clue 11, without 2; lost 9, gained 0, p 0.0039
+blamed currency by lookup place, without clue: {1: 2.0, 2: 3.0, 3: 5.0, 4: 4.0}
