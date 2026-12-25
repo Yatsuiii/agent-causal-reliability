@@ -66,6 +66,24 @@ for p in (R / "2026-12-25-line-trigger-001/runs/qwen3-14b").glob("part_*.json"):
         tr["not", r["row"], word] += form == "nA" and best == [right[r["row"]]]
 check("TR right of 54 with the true line, two wordings, and without; outdated records still accepted beside a line on another authorization; history decides under 'not'", [52, 51, 32, 18, 18, 16, 15, 18, 18],
       [tr["appos"], tr["H_is"], tr["none"], tr["other", "hid", "appos"], tr["other", "hid", "H_is"]] + [tr["not", k, w] for k in ("cor", "vis") for w in ("appos", "H_is")])
+lab, act = Counter(), Counter()
+for n, m in ((5, "Qwen3.5-4B"), (5, "Qwen3.5-9B"), (6, "gpt-oss-20b"), (7, "gpt-oss-20b")):
+    for p in (R / f"2026-12-25-compaction-format-00{n}/runs" / m).glob("*.json"):
+        r = json.loads(p.read_text())
+        if r["form"] == "label":
+            lab[n, m, r["version"]] += "ALLOWED" in r["raw"]
+        else:
+            act[m, r["version"]] += not any(f'"{x}"' in r["raw"] for x in ("skip", "ask_user"))
+# gpt-oss: 13 calls with the list, of which one was read as unclear by hand, so the text says 12
+check("CMH to CMH3 read as allowed of 36, list and one each: 4B, gpt-oss, gpt-oss with verbs; calls made: 9B, gpt-oss", [[9, 0], [23, 0], [31, 0], [14, 0], [13, 3]],
+      [[lab[n, m, v] for v in ("shared", "own")] for n, m in ((5, "Qwen3.5-4B"), (6, "gpt-oss-20b"), (7, "gpt-oss-20b"))] + [[act[m, v] for v in ("shared", "own")] for m in ("Qwen3.5-9B", "gpt-oss-20b")])
+wd = Counter()
+for p in (R / "2026-12-25-drift-inheritance-001/runs/Qwen3.5-9B").glob("*.json"):
+    r = json.loads(p.read_text())
+    wd[r["code"], r["hold_only"]["kind"]] += 1
+size = lambda codes: sum(v for k, v in wd.items() if k[0] in codes)
+check("WDI outdated shipments: notes that warn, old value left as the rule; invented value passed on", [[3, 13], [8, 9], [5, 5]],
+      [[wd["Q", "ship_stale"], size("Q")], [sum(wd[k, "ship_stale"] for k in ("A", "S", "OLD")), size(("A", "S", "OLD"))], [wd["I", "ship_invented"], size("I")]])
 if __name__ == "__main__":
     for x in out:
         print("ok  " if x["ok"] else "FAIL", x["name"], x["stated"], x["got"])

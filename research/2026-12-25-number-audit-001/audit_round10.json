@@ -143,6 +143,86 @@
     18
    ],
    "ok": true
+  },
+  {
+   "name": "R10 CMH to CMH3 read as allowed of 36, list and one each: 4B, gpt-oss, gpt-oss with verbs; calls made: 9B, gpt-oss",
+   "stated": [
+    [
+     9,
+     0
+    ],
+    [
+     23,
+     0
+    ],
+    [
+     31,
+     0
+    ],
+    [
+     14,
+     0
+    ],
+    [
+     13,
+     3
+    ]
+   ],
+   "got": [
+    [
+     9,
+     0
+    ],
+    [
+     23,
+     0
+    ],
+    [
+     31,
+     0
+    ],
+    [
+     14,
+     0
+    ],
+    [
+     13,
+     3
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 WDI outdated shipments: notes that warn, old value left as the rule; invented value passed on",
+   "stated": [
+    [
+     3,
+     13
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "got": [
+    [
+     3,
+     13
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "ok": true
   }
  ]
 }
