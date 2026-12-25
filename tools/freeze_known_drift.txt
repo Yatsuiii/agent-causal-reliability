@@ -28,3 +28,5 @@ research/2026-12-25-ig-local-001/FREEZE_IG2.sha256 ../open_lib/layerstream.py
 research/2026-12-25-world-drift-002/FREEZE_WD2.sha256 PROTOCOL.md
 # score_WD2.py: corrected before any run after a second review (commit c2c207d); FREEZE_WD2b.sha256 holds the current hash.
 research/2026-12-25-world-drift-002/FREEZE_WD2.sha256 score_WD2.py
+# OR_colab.ipynb: rebuilt after a review and before any run (commit 392f45b); FREEZE.sha256 in the same folder holds the current hash.
+research/2026-12-17-open-model-replication-001/FREEZE_NOTEBOOK.sha256 OR_colab.ipynb

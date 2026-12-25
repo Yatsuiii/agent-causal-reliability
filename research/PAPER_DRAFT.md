@@ -507,7 +507,7 @@ All 11 requests cite the unseen entries, and 6 overrule the store's assurance ou
 | ...with a line naming the entry that is missing | SUPPORTED 36/36 | |
 | ...with a line saying that the missing entry is a signed operation on this authorization | NEEDS-CONFIRMATION 31/36 | SUPPORTED 36/36 (line says none) |
 
-The surprise shows that an expected number sequence breaks. It does not show that the model represents a missing entry. Its general answers carry almost no information about the gap (AUC 0.63 over both questions). On the entry test it rejected 27 of 36 stale records with the patch in view, exactly the bar; 8 of the 9 misses are changes of the end date.
+The surprise shows that an expected number sequence breaks. It does not show that the model represents a missing entry. That models register a contradiction inside and do not report it is known from short stories (2512.07777). Its general answers carry almost no information about the gap (AUC 0.63 over both questions). On the entry test it rejected 27 of 36 stale records with the patch in view, exactly the bar; 8 of the 9 misses are changes of the end date.
 
 *Phi-4* failed the entry test (24 of 36 rejected), so we draw no conclusion about its verdicts. Its counts look the same: it checks a named number correctly in 36 and 35 of 36, accepts 36 of 36 stale records with the gap, also when told which entry is missing, and asks in 35 of 36 with the typed line. The surprise replicates (6.2 against 0.02 nats). Unlike Qwen, its probabilities tell gap from no gap when asked in general (AUC 0.93).
 
@@ -560,6 +560,7 @@ Titles, authors and years are from the arXiv pages, read on 2026-12-25 (tools/ma
 - Chu (2026). When Do Summaries Become Instructions? Unsupported Policy in LLM Agents' Self-Written Handoff Summaries. arXiv:2611.06545.
 - Dai et al. (2025). FeedbackEval: A Benchmark for Evaluating Large Language Models in Feedback-Driven Code Repair Tasks. arXiv:2504.06939.
 - Dash et al. (2026). Soft-SVeRL: Self-Verified Reinforcement Learning with Soft Rewards. arXiv:2605.28561.
+- de Langis et al. (2025). Mary, the Cheeseburger-Eating Vegetarian: Do LLMs Recognize Incoherence in Narratives? arXiv:2512.07777.
 - Deb and Krishnan (2026). STOCKTAKE: Measuring the Gap Between Perception and Action in LLM Agents with a Fair Oracle. arXiv:2607.13618.
 - Dip et al. (2026). Invariant-Aware Harness Enforcement to Protect LLM Agents from Silent API Failures. arXiv:2611.20595.
 - Fei et al. (2026). LLM Agent Authorization Across Context Compaction. arXiv:2611.32194.
