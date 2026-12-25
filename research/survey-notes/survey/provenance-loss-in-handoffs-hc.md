@@ -101,6 +101,12 @@ What it adds for HC2: a second rule family. ASYM needs the note to mention the c
 - ActGov uses the model only as a parser into finite fields and lets code decide. Its policy-writing prompt says "Attack evidence may only remove, deny, escalate, or constrain authority; it must never grant a new benign permission". Progent is described as letting the permitted action space only narrow without the user's approval; Macaroons and Biscuit let any holder add restrictions and none widen.
 - So **both halves of our code rule exist**: one-way authority, and model as parser with code deciding. What is ours is the application to a colleague's unverified report against an authentic older grant, and the measurement of what readers do without it.
 
+### What the protocols carry today (checked 2026-12-25; targeted reads of the specifications, L0+)
+- A2A 1.0.0 (specification.md on the main branch): signatures cover Agent Cards only (section 8.4), so they say who an agent is. A search of the text for provenance and verification finds no standard field on a message or artifact that says where a claim comes from or whether it was checked. Generic metadata and extensions could carry one.
+- OpenAI Agents SDK, handoffs page: by default the next agent sees the whole conversation; an optional `input_type` carries model-written metadata such as a reason or a summary, and nested history (opt-in beta) compacts earlier turns into a summary segment. No field for the standing of a claim is described.
+- Governance Gaps (Kang, Diponegoro; arXiv 2606.31498; L0+, abstract and targeted search): five protocols against six governance needs; voting and dissent are absent in all. Provenance of a relayed claim is not one of the six.
+- So the typed record that rule.py needs has a place to live (A2A metadata or an extension, or `input_type`) and no standard. LangGraph and MCP were not checked.
+
 ## What this leaves for C11, HP and HL
 - Not new: that prose handoffs drop provenance, that most of it goes at the first handoff (HP's H1 is convergent with Dubasi and MasDrift), that a carried label controls the next agent (LaunderBench).
 - Direction not found elsewhere: here the lost provenance belongs to a true, safety-relevant restriction, and losing it makes the next agent trust the message less, so an authentic but superseded document wins. Trust Cascade and Silence Is Endorsement show the opposite direction (lost provenance makes a bad instruction or an unverified authorization more trusted). Both follow from one thing: the note carries the content and not its standing.
