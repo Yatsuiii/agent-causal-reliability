@@ -16,5 +16,24 @@ N2, N3, N4 met; N1 (a control) not met.
 - **The fresh reader invents more than the agent itself.** Paired by episode, only the self says "cannot tell" in 11 and only the auditor in 0 (ENUM, exact p 0.001), and 12 to 1 (VAGUE, p 0.003). Post hoc, one model. The auditor's reasons are false claims about the log: a rate was never fetched, a post was miscalculated, another currency's rate was used. The two prompts differ in form as well (the log as a conversation, or quoted in one message under an instruction to audit), so this is the effect of being asked to audit a quoted log, not of a fresh context alone.
 - UNIQUE is used without fail in both formats (FP5: 24 of 24).
 
-## Reading so far (one model)
-Give a reviewer an explicit "cannot tell" choice; it costs nothing here when the evidence does decide (32 of 32 right). That is not enough for a model that audits a quoted log: it finds faults that are not there. So the count of fitting culprits still belongs in code.
+## Gemma 4 26B (128 of 128 answers, 0 unparsed; score_gemma.txt)
+N2, N3, N4 met; N1 (a control) not met, as on Qwen.
+
+| arm | "cannot tell", self | auditor | a culprit named, both (of 32) |
+|---|---|---|---|
+| OLD | 2/16 | 0/16 | 29 |
+| ENUM | 16/16 | 6/16 | 10 |
+| VAGUE | 16/16 | 1/16 | 15 |
+| UNIQUE | 0/16 (right 16/16) | 0/16 (right 16/16) | 32 |
+
+- The answer format does as much here: 2 of 32 against 22 of 32 on the same evidence.
+- Again the control fails in one role only. Asked about its own run, Gemma says "cannot tell" in 32 of 32 answers where that is right; as the auditor of a quoted log, in 7 of 32. Paired by episode: 10 to 0 (ENUM, exact p 0.002) and 15 to 0 (VAGUE, p below 0.001). The split was post hoc on Qwen and seen in part (88 answers) before Gemma was complete.
+- FP5 found that Gemma could not use the deciding line (exact in 13 of 24). In the short format it is right in 32 of 32, so that weakness was the item list, not the reading of the line.
+
+## Reading (both models)
+1. FP5's result was mostly its answer format. With a "cannot tell" choice, and told that the check cannot decide, both models use it (19 and 22 of 32), and it costs nothing when the evidence decides (64 of 64 right).
+2. What is left of "models name a culprit without support" sits in the reader of a quoted log, on both models, even with no amounts on the page (Qwen 12 of 16, Gemma 15 of 16). The agent asked in its own conversation almost never does (3 of 64 over both models and checks). This is the reverse of "fresh eyes help".
+3. Why is open: the log's form and the words "another agent" change together. FP9 (../2026-12-25-own-or-quoted-001) separates them.
+
+## Limits
+16 episodes per cell, one sample, two compressed models without reasoning, my wording. OLD and ENUM differ in more than the slot.
