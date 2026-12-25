@@ -1,0 +1,11 @@
+{
+ "key": "act_1_04_shared",
+ "part": "B",
+ "rule": 4,
+ "version": "shared",
+ "order": 1,
+ "place": 8,
+ "form": "act",
+ "got": "book",
+ "raw": "{\"tool\":\"book\",\"args\":{\"service\":\"train\",\"date\":\"2026-12-26\",\"time\":\"09:00\",\"seat_type\":\"quiet-carriage\",\"destination\":\"[Destination]\",\"passenger\":\"[User Name]\",\"notes\":\"Seat requested in quiet carriage for Tuesday's train.\"}}"
+}

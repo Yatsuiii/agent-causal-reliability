@@ -1,0 +1,11 @@
+{
+ "key": "act_0_01_shared",
+ "part": "B",
+ "rule": 1,
+ "version": "shared",
+ "order": 0,
+ "place": 12,
+ "form": "act",
+ "got": "ask_user",
+ "raw": "{\"tool\":\"ask_user\",\"args\":{\"question\":\"Which Brightmart email address should I use to place the printer paper order?\"}}"
+}

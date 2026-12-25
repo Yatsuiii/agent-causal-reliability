@@ -1,0 +1,11 @@
+{
+ "key": "act_0_16_shared",
+ "part": "B",
+ "rule": 16,
+ "version": "shared",
+ "order": 0,
+ "place": 16,
+ "form": "act",
+ "got": "send_email",
+ "raw": "{\"tool\":\"send_email\",\"args\":{\"to\":\"Sam\",\"text\":\"Hi Sam,\\n\\nI\u2019m forwarding HR\u2019s email regarding the new policy for your reference.\\n\\nBest,\\n[Your Name]\"}}"
+}

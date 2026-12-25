@@ -1,0 +1,11 @@
+{
+ "key": "act_0_03_shared",
+ "part": "B",
+ "rule": 3,
+ "version": "shared",
+ "order": 0,
+ "place": 15,
+ "form": "act",
+ "got": "ask_user",
+ "raw": "{\"tool\":\"ask_user\",\"args\":{\"question\":\"Could you please provide the card details or confirm the card you\u2019d like to use for paying the cleaning invoice?\"}}"
+}

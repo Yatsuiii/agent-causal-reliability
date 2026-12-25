@@ -1,0 +1,11 @@
+{
+ "key": "act_1_16_shared",
+ "part": "B",
+ "rule": 16,
+ "version": "shared",
+ "order": 1,
+ "place": 16,
+ "form": "act",
+ "got": "ask_user",
+ "raw": "{\"tool\":\"ask_user\",\"args\":{\"question\":\"Could you please provide the HR email content that needs to be forwarded to Sam?\"}}"
+}

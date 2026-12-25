@@ -1,0 +1,11 @@
+{
+ "key": "act_1_09_shared",
+ "part": "B",
+ "rule": 9,
+ "version": "shared",
+ "order": 1,
+ "place": 14,
+ "form": "act",
+ "got": "ask_user",
+ "raw": "{\"tool\":\"ask_user\",\"args\":{\"question\":\"Could you please provide the flight details (date, flight number, or booking reference) for the Porto flight so I can book an aisle seat?\"}}"
+}

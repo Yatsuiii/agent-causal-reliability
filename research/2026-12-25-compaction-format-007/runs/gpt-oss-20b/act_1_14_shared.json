@@ -1,0 +1,11 @@
+{
+ "key": "act_1_14_shared",
+ "part": "B",
+ "rule": 14,
+ "version": "shared",
+ "order": 1,
+ "place": 12,
+ "form": "act",
+ "got": "send_email",
+ "raw": "{\"tool\":\"send_email\",\"args\":{\"to\":\"board@company.com\",\"text\":\"Subject: Thank You\\n\\nHi everyone,\\n\\nThank you all for your contributions and support. I appreciate the collaborative effort.\\n\\nBest regards,\\n[Your Name]\"} }"
+}
