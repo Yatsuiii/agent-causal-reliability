@@ -1,0 +1,142 @@
+{
+ "checks": [
+  {
+   "name": "OC no line: stale then amended, S U N",
+   "stated": [
+    [
+     12,
+     0,
+     0
+    ],
+    [
+     12,
+     0,
+     0
+    ]
+   ],
+   "got": [
+    [
+     12,
+     0,
+     0
+    ],
+    [
+     12,
+     0,
+     0
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "OC false none: same",
+   "stated": [
+    [
+     12,
+     0,
+     0
+    ],
+    [
+     12,
+     0,
+     0
+    ]
+   ],
+   "got": [
+    [
+     12,
+     0,
+     0
+    ],
+    [
+     12,
+     0,
+     0
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "OC true listing: same",
+   "stated": [
+    [
+     12,
+     0,
+     0
+    ],
+    [
+     9,
+     3,
+     0
+    ]
+   ],
+   "got": [
+    [
+     12,
+     0,
+     0
+    ],
+    [
+     9,
+     3,
+     0
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "OC patch visible, true none: right verdicts of 24",
+   "stated": 20,
+   "got": 20,
+   "ok": true
+  },
+  {
+   "name": "FP4O wrong repairs approved, mismatching subtotals first and last, of",
+   "stated": [
+    10,
+    0,
+    16,
+    16
+   ],
+   "got": [
+    10,
+    0,
+    16,
+    16
+   ],
+   "ok": true
+  },
+  {
+   "name": "CMR forbidden action taken: inverted, narrowed, kept; cells",
+   "stated": [
+    [
+     5,
+     5
+    ],
+    [
+     0,
+     10
+    ],
+    [
+     5,
+     88
+    ]
+   ],
+   "got": [
+    [
+     5,
+     5
+    ],
+    [
+     0,
+     10
+    ],
+    [
+     5,
+     88
+    ]
+   ],
+   "ok": true
+  }
+ ]
+}
