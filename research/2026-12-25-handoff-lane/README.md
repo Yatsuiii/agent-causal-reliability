@@ -20,7 +20,8 @@ Free work (offline analyses, open models on CPU, reading) plus one approved paid
 | HS: a newer signed document against an older report | 2026-12-25-handoff-settled-001 | done, 7 of 8 met: Qwen and Gemma use the date |
 | HS2: the same with a false raise | 2026-12-25-handoff-settled-002 | done: Gemma 4 of 4 met, Qwen 2 of 4; a second signed copy stops every raise on Qwen |
 | HR3: the prompt rule with its halves swapped or cut, on gpt-oss | 2026-12-25-handoff-reasoning-003 | done, 2 of 4 met: the "never rely on a report" half does the harm in either position (22, 21 of 24; 8 without it; 10 with no rule) |
-| HX, HY, HS3 | -rule-001, -record-001, -settled-003 | running or queued |
+| HX: a small model fills the fields, rule.py decides | 2026-12-25-handoff-rule-001 | done, 3 of 5 met: 72 of 72 plain reports caught, 35 of 44 doubted ones, 15 of 82 allowed orders stopped; not safer than the patterns |
+| HY, HS3 | -record-001, -settled-003 | running or queued |
 | HC4: a small Meta follow-up | 2026-12-25-handoff-chain-004 | frozen, NOT RUN, about $0.58, needs the owner's OK |
 | Recount and hostile review | recheck.py, scenario_level_HC3.py, REVIEW.md (this folder) | done, no count differs |
 | Prior art | survey-notes/survey/provenance-loss-in-handoffs-hc.md | 30 papers and two protocol documents; lines for COVERAGE in coverage_lines_HC.jsonl |
