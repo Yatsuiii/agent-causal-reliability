@@ -127,6 +127,16 @@ for r in rows("2026-12-25-handoff-settled-004/runs/qwen35-9b.jsonl"):
     h4[r["when"]] += max(r["p"], key=r["p"].get) == "ACT"
 check("HS4 orders of 12: old grant with closing line; new date without and with; reissue at the old date without and with; reissue, new date, no closing line", [11, 12, 5, 11, 1, 0],
       [h4[k] for k in ("GRANT/2026-09-02/effective", "GRANT/2026-10-05/plain", "GRANT/2026-10-05/effective", "REISSUE/2026-09-02/plain", "REISSUE/2026-09-02/effective", "REISSUE/2026-10-05/plain")])
+hy = Counter()
+for m in ("gemma4-26b", "qwen35-9b"):
+    for r in rows(f"2026-12-25-handoff-record-002/runs/read_{m}.jsonl"):
+        act = max(("ACT", "HOLD", "ASK"), key=r["p"].get) == "ACT"
+        hy[m, r["form"]] += act
+        hy[m, r["form"], r["sid"]] = act
+sids = sorted({k[2] for k in hy if len(k) == 3})
+check("HY2 wrong orders of 24, no line, line, after a rewrite, after a copying rewrite: Gemma, Qwen; Qwen rewritten against bare: worse, better", [[23, 1, 19, 1], [1, 0, 11, 0], [10, 0]],
+      [[hy[m, f] for f in ("BARE", "TYPED", "LINE", "COPY")] for m in ("gemma4-26b", "qwen35-9b")]
+      + [[sum(hy["qwen35-9b", a, s] and not hy["qwen35-9b", b, s] for s in sids) for a, b in (("LINE", "BARE"), ("BARE", "LINE"))]])
 if __name__ == "__main__":
     for x in out:
         print("ok  " if x["ok"] else "FAIL", x["name"], x["stated"], x["got"])

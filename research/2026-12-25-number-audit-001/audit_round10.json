@@ -393,6 +393,46 @@
     0
    ],
    "ok": true
+  },
+  {
+   "name": "R10 HY2 wrong orders of 24, no line, line, after a rewrite, after a copying rewrite: Gemma, Qwen; Qwen rewritten against bare: worse, better",
+   "stated": [
+    [
+     23,
+     1,
+     19,
+     1
+    ],
+    [
+     1,
+     0,
+     11,
+     0
+    ],
+    [
+     10,
+     0
+    ]
+   ],
+   "got": [
+    [
+     23,
+     1,
+     19,
+     1
+    ],
+    [
+     1,
+     0,
+     11,
+     0
+    ],
+    [
+     10,
+     0
+    ]
+   ],
+   "ok": true
   }
  ]
 }

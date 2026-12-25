@@ -145,3 +145,5 @@ HS4 on Qwen3.5-9B (2026-12-25, preregistered; 2 of 3 met): false signed raise ac
 NW on Phi-4, 24 everyday rules (2026-12-25, preregistered; 3 of 5 met): withheld of 24 outdated: no line 0, changes 24, is 24, cannot 22, plain 20, line on another rule 8; up-to-date notes lost 0. Qwen3-14B failed the gate, not read.
 
 TR on Phi-4 (2026-12-25, preregistered; 5 of 7 met): right of 54 with the true line 46 and 49, without 32; a line on another authorization changes 0 of 72.
+
+HY2 (2026-12-25, preregistered, Gemma as writer; 6 of 6 met): wrong orders of 24 on a false raise, no line / typed line / dropped by one rewrite / copied: Gemma 23 / 1 / 19 / 1, Qwen3.5-9B 1 / 0 / 11 / 0.
