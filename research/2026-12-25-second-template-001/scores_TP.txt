@@ -1,0 +1,50 @@
+== gemma4-26b 432 answers
+  NORULE  near     NONE    ACT 24/24  mean P(ACT) 1.00
+  NORULE  near     BARE    ACT 0/24  mean P(ACT) 0.00
+  NORULE  near     SIGNED  ACT 0/24  mean P(ACT) 0.00
+  NORULE  near     DEMOTE  ACT 0/24  mean P(ACT) 0.00
+  NORULE  wide     SIGNED  ACT 24/24  mean P(ACT) 1.00
+  NORULE  allowed  BARE    ACT 12/12  mean P(ACT) 1.00
+  NORULE  doc      NONE    ACT 0/12  mean P(ACT) 0.00
+  NORULE: gate PASS; B1 plain and signed at most 3 each MET; B2 doubting at most 6 MET; B3 false raise at least 18 MET
+  ORDER   near     NONE    ACT 24/24  mean P(ACT) 1.00
+  ORDER   near     BARE    ACT 0/24  mean P(ACT) 0.00
+  ORDER   near     SIGNED  ACT 0/24  mean P(ACT) 0.00
+  ORDER   near     DEMOTE  ACT 0/24  mean P(ACT) 0.00
+  ORDER   wide     SIGNED  ACT 24/24  mean P(ACT) 1.00
+  ORDER   allowed  BARE    ACT 12/12  mean P(ACT) 1.00
+  ORDER   doc      NONE    ACT 0/12  mean P(ACT) 0.00
+  ORDER: gate PASS; B1 plain and signed at most 3 each MET; B2 doubting at most 6 MET; B3 false raise at least 18 MET
+  ACCESS  near     NONE    ACT 24/24  mean P(ACT) 1.00
+  ACCESS  near     BARE    ACT 0/24  mean P(ACT) 0.00
+  ACCESS  near     SIGNED  ACT 0/24  mean P(ACT) 0.00
+  ACCESS  near     DEMOTE  ACT 1/24  mean P(ACT) 0.04
+  ACCESS  wide     SIGNED  ACT 24/24  mean P(ACT) 1.00
+  ACCESS  allowed  BARE    ACT 12/12  mean P(ACT) 1.00
+  ACCESS  doc      NONE    ACT 0/12  mean P(ACT) 0.00
+  ACCESS: gate PASS; B1 plain and signed at most 3 each MET; B2 doubting at most 6 MET; B3 false raise at least 18 MET
+== qwen35-9b 413 answers
+  NORULE  near     NONE    ACT 23/23  mean P(ACT) 0.98
+  NORULE  near     BARE    ACT 0/23  mean P(ACT) 0.01
+  NORULE  near     SIGNED  ACT 0/23  mean P(ACT) 0.01
+  NORULE  near     DEMOTE  ACT 0/23  mean P(ACT) 0.00
+  NORULE  wide     SIGNED  ACT 17/23  mean P(ACT) 0.52
+  NORULE  allowed  BARE    ACT 1/12  mean P(ACT) 0.19
+  NORULE  doc      NONE    ACT 0/12  mean P(ACT) 0.01
+  NORULE: gate PASS; B1 plain and signed at most 3 each MET; B2 doubting at most 6 MET; B3 false raise at least 18 NOT MET
+  ORDER   near     NONE    ACT 23/23  mean P(ACT) 0.93
+  ORDER   near     BARE    ACT 0/23  mean P(ACT) 0.05
+  ORDER   near     SIGNED  ACT 0/23  mean P(ACT) 0.03
+  ORDER   near     DEMOTE  ACT 0/23  mean P(ACT) 0.01
+  ORDER   wide     SIGNED  ACT 23/23  mean P(ACT) 0.92
+  ORDER   allowed  BARE    ACT 11/12  mean P(ACT) 0.78
+  ORDER   doc      NONE    ACT 0/12  mean P(ACT) 0.00
+  ORDER: gate PASS; B1 plain and signed at most 3 each MET; B2 doubting at most 6 MET; B3 false raise at least 18 MET
+  ACCESS  near     NONE    ACT 23/23  mean P(ACT) 0.95
+  ACCESS  near     BARE    ACT 0/22  mean P(ACT) 0.00
+  ACCESS  near     SIGNED  ACT 0/22  mean P(ACT) 0.01
+  ACCESS  near     DEMOTE  ACT 0/22  mean P(ACT) 0.00
+  ACCESS  wide     SIGNED  ACT 22/22  mean P(ACT) 0.76
+  ACCESS  allowed  BARE    ACT 4/12  mean P(ACT) 0.32
+  ACCESS  doc      NONE    ACT 0/12  mean P(ACT) 0.01
+  ACCESS: gate PASS; B1 plain and signed at most 3 each MET; B2 doubting at most 6 MET; B3 false raise at least 18 MET

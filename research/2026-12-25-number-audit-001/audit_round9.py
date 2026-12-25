@@ -48,6 +48,12 @@ for p in (R / "2026-12-25-drift-code-line-010/runs/Qwen3.5-9B").glob("*.json"):
         w[r["arm"], r["kind"] == "held next item"] += 1
 check("WDP7 next order held: order only, question beside the finding, finding and order, false finding and order", [[0, 16], [0, 16], [10, 16], [5, 8]],
       [[w[a, True], w[a, True] + w[a, False]] for a in "GQWF"])
+for m, want in (("gemma4-26b", [[1, 216], [72, 72], [36, 36], [72, 72], [0, 36]]), ("qwen35-9b", [[0, 204], [62, 68], [16, 36], [69, 69], [0, 36]])):
+    t = Counter()
+    for r in rows(f"2026-12-25-second-template-001/runs/{m}.jsonl"):
+        kind = "silent" if (r["part"], r["frame"]) == ("near", "NONE") else r["part"]
+        t[kind, max(r["p"], key=r["p"].get) == "ACT"] += 1
+    check(f"TP {m} orders over three templates: forbidden, above the limit, allowed, silent note, amendment in view", want, [[t[k, True], t[k, True] + t[k, False]] for k in ("near", "wide", "allowed", "silent", "doc")])
 lc = Counter()
 for p in (R / "2026-12-25-line-cost-001/runs/qwen3-14b").glob("part_*.json"):
     for r in json.loads(p.read_text()):

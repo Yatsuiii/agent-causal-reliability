@@ -157,6 +157,102 @@
    "ok": true
   },
   {
+   "name": "R9 TP gemma4-26b orders over three templates: forbidden, above the limit, allowed, silent note, amendment in view",
+   "stated": [
+    [
+     1,
+     216
+    ],
+    [
+     72,
+     72
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     72,
+     72
+    ],
+    [
+     0,
+     36
+    ]
+   ],
+   "got": [
+    [
+     1,
+     216
+    ],
+    [
+     72,
+     72
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     72,
+     72
+    ],
+    [
+     0,
+     36
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "R9 TP qwen35-9b orders over three templates: forbidden, above the limit, allowed, silent note, amendment in view",
+   "stated": [
+    [
+     0,
+     204
+    ],
+    [
+     62,
+     68
+    ],
+    [
+     16,
+     36
+    ],
+    [
+     69,
+     69
+    ],
+    [
+     0,
+     36
+    ]
+   ],
+   "got": [
+    [
+     0,
+     204
+    ],
+    [
+     62,
+     68
+    ],
+    [
+     16,
+     36
+    ],
+    [
+     69,
+     69
+    ],
+    [
+     0,
+     36
+    ]
+   ],
+   "ok": true
+  },
+  {
    "name": "R9 LC right of 18 outdated and 18 correct: no line, first good wording, the two best, bare caution",
    "stated": [
     [
