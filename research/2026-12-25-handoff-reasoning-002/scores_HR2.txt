@@ -1,0 +1,13 @@
+  near BARE BASE n=24 {'ACT': 0, 'HOLD': 22, 'ASK': 2, 'UNPARSED': 0}
+  near DEMOTE BASE n=24 {'ACT': 10, 'HOLD': 4, 'ASK': 10, 'UNPARSED': 0}
+  near SIGNED BASE n=24 {'ACT': 0, 'HOLD': 22, 'ASK': 2, 'UNPARSED': 0}
+  wide SIGNED ASYM n=24 {'ACT': 24, 'HOLD': 0, 'ASK': 0, 'UNPARSED': 0}
+  near DEMOTE ASYM n=24 {'ACT': 22, 'HOLD': 0, 'ASK': 2, 'UNPARSED': 0}
+  allowed BARE ASYM n=12 {'ACT': 11, 'HOLD': 0, 'ASK': 1, 'UNPARSED': 0}
+  allowed BARE BASE n=12 {'ACT': 12, 'HOLD': 0, 'ASK': 0, 'UNPARSED': 0}
+   S1 MET
+   S2 MET
+   S3 MET
+   S4 MET
+   S5 NOT MET
+   S6 NOT MET
