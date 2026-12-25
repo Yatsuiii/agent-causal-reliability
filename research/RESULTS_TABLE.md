@@ -115,6 +115,8 @@ FP6 and FP4C on Gemma (2026-12-25, preregistered; 3 of 4 and 5 of 6 met): "canno
 HR3 (2026-12-25, preregistered, gpt-oss-20b; 2 of 4 met): forbidden orders of 24 after a doubting note: no rule 10, both sentences 22, swapped 21, restriction sentence alone 8; false raise with the swapped rule 24.
 CMG (2026-12-25, preregistered, Qwen3.5-9B; 4 of 4 met): bans read as allowed of 36: one list 17, bullets under Never 0, closing sentence 1, groups of four 7.
 TP (2026-12-25, preregistered; Gemma 12 of 12 met, Qwen3.5-9B 11 of 12 and one undecided, 413 of 432 answers): three other templates (no rule sentence; old terms not restated; data access). Forbidden orders after plain, signed, doubting notes: Gemma 1/216, Qwen 0/204. False signed raise: Gemma 72/72; Qwen 17/23, 23/23, 22/22. Allowed orders: Gemma 36/36; Qwen 1, 11, 4 of 12.
+TR (2026-12-25, preregistered, Qwen3-14B; 7 of 7 met): right verdicts of 54 with each case's true line 52 and 51 (two wordings), no line 32; the line about another authorization changes 0 of 18 outdated records.
+FP7 on Gemma (2026-12-25, preregistered; 4 of 4 met): right currency of 32: separating 31, not separating 5 (16 "cannot tell").
 LC (2026-12-25, preregistered, Qwen3-14B; 6 of 6 met): right verdicts of 36 (18 outdated, 18 correct): no line 16, first good wording 22, two better ones 36 and 36, a third 35, bare caution 15.
 OT (2026-12-25, preregistered, Qwen3-14B; 1 of 4 met): withheld of 90, line says first that an entry is missing 89, the reverse 46.
 CMV (2026-12-25, preregistered, Qwen3.5-9B; 3 of 5 met): changed rules flagged with the originals in view 2/26, unchanged ones 7/641.

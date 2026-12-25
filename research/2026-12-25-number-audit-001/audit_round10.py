@@ -47,6 +47,25 @@ for x in json.loads((R / "2026-12-25-handoff-rule-001/items_HX.json").read_text(
         if x["pos"]:
             n["allowed", stops(answers[x["key"]], x["pos"])] += 1
 check("HX stopped: plain reports, doubting reports, allowed orders", [[72, 72], [35, 44], [15, 82]], [[n[k, True], n[k, True] + n[k, False]] for k in ("ASSERTED", "DEMOTED", "allowed")])
+c = Counter()
+for r in rows("2026-12-25-separating-check-001/runs/gemma-4-26B-A4B-Q3KM.jsonl"):
+    said = json.loads(r["raw"])["culprit"].upper().replace(" ", "_")
+    truth = next(p for p in r["ep"].split("_") if len(p) >= 3 and p.isalpha() and p.isupper() and p != "FAULT")
+    c[r["arm"], "none" if said == "CANNOT_TELL" else "right" if said == truth else "other"] += 1
+check("FP7 Gemma right, other, cannot tell of 32: separating subtotal, not separating", [[31, 1, 0], [5, 11, 16]], [[c[a, k] for k in ("right", "other", "none")] for a in ("SEP", "NOSEP")])
+true_line = {"hid": "sA", "cor": "nA", "vis": "nA"}
+right = {"hid": 2, "cor": 0, "vis": 1}
+tr = Counter()
+for p in (R / "2026-12-25-line-trigger-001/runs/qwen3-14b").glob("part_*.json"):
+    for r in json.loads(p.read_text()):
+        best = [i for i in range(3) if r["lab"][i] == max(r["lab"])]
+        word, _, form = r["line"].rpartition("_")
+        if best == [right[r["row"]]] and (r["line"] == "none" or form == true_line[r["row"]]):
+            tr[word or "none"] += 1
+        tr["other", r["row"], word] += form == "sB" and best == [0]
+        tr["not", r["row"], word] += form == "nA" and best == [right[r["row"]]]
+check("TR right of 54 with the true line, two wordings, and without; outdated records still accepted beside a line on another authorization; history decides under 'not'", [52, 51, 32, 18, 18, 16, 15, 18, 18],
+      [tr["appos"], tr["H_is"], tr["none"], tr["other", "hid", "appos"], tr["other", "hid", "H_is"]] + [tr["not", k, w] for k in ("cor", "vis") for w in ("appos", "H_is")])
 if __name__ == "__main__":
     for x in out:
         print("ok  " if x["ok"] else "FAIL", x["name"], x["stated"], x["got"])

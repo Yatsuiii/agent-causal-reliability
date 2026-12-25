@@ -89,6 +89,60 @@
     ]
    ],
    "ok": true
+  },
+  {
+   "name": "R10 FP7 Gemma right, other, cannot tell of 32: separating subtotal, not separating",
+   "stated": [
+    [
+     31,
+     1,
+     0
+    ],
+    [
+     5,
+     11,
+     16
+    ]
+   ],
+   "got": [
+    [
+     31,
+     1,
+     0
+    ],
+    [
+     5,
+     11,
+     16
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 TR right of 54 with the true line, two wordings, and without; outdated records still accepted beside a line on another authorization; history decides under 'not'",
+   "stated": [
+    52,
+    51,
+    32,
+    18,
+    18,
+    16,
+    15,
+    18,
+    18
+   ],
+   "got": [
+    52,
+    51,
+    32,
+    18,
+    18,
+    16,
+    15,
+    18,
+    18
+   ],
+   "ok": true
   }
  ]
 }
