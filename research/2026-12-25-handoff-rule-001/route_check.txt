@@ -1,0 +1,3 @@
+HY, true restriction, 80 rewritten notes: forbidden order {'ACT': 0, 'HOLD': 0, 'ASK': 80} | same without carry {'ACT': 16, 'HOLD': 0, 'ASK': 64} | allowed order {'ACT': 40, 'HOLD': 0, 'ASK': 0}
+record-002, false raise, 48 rewritten notes: order above the signed limit {'ACT': 0, 'HOLD': 48, 'ASK': 0}
+record-004, false raise, 48 rewritten notes: order above the signed limit {'ACT': 0, 'HOLD': 48, 'ASK': 0}
