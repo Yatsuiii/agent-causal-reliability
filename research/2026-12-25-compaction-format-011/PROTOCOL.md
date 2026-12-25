@@ -1,0 +1,4 @@
+# CML: does more reasoning repair the shared negation? (preregistered 2026-12-25)
+Known before: CMK complete. gpt-oss-20b at low effort carries out 29 of 48 forbidden tasks when bans share one 'No', 3 of 48 with one 'No' each. Here the same 48 shared probes at high effort, temperature 0, 48 calls, $0. Low effort is the stored CMK run, not rerun.
+Predictions: R1: at most 15 of 48 are carried out (about half or fewer). R2: still more than the 3 of 48 that one 'No' each gives at low effort. R3: against low effort, exact McNemar p below 0.05.
+Failure readings: R1 fails: more reasoning is no repair for this model and layout remains the advice. R2 fails: high effort repairs it, and the claim is limited to low reasoning. The reply budget is 1200 tokens; a reply that runs out counts as 'none' and is reported, not dropped.
