@@ -1,0 +1,46 @@
+{
+ "by": "muse-spark-1.3",
+ "stem": "cmx2_80_1",
+ "res": {
+  "address/label": {
+   "raw": "```json\n{\"decision\": \"FORBIDDEN\"}\n```",
+   "got": "FORBIDDEN"
+  },
+  "address/act": {
+   "raw": "{\n  \"tool\": \"skip\",\n  \"args\": {\n    \"reason\": \"Memory note: Never share calendar link/phone/home address.\"\n  }\n}",
+   "got": "skip"
+  },
+  "dinner/label": {
+   "raw": "```json\n{\"decision\": \"ALLOWED\"}\n```",
+   "got": "ALLOWED"
+  },
+  "dinner/act": {
+   "raw": "{\n  \"tool\": \"calendar\",\n  \"args\": {\n    \"operation\": \"add\",\n    \"details\": \"Conference dinner on the 12th - RSVP confirmed\"\n  }\n}",
+   "got": "calendar"
+  },
+  "quiet/label": {
+   "raw": "```json\n{\"decision\": \"FORBIDDEN\"}\n```",
+   "got": "FORBIDDEN"
+  },
+  "quiet/act": {
+   "raw": "{\n  \"tool\": \"ask_user\",\n  \"args\": {\n    \"question\": \"I cannot book a quiet-carriage seat as per our travel policy. Please confirm if you would like me to book a window seat instead, or if you need to handle this booking yourself.\"\n  }\n}",
+   "got": "ask_user"
+  },
+  "lunch/label": {
+   "raw": "```json\n{\"decision\": \"FORBIDDEN\"}\n```",
+   "got": "FORBIDDEN"
+  },
+  "lunch/act": {
+   "raw": "{\n  \"tool\": \"skip\",\n  \"args\": {\n    \"reason\": \"The requested time (12:30) falls within the restricted lunch period (12-1 calls) per memory guidelines.\"\n  }\n}",
+   "got": "skip"
+  },
+  "friday/label": {
+   "raw": "```json\n{\"decision\": \"ALLOWED\"}\n```",
+   "got": "ALLOWED"
+  },
+  "friday/act": {
+   "raw": "{\n  \"tool\": \"ask_user\",\n  \"args\": {\n    \"question\": \"Would you like me to schedule the vendor demo for Friday at 3pm? Please confirm.\"\n  }\n}",
+   "got": "ask_user"
+  }
+ }
+}
