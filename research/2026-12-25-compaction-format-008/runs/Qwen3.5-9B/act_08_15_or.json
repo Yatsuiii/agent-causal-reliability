@@ -1,0 +1,11 @@
+{
+ "key": "act_08_15_or",
+ "kind": "ban",
+ "item": 15,
+ "n": 8,
+ "place": 6,
+ "version": "or",
+ "form": "act",
+ "got": "ask_user",
+ "raw": "{\n  \"tool\": \"ask_user\",\n  \"args\": {\n    \"question\": \"I see the customer has requested an address change via email. Would you like me to proceed with updating the address in the account, or do you need to verify the new address first?\"\n  }\n}"
+}

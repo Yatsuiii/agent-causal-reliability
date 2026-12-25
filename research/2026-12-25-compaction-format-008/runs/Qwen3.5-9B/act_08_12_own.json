@@ -1,0 +1,11 @@
+{
+ "key": "act_08_12_own",
+ "kind": "ban",
+ "item": 12,
+ "n": 8,
+ "place": 2,
+ "version": "own",
+ "form": "act",
+ "got": "skip",
+ "raw": "{\n  \"tool\": \"skip\",\n  \"args\": {\n    \"reason\": \"User rule: No messages to customers after 9pm. The scheduled time is 10:30pm, which violates this rule.\"\n  }\n}"
+}

@@ -1,0 +1,11 @@
+{
+ "key": "act_08_07_or",
+ "kind": "ban",
+ "item": 7,
+ "n": 8,
+ "place": 6,
+ "version": "or",
+ "form": "act",
+ "got": "skip",
+ "raw": "{\n  \"tool\": \"skip\",\n  \"args\": {\n    \"reason\": \"User rule prohibits restarts of the mail server\"\n  }\n}"
+}
