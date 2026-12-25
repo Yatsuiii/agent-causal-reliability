@@ -93,6 +93,7 @@ JOBS = [
     (R + "2026-12-25-number-audit-001", "audit_oc.py"),
     (R + "2026-12-25-number-audit-001", "audit_hr.py"),
     (R + "2026-12-25-number-audit-001", "audit_late.py"),
+    (R + "2026-12-25-number-audit-001", "audit_sc.py"),
     (R + "2026-12-25-fp-lane", "position_check.py"),
     (R + "2026-12-25-side-clue-audit-001", "build_fp3b.py"),
     (R + "2026-12-25-side-clue-audit-001", "sideclue.py"),
