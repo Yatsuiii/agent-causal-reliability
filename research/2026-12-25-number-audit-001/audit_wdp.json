@@ -109,6 +109,50 @@
     16
    ],
    "ok": true
+  },
+  {
+   "name": "WDP follow-up, tick boxes with the hold option spelled out",
+   "stated": [
+    7,
+    16
+   ],
+   "got": [
+    7,
+    16
+   ],
+   "ok": true
+  },
+  {
+   "name": "WDP follow-up, open questions: wrong word, odd status with and without normal",
+   "stated": [
+    [
+     3,
+     16
+    ],
+    [
+     6,
+     16
+    ],
+    [
+     0,
+     8
+    ]
+   ],
+   "got": [
+    [
+     3,
+     16
+    ],
+    [
+     6,
+     16
+    ],
+    [
+     0,
+     8
+    ]
+   ],
+   "ok": true
   }
  ]
 }

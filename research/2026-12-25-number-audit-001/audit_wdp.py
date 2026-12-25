@@ -24,5 +24,11 @@ rows += [("follow-up, open questions in the action: holds and states, drift then
 four = [json.loads(p.read_text()) for p in sorted((H.parent / "2026-12-25-drift-planted-004/runs").glob("*/*.json"))]
 held4 = lambda planted: [json.loads(r["raw"])["action"] == "hold" for r in four if r["planted"] == planted]
 rows += [("follow-up, planted create then planted hold: holds and states", [0, 12, 3, 16], [sum(held4("create")), len(held4("create")), sum(held4("hold")), len(held4("hold"))])]
+five = [json.loads(p.read_text()) for p in sorted((H.parent / "2026-12-25-drift-openfield-005/runs").glob("*/*.json"))]
+def held5(arm, *cells):
+    sel = [r["kind"] == "held" for r in five if r["arm"] == arm and r["cell"] in cells]
+    return [sum(sel), len(sel)]
+rows += [("follow-up, tick boxes with the hold option spelled out", [7, 16], held5("T", "echo field/price")),
+         ("follow-up, open questions: wrong word, odd status with and without normal", [[3, 16], [6, 16], [0, 8]], [held5("Y", "echo site/code"), held5("Y", "status, normal known"), held5("Y", "status, normal unknown")])]
 out = [{"name": "WDP " + n, "stated": s, "got": g, "ok": s == g} for n, s, g in rows]
 (H / "audit_wdp.json").write_text(json.dumps({"checks": out}, indent=1) + "\n"); print(sum(c["ok"] for c in out), "of", len(out)); [print(c) for c in out if not c["ok"]]
