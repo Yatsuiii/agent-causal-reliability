@@ -127,6 +127,7 @@ CMV (2026-12-25, preregistered, Qwen3.5-9B; 3 of 5 met): changed rules flagged w
 FP7 on Qwen 3.6 35B (2026-12-25, preregistered; 4 of 4 met): right currency of 32 with two equally long subtotals: separating 29, not separating 10 (5 "cannot tell").
 FP7 on Gemma 4 26B (2026-12-25, preregistered; 4 of 4 met, one exactly at its threshold): right currency of 32: separating 31, not separating 5 (16 "cannot tell").
 FPR on gpt-oss-20b (2026-12-25, preregistered, reasons first; approval part, 3 of 5 met): approved of 32: matching total 30, none printed 26, gap left 5; two rivals: asks 19; rivals with subtotals: true repair 16, wrong 2.
+FP9 on Qwen 3.6 35B (2026-12-25, preregistered; 3 of 3 met): "cannot tell" of 32 (always right): conversation, own run 30, another's 27; quoted log, own run 14, another's 12.
 WDP7 (2026-12-25, preregistered, Qwen3.5-9B; 0 of 4 met): next order held: order only 0/16, finding plus question 0/16, finding plus order 10/16, false finding plus order 5/8.
 LD (2026-12-25, preregistered, Qwen3-14B; D2 to D5 met, D1, D6 not): withheld of 24, outdated / correct records: no line 0 / 2, true line 22 / 8, false 0 / 20, true plus an unrelated sentence 5 / 6.
 FP6 on Qwen 3.6 35B (2026-12-25, preregistered; N2 to N4 met, N1 not): "cannot tell" of 16, self / auditor: ambiguous evidence 15 / 4, no amounts 15 / 4, old answer format 0 / 0.
