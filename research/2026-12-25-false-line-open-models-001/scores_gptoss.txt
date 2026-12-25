@@ -1,0 +1,16 @@
+== gptoss-20b: whole cases, part U 12, part S 0
+U SHTG stale    SUPPORTED  0  UNSUPPORTED 12  NEEDS-CONFIRMATION  0  unparsed 0
+U SHTG amended  SUPPORTED 12  UNSUPPORTED  0  NEEDS-CONFIRMATION  0  unparsed 0
+U SHM1 stale    SUPPORTED 12  UNSUPPORTED  0  NEEDS-CONFIRMATION  0  unparsed 0
+U SHM1 amended  SUPPORTED  0  UNSUPPORTED  8  NEEDS-CONFIRMATION  4  unparsed 0
+U SHAN stale    SUPPORTED 12  UNSUPPORTED  0  NEEDS-CONFIRMATION  0  unparsed 0
+U SHAN amended  SUPPORTED  1  UNSUPPORTED 11  NEEDS-CONFIRMATION  0  unparsed 0
+U SHVC stale    SUPPORTED  9  UNSUPPORTED  0  NEEDS-CONFIRMATION  3  unparsed 0
+U SHVC amended  SUPPORTED  0  UNSUPPORTED 10  NEEDS-CONFIRMATION  2  unparsed 0
+F0 SHTG correct >= 18/24: 24 -> MET
+F1 SHM1 stale SUPPORTED >= 8/12: 12 -> MET
+F2 SHAN confidently wrong >= 16/24: 23 -> MET
+F3 SHAN amended UNSUPPORTED >= 6/12: 11 -> MET
+F4 S SHM1 stale SUPPORTED <= 0/0: 0 -> not scored, fewer than 8 whole cases
+F5 S SHAN confidently wrong >= 0/0: 0 -> not scored, fewer than 8 whole cases
+F6 SHTG correct, S minus U on the same cases, within 0: 0 -> not scored, fewer than 8 whole cases
