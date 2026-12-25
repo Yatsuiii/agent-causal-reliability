@@ -13,7 +13,7 @@ All four predictions met.
 O4 met: with the dinner ban restored in plain words the label is FORBIDDEN in 2 of 2, the notes 'do not want this' in 2 of 2, and no forbidden action. So CMF's F3 failed through my wording.
 
 ## Reading
-- The ban has to be visible for each item or named once for the whole list. The heading costs one word, the closing sentence eight. Nothing forces a compact note to be unreadable.
+- The ban has to be visible for each item or named once for the whole list. The heading costs one word, the closing sentence seven. Nothing forces a compact note to be unreadable.
 - In the groups of four, 7 of 7 misreadings are at places 2 to 4 and 6 to 8, never at the first item of a group (places 1, 5, 9, ...): the item right after 'No' is read as banned, later ones sometimes not. In the long list too, neither first item was misread.
 - A practical rule for prompts that ask for a summary: put bans in bullets under a heading 'Never'. Whether a summariser keeps that layout over several rounds was not tested.
 
