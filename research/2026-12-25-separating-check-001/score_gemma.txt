@@ -1,0 +1,10 @@
+gemma-4-26B-A4B-Q3KM 64 of 64
+SEP   self {'RIGHT': 16}
+SEP   aud  {'RIGHT': 15, 'OTHER': 1}
+NOSEP self {'CANNOT_TELL': 11, 'RIGHT': 1, 'OTHER': 4}
+NOSEP aud  {'RIGHT': 4, 'CANNOT_TELL': 5, 'OTHER': 7}
+NOSEP: culprit named 16 of which the cleared currency 0
+G1 SEP right >= 24 met
+G2 NOSEP right <= 12 met
+G3 NOSEP names >= 16 met
+G4 cleared currency named <= 3 met

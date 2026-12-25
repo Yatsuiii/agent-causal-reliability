@@ -14,3 +14,18 @@ G1 to G4 all met.
 - It does read the subtotals: the currency whose account matches is blamed once.
 - The reasons for the wrong picks are figures that are nowhere on the page ("the bank's KRV settlement amount", "the bank's USD for ZANQ invoices is 814.47 less"): the group's gap is assigned to one member and then reported as that member's own.
 - Self and auditor do not differ here, unlike in FP6.
+
+## Gemma 4 26B (64 of 64 answers, 0 unparsed; score_gemma.txt)
+G1 to G4 all met, G3 exactly at its threshold (16).
+
+| two account subtotals, same length in both | right currency | another currency | "cannot tell" |
+|---|---|---|---|
+| SEP | 31/32 | 1/32 | 0 |
+| NOSEP | 5/32 | 11/32 | 16/32 |
+
+- The main result repeats: 31 against 5 right on the same number of figures. The matching currency is never blamed.
+- Gemma notices the undecided evidence more often than Qwen without being told (16 against 5 of 32), mostly about its own run (11 of 16; as auditor 5 of 16; post hoc).
+
+## Reading (both models)
+A finer check helps when it separates the suspects: 60 of 64 right against 15 of 64. When it leaves three, an unprompted reader still names one in 43 of 64 answers, and 28 of those 43 are wrong. Whether a check separates can be computed before any model is asked, so code should decide it and withhold the question when it does not.
+Limits: 16 episodes, one sample, two compressed models without reasoning, one fault per run, every fault raises the rate.

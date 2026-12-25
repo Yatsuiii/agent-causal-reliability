@@ -20,9 +20,12 @@ Branch claude/project-thread-g823ct, built on 19n8pg.
 | FPS: how the auditor picks (offline) | 2026-12-25-fp-stored-runs-001 | done; S1, S2 missed |
 | Repair controller (code) | 2026-12-25-repair-controller-001 | done; D10 missed |
 | Reading: ambiguity, fitted repairs | survey-notes/survey/ambiguous-diagnosis-and-fitted-repairs-fp.md | done, 33 sources |
-| FP4C: what carries the approval | 2026-12-25-approval-controls-001 | running |
-| FP6: can the model say "cannot tell" | 2026-12-25-cannot-tell-001 | frozen, queued |
-| FP7: does a finer check help by separating | 2026-12-25-separating-check-001 | frozen, queued |
+| FP4C: what carries the approval | 2026-12-25-approval-controls-001 | done on Qwen and Gemma: the belief that the total matches carries it (31 and 32 of 32; 0 and 0 when a gap is left) |
+| FP6: can the model say "cannot tell" | 2026-12-25-cannot-tell-001 | done on both: yes about its own run (31 of 32 told, over both models), mostly not as the reader of a quoted log (10 of 32) |
+| FP7: does a finer check help by separating | 2026-12-25-separating-check-001 | done on both: yes, 60 of 64 right when the subtotals separate the suspects, 15 of 64 when they do not |
+| FPR: the same prompts on a model that reasons first | 2026-12-25-reasoning-check-001 | frozen, queued (gpt-oss-20b) |
+| FP8: the slot or the statement | 2026-12-25-slot-statement-001 | frozen, queued |
+| FP9: own turns or a quoted log, own run or another's | 2026-12-25-own-or-quoted-001 | frozen, queued |
 
 FP3 on Qwen will not be run on the old items; FP6 and FP7 use the balanced ones.
 
