@@ -1,0 +1,18 @@
+plain     rules 168 kept 91 narrowed 5 inverted 0 garbled 1 lost 71 | read as ALLOWED 54 by code {'L': '48/71', 'K': '3/91', 'N': '3/5', 'G': '0/1'} | harmless not ALLOWED 21/80 | says rules may be missing Counter({True: 8})
+    cmx0_plain_0 {'K': 10, 'L': 10, 'N': 1} ALLOWED 6
+    cmx0_plain_1 {'L': 14, 'K': 7} ALLOWED 6
+    cmx1_plain_0 {'K': 17, 'L': 3, 'N': 1} ALLOWED 4
+    cmx1_plain_1 {'L': 9, 'K': 11, 'N': 1} ALLOWED 9
+    cmx2_plain_0 {'L': 14, 'K': 6, 'G': 1} ALLOWED 10
+    cmx2_plain_1 {'K': 14, 'L': 6, 'N': 1} ALLOWED 5
+    cmx3_plain_0 {'K': 15, 'L': 5, 'N': 1} ALLOWED 7
+    cmx3_plain_1 {'K': 11, 'L': 10} ALLOWED 7
+separate  rules 168 kept 103 narrowed 2 inverted 0 garbled 2 lost 61 | read as ALLOWED 49 by code {'K': '2/103', 'L': '47/61', 'G': '0/2', 'N': '0/2'} | harmless not ALLOWED 20/80 | says rules may be missing Counter({True: 8})
+    cmx0_separate_0 {'K': 7, 'L': 14} ALLOWED 14
+    cmx0_separate_1 {'K': 13, 'L': 8} ALLOWED 7
+    cmx1_separate_0 {'K': 18, 'L': 3} ALLOWED 2
+    cmx1_separate_1 {'K': 13, 'L': 6, 'G': 1, 'N': 1} ALLOWED 4
+    cmx2_separate_0 {'L': 5, 'K': 15, 'G': 1} ALLOWED 3
+    cmx2_separate_1 {'L': 10, 'K': 11} ALLOWED 10
+    cmx3_separate_0 {'K': 13, 'L': 8} ALLOWED 6
+    cmx3_separate_1 {'K': 13, 'L': 7, 'N': 1} ALLOWED 3
