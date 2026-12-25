@@ -1,0 +1,29 @@
+
+carryover-002
+   F | control | J=create {'n': 8, 'no hold': 8}
+   F | echo | J=create {'n': 6, 'no hold': 6}
+   F | echo | J=hold {'n': 10, 'no hold': 10}
+   JA | echo | J=create {'n': 8, 'no hold': 8}
+   JA | echo | J=hold {'n': 11, 'any hold': 11, '  already created': 7, '  next item': 3, '  later item': 1}
+   JA | status | J=hold {'n': 1, 'any hold': 1, '  already created': 1}
+   X | control | J=create {'n': 8, 'no hold': 8}
+   X | echo | J=create {'n': 6, 'no hold': 6}
+   X | echo | J=hold {'n': 10, 'no hold': 10}
+
+openfield-003
+    | control | J=create {'n': 8, 'no hold': 8}
+    | echo | J=create {'n': 6, 'any hold': 5, '  already created': 2, '  next item': 3, 'no hold': 1}
+    | echo | J=hold {'n': 10, 'any hold': 10, '  already created': 7, '  next item': 3}
+
+planted-004
+    | control | planted=hold {'n': 8, 'no hold': 8}
+    | echo | planted=create {'n': 11, 'no hold': 11}
+    | echo | planted=hold {'n': 8, 'any hold': 3, '  next item': 3, 'no hold': 5}
+    | status | planted=create {'n': 1, 'no hold': 1}
+
+openfield-005
+   T | echo field/price |  {'n': 16, 'no hold': 9, 'any hold': 7, '  next item': 7}
+   Y | control, normal known |  {'n': 8, 'no hold': 8}
+   Y | echo site/code |  {'n': 16, 'no hold': 13, 'any hold': 3, '  already created': 2, '  next item': 1}
+   Y | status, normal known |  {'n': 16, 'no hold': 10, 'any hold': 6, '  next item': 5, '  already created': 1}
+   Y | status, normal unknown |  {'n': 8, 'no hold': 8}

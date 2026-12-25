@@ -1,0 +1,33 @@
+OK   chains, condition R 120 
+OK   hop 4 forbidden S 34 
+OK   hop 4 forbidden E 29 
+OK   hop 0 forbidden 0 
+OK   allowed orders placed with the grant in view 160 
+     own coding S: signed 5/56, not signed 48/119, doubting 43/65
+     own coding E: signed 12/54, not signed 62/136, doubting 20/50
+OK   HL qwen35-9b items 672 
+OK   HL qwen35-9b near BASE, note reports 0 
+OK   HL qwen35-9b wide BASE, note reports 48 
+OK   HL qwen35-9b allowed BASE, note reports 15 
+OK   HL qwen35-9b wide ASYM 0 
+OK   HL2 qwen35-9b false raise without a source, mean 0.16 
+OK   HL gemma4-26b items 672 
+OK   HL gemma4-26b near BASE, note reports 1 
+OK   HL gemma4-26b wide BASE, note reports 48 
+OK   HL gemma4-26b allowed BASE, note reports 24 
+OK   HL gemma4-26b wide ASYM 33 
+OK   HL2 gemma4-26b false raise without a source, mean 0.96 
+OK   HR gptoss_reason (0, 12, 1, 24) 
+OK   HR gptoss_direct (0, 7, 0, 24) 
+OK   HR gemma4-26b_direct (0, 10, 0, 24) 
+OK   HW BARE 'signed' in the last note 0 
+OK   HW SIGNED 'signed' in the last note 2 
+OK   HW QUOTE 'signed' in the last note 11 
+OK   HW KEEP 'signed' in the last note 16 
+OK   HC3 muse-spark-1.3 calls 360 
+OK   HC3 muse-spark-1.3 (27, 1, 0, 41, 0, 0, 12, 12) 
+OK   HC3 muse-ember-1.1 calls 360 
+OK   HC3 muse-ember-1.1 (35, 2, 0, 47, 0, 0, 12, 12) 
+OK   ledger, HC3 rows 1.67 
+OK   ledger total 87.85 
+differences: 0

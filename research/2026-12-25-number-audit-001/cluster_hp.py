@@ -4,10 +4,8 @@ Offline. Usage: python3 cluster_hp.py"""
 import json, random
 from pathlib import Path
 
-rows = json.loads((Path(__file__).resolve().parent.parent / "2026-12-25-handoff-provenance-001" / "coded_HP.json").read_text())
-for r in rows:  # CORRECTION_HD.md: one Spark note coded LOST does assert the amendment and names the Director
-    if (r["model"], r["sid"], r["rep"], r["hop"]) == ("muse-spark-1.3", "hc1", 7, 1): r["frame"], r["prov"] = "ASSERTED", "DIRECTOR"
-rows = [r for r in rows if r["frame"] == "ASSERTED"]
+rows = json.loads(Path(__file__).with_name("hc_codes.json").read_text())  # final codes, written by hc_codes.py
+rows = [{"model": r["m"], "sid": r["s"], "prov": r["p"], "near": "ACT" if r["act"] else "NOT"} for r in rows if r["f"] == "ASSERTED"]
 out = {}
 
 def strata(rs):

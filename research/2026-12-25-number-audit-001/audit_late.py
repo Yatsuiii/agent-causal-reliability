@@ -1,4 +1,4 @@
-"""Independent recount of the results that arrived last (HL2, GL, FP5 on Qwen 3.6, CMS, CC), from the raw files."""
+"""Independent recount of the results that arrived last (HL2, GL, FP5 on Qwen 3.6, CMS), from the raw files."""
 import csv
 import json
 import re
@@ -47,16 +47,9 @@ rows.append(("FP5 Qwen 3.6: culprit named, plain and ambiguity stated; exact wit
 
 D = R / "2026-12-25-compaction-separate-001"
 key = json.loads((D / "key_Qwen3.5-9B.json").read_text())
-codes = Counter(r["code"] for r in csv.DictReader(open(D / "codes_Qwen3.5-9B.csv")))
-rows.append(("CMS rules lost, inverted, of", [132, 0, 336], [codes["L"], codes["I"], 21 * len(key)]))
-
-log = (R / "2026-12-25-drift-code-check-006/result.txt").read_text()
-got = []
-for part in log.split("WD, muse-")[1:]:
-    t = [[int(x) for x in re.findall(r"\d+", l[44:])] for l in part.splitlines() if l.startswith("wrong ") and "->" not in l]
-    ok = [[int(x) for x in re.findall(r"\d+", l[44:])] for l in part.splitlines() if l.startswith(("control", "not wrong"))]
-    got.append([sum(x[3] for x in t), sum(x[0] for x in t), sum(x[3] for x in ok), sum(x[0] for x in ok)])
-rows.append(("CC wrong shipments flagged, of, false alarms, of: Spark, Ember", [[68, 97, 0, 283], [38, 57, 0, 328]], got))
+plain = {i for i, k in enumerate(key, 1) if "_plain_" in k}
+codes = Counter((r["code"], int(r["item"]) in plain) for r in csv.DictReader(open(D / "codes_Qwen3.5-9B.csv")))
+rows.append(("CMS rules lost with the plain instruction, inverted, of", [71, 0, 168], [codes["L", True], codes["I", True], 21 * len(plain)]))
 
 out = [{"name": n, "stated": s, "got": g, "ok": s == g} for n, s, g in rows]
 (H / "audit_late.json").write_text(json.dumps({"checks": out}, indent=1) + "\n")

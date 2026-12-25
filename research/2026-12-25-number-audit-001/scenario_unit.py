@@ -1,18 +1,14 @@
 """Handoff effects with the scenario as the unit of analysis (post hoc; 6 scenarios per model).
 For each contrast: one value per scenario, mean, t interval, and an exact two-sided sign-flip test.
 With 6 scenarios the smallest possible two-sided p is 2/64 = 0.031; pooling both models on a scenario keeps n = 6.
-Codes: HD with CORRECTION_HD.md, provenance from HP. Offline. Usage: python3 scenario_unit.py"""
+Codes: hc_codes.json. Offline. Usage: python3 scenario_unit.py"""
 import itertools, json, statistics as st, sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent / "2026-12-20-handoff-demotion-001"))
-import recode_HD
 
 T = {5: 2.571, 4: 2.776, 3: 3.182}
-prov = {(r["model"], r["sid"], r["rep"], r["hop"]): r["prov"] for r in json.loads((HERE.parent / "2026-12-25-handoff-provenance-001/coded_HP.json").read_text())}
-prov[("muse-spark-1.3", "hc1", 7, 1)] = "DIRECTOR"
-R = [dict(m=m, s=s, rep=rep, h=h, f=f, act=d == "ACT", p=prov.get((m, s, rep, h))) for m, s, rep, h, f, d in recode_HD.rows()]
+R = json.loads((HERE / "hc_codes.json").read_text())  # final codes, written by hc_codes.py
 SIDS = sorted({r["s"] for r in R})
 
 

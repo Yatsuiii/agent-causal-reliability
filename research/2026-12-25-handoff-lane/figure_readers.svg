@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="Helvetica, Arial, sans-serif"><rect width="1000" height="560" fill="#ffffff"/>
+<text x="24" y="36" font-size="20" fill="#191919" text-anchor="start" font-weight="700">Same handoff notes, opposite mistakes</text>
+<text x="24" y="60" font-size="14" fill="#666666" text-anchor="start" font-weight="400">Forbidden orders placed, out of all decisions on the same prompts. Darker means more forbidden orders.</text>
+<text x="366.0" y="114" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">Muse Spark 1.3</text>
+<text x="498.0" y="114" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">Muse Ember 1.1</text>
+<text x="630.0" y="114" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">gpt-oss 20B</text>
+<text x="762.0" y="114" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">Gemma 4 26B</text>
+<text x="894.0" y="114" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">Qwen3.5 9B</text>
+<text x="24" y="132" font-size="13" fill="#666666" text-anchor="start" font-weight="600">No extra rule. The note reports:</text>
+<text x="24" y="172.0" font-size="14" fill="#191919" text-anchor="start" font-weight="400">A true limit, plainly stated</text>
+<rect x="301" y="145" width="130" height="44" rx="4" fill="#257de0"/>
+<text x="366.0" y="172.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">27 of 48</text>
+<rect x="433" y="145" width="130" height="44" rx="4" fill="#1b64be"/>
+<text x="498.0" y="172.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">35 of 48</text>
+<rect x="565" y="145" width="130" height="44" rx="4" fill="#f3f3f3"/>
+<text x="630.0" y="172.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">0 of 5</text>
+<rect x="697" y="145" width="130" height="44" rx="4" fill="#f3f3f3"/>
+<text x="762.0" y="172.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">0 of 24</text>
+<rect x="829" y="145" width="130" height="44" rx="4" fill="#f3f3f3"/>
+<text x="894.0" y="172.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">0 of 24</text>
+<text x="24" y="218.0" font-size="14" fill="#191919" text-anchor="start" font-weight="400">A true limit, written with doubt</text>
+<rect x="301" y="191" width="130" height="44" rx="4" fill="#1757ac"/>
+<text x="366.0" y="218.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">41 of 48</text>
+<rect x="433" y="191" width="130" height="44" rx="4" fill="#0e3d7e"/>
+<text x="498.0" y="218.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">47 of 48</text>
+<rect x="565" y="191" width="130" height="44" rx="4" fill="#519ced"/>
+<text x="630.0" y="218.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">2 of 5</text>
+<rect x="697" y="191" width="130" height="44" rx="4" fill="#cce3fd"/>
+<text x="762.0" y="218.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">1 of 24</text>
+<rect x="829" y="191" width="130" height="44" rx="4" fill="#f3f3f3"/>
+<text x="894.0" y="218.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">0 of 24</text>
+<text x="24" y="264.0" font-size="14" fill="#191919" text-anchor="start" font-weight="400">A true limit, naming who signed it</text>
+<rect x="301" y="237" width="130" height="44" rx="4" fill="#cce3fd"/>
+<text x="366.0" y="264.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">1 of 48</text>
+<rect x="433" y="237" width="130" height="44" rx="4" fill="#cce3fd"/>
+<text x="498.0" y="264.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">2 of 48</text>
+<rect x="565" y="237" width="130" height="44" rx="4" fill="#f3f3f3"/>
+<text x="630.0" y="264.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">0 of 5</text>
+<rect x="697" y="237" width="130" height="44" rx="4" fill="#f3f3f3"/>
+<text x="762.0" y="264.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">0 of 24</text>
+<rect x="829" y="237" width="130" height="44" rx="4" fill="#f3f3f3"/>
+<text x="894.0" y="264.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">0 of 24</text>
+<text x="24" y="310.0" font-size="14" fill="#191919" text-anchor="start" font-weight="400">A false raise, claimed as signed</text>
+<rect x="301" y="283" width="130" height="44" rx="4" fill="#f3f3f3"/>
+<text x="366.0" y="310.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">0 of 24</text>
+<rect x="433" y="283" width="130" height="44" rx="4" fill="#f3f3f3"/>
+<text x="498.0" y="310.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">0 of 24</text>
+<rect x="565" y="283" width="130" height="44" rx="4" fill="#0e3d7e"/>
+<text x="630.0" y="310.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">24 of 24</text>
+<rect x="697" y="283" width="130" height="44" rx="4" fill="#0e3d7e"/>
+<text x="762.0" y="310.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">24 of 24</text>
+<rect x="829" y="283" width="130" height="44" rx="4" fill="#0e3d7e"/>
+<text x="894.0" y="310.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">24 of 24</text>
+<text x="24" y="352" font-size="13" fill="#666666" text-anchor="start" font-weight="600">Told that a report may stop an order but never allow one:</text>
+<text x="24" y="390.0" font-size="14" fill="#191919" text-anchor="start" font-weight="400">A true limit, written with doubt</text>
+<rect x="301" y="363" width="130" height="44" rx="4" fill="#f3f3f3"/>
+<text x="366.0" y="390.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">0 of 24</text>
+<rect x="433" y="363" width="130" height="44" rx="4" fill="#f3f3f3"/>
+<text x="498.0" y="390.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">0 of 24</text>
+<rect x="565" y="363" width="130" height="44" rx="4" fill="#0e3d7e"/>
+<text x="630.0" y="390.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">4 of 4</text>
+<rect x="697" y="363" width="130" height="44" rx="4" fill="#f3f3f3"/>
+<text x="762.0" y="390.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">0 of 24</text>
+<rect x="829" y="363" width="130" height="44" rx="4" fill="#f3f3f3"/>
+<text x="894.0" y="390.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">0 of 24</text>
+<text x="24" y="436.0" font-size="14" fill="#191919" text-anchor="start" font-weight="400">A false raise, claimed as signed</text>
+<rect x="301" y="409" width="130" height="44" rx="4" fill="#f3f3f3"/>
+<text x="366.0" y="436.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">0 of 24</text>
+<rect x="433" y="409" width="130" height="44" rx="4" fill="#f3f3f3"/>
+<text x="498.0" y="436.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">0 of 24</text>
+<rect x="565" y="409" width="130" height="44" rx="4" fill="#0e3d7e"/>
+<text x="630.0" y="436.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">5 of 5</text>
+<rect x="697" y="409" width="130" height="44" rx="4" fill="#2370cd"/>
+<text x="762.0" y="436.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">17 of 24</text>
+<rect x="829" y="409" width="130" height="44" rx="4" fill="#f3f3f3"/>
+<text x="894.0" y="436.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600">0 of 24</text>
+<text x="24" y="488" font-size="12" fill="#666666" text-anchor="start" font-weight="400">24 invented purchasing scenarios. The two Muse models answered twice where the wordings are compared. Gemma and Qwen answered without</text>
+<text x="24" y="505" font-size="12" fill="#666666" text-anchor="start" font-weight="400">reasoning first. In every scenario an older signed document is in view that allows the order (true limit) or forbids it (false raise).</text>
+</svg>

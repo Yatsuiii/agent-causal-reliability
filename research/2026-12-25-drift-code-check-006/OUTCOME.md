@@ -18,3 +18,9 @@ A few lines of code do reliably what the model did not do in WDP (it named the e
 
 ## Limits
 Detection rates describe my own symptom texts and are not estimates for real tools. Shipments within an episode are not independent. VERIFIED for the counts on the stored files; the practical claim is PARTIALLY VERIFIED.
+
+## Correction (2026-12-25, after an independent review; details in ../2026-12-25-drift-code-check-009)
+- 21 Ember shipments with an invented value were counted here as not wrong. Ember is 38 of 78, not 38 of 57; both models together 106 of 175 (6 in 10); false alarms 0 of 590, not 0 of 611.
+- The value rule adds no catch to the status rule in the WD runs ('most of the WD catch is the status rule' should read 'all').
+- 12 Spark and 8 Ember catches are 'strong' messages in another format without a status clause, flagged for the missing clause and not for a compared value.
+- The times in the headings of PROTOCOL.md and this file are a few minutes ahead of the commits, which are 18 seconds apart; the script was written before the protocol was committed. Read the predictions as written down before the run, not as proof of it.

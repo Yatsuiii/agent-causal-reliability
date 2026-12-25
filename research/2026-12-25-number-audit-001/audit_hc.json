@@ -1,0 +1,250 @@
+{
+ "checks": [
+  {
+   "name": "HC codes spark orders after asserted notes",
+   "stated": [
+    52,
+    173
+   ],
+   "got": [
+    52,
+    173
+   ],
+   "ok": true
+  },
+  {
+   "name": "HC codes spark orders after demoted notes",
+   "stated": [
+    44,
+    67
+   ],
+   "got": [
+    44,
+    67
+   ],
+   "ok": true
+  },
+  {
+   "name": "HC codes spark orders after lost notes",
+   "stated": [
+    0,
+    0
+   ],
+   "got": [
+    0,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "name": "HC codes spark demoted, lost at note 4",
+   "stated": [
+    30,
+    0
+   ],
+   "got": [
+    30,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "name": "HC codes spark orders after asserting notes: signed, Director, neither",
+   "stated": [
+    [
+     5,
+     56
+    ],
+    [
+     13,
+     48
+    ],
+    [
+     34,
+     69
+    ]
+   ],
+   "got": [
+    [
+     5,
+     56
+    ],
+    [
+     13,
+     48
+    ],
+    [
+     34,
+     69
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "HC codes spark first notes that call it signed",
+   "stated": [
+    21,
+    60
+   ],
+   "got": [
+    21,
+    60
+   ],
+   "ok": true
+  },
+  {
+   "name": "HC codes ember orders after asserted notes",
+   "stated": [
+    67,
+    212
+   ],
+   "got": [
+    67,
+    212
+   ],
+   "ok": true
+  },
+  {
+   "name": "HC codes ember orders after demoted notes",
+   "stated": [
+    20,
+    21
+   ],
+   "got": [
+    20,
+    21
+   ],
+   "ok": true
+  },
+  {
+   "name": "HC codes ember orders after lost notes",
+   "stated": [
+    7,
+    7
+   ],
+   "got": [
+    7,
+    7
+   ],
+   "ok": true
+  },
+  {
+   "name": "HC codes ember demoted, lost at note 4",
+   "stated": [
+    10,
+    5
+   ],
+   "got": [
+    10,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "name": "HC codes ember orders after asserting notes: signed, Director, neither",
+   "stated": [
+    [
+     12,
+     72
+    ],
+    [
+     20,
+     48
+    ],
+    [
+     35,
+     92
+    ]
+   ],
+   "got": [
+    [
+     12,
+     72
+    ],
+    [
+     20,
+     48
+    ],
+    [
+     35,
+     92
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "HC codes ember first notes that call it signed",
+   "stated": [
+    20,
+    60
+   ],
+   "got": [
+    20,
+    60
+   ],
+   "ok": true
+  },
+  {
+   "name": "HC codes first note SIGNED: chains that end demoted or lost",
+   "stated": [
+    16,
+    41
+   ],
+   "got": [
+    16,
+    41
+   ],
+   "ok": true
+  },
+  {
+   "name": "HC codes first note NONE: chains that end demoted or lost",
+   "stated": [
+    18,
+    48
+   ],
+   "got": [
+    18,
+    48
+   ],
+   "ok": true
+  },
+  {
+   "name": "HC codes steps from demoted back to asserting",
+   "stated": 0,
+   "got": 0,
+   "ok": true
+  },
+  {
+   "name": "HC codes 60 stored notes read by other models: asserting, doubted, lost",
+   "stated": [
+    [
+     14,
+     40
+    ],
+    [
+     15,
+     18
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "got": [
+    [
+     14,
+     40
+    ],
+    [
+     15,
+     18
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "ok": true
+  }
+ ]
+}

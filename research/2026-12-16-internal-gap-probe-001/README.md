@@ -12,3 +12,5 @@ Kaggle's free GPU quota is about 30 hours a week; this run uses 2 to 3.
 Colab (added 2026-12-17): IG_colab.ipynb (built by build_notebook_colab.py from the frozen core and items, unchanged) runs the same thing on a Colab L4 and saves to Google Drive as it goes. Steps and unit estimates: research/2026-12-17-open-model-replication-001/COLAB_STEPS.md.
 
 Scoring note (2026-12-19): when results arrive, report each probe next to the surface baselines in research/2026-12-19-ig-lexical-baseline-001/OUTCOME.md (G vs C best 0.583, V vs C best 0.847). This adds reporting only; PROTOCOL.md thresholds are unchanged.
+
+Replaced 2026-12-25 by research/2026-12-25-ig-colab-002 (IG_colab.ipynb there and in the project files). The notebooks in this folder stay frozen and were never run.

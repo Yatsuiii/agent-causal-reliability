@@ -1,26 +1,29 @@
-# The paper on one page (2026-12-25)
-Plain-language summary of PAPER_DRAFT.md. Numbers are from our own tests; most models are Meta's Muse.
+# The paper on one page (2026-12-25, Draft 2)
+Plain-language summary of PAPER_DRAFT.md. All numbers come from our own constructed tests. "Muse" means Meta's Muse Spark 1.3 and, where stated, Muse Ember 1.1.
 
-**The question.** An agent reads a ledger extract, a colleague's note, a document or a tool result. Each can be read correctly and still mislead, because something about its standing is wrong: a later entry is missing, the document was amended, the tool failed once. Do agents notice, and what helps?
+**The question.** An agent reads a colleague's note, a document, a ledger extract or a tool result. Each can be read correctly and still mislead, because of its *standing*: is it current, complete, authorized, correct? What decides which item the agent believes, and what helps?
 
 **What we found**
-1. **Missing entries.** If the entry that changed a record is not in view, models accept the outdated record: 36 of 36 for Muse, 12 of 12 for Gemma and for OpenAI's gpt-oss, 36 of 36 for Qwen. A warning does not help, not even one that describes this exact case. For Muse, a line from the store that says what is missing does help. But when that line is wrong, Muse follows it into errors in both directions (72 of 72). Gemma and Qwen are not moved by a wrong line, and Qwen even ignored a correct one when it stood above the history. Checking the line in code solves it.
-2. **Checking one's own work.** After a hidden tool error, Muse finds the wrong entries in 27 of 96 cases when it sees one total, and a fresh copy of it in 70. That lead may be an artefact of our test: in 43 of the 48 runs with invented rates, only the wrong currency works back to a round number, and the fresh copy may simply notice that. What holds is the effect of a finer check: with one total per currency both nearly always succeed (91 and 95). Gemma shows no such gap. It names a wrong culprit in either role, and it approves a wrong repair 16 of 16 times once the total matches, as Qwen does. Looking the corrected value up again stops all of them.
-3. **Handoffs.** In a chain of agents, an old signed document beats a colleague's correct note that it was changed. After four handoffs Muse places the forbidden order in about half the chains. Four open models (two Qwen, Gemma, OpenAI's gpt-oss) fail the other way: they believe a note that sounds sure, also one that claims more authority than was given. In the two we tested for it, doubt in the note stopped that. One of the four reasons before it answers, so reasoning does not explain the difference. One rule in code covers both: a note may stop an action and never allow one.
-4. **Two smaller results.** Agents often see that the world changed and carry on. In Muse, rules survive repeated summarising, but a few come out with their meaning changed. A small open model loses about four in ten.
+1. **Handoffs (the main result).** A purchase authorization was narrowed later. The agent sees the old signed document and a colleague's accurate note about the change. We kept everything fixed and varied one sentence of the note. The two Muse models place the now forbidden order in 62 of 96 decisions when the note gives no source, in 88 when it calls the change unverified and says that no document was found, and in 3 when it says that the Director signed it. They read the note and set it aside as unsigned. On the same prompts Gemma and a small Qwen model make the opposite error. They respect the restriction, and they also place all 24 orders when a note falsely claims a signed *raise*, which Muse never does. One sentence of instruction ("a report can stop an order and never allow one") repairs Muse and not the other two. The same rule in code cut forbidden orders from 96 to 5 of 240 in a replay.
+2. **Missing entries.** When the entry that changed a record is hidden, all six models vouch for the outdated record. A line from the store that says what is missing makes Muse ask. When that line is false, Muse is wrong on outdated and correct records alike (72 of 72), so code has to check the line. Checking has a price: requests for confirmation rise from 422 to 732 of 1,132.
+3. **Checking one's own work.** After a hidden tool error Muse Spark finds the wrong entries in 27 of 96 runs when it sees one total, and in 91 when it also gets totals per currency.
+4. **Two smaller results.** Agents often see that the world changed and carry on when the right value is out of reach. In Muse, rules survive repeated summarising, but a few change their meaning.
 
-**What ties it together.** Agents handle content well and its standing badly. So standing should be worked out by code and attached to the content.
+**What we took back**
+- "A fresh copy of the model finds what its self-check misses." That lead came from a clue in our numbers. Without the clue the fresh copy finds 2 of 34, against 22 with it.
+- That doubt in a note misleads every model, that Spark's failures come only from the old document, and several smaller claims. Appendix D of the paper lists the predictions that failed.
 
-**What is new, as far as we could find.** How much a finer check helps a model find its own error, next to a fresh copy of it (the comparison is clean for the fine check only). The outdated signed document beating a correct note from another agent, and the reversal on other models. (Close and already known: coding agents follow an outdated CLAUDE.md over the current code.) The measured cost of checking the store's line in code. Much of the rest confirms published work, and the paper says so.
+**What is new, as far as we could find.** The outdated signed document that wins against a correct note, a *true* restriction being lost this way, and two models making opposite errors on the same prompts. That phrasing decides whether a claim is obeyed was already known.
 
 **What is weak**
-- Except in the handoff study, the Muse and open-model results are not a clean comparison: Muse reasons before it answers and most open models did not.
-- The handoff study has only 6 scenarios. About 20 are needed.
-- We wrote the tasks ourselves, and no person has checked the labels yet.
-- The fresh copy's lead in the self-check needs a test without the round-number clue. It is ready and would cost about $1.02.
-- Several predictions failed. Section 9 lists them.
+- We wrote the tasks ourselves, and one model family carries the main results.
+- Muse reasons before it answers and most open models did not. A test with a reasoning open model is running.
+- "The Director" and "signed" always came together, so we cannot say which of the two matters.
+- That acting on a doubtful order is an error is our policy. The prompt does not state it.
+- How often the failure happens with natural notes rests on 6 scenarios. No person has checked the labels.
 
 **What only you can do**
-- Decide on the paid handoff test on Muse (about $1.73). It would show whether the wording of the note causes the failure.
-- Label 30 handoff notes by hand, about 20 minutes: research/2026-12-25-handoff-label-packet-001/PACKET.md. The handoff section rests on these codes and no person has checked them.
-- Check the claims against the runs and write the "Process" part in your own words.
+- Label 30 handoff notes by hand (about 20 minutes): research/2026-12-25-handoff-label-packet-001/PACKET.md.
+- Write the "Process" part in your own words and check the claims against the runs.
+- Choose which version to continue: the long draft with three studies, or PAPER_SHORT.md, built around the handoff result. An independent review advises the short one.
+- The $90 test budget is used up (89.85). Separating "Director" from "signed" on Muse would need a little more.

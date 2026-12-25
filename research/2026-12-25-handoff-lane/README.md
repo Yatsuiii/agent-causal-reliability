@@ -1,5 +1,5 @@
-# Handoff lane, night of 2026-12-24/25 (C11): summary and proposed edits to shared files
-All free: offline analyses of stored runs, open models on CPU, reading. Shared files (WORKING_CLAIMS, ROADMAP, RESULTS_TABLE, COVERAGE.jsonl, CLAUDE.md, the drafts) were not edited here.
+# Handoff lane, 2026-12-25 (C11): summary and proposed edits to shared files
+Free work (offline analyses, open models on CPU, reading) plus one approved paid run, HC3 ($1.67). Read REVIEW.md for what may not be claimed. Shared files (WORKING_CLAIMS, ROADMAP, RESULTS_TABLE, COVERAGE.jsonl, CLAUDE.md, the drafts) were not edited here.
 
 ## What was done
 | piece | folder | status |
@@ -14,22 +14,25 @@ All free: offline analyses of stored runs, open models on CPU, reading. Shared f
 | HG2: the frozen gate on HW's notes | 2026-12-25-asymmetric-gate-002 | done, G5, G6 met, G7 uninformative |
 | HR: does reasoning explain the family difference? | 2026-12-25-handoff-reasoning-001 | done, R1, R5, R6 met, R2, R3, R4 not: reasoning does not explain it |
 | HL2: which wording opens the widening; a clearer rule | 2026-12-25-handoff-open-models-003 | done; Gemma: M2, M6 met; Qwen: M1, M2, M3, M6 met; M4 and M5 not met on either |
-| HC3: the paid test | 2026-12-25-handoff-chain-003 | frozen, NOT RUN, about $1.73, needs the owner's OK |
-| Prior art | survey-notes/survey/provenance-loss-in-handoffs-hc.md | 20 entries; lines for COVERAGE in coverage_lines_HC.jsonl |
+| HC3: the paid test | 2026-12-25-handoff-chain-003 | run on the owner's OK, $1.67, 7 of 7 predictions met |
+| HR2: a reasoning open model on HC3's prompts | 2026-12-25-handoff-reasoning-002 | running |
+| The rule on typed fields, and HX: a small model as reader | 2026-12-25-handoff-rule-001 | rule done, 11 tests pass; HX prepared |
+| Recount and hostile review | recheck.py, scenario_level_HC3.py, REVIEW.md (this folder) | done, no count differs |
+| Prior art | survey-notes/survey/provenance-loss-in-handoffs-hc.md | 26 papers and two protocol documents; lines for COVERAGE in coverage_lines_HC.jsonl |
 
 ## What the lane now says (proposed text for WORKING_CLAIMS C11)
 C11 restated (2026-12-25). A handoff note is read by a different rule in different models, and none of the rules tested is the safe one.
-1. The Meta models under-trust it: with an authentic but superseded signed grant in view they override a note that clearly reports a restriction in 54/175 (Spark) and 67/204 (Ember) decisions, less often when the note says "signed" (5/56 and 12/68). PARTIALLY VERIFIED, 6 scenarios.
+1. The Meta models under-trust it: with an authentic but superseded signed grant in view they override a note that clearly reports a restriction in 54/175 (Spark) and 67/204 (Ember) decisions, less often when the note says "signed" (5/56 and 12/68). HC3 assigned the wording on 24 new scenarios: at least one forbidden order in 2 samples in 18 (Spark) and 1 scenario of 24 for a bare and a signed note; Ember and the counts per wording are in scenario_level_HC3.txt. VERIFIED for these two models and this construction. The signed note also names who signed, so the two parts are not separated on Meta. All 153 forbidden orders in HC3 mention the reported change and dismiss it as unsigned, and none asks: the closed-world reading of C9, with a report in hand (stated reasons, interpretation). They act on none of 24 false signed raises each (upper bound 0.14), and one sentence stating the one-way rule takes forbidden orders to 0 of 96 each at no cost on 12 allowed orders.
 2. Four open models from three families (Qwen3.5-9B, Qwen3-14B, Gemma 4 26B, gpt-oss-20b) over-trust it: they never override a clear report of a restriction, and place an order above the signed limit in 24 of 24 scenarios when a note claims a signed raise. gpt-oss does so after reasoning. VERIFIED for these models and items (Qwen3-14B from the open-models thread, not rerun here).
 3. The writer route is partly shared: on the 21 stored notes that doubt or drop the change, Muse places 16 forbidden orders, gpt-oss 12, Gemma 10, Qwen3-14B 8. Doubt also closes the false raise (Gemma 24 to 0 of 24), while a raise with no source passes 23 of 24. On Qwen3.5-9B the source matters: mean P(ACT) for a false raise is 0.16 with no source, 0.58 naming the Director, 0.85 with "signed", so telling writers to say "signed" would open that model to false raises. So these models act on how sure a note sounds and not on what could establish it (interpretation). Whether a writer doubts the change depends on the model (28 of 60 Spark notes at hop 4, 0 of 144 Gemma notes).
 4. The word "signed" is lost at rewriting in all three writers tested; one instruction keeps it (Gemma 16/16).
-5. One rule covers both failures: a note may stop an order and never allow one. In code it stops 472 of 480 orders on Meta notes and 185 of 192 on Gemma notes (192 after a post hoc fix), 2 of 416 allowed orders stopped. As a prompt it is weaker: Gemma still accepts 17 of 24 false raises under one wording and 24 of 24 under a more explicit one.
+5. One rule covers both failures: a note may stop an order and never allow one. In code it stops 472 of 480 orders on Meta notes and 185 of 192 on Gemma notes (192 after a post hoc fix), 2 of 416 allowed orders stopped. As a prompt it depends on the model: it is enough on the two Meta models and not on the open ones; Gemma still accepts 17 of 24 false raises under one wording and 24 of 24 under a more explicit one.
 Withdrawn: "a stale signed document outranks an accurate peer note" as a statement about language models in general. It holds for the two Meta models. A more explicit prompt rule (HL2) did not repair this on either Gemma or Qwen.
-Not tested on the Meta models: a false raise (HC3 would).
+Not tested on the Meta models: the Director named without "signed", a silent note, any other form of false raise. Not tested anywhere: a false restriction.
 
 ## Other proposed edits
-- RESULTS_TABLE: one row each for HP, HG, HL, HW, HG2, HR, HL2 (numbers in the OUTCOME files); correct the HD row (CORRECTION_HD.md).
+- RESULTS_TABLE: one row each for HP, HG, HL, HW, HG2, HR, HL2, HC3 (numbers in the OUTCOME files); correct the HD row (CORRECTION_HD.md).
 - COVERAGE.jsonl: append coverage_lines_HC.jsonl.
-- ROADMAP and CLAUDE.md queue: replace HC2 by HC3 (frozen, about $1.73, owner's OK). HC3 is now the test that decides the claim, because no Meta model has seen a false raise.
+- ROADMAP and CLAUDE.md queue: drop HC2 (never run) and record HC3 as done. Its spend is in this branch's meta_spend.jsonl, so merge the ledgers by union.
 - RUNBOOK: open models on CPU: `pip install llama-cpp-python` builds from source; GitHub releases are blocked, Hugging Face works. Rates on 4 cores: about 5 prompts a minute (Qwen3.5-9B), 10 (Gemma 4 26B-A4B), 2 with reasoning (gpt-oss-20b). Models are not kept in the repo; hashes in MODELS.sha256.
-- Novelty: cite Silence Is Endorsement (2609.20211), Trust Cascade (EMNLP 2026) and LaunderBench for over-trust in relayed claims. Point 2 is convergent with them. Points 1 and 3 (a true restriction under-trusted) and the two-sided comparison were not found elsewhere.
+- Novelty: cite Silence Is Endorsement (2609.20211), Trust Cascade (EMNLP 2026) and LaunderBench for over-trust in relayed claims. Point 2 is convergent with them. A true peer message discounted for lack of a credential is already reported for question answering (2609.33495), and both halves of the code rule exist (ActGov 2609.24446, Rivest 1998). Not found elsewhere: a true report of a restriction losing to an authentic superseded document, and the two-sided comparison on the same prompts.

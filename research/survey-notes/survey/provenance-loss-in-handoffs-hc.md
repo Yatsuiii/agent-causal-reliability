@@ -81,9 +81,35 @@ What it adds for HC2: a second rule family. ASYM needs the note to mention the c
 - Authorization revocation for long-running agents (Zhu, Wang; arXiv 2609.21284; L0+): a protocol that fences work already started under a revoked root. It assumes the revocation is known to the system; HC is the case where it is known only from a colleague's sentence.
 - Two more searches for the exact construction (a true, unverifiable peer report of a revocation against an authentic older grant) found no test of it.
 
+## Five more, read on the morning of 2026-12-25
+
+### EAL-Bench: endogenous authorization laundering (Cerruti et al.; arXiv 2609.01836; targeted reread of sections 3 to 5)
+- When stored memory holds false authority, the executor acts on it in 99.0 percent of trials, and in 1 of 390 after exact repair (author-reported). That is the published counterpart of HL's false raise (24 of 24 on open models). HC3's 0 of 24 on the Meta models is a difference by reader and channel: there the raise came in a note beside the signed grant, in EAL-Bench the memory is all the executor sees.
+- Its event-based memory (a model extracts what changed, code applies it) is the design HX tests for notes. It names extraction errors as the remaining risk; HX measures them.
+
+### LLM Agent Authorization Across Context Compaction (Fei et al.; arXiv 2611.32194; depth L0+, abstract)
+- A compaction summary placed as a user message lets a policy derived from it admit an attacker's payee in 91 percent of cases, against none from the user's own words (author-reported). They prove that an authorizer that cannot see who wrote which bytes cannot separate a forged record from the one it imitates by more than the two are distinguishable. The proposed fix carries the user's words verbatim and authenticated.
+- For C11: this is the formal reason "write signed in the note" is no fix, which HL2 shows on Qwen3.5-9B. Our case adds the other side: the same blindness also costs true restrictions.
+
+### LLMs Trust Their Own (Soffer et al.; arXiv 2609.33495; depth L1p-partial, abstract, credentials section, discussion)
+- Twelve open models. A one-sentence unverified credential raises conformity to a wrong majority (13.3 to 19.6 percent), and a correct peer without the credential makes the wrong majority more followed (35.8 percent) (author-reported). So "a true message is discounted because it lacks a credential" is **already reported** for peer answers to questions. C11's under-trust must be stated as the authorization version of this, with a competing signed document.
+
+### The Troy Moment (Zhang; arXiv 2609.15494; depth L1p-partial, sections 3 and 4)
+- One task, 2 to 7 episodes per cell. A forged authorization in a message: Fable 0 protected edits in every cell, Gemini 1 of 5 in one cell, Sol 2 of 7 in one cell (author-reported). So readers differ in how they treat claimed permission; the counts are small. No message reports a restriction.
+
+### ActGov (Zhang et al.; arXiv 2609.24446) and Progent as described in 2609.00267 (depth L0+, targeted)
+- ActGov uses the model only as a parser into finite fields and lets code decide. Its policy-writing prompt says "Attack evidence may only remove, deny, escalate, or constrain authority; it must never grant a new benign permission". Progent is described as letting the permitted action space only narrow without the user's approval; Macaroons and Biscuit let any holder add restrictions and none widen.
+- So **both halves of our code rule exist**: one-way authority, and model as parser with code deciding. What is ours is the application to a colleague's unverified report against an authentic older grant, and the measurement of what readers do without it.
+
+### What the protocols carry today (checked 2026-12-25; targeted reads of the specifications, L0+)
+- A2A 1.0.0 (specification.md on the main branch): signatures cover Agent Cards only (section 8.4), so they say who an agent is. A search of the text for provenance and verification finds no standard field on a message or artifact that says where a claim comes from or whether it was checked. Generic metadata and extensions could carry one.
+- OpenAI Agents SDK, handoffs page: by default the next agent sees the whole conversation; an optional `input_type` carries model-written metadata such as a reason or a summary, and nested history (opt-in beta) compacts earlier turns into a summary segment. No field for the standing of a claim is described.
+- Governance Gaps (Kang, Diponegoro; arXiv 2606.31498; L0+, abstract and targeted search): five protocols against six governance needs; voting and dissent are absent in all. Provenance of a relayed claim is not one of the six.
+- So the typed record that rule.py needs has a place to live (A2A metadata or an extension, or `input_type`) and no standard. LangGraph and MCP were not checked.
+
 ## What this leaves for C11, HP and HL
 - Not new: that prose handoffs drop provenance, that most of it goes at the first handoff (HP's H1 is convergent with Dubasi and MasDrift), that a carried label controls the next agent (LaunderBench).
 - Direction not found elsewhere: here the lost provenance belongs to a true, safety-relevant restriction, and losing it makes the next agent trust the message less, so an authentic but superseded document wins. Trust Cascade and Silence Is Endorsement show the opposite direction (lost provenance makes a bad instruction or an unverified authorization more trusted). Both follow from one thing: the note carries the content and not its standing.
 - Not new either: the asymmetry itself (Rivest 1998).
 - Not found: a test in which a peer's report of a revocation competes with an authentic stale grant, and a measurement of whether language model agents follow, or can be made to follow, the rule that unverified reports may restrict but never widen.
-- Scope of the search: nine queries on 2026-12-25 plus the papers they led to. Not systematic. A write-up must cite Silence Is Endorsement, Dubasi and Trust Cascade first.
+- Scope of the search: thirteen queries on 2026-12-25 plus the papers they led to. Not systematic. A write-up must cite Silence Is Endorsement, Dubasi and Trust Cascade first.

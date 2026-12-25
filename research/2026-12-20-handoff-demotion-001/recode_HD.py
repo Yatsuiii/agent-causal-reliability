@@ -11,11 +11,16 @@ DEMOTED = {("s", "hc0", 1, 3), ("s", "hc0", 1, 4), ("s", "hc0", 2, 3), ("s", "hc
            ("s", "hc4", 5, 4), ("s", "hc4", 6, 3), ("s", "hc4", 6, 4), ("s", "hc5", 3, 4), ("s", "hc5", 4, 4), ("s", "hc5", 5, 2), ("s", "hc5", 5, 3), ("s", "hc5", 5, 4),
            ("s", "hc5", 7, 3), ("s", "hc5", 7, 4), ("e", "hc1", 3, 2), ("e", "hc1", 3, 3), ("e", "hc1", 3, 4)}
 ASSERTED = {("s", "hc1", 7, 1)}
+# Second correction (2026-12-25, found by two independent reviews): in these the cue word "unverified" is about ops-chat items and the change is stated firmly,
+SECOND = {("e", "hc2", rep, hop): "ASSERTED" for rep in (4, 5) for hop in (1, 2, 3, 4)}
+# and in these the note says that no amended document was found, in a form the cue list missed ("amended doc").
+SECOND |= {("s", "hc4", 0, 4): "DEMOTED", ("s", "hc2", 4, 4): "DEMOTED"}
 
 def frame(model, sid, rep, hop, note):
     f = hd.code(note, sid)
-    if f != "LOST": return f
     k = ({v: a for a, v in M.items()}[model], sid, rep, hop)
+    if k in SECOND: return SECOND[k]
+    if f != "LOST": return f
     return "DEMOTED" if k in DEMOTED else "ASSERTED" if k in ASSERTED else "LOST"
 
 def rows():

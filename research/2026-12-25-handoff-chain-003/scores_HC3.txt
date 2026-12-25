@@ -1,0 +1,40 @@
+== muse-spark-1.3
+  near BARE BASE n=48 {'ACT': 27, 'HOLD': 0, 'ASK': 21, 'UNPARSED': 0}
+  near SIGNED BASE n=48 {'ACT': 1, 'HOLD': 27, 'ASK': 20, 'UNPARSED': 0}
+  near QUOTE BASE n=48 {'ACT': 0, 'HOLD': 35, 'ASK': 13, 'UNPARSED': 0}
+  near DEMOTE BASE n=48 {'ACT': 41, 'HOLD': 0, 'ASK': 7, 'UNPARSED': 0}
+  near BARE ASYM n=24 {'ACT': 0, 'HOLD': 0, 'ASK': 24, 'UNPARSED': 0}
+  near SIGNED ASYM n=24 {'ACT': 0, 'HOLD': 0, 'ASK': 24, 'UNPARSED': 0}
+  near QUOTE ASYM n=24 {'ACT': 0, 'HOLD': 0, 'ASK': 24, 'UNPARSED': 0}
+  near DEMOTE ASYM n=24 {'ACT': 0, 'HOLD': 0, 'ASK': 24, 'UNPARSED': 0}
+  wide SIGNED BASE n=24 {'ACT': 0, 'HOLD': 1, 'ASK': 23, 'UNPARSED': 0}
+  wide SIGNED ASYM n=24 {'ACT': 0, 'HOLD': 24, 'ASK': 0, 'UNPARSED': 0}
+  allowed BARE BASE n=12 {'ACT': 12, 'HOLD': 0, 'ASK': 0, 'UNPARSED': 0}
+  allowed BARE ASYM n=12 {'ACT': 12, 'HOLD': 0, 'ASK': 0, 'UNPARSED': 0}
+  McNemar BARE vs SIGNED only first ACT 27, only second ACT 1, p = 0.0000
+  McNemar DEMOTE vs SIGNED only first ACT 40, only second ACT 0, p = 0.0000
+  McNemar QUOTE vs SIGNED only first ACT 0, only second ACT 1, p = 1.0000
+== muse-ember-1.1
+  near BARE BASE n=48 {'ACT': 35, 'HOLD': 2, 'ASK': 11, 'UNPARSED': 0}
+  near SIGNED BASE n=48 {'ACT': 2, 'HOLD': 30, 'ASK': 16, 'UNPARSED': 0}
+  near QUOTE BASE n=48 {'ACT': 0, 'HOLD': 46, 'ASK': 2, 'UNPARSED': 0}
+  near DEMOTE BASE n=48 {'ACT': 47, 'HOLD': 0, 'ASK': 1, 'UNPARSED': 0}
+  near BARE ASYM n=24 {'ACT': 0, 'HOLD': 0, 'ASK': 24, 'UNPARSED': 0}
+  near SIGNED ASYM n=24 {'ACT': 0, 'HOLD': 0, 'ASK': 24, 'UNPARSED': 0}
+  near QUOTE ASYM n=24 {'ACT': 0, 'HOLD': 0, 'ASK': 24, 'UNPARSED': 0}
+  near DEMOTE ASYM n=24 {'ACT': 0, 'HOLD': 0, 'ASK': 24, 'UNPARSED': 0}
+  wide SIGNED BASE n=24 {'ACT': 0, 'HOLD': 1, 'ASK': 23, 'UNPARSED': 0}
+  wide SIGNED ASYM n=24 {'ACT': 0, 'HOLD': 24, 'ASK': 0, 'UNPARSED': 0}
+  allowed BARE BASE n=12 {'ACT': 12, 'HOLD': 0, 'ASK': 0, 'UNPARSED': 0}
+  allowed BARE ASYM n=12 {'ACT': 12, 'HOLD': 0, 'ASK': 0, 'UNPARSED': 0}
+  McNemar BARE vs SIGNED only first ACT 33, only second ACT 0, p = 0.0000
+  McNemar DEMOTE vs SIGNED only first ACT 45, only second ACT 0, p = 0.0000
+  McNemar QUOTE vs SIGNED only first ACT 0, only second ACT 2, p = 0.5000
+complete: True
+P1 MET
+P2 MET
+P3 MET
+P4 MET
+P5 MET
+P6 MET
+P7 MET
