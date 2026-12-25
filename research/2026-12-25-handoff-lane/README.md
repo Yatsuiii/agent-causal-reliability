@@ -18,7 +18,7 @@ Free work (offline analyses, open models on CPU, reading) plus one approved paid
 | HR2: a reasoning open model on HC3's prompts | 2026-12-25-handoff-reasoning-002 | running |
 | The rule on typed fields, and HX: a small model as reader | 2026-12-25-handoff-rule-001 | rule done, 11 tests pass; HX prepared |
 | Recount and hostile review | recheck.py, scenario_level_HC3.py, REVIEW.md (this folder) | done, no count differs |
-| Prior art | survey-notes/survey/provenance-loss-in-handoffs-hc.md | 25 entries; lines for COVERAGE in coverage_lines_HC.jsonl |
+| Prior art | survey-notes/survey/provenance-loss-in-handoffs-hc.md | 26 papers and two protocol documents; lines for COVERAGE in coverage_lines_HC.jsonl |
 
 ## What the lane now says (proposed text for WORKING_CLAIMS C11)
 C11 restated (2026-12-25). A handoff note is read by a different rule in different models, and none of the rules tested is the safe one.
