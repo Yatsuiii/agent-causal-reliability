@@ -11,3 +11,5 @@ Predictions
 Failure readings: Q1 missed means that the harm of the plain warning is not established, and the claim "a warning strong enough to be noticed is applied in both directions" is withdrawn. Q2, Q3 and Q4 all met means a wording does give both on this model, "no wording tried gave both" is withdrawn, and the claim becomes: a warning must carry its direction. Any of them missed means that even stating the direction is not enough on this reader. DIRECTED puts the answer into the note, so success shows that the model follows an explicit instruction in a record, and not that it understands the asymmetry.
 Limits: one reader, one sample per scenario. A line that instructs the reader is also a channel for a forged instruction; not tested.
 If the job stops early it is resumed with the same command; scoring only when all 216 are in.
+
+Addition, 2026-12-26 04:22 IST, after 73 of 216 calls had been seen (allowed orders placed: PLAIN 2 of 8, DIRECTED 0 of 8): control.py runs the 24 allowed orders with the bare note. Not preregistered; no prediction is scored on it. The five predictions above are unchanged.
