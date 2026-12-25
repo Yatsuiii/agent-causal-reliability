@@ -46,3 +46,4 @@
 - 2026-12-25 (overnight, FP lane): silent tool errors and self-attribution bias (2603.04582, 2610.27777, 2609.37153, 2612.04866, 2610.08097, all L1p-partial): [silent-tool-errors-and-self-attribution-fp.md](silent-tool-errors-and-self-attribution-fp.md)
 - 2026-12-25 (overnight, FP lane): repairs that satisfy the check (AccountingBench, FinBalance 2606.15949, RCA agents 2608.21310, patch overfitting L0): [repairs-that-satisfy-the-check-fp.md](repairs-that-satisfy-the-check-fp.md)
 - 2026-12-25 (overnight batch): noticing without acting, and rules that survive compaction but change meaning (15 papers, L1p-partial or L0+): [noticing-vs-acting-and-rule-distortion-wd-cm.md](noticing-vs-acting-and-rule-distortion-wd-cm.md)
+- 2026-12-25 (second batch): the form of a self-check, read-back in code, summaries that change rules (19 papers, L1p-partial or L0+): [self-check-form-and-readback-wd-cm.md](self-check-form-and-readback-wd-cm.md)
