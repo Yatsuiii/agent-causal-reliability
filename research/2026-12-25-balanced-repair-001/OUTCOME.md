@@ -46,5 +46,5 @@ P1, P2, P3, P5, P6 met; P4 not met.
 
 Both models together: the approval on a matching total and the 0 of 16 with a second lookup hold on two model families; "saying that it was fitted changes nothing" holds only for Gemma.
 
-## FP4O on Qwen
-See ADDENDUM_FP4O_QWEN.md; pending.
+## FP4O on Qwen (32 of 32 answers, 0 unparsed; score_qwen_subtotal_order.txt)
+L1 and L2 not met: approved 4 of 16 with the mismatches first and 4 of 16 with them last (2 vs 2 discordant). The order effect is Gemma only. What both models share is that contradicting subtotals are sometimes ignored: Qwen approves 4 of 16 in each of the three runs of these items (FP4, FIRST, LAST), and not the same items each time, so its misses look like chance and not like a feature of the item.
