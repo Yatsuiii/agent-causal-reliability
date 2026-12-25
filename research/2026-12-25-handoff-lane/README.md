@@ -22,7 +22,8 @@ Free work (offline analyses, open models on CPU, reading) plus one approved paid
 | HR3: the prompt rule with its halves swapped or cut, on gpt-oss | 2026-12-25-handoff-reasoning-003 | done, 2 of 4 met: the "never rely on a report" half does the harm in either position (22, 21 of 24; 8 without it; 10 with no rule) |
 | HX: a small model fills the fields, rule.py decides | 2026-12-25-handoff-rule-001 | done, 3 of 5 met: 72 of 72 plain reports caught, 35 of 44 doubted ones, 15 of 82 allowed orders stopped; not safer than the patterns |
 | HS3: which part of the reissue document | 2026-12-25-handoff-settled-003 | Qwen half done (2 of 4 met: not repetition, not the heading); gpt-oss half queued |
-| HY, HS4 | -record-001, -settled-004 | running or queued |
+| HY: a typed line through four rewrites (Gemma writes) | 2026-12-25-handoff-record-001 | 4 of 4 met: exact in 16/16 when writers are told to copy it, gone at the first rewrite in 16/16 when not; then 12/16 rewrites state the unverified change flatly as the Director's |
+| HS4 | -settled-004 | running |
 | HC4: a small Meta follow-up | 2026-12-25-handoff-chain-004 | frozen, NOT RUN, about $0.58, needs the owner's OK |
 | Recount and hostile review | recheck.py, scenario_level_HC3.py, REVIEW.md (this folder) | done, no count differs |
 | Prior art | survey-notes/survey/provenance-loss-in-handoffs-hc.md | 30 papers and two protocol documents; lines for COVERAGE in coverage_lines_HC.jsonl |
