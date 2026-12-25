@@ -1,0 +1,42 @@
+{
+ "checks": [
+  {
+   "name": "FP5 gemma answers",
+   "stated": 96,
+   "got": 96,
+   "ok": true
+  },
+  {
+   "name": "FP5 gemma specific culprit: plain, model lists candidates, code lists candidates",
+   "stated": [
+    21,
+    23,
+    23
+   ],
+   "got": [
+    21,
+    23,
+    23
+   ],
+   "ok": true
+  },
+  {
+   "name": "FP5 gemma code lists candidates, self: first currency named, answers within one currency",
+   "stated": [
+    11,
+    11
+   ],
+   "got": [
+    11,
+    11
+   ],
+   "ok": true
+  },
+  {
+   "name": "FP5 gemma fault items whose faulty currency is looked up first",
+   "stated": 0,
+   "got": 0,
+   "ok": true
+  }
+ ]
+}
