@@ -26,3 +26,5 @@ research/2026-12-25-handoff-open-models-002/FREEZE.sha256 ../open_lib/layerstrea
 research/2026-12-25-ig-local-001/FREEZE_IG2.sha256 ../open_lib/layerstream.py
 # WD2 PROTOCOL.md: an amendment was appended before any run (commit 3a51310); wd2b.py has its own freeze.
 research/2026-12-25-world-drift-002/FREEZE_WD2.sha256 PROTOCOL.md
+# score_WD2.py: corrected before any run after a second review (commit c2c207d); FREEZE_WD2b.sha256 holds the current hash.
+research/2026-12-25-world-drift-002/FREEZE_WD2.sha256 score_WD2.py

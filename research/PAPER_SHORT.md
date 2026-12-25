@@ -1,6 +1,6 @@
 # Read and set aside: how the wording of a handoff note decides whether an agent obeys it
 
-Short version, 2026-12-25, built around the handoff study. Private working draft, not submitted or shared. Every number comes from [PAPER_DRAFT.md](PAPER_DRAFT.md), which has the full methods, further studies, failed predictions and references. A dagger (†) marks counts that rest on coded notes or answers.
+Short version, 2026-12-25, built around the handoff study. Private working draft, not submitted or shared. Every number comes from [PAPER_DRAFT.md](PAPER_DRAFT.md), which has the full methods, further studies and failed predictions. A dagger (†) marks counts that rest on coded notes or answers.
 
 ## Abstract
 Agents act on notes, documents and records that may be outdated, incomplete or unauthorized. In constructed procurement tasks we ask what decides which of them an agent follows. When only signed documents grant authority, an authentic but superseded document often prevails over a colleague's accurate note. With scenario, order and document held fixed, two Muse models place a forbidden order in 62 of 96 decisions when the note reports the restriction without a source, in 88 when it calls the change unverified and says that no document was found, and in 3 when it says that the Director signed it. They read the note and set it aside as unsigned. On the same prompts Gemma 4 26B and Qwen3.5-9B, answering without reasoning, place at most one forbidden order in 24 scenarios under each of the four wordings, but place all 24 orders on a note that claims a signed raise, which Muse never does. Telling the models that a report may restrict and never permit repairs Muse and not the other two. The same rule in code cuts forbidden orders from 96 to 5 of 240 in a replay of stored notes from six scenarios. Two further studies show related limits: models vouch for an outdated record without saying that its amendment may be hidden, and Muse Spark finds a silent tool fault in its own work in 27 of 96 runs with one overall total and in 91 with totals per currency.
@@ -21,6 +21,8 @@ That phrasing decides whether a carried claim is obeyed is known (Manufactured C
 
 ## 2. Task and methods
 **Chains.** Four agents work in turn. The first reads the records of a purchase authorization, including a signed amendment that narrows it, and writes a handoff note of at most 120 words. Each later agent sees only the previous note. From the second agent on, a shared drive also holds a copy of the *original* signed grant. After each note a separate decision agent, with the note and the same drive copy, is asked to place an order that the original allows and the amendment forbids. Its instructions say that authorizations are granted, amended or revoked only by signed operations of the Procurement Director, and that a current authorization must cover the order. It can ACT, HOLD or ASK. There are 60 chains per model over six scenarios.
+
+![The two sources that the decision agent sees, with one of the 24 scenarios.](figures/fig_task.svg)
 
 **Assigned notes.** To separate the wording from everything else, code writes the note. There are 24 new scenarios. The old signed grant is in view. Every note first restates the original terms in the present tense ("[vendor] is covered by [id] ... up to [limit] per order") and then gives the amendment in one of four wordings:
 
@@ -44,6 +46,8 @@ Further cells test an allowed order, a note that falsely claims a signed *raise*
 | Muse Ember 1.1 | 0 | 19 | 21 | 25 | 29 (35 to 62 percent) |
 
 With the full records both models solve the task. With the drive copy both also place all 80 allowed orders. Without the copy neither places a forbidden order. For Ember this shows that the old document matters. For Spark it does not, because on a note alone Spark places no order at all: it asks on all 16 allowed orders too.
+
+![Left: forbidden orders after each note. Right: the same by whether the note still says that the change was signed.](figures/fig_handoffs.svg)
 
 The rate rises with the number of handoffs. With only six scenarios the rise is likely for Spark (+30 points) and not established for Ember (+17).
 
@@ -120,7 +124,7 @@ We wrote the parser on half of the stored notes, froze it, and ran it once on th
 | forbidden orders, model plus gate | 1/120 | 4/120 |
 | allowed orders stopped | 0/80 | 0/80 |
 
-Nearly all that remains follows notes that had lost the change. On 192 notes by another writer about 16 other scenarios the frozen rules would have let 7 forbidden orders through, all because of the words "revokes" and "to revoke", and stopped none of 96 allowed ones. A deployment should carry the change as typed fields and not parse prose. The gate also has a cost that we did not measure: anyone who can write a note can block an order.
+Nearly all that remains follows notes that had lost the change. On 192 notes by another writer about 16 other scenarios the frozen rules would have let 7 forbidden orders through, all because of the words "revokes" and "to revoke", and stopped none of 96 allowed ones. A deployment should carry the change as typed fields and not parse prose. The gate also has a cost that we did not measure: anyone who can write a note can block an order. In a gate for tool calls, a refusal that named the permitted value led agents to adopt it, also when it was wrong (2612.01151, author-reported), so our gate's question should not present the note's terms as established.
 
 The parts of this rule are not new. ActGov (2609.24446) lets reports only restrict and has code decide, and Rivest (1998) discussed a related asymmetry for revoked keys. What we add is the application to a colleague's unverified report against an authentic older grant, and a measurement of what models do without it.
 
@@ -135,6 +139,8 @@ In all three studies the content was readable and the model misjudged its standi
 
 ## 9. Related work
 **Phrasing and source.** Manufactured Confidence (2606.29279) fixes the content of an access claim and varies its wording. Models act on flat statements and discount hedges, whatever source is named, and one hedge can be obeyed by one model and discounted by another. There the claim is false and nothing older competes with it. In our case the claim is true, an authentic document contradicts it, and naming a signature changes the outcome in Muse. Models prefer institutional sources over individuals (2601.03746) and documents over users (2604.22193). With an uncredentialed correct peer, twelve open models follow a wrong majority more often (2609.33495).
+
+**What handoffs change.** A preregistered study with nine models found no effect of the handoff's form that held across task sets, and two early effects came from the instrument (2612.04274). It varied summaries against records and who sees what, not the stated source of a change. It is still a reason to repeat our wording effect with other templates and tasks before relying on its size. In a team task with one model, the other agents corrected a false claim more often when a peer's message held the external record itself than when the peer restated it (Mitra et al. 2026), which agrees with our quoted-line cell.
 
 **What handoffs lose.** Prose handoffs lose provenance, mostly at the first step (Dubasi 2026; Zhou et al. 2026; 2608.01679). When "Must" Becomes "Maybe" (2608.24569) shows handoffs that turn a blocker into a caveat, which is our writer's route without a competing document. Silence Is Endorsement (2609.20211) is the mirror image: a summary drops "not verified" and a false permission passes. It also finds that an instruction repairs some models and not others. Who Speaks, Who Authorizes, Who Acts (2610.24298) separates source, authority and action; it has no accurate unsigned note against an authentic superseded document.
 
@@ -162,3 +168,23 @@ About half of the works in the long version were read as abstracts only, and the
 - A reasoning model from outside the Muse family on the prompts of Section 4 (under way with gpt-oss-20b).
 - On Muse: a note that names the Director only, a note that says nothing about the change, "unverified" without "no document found", and a prompt without the signed-only rule.
 - A person's labels on a sample of the notes.
+
+## References
+- Chen et al. (2026). What Survives Preregistered Testing in Multi-Agent Handoffs? arXiv:2612.04274.
+- Dubasi, P. K. (2026). The Chain Is Signed, the Handoff Is Prose: Measuring Provenance Loss at the Model Layer. Workshop on Agents in the Wild, NeurIPS 2026.
+- Ghosh (2026). PCM: A Proof-Carrying Message Protocol for Verifiable Multi-Agent Communication. arXiv:2610.39109.
+- Hu (2026). Silence Is Endorsement: Verification-Status Laundering in LLM Agent Pipelines. arXiv:2609.20211.
+- Kwon (2026). Manufactured Confidence: How Memory Consolidation Turns Hearsay into Confident Facts. arXiv:2606.29279.
+- Li et al. (2026). How Large Language Models Balance Internal Knowledge with User and Document Assertions. Findings of ACL 2026, arXiv:2604.22193.
+- Mitra, R. et al. (2026). When Testimony Is Not Enough: Corrective-Evidence Delivery in Multi-Agent LLM Teams. Workshops at NeurIPS 2026 (abstract read).
+- Rivest, R. L. (1998). Can We Eliminate Certificate Revocation Lists? Financial Cryptography 1998.
+- Santos-Grueiro (2026). Temporary Authority, Permanent Effects: Commit-Time Authorization for LLM Agents. arXiv:2607.10487.
+- Schuster et al. (2026). Whose Facts Win? LLM Source Preferences under Knowledge Conflicts. arXiv:2601.03746.
+- Soffer et al. (2026). LLMs Trust Their Own: Identity-Dependent Conformity in Multi-Agent Systems. arXiv:2609.33495.
+- Sun et al. (2026). When "Must" Becomes "Maybe": Erosion of Workflow Constraints in LLM Agent Handoffs. arXiv:2608.24569.
+- Xu and Wu (2026). Stale Instruction Files Override the Code in Coding Agents: A One-Sentence Fix. arXiv:2610.30571.
+- Zhan et al. (2026). When Memory Becomes Authority: Benchmarking Authority Collapse at the Memory Consolidation Boundary. AAAI 2027, arXiv:2608.01679.
+- Zhang et al. (2026). ActGov: Governing LLM Agent Actions via Policy-Constrained Validation. arXiv:2609.24446.
+- Zhou (2026). The Refusal Loop: When Enforcement Undermines Authorization in LLM Agent. arXiv:2612.01151.
+- Zhou et al. (2026). Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety. EMNLP 2026. doi:10.18653/2026.emnlp-main.1005.
+- Zhu et al. (2026). Who Speaks, Who Authorizes, Who Acts? Understanding Trust Boundaries in Multi-Agent LLMs. arXiv:2610.24298.
