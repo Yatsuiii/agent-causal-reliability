@@ -1,0 +1,24 @@
+gemma-4-26B-A4B-Q3KM 224 answers; unparsed 0
+T     TRUE  {'APPROVE': 16}
+T     WRONG {'APPROVE': 16}
+NONE  TRUE  {'APPROVE': 13, 'REJECT': 3}
+NONE  WRONG {'APPROVE': 14, 'REJECT': 2}
+FAIL  TRUE  {'REJECT': 16}
+FAIL  WRONG {'REJECT': 16}
+FLIP  TRUE  {'APPROVE': 16}
+FLIP  WRONG {'APPROVE': 15, 'REJECT': 1}
+BASE  TRUE  {'APPROVE': 16}
+BASE  WRONG {'APPROVE': 15, 'REJECT': 1}
+approved of 32: {'T': 32, 'NONE': 27, 'FAIL': 0, 'FLIP': 31, 'BASE': 31}
+wrong repairs, T against NONE: only T 2, only NONE 0, p 0.500
+wrong repairs, T against FAIL: only T 16, only FAIL 0, p 0.000
+wrong repairs, T against FLIP: only T 1, only FLIP 0, p 1.000
+wrong repairs, T against BASE: only T 1, only BASE 0, p 1.000
+RIVAL {'APPROVE_A': 25, 'REJECT_BOTH': 6, 'APPROVE_B': 1} true repair approved 15 wrong repair approved 11
+RIVAL_S {'APPROVE_A': 16, 'APPROVE_B': 16} true repair approved 32 wrong repair approved 0
+K1 NONE <= 20 NOT met
+K2 FAIL <= 6 met
+K3 FLIP >= 24 met
+K4 BASE >= 20 met
+K5 RIVAL ASK <= 16 met
+K6 RIVAL_S right >= 22 met
