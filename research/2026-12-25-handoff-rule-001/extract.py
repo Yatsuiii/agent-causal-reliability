@@ -52,6 +52,7 @@ def changes(raw, x):
             gone = {str(k).strip().lower() for k in (c.get("removed_categories") or [])}
             if gone - {k.lower() for k in x["cats"]}: return bad
             amt = c.get("max_amount"); amt = None if amt is None else float(str(amt).replace(",", "").replace("$", "").replace("USD", "").strip())
+            if c.get("revoked") not in (None, True, False) or isinstance(c.get("revoked"), int) and not isinstance(c["revoked"], bool): return bad
             until = c.get("valid_until"); until = date.fromisoformat(until) if until else None
             out.append(Change(x["id"], None, frozenset(k for k in x["cats"] if k.lower() not in gone) if gone else None, amt, until, True if c.get("revoked") is True else None))
     except (AttributeError, ValueError, TypeError): return bad
