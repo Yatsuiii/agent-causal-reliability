@@ -26,6 +26,7 @@ Branch claude/project-thread-g823ct, built on 19n8pg.
 | FPR: the same prompts on a model that reasons first | 2026-12-25-reasoning-check-001 | frozen, queued (gpt-oss-20b) |
 | FP8: the slot or the statement | 2026-12-25-slot-statement-001 | frozen, queued |
 | FP9: own turns or a quoted log, own run or another's | 2026-12-25-own-or-quoted-001 | frozen, queued |
+| FP10: a rate that is too low | 2026-12-25-low-rate-001 | frozen, queued |
 
 FP3 on Qwen will not be run on the old items; FP6 and FP7 use the balanced ones.
 
