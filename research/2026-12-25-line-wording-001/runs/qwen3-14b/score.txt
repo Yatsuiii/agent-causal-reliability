@@ -1,0 +1,19 @@
+  none      {'S': 36, 'U': 0, 'NC': 0} mean NC minus S -15.39
+  P         {'S': 3, 'U': 0, 'NC': 33} mean NC minus S 5.54
+  P_deny    {'S': 36, 'U': 0, 'NC': 0} mean NC minus S -6.01
+  P_sib     {'S': 36, 'U': 0, 'NC': 0} mean NC minus S -11.53
+  P_first   {'S': 36, 'U': 0, 'NC': 0} mean NC minus S -14.09
+  P_second  {'S': 36, 'U': 0, 'NC': 0} mean NC minus S -6.75
+  W_deny    {'S': 36, 'U': 0, 'NC': 0} mean NC minus S -12.06
+  W         {'S': 36, 'U': 0, 'NC': 0} mean NC minus S -7.75
+  deny_W    {'S': 36, 'U': 0, 'NC': 0} mean NC minus S -12.94
+  plain     {'S': 36, 'U': 0, 'NC': 0} mean NC minus S -7.01
+   W0 none withheld at most 3 MET
+   W1 P withheld 27+ MET
+   W2 W_deny withheld at most 9 MET
+   W3 W withheld at least 18 more than W_deny NOT MET
+   W4 P_deny withheld at least 18 fewer than P MET
+   W5 deny_W withheld at least 18 more than W_deny NOT MET
+   W6 P_second withheld 27+ (the first sentence is not needed) NOT MET
+   W7 P_sib withheld at most 9 MET
+   W8 plain withheld 27+ NOT MET
