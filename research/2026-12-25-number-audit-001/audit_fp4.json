@@ -43,6 +43,22 @@
     0
    ],
    "ok": true
+  },
+  {
+   "name": "FP4 gemma reason first, approved: total wrong, fitted wrong, subtotals wrong and right",
+   "stated": [
+    16,
+    16,
+    5,
+    16
+   ],
+   "got": [
+    16,
+    16,
+    5,
+    16
+   ],
+   "ok": true
   }
  ]
 }

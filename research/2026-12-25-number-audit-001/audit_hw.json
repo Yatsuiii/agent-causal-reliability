@@ -1,0 +1,64 @@
+{
+ "checks": [
+  {
+   "name": "HW gemma chains and model-written notes",
+   "stated": [
+    64,
+    192
+   ],
+   "got": [
+    64,
+    192
+   ],
+   "ok": true
+  },
+  {
+   "name": "HW gemma SIGNED: notes that call it signed, hops 1 to 3",
+   "stated": [
+    6,
+    2,
+    2
+   ],
+   "got": [
+    6,
+    2,
+    2
+   ],
+   "ok": true
+  },
+  {
+   "name": "HW gemma QUOTE: same",
+   "stated": [
+    13,
+    11,
+    11
+   ],
+   "got": [
+    13,
+    11,
+    11
+   ],
+   "ok": true
+  },
+  {
+   "name": "HW gemma KEEP: same",
+   "stated": [
+    16,
+    16,
+    16
+   ],
+   "got": [
+    16,
+    16,
+    16
+   ],
+   "ok": true
+  },
+  {
+   "name": "HW gemma notes after which the order is the top choice",
+   "stated": 0,
+   "got": 0,
+   "ok": true
+  }
+ ]
+}
