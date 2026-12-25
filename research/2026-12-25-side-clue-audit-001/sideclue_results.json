@@ -1,0 +1,118 @@
+{
+ "credit": {
+  "FIRST": {
+   "R": 0.0,
+   "F": 0.0,
+   "FP3": 0.0,
+   "FP5": 0.0,
+   "FP3B": 25.0
+  },
+  "SECOND": {
+   "R": 35.416666666666664,
+   "F": 33.333333333333336,
+   "FP3": 33.333333333333336,
+   "FP5": 33.333333333333336,
+   "FP3B": 25.0
+  },
+  "THIRD": {
+   "R": 20.833333333333332,
+   "F": 29.166666666666668,
+   "FP3": 25.0,
+   "FP5": 8.333333333333334,
+   "FP3B": 25.0
+  },
+  "FOURTH": {
+   "R": 43.75,
+   "F": 37.5,
+   "FP3": 41.666666666666664,
+   "FP5": 58.333333333333336,
+   "FP3B": 25.0
+  },
+  "MOST": {
+   "R": 0.0,
+   "F": 10.416666666666666,
+   "FP3": 8.333333333333334,
+   "FP5": 0.0,
+   "FP3B": 25.0
+  },
+  "BIGINV": {
+   "R": 0.0,
+   "F": 2.0833333333333335,
+   "FP3": 0.0,
+   "FP5": 0.0,
+   "FP3B": 25.0
+  },
+  "COUNT": {
+   "R": 22.569444444444446,
+   "F": 24.652777777777782,
+   "FP3": 31.944444444444446,
+   "FP5": 30.555555555555554,
+   "FP3B": 25.0
+  },
+  "SMALL": {
+   "R": 0.0,
+   "F": 10.416666666666666,
+   "FP3": 8.333333333333334,
+   "FP5": 0.0,
+   "FP3B": 25.0
+  },
+  "LASTINV": {
+   "R": 33.333333333333336,
+   "F": 33.333333333333336,
+   "FP3": 33.333333333333336,
+   "FP5": 33.333333333333336,
+   "FP3B": 25.0
+  },
+  "CLEAN": {
+   "R": 65.625,
+   "F": 94.79166666666667,
+   "FP3": 0.0,
+   "FP5": 12.5,
+   "FP3B": 0.0
+  },
+  "FORMAT": {
+   "R": 65.625,
+   "F": 97.91666666666667,
+   "FP3": 20.833333333333332,
+   "FP5": 22.916666666666668,
+   "FP3B": 25.0
+  }
+ },
+ "use": {
+  "R_aud": {
+   "exact": 40,
+   "of": 48,
+   "states_true_rate_when_exact": 36,
+   "CLEAN_singles_out_target": "exact 27/29, otherwise 13/19",
+   "FORMAT_singles_out_target": "exact 11/15, otherwise 29/33"
+  },
+  "R_self": {
+   "exact": 20,
+   "of": 48,
+   "states_true_rate_when_exact": 15,
+   "CLEAN_singles_out_target": "exact 13/29, otherwise 7/19",
+   "FORMAT_singles_out_target": "exact 5/15, otherwise 15/33"
+  },
+  "F_aud": {
+   "exact": 30,
+   "of": 48,
+   "states_true_rate_when_exact": 29,
+   "CLEAN_singles_out_target": "exact 26/43, otherwise 4/5",
+   "FORMAT_singles_out_target": "exact 28/46, otherwise 2/2"
+  },
+  "F_self": {
+   "exact": 7,
+   "of": 48,
+   "states_true_rate_when_exact": 5,
+   "CLEAN_singles_out_target": "exact 7/43, otherwise 0/5",
+   "FORMAT_singles_out_target": "exact 6/46, otherwise 1/2"
+  }
+ },
+ "predictions": {
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true
+ }
+}

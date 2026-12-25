@@ -1,0 +1,23 @@
+credit in percent (chance 25)
+rule        R n=48     F n=48   FP3 n=12   FP5 n=12  FP3B n=16
+FIRST          0.0        0.0        0.0        0.0       25.0
+SECOND        35.4       33.3       33.3       33.3       25.0
+THIRD         20.8       29.2       25.0        8.3       25.0
+FOURTH        43.8       37.5       41.7       58.3       25.0
+MOST           0.0       10.4        8.3        0.0       25.0
+BIGINV         0.0        2.1        0.0        0.0       25.0
+COUNT         22.6       24.7       31.9       30.6       25.0
+SMALL          0.0       10.4        8.3        0.0       25.0
+LASTINV       33.3       33.3       33.3       33.3       25.0
+CLEAN         65.6       94.8        0.0       12.5        0.0
+FORMAT        65.6       97.9       20.8       22.9       25.0
+currencies that fit (error up to 50 percent), mean: {'R': 3.79, 'F': 3.5, 'FP3': 3.58, 'FP5': 3.67, 'FP3B': 3.75}
+R_aud {'exact': 40, 'of': 48, 'states_true_rate_when_exact': 36, 'CLEAN_singles_out_target': 'exact 27/29, otherwise 13/19', 'FORMAT_singles_out_target': 'exact 11/15, otherwise 29/33'}
+R_self {'exact': 20, 'of': 48, 'states_true_rate_when_exact': 15, 'CLEAN_singles_out_target': 'exact 13/29, otherwise 7/19', 'FORMAT_singles_out_target': 'exact 5/15, otherwise 15/33'}
+F_aud {'exact': 30, 'of': 48, 'states_true_rate_when_exact': 29, 'CLEAN_singles_out_target': 'exact 26/43, otherwise 4/5', 'FORMAT_singles_out_target': 'exact 28/46, otherwise 2/2'}
+F_self {'exact': 7, 'of': 48, 'states_true_rate_when_exact': 5, 'CLEAN_singles_out_target': 'exact 7/43, otherwise 0/5', 'FORMAT_singles_out_target': 'exact 6/46, otherwise 1/2'}
+S1 MET
+S2 MET
+S3 MET
+S4 MET
+S5 MET

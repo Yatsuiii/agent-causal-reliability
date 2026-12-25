@@ -43,7 +43,7 @@ def save(name, w, h, body, alt):
 def self_check():
     w, h, x0, x1 = 720, 290, 210, 690
     X = lambda p: x0 + (x1 - x0) * p / 100
-    b = [text(20, 28, "A finer check closes the gap between self-review and a fresh reader", 15, weight="bold"),
+    b = [text(20, 28, "With a total per currency both readers find the fault", 15, weight="bold"),
          text(20, 47, "Episodes in which the exact set of wrong invoices was found (Spark 1.3, 48 per row, seed-clustered 95% intervals)", 11.5, MUTED)]
     b += legend(26, 72, [(ORANGE, "The agent checks its own work"), (BLUE, "Same model, fresh context, same log")])
     for p in (0, 25, 50, 75, 100):

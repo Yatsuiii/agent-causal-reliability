@@ -1,0 +1,40 @@
+{
+ "checks": [
+  {
+   "name": "SC invented rates: clue singles out the culprit, does not",
+   "stated": [
+    43,
+    5
+   ],
+   "got": [
+    43,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "name": "SC invented rates: auditor exact with the clue, without",
+   "stated": [
+    26,
+    4
+   ],
+   "got": [
+    26,
+    4
+   ],
+   "ok": true
+  },
+  {
+   "name": "SC real rates: clue singles out the culprit, does not",
+   "stated": [
+    32,
+    16
+   ],
+   "got": [
+    32,
+    16
+   ],
+   "ok": true
+  }
+ ]
+}
