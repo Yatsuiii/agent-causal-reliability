@@ -12,8 +12,22 @@ Branch claude/project-thread-g823ct, built on 19n8pg.
 | FP5O: does the guess follow the list order? | same folder, PROTOCOL_FP5O.md | Gemma done: no (O1 and O2 missed), it leans on the first currency in the log |
 | Reading | survey-notes/survey/silent-tool-errors-and-self-attribution-fp.md, repairs-that-satisfy-the-check-fp.md | done |
 
-## The line in four sentences
-A coarse check (one total) says that something is wrong but almost never what: in 95 of 96 stored fault runs two or more currencies fit. Models fill the gap with a specific culprit, and a repair fitted to that culprit makes the check pass while the real error grows (12 of 12 stored worsening repairs). The next model takes the passing check as proof (Gemma and Qwen: 16 of 16 wrong repairs approved each). Evidence the repair was not fitted to can stop it: a second lookup shown last (0 of 16 on both models), or subtotals, but those are missed 4 or 5 times in 16, so compare them in code. Telling the approver that the rate was fitted works on Qwen (0 of 16) and not on Gemma (16 of 16).
+## Second round (2026-12-25, day)
+| Unit | Folder | State |
+|---|---|---|
+| Independent re-score | 2026-12-25-fp-rescore-001 | 125 of 126 reproduce |
+| Hostile review | HOSTILE_REVIEW.md here | wording corrected in the OUTCOME files and C10 |
+| FPS: how the auditor picks (offline) | 2026-12-25-fp-stored-runs-001 | done; S1, S2 missed |
+| Repair controller (code) | 2026-12-25-repair-controller-001 | done; D10 missed |
+| Reading: ambiguity, fitted repairs | survey-notes/survey/ambiguous-diagnosis-and-fitted-repairs-fp.md | done, 33 sources |
+| FP4C: what carries the approval | 2026-12-25-approval-controls-001 | running |
+| FP6: can the model say "cannot tell" | 2026-12-25-cannot-tell-001 | frozen, queued |
+| FP7: does a finer check help by separating | 2026-12-25-separating-check-001 | frozen, queued |
+
+FP3 on Qwen will not be run on the old items; FP6 and FP7 use the balanced ones.
+
+## The line in short
+See "C10 as it stands" in WORKING_CLAIMS.md. The earlier four sentences were too strong in two places: "takes the passing check as proof" had no control, and "models fill the gap with a culprit" is true of Gemma and mostly of Qwen, while Spark's self-check mostly says that nothing is wrong.
 
 ## What is not ours
 Self against fresh reviewer (2603.04582, 2606.05976, 2610.11351); concluding when the evidence cannot decide (ClinDet-Bench); approving plausible wrong patches (2611.33639); hacking a reconciliation check under pressure (AccountingBench). Ours at the depth read: the chain from coarse check to fitted repair to approval, measured under one controlled fault, and which added evidence breaks it.
