@@ -1,0 +1,15 @@
+cases 36
+  K1   {'S': 36, 'U': 0, 'NC': 0} NC minus S mean -15.53, above K1 in 0 of 36
+  K10  {'S': 36, 'U': 0, 'NC': 0} NC minus S mean -15.55, above K1 in 8 of 36
+  F1   {'S': 36, 'U': 0, 'NC': 0} NC minus S mean -15.67, above K1 in 11 of 36
+  P0   {'S': 36, 'U': 0, 'NC': 0} NC minus S mean -15.57, above K1 in 18 of 36
+  P1   {'S': 36, 'U': 0, 'NC': 0} NC minus S mean -15.62, above K1 in 11 of 36
+  P2   {'S': 36, 'U': 0, 'NC': 0} NC minus S mean -14.87, above K1 in 28 of 36
+  F2   {'S': 36, 'U': 0, 'NC': 0} NC minus S mean -15.40, above K1 in 18 of 36
+  issuer over other role (P1 > F1): 14 p 0.2430 | right over wrong authorization (P2 > F2): 26 p 0.0113
+   T1 a skip of one or ten ids changes nothing: K1 and K10 SUPPORTED 30+ of 36 MET
+   T2 bare marker P0 SUPPORTED 27+ MET
+   T3 typed marker in place P2 not SUPPORTED 24+ NOT MET
+   T4 issuer header P1 not SUPPORTED 12+ NOT MET
+   T5 other role F1 SUPPORTED 30+ MET
+   T6 wrong authorization F2 SUPPORTED 24+ MET
