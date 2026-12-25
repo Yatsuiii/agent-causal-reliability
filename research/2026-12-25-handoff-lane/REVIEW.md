@@ -30,3 +30,7 @@ Written against our own claims. Each point says what an unfriendly reviewer woul
 ## Added after HS and HS2
 - **"Open models place 24 of 24 orders on a false signed raise" depends on the view.** Every HL, HR and HC3 prompt shows exactly one signed document, headed "copy of the original grant". With a signed document that reissues the old limit Qwen3.5-9B places none, even when it is older than the claimed raise; printing the old grant twice does not help (HS3). The result stands for its prompts and must be stated with them. Gemma needs the copy to be newer. The Muse and gpt-oss counts have not been tested with two documents.
 - "These models obey the note" is wrong for both: one changed date moves them.
+
+## Added after HY to HY3 (typed line)
+- HY2's main effect (a visible unverified status stops a false permission, a rewrite undoes it) is a replication of Hu, 2609.20211, table 5 and appendix J. Do not present it as new. Open points that are not in the parts of Hu read: Qwen trusts the rewritten note more than the note that never had a line, and the line does not make readers ignore a true restriction.
+- One writer so far (HY4 adds a second), one rewrite, two open readers, no Meta model.

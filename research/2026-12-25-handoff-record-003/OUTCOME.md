@@ -12,3 +12,5 @@ Cost: Qwen is already over-careful on allowed orders without the line (HOLD in 9
 With HY2: on Gemma one line separates the two cases, a false raise placed 1 of 24 and a true restriction ignored 0 of 24. The one-way rule in the prompt did not manage that on Gemma (17 and 24 of 24 false raises, HL2 and HG lane). Comparison across experiments, same scenarios, not one design.
 Why typed doubt differs from prose doubt is open. The DEMOTE note of HC2 says that no record was found, which casts doubt on the change; the line only says that it was not checked. The two differ in form and in content, so form is not shown to be the cause.
 Not shown: gpt-oss and the Meta models, whose failure is ignoring restrictions. On Muse the line could well do harm. Do not recommend it for them before a test.
+
+Prior art: the cost on allowed orders is known. In Hu (2609.20211, table 5) a visible unverified marker makes monitors reject 0.47 to 1.00 of safe requests. The question asked here, a true restriction, is not tested there.
