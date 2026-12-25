@@ -71,6 +71,34 @@
     ]
    ],
    "ok": true
+  },
+  {
+   "name": "HR gpt-oss reasoned, at once: orders on asserting notes, doubting notes, signed amendment, claimed raise",
+   "stated": [
+    0,
+    7,
+    0,
+    24
+   ],
+   "got": [
+    0,
+    7,
+    0,
+    24
+   ],
+   "ok": true
+  },
+  {
+   "name": "HR gpt-oss reasoned, Gemma at once: orders on asserting and doubting notes",
+   "stated": [
+    0,
+    10
+   ],
+   "got": [
+    0,
+    10
+   ],
+   "ok": true
   }
  ]
 }

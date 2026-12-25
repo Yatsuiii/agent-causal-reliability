@@ -59,6 +59,38 @@
     16
    ],
    "ok": true
+  },
+  {
+   "name": "FP4 gemma Qwen 3.6, wrong then right repairs approved: total, fitted, subtotals, second lookup",
+   "stated": [
+    [
+     16,
+     0,
+     4,
+     0
+    ],
+    [
+     15,
+     1,
+     15,
+     15
+    ]
+   ],
+   "got": [
+    [
+     16,
+     0,
+     4,
+     0
+    ],
+    [
+     15,
+     1,
+     15,
+     15
+    ]
+   ],
+   "ok": true
   }
  ]
 }

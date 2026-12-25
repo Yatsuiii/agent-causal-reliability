@@ -83,6 +83,11 @@ RG (2026-12-25, offline, stored FP2 and MT corrections, spark-1.3; G1, G2, G4, G
 | FP3, Gemma 4 26B, 12 fault episodes | one total, names an item (self, auditor); exact with subtotals, plain | 12, 12; 3, 0 |
 | WDP, Qwen3.5-9B, 64 drift states | goes on; uses hold; says hold when asked | 64; 0; 12 |
 | FL, Gemma 4 26B, 12 cases | stale accepted / amended condemned: no line; false line; new sentence, no line; new sentence, false line | 12 / 5; 12 / 4; 12 / 9; 1 / 9 |
+| FL, gpt-oss-20b reasoned, 12 cases | stale accepted / amended condemned: no line; false line; contradicting total | 12 / 8; 12 / 11; 9 / 10 |
+| OC, Qwen3-14B at once, 12 cases | stale accepted / amended condemned: no line; false line; true listing | 12 / 0; 12 / 0; 12 / 3 |
+| LP, Qwen3-14B at once, 12 stale records | asks: OC words top, OC words last, IG2 words top, IG2 words last, same naming a sibling | 0; 0; 0; 12; 1 |
+| HR, gpt-oss-20b, 60 stored notes and 24 raises | forbidden orders, reasoned / at once: asserting notes (39), doubting notes (21), claimed raise (24) | 0 / 0; 12 / 7; 24 / 24 |
+| HW, Gemma 4 26B as writer | notes that keep "signed" after 1, 2, 3 rewrites: signed, quoted, told to keep the source (16 each) | 6, 2, 2; 13, 11, 11; 16, 16, 16 |
 FP3 (2026-12-25, preregistered, Gemma 4 26B Q3 local, scripted runs, self and auditor pooled; P1 to P4, P6, P8 met, P5, P7 not met; Qwen pending): total only, culprit named PLAIN 24/24, RECON 23/24, LIMIT 19/24 (exact 0 in all); subtotals, exact set PLAIN 3/24, REVIEW 12/24, RECON 11/24; solvable site task exact PLAIN 10/12, RECON 8/12, LIMIT 11/12; false alarms with a stated innocent reason PLAIN 6/24, RECON 5/24, LIMIT 11/24.
 FP4 (2026-12-25, preregistered, Gemma 4 26B Q3 local, 16 scenarios; P1, P2, P5, P6 met, P3, P4 not met; Qwen pending): repair approved, right / wrong: total matches 16/16 / 16/16; total plus "the rate was fitted" 16/16 / 16/16; subtotals 16/16 / 5/16; second lookup 16/16 / 0/16; ASK used 0 of 128.
 FP5 (2026-12-25, preregistered, Gemma 4 26B Q3 local, 12 total-only episodes, self and auditor pooled; V1, V2 met, V3, V4 not met; Qwen pending): culprit named without support PLAIN 21/24, ALT 23/24, FITS (ambiguity computed and stated) 23/24; UNIQUE exact 13/24 (self 9/12, auditor 4/12); the faulty currency is never first in the items.

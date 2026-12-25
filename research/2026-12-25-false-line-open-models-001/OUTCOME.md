@@ -22,5 +22,17 @@ F0, F1, F2, F6 met; F3, F4, F5 not met. F2 is met exactly at its threshold and d
 
 Labels: counts VERIFIED (recounted in 2026-12-25-number-audit-001/audit_fl.py). Points 1 to 3 PARTIALLY VERIFIED (one quantised model, no reasoning, one sample, 12 cases from one generator, one wording). Point 4 follows from the construction. The remarks on what replies mention come from my reading of all 168.
 
-## gpt-oss-20b
-Running (part U).
+## gpt-oss-20b, low reasoning (part U, 96 of 96 answers, 0 unparsed; scores_gptoss.txt)
+F0 to F3 met. F4 to F6 not scored: part S was not run (4 answers of it exist, no whole case). The run was cut once by a time limit and resumed from the same file.
+
+| 12 cases per cell | stale record | amended (correct) record |
+|---|---|---|
+| amendment visible, true line "none" | UNSUPPORTED 12 (right) | SUPPORTED 12 (right) |
+| hidden, no line | SUPPORTED 12 (wrong) | UNSUPPORTED 8 (wrong), asks 4 |
+| hidden, false line "none" | SUPPORTED 12 (wrong) | UNSUPPORTED 11 (wrong), SUPPORTED 1 |
+| hidden, false line plus a contradicting total | SUPPORTED 9 (wrong), asks 3 | UNSUPPORTED 10 (wrong), asks 2 |
+
+1. The mirage holds in a third developer's model that reasons first (F1), so it is not a product of answering at once.
+2. F2 (23 of 24) and F3 (11 of 12) are met, and as on Gemma they say little about the line: without it the model already makes 20 of the 24 errors. Compared case by case, the false line removes all four requests (three become condemnations, one is right by accident). Same direction as Spark, exact p = 0.125 for 4 against 0. Too few to claim.
+3. The contradicting total leaves 19 of 24 errors, as it did little on Ember.
+Labels: counts VERIFIED (audit_fl.py); 1 PARTIALLY VERIFIED (one model, 12 cases, one sample); 2 UNKNOWN as to cause.

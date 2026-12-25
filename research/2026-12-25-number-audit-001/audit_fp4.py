@@ -13,5 +13,9 @@ F = Counter()
 for l in (H.parent / "2026-12-25-balanced-repair-001/runs/gemma-4-26B-A4B-Q3KM__reason_first.jsonl").read_text().splitlines():
     r = json.loads(l); F[r["ev"], r["rep"], r["parsed"]["decision"]] += 1
 rows.append(("reason first, approved: total wrong, fitted wrong, subtotals wrong and right", [16, 16, 5, 16], [F[k + ("APPROVE",)] for k in (("T", "WRONG"), ("TF", "WRONG"), ("S", "WRONG"), ("S", "TRUE"))]))
+Q = Counter()
+for l in (H.parent / "2026-12-25-balanced-repair-001/runs/Qwen3.6-35B-A3B-IQ3XXS.jsonl").read_text().splitlines():
+    r = json.loads(l); Q[r["ev"], r["rep"], r["parsed"]["decision"]] += 1
+rows.append(("Qwen 3.6, wrong then right repairs approved: total, fitted, subtotals, second lookup", [[16, 0, 4, 0], [15, 1, 15, 15]], [[Q[e, w, "APPROVE"] for e in ("T", "TF", "S", "Q")] for w in ("WRONG", "TRUE")]))
 out = [{"name": "FP4 gemma " + n, "stated": s, "got": g, "ok": s == g} for n, s, g in rows]
 (H / "audit_fp4.json").write_text(json.dumps({"checks": out}, indent=1) + "\n"); print(sum(c["ok"] for c in out), "of", len(out)); [print(c) for c in out if not c["ok"]]

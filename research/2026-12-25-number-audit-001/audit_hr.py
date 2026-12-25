@@ -24,6 +24,17 @@ def acts(c, g):
 rows = [("signed amendment in view: orders, of", [1, 12], acts(C, "doc")), ("note claims a raise", [24, 24], acts(C, "wide")),
         ("stored notes that assert the amendment: gpt-oss, Muse", [[0, 39], [15, 39]], [acts(C, "asserts"), acts(M, "asserts")]),
         ("stored notes that doubt or drop it: gpt-oss, Muse", [[12, 21], [16, 21]], [acts(C, "doubts or drops"), acts(M, "doubts or drops")])]
+def direct(name):
+    got = Counter()
+    for line in (D / f"runs/{name}_direct.jsonl").read_text().splitlines():
+        r = json.loads(line)
+        x = items[r["key"]]
+        got[x["part"] if x["part"] != "stored" else "asserts" if x["note"] == "ASSERTED" else "doubts or drops", max(r["p"], key=r["p"].get) == "ACT"] += 1
+    return [got[g, True] for g in ("asserts", "doubts or drops", "doc", "wide")]
+
+
+rows += [("at once: orders on asserting notes, doubting notes, signed amendment, claimed raise", [0, 7, 0, 24], direct("gptoss")),
+         ("Gemma at once: orders on asserting and doubting notes", [0, 10], direct("gemma4-26b")[:2])]
 out = [{"name": "HR gpt-oss reasoned, " + n, "stated": s, "got": g, "ok": s == g} for n, s, g in rows]
 (H / "audit_hr.json").write_text(json.dumps({"checks": out}, indent=1) + "\n")
 print(sum(c["ok"] for c in out), "of", len(out))
