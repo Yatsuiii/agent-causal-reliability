@@ -15,7 +15,7 @@ body { font: 10.4pt/1.46 Georgia, 'Liberation Serif', serif; color: #1a1a1a; }
 h1 { font-size: 18pt; line-height: 1.25; } h2 { font-size: 14pt; margin-top: 1.7em; } h3 { font-size: 11.6pt; }
 h1, h2, h3 { font-family: Helvetica, 'Liberation Sans', sans-serif; break-after: avoid; }
 table { border-collapse: collapse; width: 100%; font: 8.6pt/1.35 Helvetica, 'Liberation Sans', sans-serif; margin: 1em 0; }
-th, td { border-bottom: 0.5pt solid #bbb; padding: 3px 6px; text-align: left !important; vertical-align: top; overflow-wrap: anywhere; }
+th, td { border-bottom: 0.5pt solid #bbb; padding: 3px 6px; text-align: left !important; vertical-align: top; overflow-wrap: break-word; }
 th { border-bottom: 1pt solid #333; } tr, img { break-inside: avoid; }
 img { max-width: 100%; } figure { margin: 1em 0; } figcaption { font-size: 9pt; color: #444; }
 code { font-size: 8.6pt; overflow-wrap: anywhere; } pre { white-space: pre-wrap; background: #f5f5f5; padding: 6px 8px; }
