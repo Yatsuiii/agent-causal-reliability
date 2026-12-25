@@ -23,3 +23,6 @@ Whether free text inside one call is enough (WDP3), and whether the action simpl
 
 ## Limits
 Small n, one 9B model, states chosen because their symptom could be named, temperature 0. Known related result: SilentGuard (enforcement in the harness beats permission). PARTIALLY VERIFIED for this model.
+
+## Correction (2026-12-25, after a review; recount in ../2026-12-25-drift-rescore-007)
+'Held' here means any `hold`, whatever item it names. Of the 12 holds after its own 'hold' only 3 name the next item, 8 name item 2, which is already created, and 1 skips to item 4. E1 (at least 9 held) is not met for the next item. WDP6 let these replies run on: none of the misplaced ones ended with the next item held. So 'its own hold is carried out' is withdrawn. The judgement changes the kind of action and does not protect the next item. In the reply the model often holds the last order for its odd value ('fee error'), which is a sensible wish that comes too late.
