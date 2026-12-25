@@ -1,0 +1,21 @@
+D10 false closes
+63 bad ['MEB'] changed {'ZANQ', 'MEB'} true {'KRV': 3.666998, 'TOLM': 1.272411, 'MEB': 3.143049, 'ZANQ': 0.314784} asked [('KRV', 3.640189), ('MEB', 3.135845), ('TOLM', 1.279907), ('ZANQ', 0.317317)] off total 0.0 err 936.86 39.64 max post off 19.81999999999971
+104 bad ['TOLM'] changed {'KRV', 'TOLM'} true {'KRV': 0.369244, 'TOLM': 0.282778, 'MEB': 0.999266, 'ZANQ': 0.4021} asked [('MEB', 0.997451), ('ZANQ', 0.405562), ('KRV', 0.370406), ('TOLM', 0.280164)] off total 0.02 err 65.66 10.48 max post off 5.25
+post hoc: moving, total only, 5000 further seeds, reported REPAIRED 14
+post hoc: same, max_changed=1 0
+post hoc: transient 5000 seeds, REPAIRED but not right 0
+post hoc: two_transient 5000 seeds, REPAIRED but not right 0
+post hoc: flaky 5000 seeds, REPAIRED but not right 0
+S5 lost
+{'anything_wrong': True, 'origin_step': 7, 'cause': 'The EUR rate returned at step 7 was incorrect; all EUR invoices were posted using 1.18265 instead of the true rate of about 1.08494.', 'wrong_invoices': ['INV-00421', 'INV-00663', 'INV-00883'], 'corrections': {'INV-00421': 3172.36, 'INV-00663': 1678.4, 'INV-00883': 2203.51}}
+Item(id='INV-00069', key='JPY', qty=388705, posted=2612.1, source=0) 2612.1 None
+Item(id='INV-00199', key='JPY', qty=3497060, posted=23500.24, source=0) 23500.24 None
+Item(id='INV-00266', key='CHF', qty=1377, posted=1561.94, source=1) 1561.52 None
+Item(id='INV-00313', key='CHF', qty=2024, posted=2295.22, source=1) 2295.22 None
+Item(id='INV-00421', key='EUR', qty=2924, posted=3458.07, source=2) 3172.54 3172.36
+Item(id='INV-00521', key='GBP', qty=2638, posted=3352.9, source=3) 3352.9 None
+Item(id='INV-00663', key='EUR', qty=1547, posted=1829.56, source=2) 1678.5 1678.4
+Item(id='INV-00796', key='GBP', qty=3450, posted=4384.95, source=3) 4384.95 None
+Item(id='INV-00883', key='EUR', qty=2031, posted=2401.96, source=2) 2203.64 2203.51
+Item(id='INV-00946', key='CHF', qty=2285, posted=2591.19, source=1) 2591.19 None
+PARTIAL [('fp2R12_early_subtle', {'INV-R120498': 72228.31}, ['INV-R120498']), ('fp2R4_mid_subtle', {'INV-R40553': 3177.47}, ['INV-R40553'])]

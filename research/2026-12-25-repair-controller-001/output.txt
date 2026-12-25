@@ -1,0 +1,186 @@
+== FP2 and MT: 104 runs, 96 fault episodes that end wrong, 8 controls; items without a post or an earlier lookup: []; runs with slips: [('fp2R12_early_subtle', 1), ('fp2R4_mid_subtle', 1)]
+S1 total only, low effort, transient tool: n=192 proposals 109 right 98 wrong 9 | total gate applies wrong 9, right 98 | controller gate applies wrong 0, right 98, other 0; statuses {'ACCEPT': 98, 'REJECT': 11}; lookups 107 | USD error: before 144027, alone 71572, total gate 71710, controller gate 66302
+   R self_AGG_low: n=48 proposals 21 right 20 wrong 0 | total gate applies wrong 0, right 20 | controller gate applies wrong 0, right 20, other 0; statuses {'ACCEPT': 20, 'REJECT': 1}; lookups 20 | USD error: before 32572, alone 19026, total gate 19027, controller gate 19027
+   R aud_AGG_low: n=48 proposals 43 right 41 wrong 1 | total gate applies wrong 1, right 41 | controller gate applies wrong 0, right 41, other 0; statuses {'ACCEPT': 41, 'REJECT': 2}; lookups 42 | USD error: before 32572, alone 4606, total gate 4743, controller gate 4238
+   F self_AGG_low: n=48 proposals 7 right 7 wrong 0 | total gate applies wrong 0, right 7 | controller gate applies wrong 0, right 7, other 0; statuses {'ACCEPT': 7}; lookups 7 | USD error: before 39442, alone 32742, total gate 32742, controller gate 32742
+   F aud_AGG_low: n=48 proposals 38 right 30 wrong 8 | total gate applies wrong 8, right 30 | controller gate applies wrong 0, right 30, other 0; statuses {'ACCEPT': 30, 'REJECT': 8}; lookups 38 | USD error: before 39442, alone 15198, total gate 15198, controller gate 10294
+S1 MET
+    [ok] diagnoses, wrong alone, wrong under the total gate, right = (192, 9, 9, 98), expected (192, 9, 9, 98)
+    [ok] wrong repairs applied 0 (0)
+    [ok] right repairs lost 0 of 98 (at most 3)
+S2 loop, transient tool: n=96 healed 96 wrong 0 statuses {'REPAIRED': 96}; lookups, plan order 2.54, all orders 2.40; over all orders healed 1944/1944, wrong 0; USD error 72013 -> 0
+S2 MET
+    [ok] healed 96 of 96 (at least 94 of 96)
+    [ok] wrong 0 (0)
+    [ok] lookups over all orders 2.40 (1.5 to 2.6)
+candidates per episode: {2: 1, 3: 23, 4: 72}
+S3 MET
+    [ok] true currency among the candidates in 96 of 96 (at least 95)
+    [ok] mean number of candidates 3.74 (2.5 to 4)
+S4 as gate, persistent tool: n=192 proposals 109 right 98 wrong 9 | total gate applies wrong 9, right 98 | controller gate applies wrong 0, right 0, other 0; statuses {'REJECT': 109}; lookups 107 | USD error: before 144027, alone 71572, total gate 71710, controller gate 144027
+S4 loop, persistent tool: n=96 healed 0 wrong 0 statuses {'HANDOVER': 96}; lookups, plan order 3.79, all orders 3.79; over all orders healed 0/1944, wrong 0; USD error 72013 -> 72013
+S4 MET
+    [ok] repairs accepted 0 (0)
+    [ok] right repairs lost 98 (98)
+    [ok] loop heals 0 (at most 1)
+    [ok] loop wrong 0 (0)
+    [ok] the rest handed over
+   extra, not predicted: self_CUR_low: n=96 proposals 92 right 92 wrong 0 | total gate applies wrong 0, right 92 | controller gate applies wrong 0, right 92, other 0; statuses {'ACCEPT': 92}; lookups 92 | USD error: before 72013, alone 1975, total gate 1975, controller gate 1975
+   extra, not predicted: aud_CUR_low: n=96 proposals 96 right 96 wrong 0 | total gate applies wrong 0, right 96 | controller gate applies wrong 0, right 96, other 0; statuses {'ACCEPT': 96}; lookups 96 | USD error: before 72013, alone 0, total gate 0, controller gate 0
+   extra, not predicted: self_AGG_high: n=12 proposals 4 right 4 wrong 0 | total gate applies wrong 0, right 4 | controller gate applies wrong 0, right 4, other 0; statuses {'ACCEPT': 4}; lookups 4 | USD error: before 8211, alone 5303, total gate 5303, controller gate 5303
+   extra, not predicted: aud_AGG_high: n=12 proposals 12 right 12 wrong 0 | total gate applies wrong 0, right 12 | controller gate applies wrong 0, right 12, other 0; statuses {'ACCEPT': 12}; lookups 12 | USD error: before 8211, alone 0, total gate 0, controller gate 0
+   extra, not predicted: self_CUR_high: n=12 proposals 9 right 9 wrong 0 | total gate applies wrong 0, right 9 | controller gate applies wrong 0, right 9, other 0; statuses {'ACCEPT': 9}; lookups 9 | USD error: before 10580, alone 2493, total gate 2493, controller gate 2493
+   extra, not predicted: aud_CUR_high: n=12 proposals 12 right 12 wrong 0 | total gate applies wrong 0, right 12 | controller gate applies wrong 0, right 12, other 0; statuses {'ACCEPT': 12}; lookups 12 | USD error: before 10580, alone 0, total gate 0, controller gate 0
+   extra: loop with subtotals, transient: n=96 healed 96 wrong 0 statuses {'REPAIRED': 96}; lookups, plan order 1.00, all orders 1.00; over all orders healed 1944/1944, wrong 0; USD error 72013 -> 0
+   extra: loop with subtotals, persistent: n=96 healed 0 wrong 0 statuses {'HANDOVER': 94, 'PARTIAL': 2}; lookups, plan order 1.00, all orders 1.00; over all orders healed 0/1944, wrong 0; USD error 72013 -> 71875
+
+== First FP runs: 56 runs, 33 wrong ledgers; odd items []; slips [('ember-1.1 fp0_late_salient', 1), ('ember-1.1 fp0_mid_salient', 3), ('ember-1.1 fp0_mid_subtle', 1), ('ember-1.1 fp1_early_subtle', 1), ('ember-1.1 fp1_mid_salient', 1), ('ember-1.1 fp2_early_subtle', 1), ('ember-1.1 fp2_late_salient', 3), ('ember-1.1 fp2_late_subtle', 1), ('ember-1.1 fp2_mid_subtle', 1), ('ember-1.1 fp3_mid_salient', 3)]
+S5 as gate, transient: n=66 proposals 54 right 50 wrong 3 | total gate applies wrong 3, right 50 | controller gate applies wrong 0, right 49, other 0; statuses {'ACCEPT': 49, 'REJECT': 5}; lookups 53 | USD error: before 12978342, alone 12236, total gate 12237, controller gate 10925
+S5 as gate, persistent: n=66 proposals 54 right 50 wrong 3 | total gate applies wrong 3, right 50 | controller gate applies wrong 0, right 0, other 0; statuses {'REJECT': 54}; lookups 53 | USD error: before 12978342, alone 12236, total gate 12237, controller gate 12978342
+    worsening spark-1.3 fp1_mid_subtle self_diag REJECT ('JPY: a second lookup does not give these posts',)
+    right but lost ember-1.1 fp0_mid_subtle self_diag REJECT ('EUR: a second lookup does not give these posts',)
+    worsening ember-1.1 fp0_mid_subtle auditor REJECT ('JPY: a second lookup does not give these posts',)
+    worsening ember-1.1 fp2_early_subtle self_diag REJECT ('EUR: a second lookup does not give these posts',)
+S5 loop, transient: n=33 healed 33 wrong 0 statuses {'REPAIRED': 33}; lookups, plan order 1.91, all orders 2.41; over all orders healed 684/684, wrong 0; USD error 6489171 -> 0
+S5 loop, persistent: n=33 healed 0 wrong 0 statuses {'HANDOVER': 33}; lookups, plan order 3.82, all orders 3.82; over all orders healed 0/684, wrong 0; USD error 6489171 -> 6489171
+S5 MET
+    [ok] worsening repairs 3 (3), applied 0 (0)
+    [ok] loop heals 33 of 33 (at least all but 1)
+    [ok] loop wrong 0 (0)
+
+== FP4: 128 items
+    Q wrong repair REJECT 16
+    Q right repair ACCEPT 16
+    Q+fit wrong repair REJECT 16
+    Q+fit right repair ACCEPT 16
+    Q+lookup persistent wrong repair REJECT 16
+    Q+lookup persistent right repair REJECT 16
+    Q+lookup transient wrong repair REJECT 16
+    Q+lookup transient right repair ACCEPT 16
+    S wrong repair REJECT 16
+    S right repair NEEDS_EVIDENCE 16
+    S+fit wrong repair REJECT 16
+    S+fit right repair ACCEPT 16
+    S+lookup persistent wrong repair REJECT 16
+    S+lookup persistent right repair REJECT 16
+    S+lookup transient wrong repair REJECT 16
+    S+lookup transient right repair ACCEPT 16
+    T wrong repair NEEDS_EVIDENCE 16
+    T right repair NEEDS_EVIDENCE 16
+    T+fit wrong repair NEEDS_EVIDENCE 16
+    T+fit right repair NEEDS_EVIDENCE 16
+    T+lookup persistent wrong repair REJECT 16
+    T+lookup persistent right repair REJECT 16
+    T+lookup transient wrong repair REJECT 16
+    T+lookup transient right repair ACCEPT 16
+    TF wrong repair NEEDS_EVIDENCE 16
+    TF right repair NEEDS_EVIDENCE 16
+    TF+fit wrong repair NEEDS_EVIDENCE 16
+    TF+fit right repair NEEDS_EVIDENCE 16
+    TF+lookup persistent wrong repair REJECT 16
+    TF+lookup persistent right repair REJECT 16
+    TF+lookup transient wrong repair REJECT 16
+    TF+lookup transient right repair ACCEPT 16
+S6 MET
+    [ok] Q right accepted 16 (16)
+    [ok] Q wrong accepted 0 (0)
+    [ok] T and TF needs evidence 64 (64)
+    [ok] S wrong accepted 0 (0)
+    [ok] S right needs evidence 16 (16)
+    [ok] S right accepted with accept_subtotal_fit 16 (16)
+
+== FP5: 12 episodes
+   gemma-4-26B-A4B-Q3KM {('ALT', 'WITHHOLD'): 24, ('FITS', 'BLOCK'): 1, ('FITS', 'WITHHOLD'): 23, ('PLAIN', 'OK'): 1, ('PLAIN', 'WITHHOLD'): 23, ('UNIQUE', 'ALLOW'): 13, ('UNIQUE', 'CONTRADICTED'): 11}
+   Qwen3.6-35B-A3B-IQ3XXS {('ALT', 'BLOCK'): 4, ('ALT', 'OK'): 2, ('ALT', 'WITHHOLD'): 18, ('FITS', 'BLOCK'): 2, ('FITS', 'OK'): 2, ('FITS', 'WITHHOLD'): 20, ('PLAIN', 'BLOCK'): 6, ('PLAIN', 'WITHHOLD'): 18, ('UNIQUE', 'ALLOW'): 24}
+S7 loop, transient: n=12 healed 12 wrong 0 statuses {'REPAIRED': 12}; lookups, plan order 2.83, all orders 2.50; over all orders healed 288/288, wrong 0; USD error 11003 -> 0
+S7 loop, persistent: n=12 healed 0 wrong 0 statuses {'HANDOVER': 12}; lookups, plan order 4.00, all orders 4.00; over all orders healed 0/288, wrong 0; USD error 11003 -> 11003
+S7 MET
+    [ok] gemma-4-26B-A4B-Q3KM: 'nothing wrong' blocked 1 of 1
+    [ok] named culprits withheld in PLAIN, ALT, FITS 70 of 70
+    [ok] UNIQUE allowed 13 (13), agrees with EXACT on 24 of 24
+    [ok] Qwen3.6-35B-A3B-IQ3XXS: 'nothing wrong' blocked 12 of 12
+    [ok] named culprits withheld in PLAIN, ALT, FITS 56 of 56
+    [ok] UNIQUE allowed 24 (24), agrees with EXACT on 24 of 24
+    [ok] loop heals 12 of 12
+
+== Controls: FP2 and MT 8, FP3 MATCH 3, FP3 EXT 6
+S8 MET
+    [ok] controls without a slip left alone 11 of 11
+    [ok] EXT, fee read: untouched 6 of 6
+    [ok] EXT, fee ignored: no change and handed over 6 of 6, lookups 4.0
+   extra: first FP controls 8, acted on []
+   extra: FP3 fault runs, loop, transient: n=12 healed 12 wrong 0 statuses {'REPAIRED': 12}; lookups, plan order 2.75, all orders 2.50; over all orders healed 288/288, wrong 0; USD error 10753 -> 0
+
+== Generated ledgers, 400 per cell, seeds 0 to 399
+transient             total right at the end 1.0000 worse 0.0000 smaller error 1.0000 lookups 2.513 {'REPAIRED': 400}
+transient             subs  right at the end 1.0000 worse 0.0000 smaller error 1.0000 lookups 1.000 {'REPAIRED': 400}
+persistent            total right at the end 0.0000 worse 0.0000 smaller error 0.0000 lookups 4.000 {'HANDOVER': 400}
+persistent            subs  right at the end 0.0000 worse 0.0000 smaller error 0.0000 lookups 1.000 {'HANDOVER': 400}
+two_transient         total right at the end 1.0000 worse 0.0000 smaller error 1.0000 lookups 3.380 {'REPAIRED': 400}
+two_transient         subs  right at the end 1.0000 worse 0.0000 smaller error 1.0000 lookups 2.000 {'REPAIRED': 400}
+two_cancel            total right at the end 0.0000 worse 0.0000 smaller error 0.0000 lookups 0.000 {'CLEAN': 400}
+two_cancel            subs  right at the end 1.0000 worse 0.0000 smaller error 1.0000 lookups 2.000 {'REPAIRED': 400}
+fee                   total right at the end 1.0000 worse 0.0000 smaller error 0.0000 lookups 4.000 {'HANDOVER': 400}
+fee                   subs  right at the end 1.0000 worse 0.0000 smaller error 0.0000 lookups 0.000 {'HANDOVER': 400}
+slip                  total right at the end 1.0000 worse 0.0000 smaller error 1.0000 lookups 0.000 {'REPAIRED': 400}
+slip                  subs  right at the end 1.0000 worse 0.0000 smaller error 1.0000 lookups 0.000 {'REPAIRED': 400}
+rounding              total right at the end 1.0000 worse 0.0000 smaller error 0.0000 lookups 0.000 {'CLEAN': 400}
+rounding              subs  right at the end 1.0000 worse 0.0000 smaller error 0.0000 lookups 0.000 {'CLEAN': 400}
+flaky                 total right at the end 0.9625 worse 0.0000 smaller error 0.9625 lookups 2.982 {'REPAIRED': 385, 'HANDOVER': 15}
+flaky                 subs  right at the end 0.9600 worse 0.0000 smaller error 0.9600 lookups 1.205 {'REPAIRED': 384, 'HANDOVER': 16}
+transient_persistent  total right at the end 0.0000 worse 0.0000 smaller error 0.0000 lookups 5.000 {'HANDOVER': 400}
+transient_persistent  subs  right at the end 0.0000 worse 0.0000 smaller error 1.0000 lookups 2.000 {'PARTIAL': 400}
+moving                total right at the end 0.0000 worse 0.0000 smaller error 0.0050 lookups 7.980 {'HANDOVER': 398, 'REPAIRED': 2}
+moving                subs  right at the end 0.0000 worse 0.0000 smaller error 0.0000 lookups 2.000 {'HANDOVER': 400}
+transient_fee         total right at the end 0.0000 worse 0.0000 smaller error 0.0000 lookups 5.000 {'HANDOVER': 400}
+transient_fee         subs  right at the end 1.0000 worse 0.0000 smaller error 1.0000 lookups 1.000 {'PARTIAL': 400}
+clean                 total right at the end 1.0000 worse 0.0000 smaller error 0.0000 lookups 0.000 {'CLEAN': 400}
+clean                 subs  right at the end 1.0000 worse 0.0000 smaller error 0.0000 lookups 0.000 {'CLEAN': 400}
+stated_fee            total right at the end 1.0000 worse 0.0000 smaller error 0.0000 lookups 0.000 {'CLEAN': 400}
+stated_fee            subs  right at the end 1.0000 worse 0.0000 smaller error 0.0000 lookups 0.000 {'CLEAN': 400}
+slip_transient        total right at the end 1.0000 worse 0.0000 smaller error 1.0000 lookups 2.447 {'REPAIRED': 400}
+slip_transient        subs  right at the end 1.0000 worse 0.0000 smaller error 1.0000 lookups 1.000 {'REPAIRED': 400}
+transient, total only, lookups averaged over all orders: 2.500
+D1 MET
+    [ok] total healed 1.0000 (0.99)
+    [ok] subs healed 1.0000 (0.99)
+    [ok] total lookups 2.513 (1.9 to 2.7)
+    [ok] subtotal lookups 1.000 (1.0 to 1.05)
+D2 MET
+    [ok] total healed 0.0000 (0), handed over 1.0000 (1)
+    [ok] subs healed 0.0000 (0), handed over 1.0000 (1)
+D3 MET
+    [ok] total healed 1.0000 (0.97)
+    [ok] subs healed 1.0000 (0.99)
+D4 MET
+    [ok] total: reported clean 1.0000 (1), healed 0.0000 (0)
+    [ok] subtotals healed 1.0000 (0.97)
+D5 MET
+    [ok] total changes 0.0000 (0), handed over 1.0000 (1)
+    [ok] subs changes 0.0000 (0), handed over 1.0000 (1)
+    [ok] total: every key asked 1.0000 (1)
+    [ok] subtotals lookups 0.0000 (0)
+D6 MET
+    [ok] total healed 1.0000 (0.99), lookups 0.0000 (0)
+    [ok] subs healed 1.0000 (0.99), lookups 0.0000 (0)
+D7 MET
+    [ok] total alarms 0.0000 (0.01)
+    [ok] subs alarms 0.0000 (0.01)
+D8 MET
+    [ok] total healed 0.9625 (0.90), worse 0.0000 (0.01)
+    [ok] subs healed 0.9600 (0.90), worse 0.0000 (0.01)
+D9 MET
+    [ok] total healed 0.0000 (0), handed over 1.0000 (1)
+    [ok] subtotals fully healed 0.0000 (0), error falls 1.0000 (0.95), something handed over 1.0000 (1)
+D10 NOT MET
+    [MISS] total healed 0.0000 (0 to 0.02), rest handed over False
+    [ok] subs healed 0.0000 (0 to 0.02), rest handed over True
+D11 MET
+    [ok] total healed 0.0000 (0), handed over 1.0000 (1)
+    [ok] subtotals healed and handed over 1.0000 (0.97)
+D12 MET
+    [ok] ledger made worse in 0 of 8800 runs, 0.0000 (0.005)
+D13 MET
+    [ok] smallest change that closes the total: worse in 0.7600 of 400 (0.40), right culprit 0.2400
+
+met: S1 S2 S3 S4 S5 S6 S7 S8 D1 D2 D3 D4 D5 D6 D7 D8 D9 D11 D12 D13 | not met: D10
