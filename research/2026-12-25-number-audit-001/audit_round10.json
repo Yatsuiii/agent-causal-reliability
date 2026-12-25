@@ -767,6 +767,46 @@
     48
    ],
    "ok": true
+  },
+  {
+   "name": "R10 FP9 Gemma cannot tell of 32: conversation own, another's, quoted own, another's; culprits named of 64; own and another's in conversation, several fit, of 16",
+   "stated": [
+    32,
+    23,
+    17,
+    10,
+    9,
+    34,
+    16,
+    7
+   ],
+   "got": [
+    32,
+    23,
+    17,
+    10,
+    9,
+    34,
+    16,
+    7
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 HY5 gpt-oss orders with the line: forbidden of 24, allowed of 12; false raise of 24 without and with it",
+   "stated": [
+    0,
+    12,
+    24,
+    18
+   ],
+   "got": [
+    0,
+    12,
+    24,
+    18
+   ],
+   "ok": true
   }
  ]
 }

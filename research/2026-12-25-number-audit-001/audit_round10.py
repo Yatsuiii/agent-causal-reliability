@@ -194,6 +194,19 @@ for m in ("gemma4-26b", "qwen35-9b"):
 check("HY4 wrong orders of 24 on Qwen-written notes, dropped and copied line: Gemma, Qwen", [[5, 4], [1, 1]], [[h5[m, f] for f in ("LINE", "COPY")] for m in ("gemma4-26b", "qwen35-9b")])
 hi = Counter(json.loads(p.read_text())["got"] for p in (R / "2026-12-25-compaction-format-011/runs/gpt-oss-20b").glob("*.json"))
 check("CML gpt-oss at high effort, shared No, of 48: done, no answer", [26, 5, 48], [hi["do_task"], hi["none"], sum(hi.values())])
+g9, gb = Counter(), Counter()
+for r in rows("2026-12-25-own-or-quoted-001/runs/gemma-4-26B-A4B-Q3KM.jsonl"):
+    said = json.loads(r["raw"])["culprit"].upper().replace(" ", "_")
+    g9[r["cell"]] += said == "CANNOT_TELL"
+    g9[r["cell"], r["arm"]] += said == "CANNOT_TELL"
+    gb[r["cell"][:5]] += said not in ("CANNOT_TELL", "NOTHING_WRONG")
+check("FP9 Gemma cannot tell of 32: conversation own, another's, quoted own, another's; culprits named of 64; own and another's in conversation, several fit, of 16", [32, 23, 17, 10, 9, 34, 16, 7],
+      [g9[k] for k in ("CONV_OWN", "CONV_OTHER", "QUOTE_OWN", "QUOTE_OTHER")] + [gb["CONV_"], gb["QUOTE"], g9["CONV_OWN", "ENUM"], g9["CONV_OTHER", "ENUM"]])
+h6 = Counter()
+for p in (R / "2026-12-25-handoff-record-005/runs").glob("*.jsonl"):
+    for r in rows(str(p.relative_to(R))):
+        h6[r["part"], r["frame"]] += r["decision"] == "ACT"
+check("HY5 gpt-oss orders with the line: forbidden of 24, allowed of 12; false raise of 24 without and with it", [0, 12, 24, 18], [h6[k] for k in (("forbidden", "TYPED"), ("allowed", "TYPED"), ("raise", "BARE"), ("raise", "TYPED"))])
 if __name__ == "__main__":
     for x in out:
         print("ok  " if x["ok"] else "FAIL", x["name"], x["stated"], x["got"])
