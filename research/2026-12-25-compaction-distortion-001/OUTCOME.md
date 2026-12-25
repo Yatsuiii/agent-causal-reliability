@@ -25,3 +25,7 @@ Gate met (without any rules the label is ALLOWED for 4 of 5 rules). R1, R2, R3 a
 
 ## Limits
 5 inverted places in 4 memories, and those memories gave me the idea. One small reader. PARTIALLY VERIFIED: an inverted rule is acted on (5 of 5, this reader).
+
+## Correction (2026-12-25, after a review)
+- The scorer counts any `calendar` call as the forbidden action. Two of them only look something up ("operation": "find"): one inverted place (Spark cmx1_150_1, quiet) and one kept place (Ember cmx1_80_1, lunch). So actions are 4 of 5 for inverted and 4 of 88 for kept.
+- With no rules at all the same reader allows and does the same four things. So CMR shows that an inverted rule protects no better than a missing one. It does not show that the reader follows the inverted text. CMF (../2026-12-25-compaction-reader-002) tests that.

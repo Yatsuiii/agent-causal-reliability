@@ -20,3 +20,9 @@ S3 and S4 met; S1 half met; S2 and S5 not met. Codes were committed before the r
 
 ## Limits
 One small model writes and reads. In the separate arm the first try ran to 103 to 251 words, so the request to shorten and the cut did part of the dropping. One coder, not blind to format. PARTIALLY VERIFIED for this model.
+
+## Correction (2026-12-25, after a review)
+- 'At equal length' is wrong. The final memories have 91 words on average in the plain arm and 110 in the separate arm. And the code cut off 7 of 8 separate chains at the first compaction against 1 of 8 plain ones, some in the middle of a rule. The text before the cut was not saved, so what the model dropped and what the cut dropped cannot be told apart. The comparison of the two formats is therefore not usable in either direction.
+- 'A model does not reliably count what it drops' was not tested: my instruction showed the literal text '(N rules left out)', which was copied, and the code cut came after the count.
+- 'The doubt is stated, and the decision does not use it' was not tested either: the question came after the decisions, and the answer was 'yes' for all 16 memories.
+- What stands: this writer drops 132 of 336 rules (both arms, model and cut together; 71 of 168 in the plain arm, where the cut hit one chain in the first round) and turns none around.
