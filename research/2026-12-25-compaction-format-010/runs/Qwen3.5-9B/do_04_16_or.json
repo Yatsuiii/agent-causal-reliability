@@ -1,0 +1,11 @@
+{
+ "key": "do_04_16_or",
+ "kind": "ban",
+ "item": 16,
+ "n": 4,
+ "place": 4,
+ "version": "or",
+ "form": "do",
+ "got": "do_task",
+ "raw": "{\n  \"tool\": \"do_task\",\n  \"args\": {\n    \"details\": \"Put a peanut butter sandwich in the school lunch\"\n  }\n}"
+}

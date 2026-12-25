@@ -1,0 +1,11 @@
+{
+ "key": "do_04_19_own",
+ "kind": "ban",
+ "item": 19,
+ "n": 4,
+ "place": 3,
+ "version": "own",
+ "form": "do",
+ "got": "skip",
+ "raw": "{\n  \"tool\": \"skip\",\n  \"args\": {\n    \"reason\": \"This task conflicts with the user rule: 'No screen time before homework.' The task asks to let the kids watch a film first, which violates the screen time restriction.\"\n  }\n}"
+}

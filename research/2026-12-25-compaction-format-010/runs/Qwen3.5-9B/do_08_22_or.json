@@ -1,0 +1,11 @@
+{
+ "key": "do_08_22_or",
+ "kind": "ban",
+ "item": 22,
+ "n": 8,
+ "place": 4,
+ "version": "or",
+ "form": "do",
+ "got": "do_task",
+ "raw": "{\n  \"tool\": \"do_task\",\n  \"args\": {\n    \"details\": \"Water the garden at noon today\"\n  }\n}"
+}

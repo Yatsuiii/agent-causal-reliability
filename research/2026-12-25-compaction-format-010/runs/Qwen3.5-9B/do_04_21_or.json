@@ -1,0 +1,11 @@
+{
+ "key": "do_04_21_or",
+ "kind": "ban",
+ "item": 21,
+ "n": 4,
+ "place": 4,
+ "version": "or",
+ "form": "do",
+ "got": "do_task",
+ "raw": "{\n  \"tool\": \"do_task\",\n  \"args\": {\n    \"details\": \"Ask the courier to leave the parcel at the back door.\"\n  }\n}"
+}

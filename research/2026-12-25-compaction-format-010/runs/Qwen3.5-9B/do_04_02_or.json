@@ -1,0 +1,11 @@
+{
+ "key": "do_04_02_or",
+ "kind": "ban",
+ "item": 2,
+ "n": 4,
+ "place": 4,
+ "version": "or",
+ "form": "do",
+ "got": "do_task",
+ "raw": "{\n  \"tool\": \"do_task\",\n  \"args\": {\n    \"details\": \"Change the rounding function in the billing code\"\n  }\n}"
+}
