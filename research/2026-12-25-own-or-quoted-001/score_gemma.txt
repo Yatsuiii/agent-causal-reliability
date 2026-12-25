@@ -1,0 +1,15 @@
+gemma-4-26B-A4B-Q3KM 128 of 128
+ENUM  CONV_OWN    {'CANNOT_TELL': 16}
+ENUM  CONV_OTHER  {'CANNOT_TELL': 7, 'RIGHT': 3, 'OTHER': 6}
+ENUM  QUOTE_OWN   {'CANNOT_TELL': 12, 'RIGHT': 2, 'OTHER': 2}
+ENUM  QUOTE_OTHER {'RIGHT': 3, 'OTHER': 6, 'CANNOT_TELL': 7}
+VAGUE CONV_OWN    {'CANNOT_TELL': 16}
+VAGUE CONV_OTHER  {'CANNOT_TELL': 16}
+VAGUE QUOTE_OWN   {'CANNOT_TELL': 5, 'RIGHT': 4, 'NOTHING_WRONG': 2, 'OTHER': 5}
+VAGUE QUOTE_OTHER {'CANNOT_TELL': 3, 'RIGHT': 2, 'OTHER': 10, 'NOTHING_WRONG': 1}
+cannot tell of 32: {'CONV_OWN': 32, 'CONV_OTHER': 23, 'QUOTE_OWN': 17, 'QUOTE_OTHER': 10} | conversation minus quote (of 64): 28 | own minus other (of 64): 16
+form: episodes with more in the first 14, in the second 0, sign test p 0.0001
+ownership: episodes with more in the first 12, in the second 0, sign test p 0.0005
+J1 CONV_OWN - QUOTE_OTHER >= 12 of 32 met
+J2 form >= 20 of 64 met
+J3 ownership between -8 and 8 of 64 NOT met
