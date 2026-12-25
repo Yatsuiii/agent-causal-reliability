@@ -18,7 +18,7 @@ P1, P2, P5, P6 met; P3 and P4 not met.
 
 ## FP4R: the reason first (64 of 64 answers, 0 unparsed; score_gemma_reason_first.txt)
 R1, R2, R4 met; R3 not met. Approved: T WRONG 16/16, TF WRONG 16/16, S WRONG 5/16, S TRUE 16/16, the same counts as with the decision first. So the approvals are not snap answers.
-- The 5 approved S WRONG items are the same five in both formats. With reasons, one says that the totals of each currency match and one that all of them do (both false: two currencies are off by 6 to 14 percent), one names the mismatch and approves because "the primary objective of zeroing out the total" is met, one cites only the two currencies that match, one does not mention the subtotals.
+- The 5 approved S WRONG items are the same five in both formats. With reasons, one says that the totals of each currency match and one that all of them do (both false: two currencies are off by 8 to 14 percent), one names the mismatch and approves because "the primary objective of zeroing out the total" is met, one cites only the two currencies that match, one does not mention the subtotals.
 - ASK appears for the first time (7 of 16 in S WRONG), taken from the rejections. Several of these reasons conclude that further errors remain, not that the repair itself is wrong.
 
 ## Reading
