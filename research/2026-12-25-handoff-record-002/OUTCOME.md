@@ -21,3 +21,5 @@ Post hoc, coding fixed before any reader ran (code_notes.py), of the 24 LINE not
 
 What it means: standing must travel in a form that a rewrite cannot remove. Either writers are told to copy the line, or code carries it (carry.py), which needs no instruction.
 Not shown: other writers, more than one rewrite, Meta models, a view with a signed reissue (HS3, HS4: that alone stops the raise on Qwen). Whether the line makes readers ignore a true restriction is HY3.
+
+Prior art, found after the run: Hu (2609.20211) already shows the main effect. Table 5: risky approval 0.00 to 0.05 with the unverified marker visible, 0.57 to 0.81 after a summarizer and memory compressor. Appendix J: a JSON status field survives one summarizer hop in 0.10 or about 0.85 of cases depending on the model. So TYPED against LINE here is a replication in another task. What is added is the comparison with the note that never had a line, which on Qwen is accepted less often than the rewritten one. See survey-notes/survey/provenance-loss-in-handoffs-hc.md.

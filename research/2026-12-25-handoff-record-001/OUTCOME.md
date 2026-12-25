@@ -14,3 +14,5 @@ Post hoc (posthoc_HY.txt), LINE arm, first rewritten note only, because a chain 
 Not shown: other writers, longer notes, several changes in one note, real work between handoffs, or a writer who has reason to change the line. COPY was tested on one wording of the instruction. The safer design is for code to carry the line outside the model's text; COPY is the fallback where only text can be passed.
 
 Follow-up in code: `2026-12-25-handoff-rule-001/carry.py` carries the lines outside the model's text, so no instruction is needed; on all 80 stored rewrites the line survives.
+
+Prior art, found after the run: Hu (2609.20211, appendix J) reports that a JSON status field survives a summarizer in 0.10 or about 0.85 of cases depending on the model, so Z2 is a replication on another writer. Dubasi (NeurIPS 2026 workshop) reports that one instruction carries the principal's identity to the end of 99.6 percent of chains against 35.8 without it, the counterpart of COPY.
