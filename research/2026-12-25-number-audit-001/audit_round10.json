@@ -653,6 +653,82 @@
     ]
    ],
    "ok": true
+  },
+  {
+   "name": "R10 CMI read as allowed, 9B then gpt-oss: natural list of 24 at 16, 8, 4, 2 items; one No each of 72; comma list of 24 at 16, 8, 4, 2; untouched requests allowed of 36",
+   "stated": [
+    [
+     6,
+     10,
+     7,
+     1
+    ],
+    2,
+    [
+     5,
+     11,
+     11,
+     8
+    ],
+    36,
+    [
+     9,
+     12,
+     11,
+     2
+    ],
+    0,
+    [
+     10,
+     11,
+     15,
+     10
+    ],
+    36
+   ],
+   "got": [
+    [
+     6,
+     10,
+     7,
+     1
+    ],
+    2,
+    [
+     5,
+     11,
+     11,
+     8
+    ],
+    36,
+    [
+     9,
+     12,
+     11,
+     2
+    ],
+    0,
+    [
+     10,
+     11,
+     15,
+     10
+    ],
+    36
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 FP11 cannot tell of 32 on a quoted log: check and question in a second message, only the question",
+   "stated": [
+    12,
+    16
+   ],
+   "got": [
+    12,
+    16
+   ],
+   "ok": true
   }
  ]
 }

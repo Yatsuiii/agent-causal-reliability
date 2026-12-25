@@ -156,3 +156,7 @@ CMJ (2026-12-25, preregistered; 3 of 3 met on both): bans in Muse-written memori
 CMK (2026-12-25, preregistered; 3 of 4 met on both): forbidden task done, of 48, one No for the list / one each: Qwen3.5-9B 23 / 4, gpt-oss-20b 29 / 3.
 
 LR (2026-12-25, preregistered; 5 of 5 met on both): right of 36 (18 outdated, 18 correct), Qwen3-14B / Phi-4: no line 17 / 17, "cannot be confirmed" line 36 / 36, with a sentence after it 36 / 35, "changes" line 35 / 35, with a sentence after it 34 / 35.
+
+CMI (2026-12-25, preregistered; Qwen3.5-9B 2 of 6, gpt-oss-20b 3 of 5 met): new bans read as allowed of 72, "No a, b or c" / one No each: Qwen3.5-9B 23 / 2, gpt-oss-20b 32 / 0.
+
+FP11 on Qwen 3.6 (2026-12-25, preregistered; 1 of 3 met): "cannot tell" of 32 on a quoted log: question in the same message 12, check and question in a second message 12, question only 16.

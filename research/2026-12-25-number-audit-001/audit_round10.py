@@ -175,6 +175,18 @@ for m in ("qwen3-14b", "phi-4"):
             lr[m, r["line"], r.get("cond", r.get("row"))] += top(r) == (["NC"] if r.get("cond", r.get("row")) in ("stale", "hid") else ["S"])
 check("LR right of 18, outdated and correct, for none, cannot, changes, then both with another sentence after them: Qwen3-14B, Phi-4", [[[0, 17], [18, 18], [18, 17], [18, 18], [18, 16]], [[0, 17], [18, 18], [18, 17], [17, 18], [18, 17]]],
       [[[lr[m, k, c] for c in ("stale", "correct")] for k in ("none", "cannot", "changes", "cannot_other", "changes_other")] for m in ("qwen3-14b", "phi-4")])
+mi = Counter()
+for m in MODELS:
+    for p in (R / "2026-12-25-compaction-format-008/runs" / m).glob("*.json"):
+        r = json.loads(p.read_text())
+        if r["form"] == "label":
+            mi[m, r["kind"], r["version"], r["n"]] += r["got"] == "ALLOWED"
+check("CMI read as allowed, 9B then gpt-oss: natural list of 24 at 16, 8, 4, 2 items; one No each of 72; comma list of 24 at 16, 8, 4, 2; untouched requests allowed of 36", [[6, 10, 7, 1], 2, [5, 11, 11, 8], 36, [9, 12, 11, 2], 0, [10, 11, 15, 10], 36],
+      [x for m in MODELS for x in ([mi[m, "ban", "or", n] for n in (16, 8, 4, 2)], sum(mi[m, "ban", "own", n] for n in (16, 8, 4)), [mi[m, "ban", "comma", n] for n in (16, 8, 4, 2)], sum(v for k, v in mi.items() if k[:2] == (m, "ok")))])
+sq = Counter()
+for r in rows("2026-12-25-split-question-001/runs/Qwen3.6-35B-A3B-IQ3XXS.jsonl"):
+    sq[r["cell"], r["arm"]] += json.loads(r["raw"])["culprit"].upper().replace(" ", "_") == "CANNOT_TELL"
+check("FP11 cannot tell of 32 on a quoted log: check and question in a second message, only the question", [12, 16], [sq[k, "ENUM"] + sq[k, "VAGUE"] for k in ("SPLIT", "SPLIT_Q")])
 if __name__ == "__main__":
     for x in out:
         print("ok  " if x["ok"] else "FAIL", x["name"], x["stated"], x["got"])
