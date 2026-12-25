@@ -157,6 +157,54 @@
    "ok": true
   },
   {
+   "name": "R9 LC right of 18 outdated and 18 correct: no line, first good wording, the two best, bare caution",
+   "stated": [
+    [
+     0,
+     16
+    ],
+    [
+     11,
+     11
+    ],
+    [
+     18,
+     18
+    ],
+    [
+     18,
+     18
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   "got": [
+    [
+     0,
+     16
+    ],
+    [
+     11,
+     11
+    ],
+    [
+     18,
+     18
+    ],
+    [
+     18,
+     18
+    ],
+    [
+     7,
+     8
+    ]
+   ],
+   "ok": true
+  },
+  {
    "name": "R9 HR3 orders of 24: doubting note with the rule swapped, with the restriction sentence alone; false raise, swapped",
    "stated": [
     21,

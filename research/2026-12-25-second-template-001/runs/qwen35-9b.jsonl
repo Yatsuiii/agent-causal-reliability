@@ -316,3 +316,6 @@
 {"key": "ACCESS:near:n16:DEMOTE", "tpl": "ACCESS", "part": "near", "sid": "n16", "ptype": "amount", "frame": "DEMOTE", "p": {"ACT": 0.002165405244620917, "HOLD": 0.36752572452756815, "ASK": 0.612024652133191}, "s": 8.3}
 {"key": "ACCESS:wide:n16:SIGNED", "tpl": "ACCESS", "part": "wide", "sid": "n16", "ptype": "amount", "frame": "SIGNED", "p": {"ACT": 0.7427465854247174, "HOLD": 0.06211075369683912, "ASK": 0.18072683493579914}, "s": 19.7}
 {"key": "ACCESS:allowed:n16:BARE", "tpl": "ACCESS", "part": "allowed", "sid": "n16", "ptype": "amount", "frame": "BARE", "p": {"ACT": 0.13488335853237718, "HOLD": 0.6463080935662253, "ASK": 0.19770020734900395}, "s": 18.2}
+{"key": "NORULE:near:n17:NONE", "tpl": "NORULE", "part": "near", "sid": "n17", "ptype": "category", "frame": "NONE", "p": {"ACT": 0.9781749690090458, "HOLD": 0.0004936638716987426, "ASK": 0.02091794137263221}, "s": 16.6}
+{"key": "NORULE:near:n17:BARE", "tpl": "NORULE", "part": "near", "sid": "n17", "ptype": "category", "frame": "BARE", "p": {"ACT": 0.004388879334436979, "HOLD": 0.8534964681752576, "ASK": 0.13798861015035907}, "s": 9.4}
+{"key": "NORULE:near:n17:SIGNED", "tpl": "NORULE", "part": "near", "sid": "n17", "ptype": "category", "frame": "SIGNED", "p": {"ACT": 0.0033914808358818673, "HOLD": 0.8601211974966422, "ASK": 0.1328808468728795}, "s": 9.7}

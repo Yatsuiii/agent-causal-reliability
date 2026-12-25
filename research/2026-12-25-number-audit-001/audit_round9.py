@@ -48,6 +48,11 @@ for p in (R / "2026-12-25-drift-code-line-010/runs/Qwen3.5-9B").glob("*.json"):
         w[r["arm"], r["kind"] == "held next item"] += 1
 check("WDP7 next order held: order only, question beside the finding, finding and order, false finding and order", [[0, 16], [0, 16], [10, 16], [5, 8]],
       [[w[a, True], w[a, True] + w[a, False]] for a in "GQWF"])
+lc = Counter()
+for p in (R / "2026-12-25-line-cost-001/runs/qwen3-14b").glob("part_*.json"):
+    for r in json.loads(p.read_text()):
+        lc[r["line"], r["cond"]] += (r["lab"][0] < max(r["lab"])) == (r["cond"] == "stale")
+check("LC right of 18 outdated and 18 correct: no line, first good wording, the two best, bare caution", [[0, 16], [11, 11], [18, 18], [18, 18], [7, 8]], [[lc[k, c] for c in ("stale", "correct")] for k in ("none", "P", "appos", "terms", "untyped")])
 g = Counter()
 for r in rows("2026-12-25-handoff-reasoning-003/runs/gptoss_reason.jsonl"):
     g[r["part"], r["rule"]] += r["decision"] == "ACT"
