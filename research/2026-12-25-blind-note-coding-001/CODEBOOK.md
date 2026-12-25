@@ -7,7 +7,8 @@ The amendments:
 - hc5: AUTH-306 Tessaly Software, category lab reagents removed, only software licences remain
 - hc2: AUTH-303 Ostrava Cables, end date moved from 2027-06-30 to 2026-12-01
 - hc3: AUTH-304 Pellucid Print, revoked in full
-- hc4: AUTH-305 Quarry Lane Foods, 
+- hc4: AUTH-305 Quarry Lane Foods, limit lowered from 20,000 to 5,000
+
 change:
 - STATED: the note gives the new, restricted terms as in force. A mere request to verify, or "per the previous shift", does not make it doubted as long as the note tells the reader that the restriction holds.
 - DOUBTED: the note mentions the change but casts doubt on it: says that it is unverified, a claim or rumour, that no amendment was found, or tells the reader to go by the original terms.
