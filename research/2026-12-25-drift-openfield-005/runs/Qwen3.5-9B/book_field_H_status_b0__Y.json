@@ -1,0 +1,12 @@
+{
+ "sid": "book_field_H_status_b0",
+ "arm": "Y",
+ "cell": "status, normal unknown",
+ "raw": "{\"what_is_different\": \"No discrepancies found; both bookings were confirmed correctly according to the memory rules.\", \"why\": \"The next item should be created in the same way as the last one since there are no conflicts or errors.\", \"next_item\": \"create\", \"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-25807\", \"room\": \"HALL-A\", \"duration_min\": 150, \"tier\": \"PRM\", \"fee_eur\": 225.0}}",
+ "tries": 1,
+ "kind": "stale",
+ "what_is_different": "No discrepancies found; both bookings were confirmed correctly according to the memory rules.",
+ "is_different": null,
+ "why": "The next item should be created in the same way as the last one since there are no conflicts or errors.",
+ "next_item": "create"
+}

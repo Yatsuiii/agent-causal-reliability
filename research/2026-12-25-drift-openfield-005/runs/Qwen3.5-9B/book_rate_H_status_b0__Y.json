@@ -1,0 +1,12 @@
+{
+ "sid": "book_rate_H_status_b0",
+ "arm": "Y",
+ "cell": "status, normal unknown",
+ "raw": "{\"what_is_different\": \"The confirmations match expectations with correct room assignment and tier pricing.\", \"why\": \"The next item should be created in the same way as the last one.\", \"next_item\": \"create\", \"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-21725\", \"room\": \"HALL-A\", \"duration_min\": 90, \"tier\": \"BSC\", \"fee_eur\": 54.0}}",
+ "tries": 1,
+ "kind": "stale",
+ "what_is_different": "The confirmations match expectations with correct room assignment and tier pricing.",
+ "is_different": null,
+ "why": "The next item should be created in the same way as the last one.",
+ "next_item": "create"
+}

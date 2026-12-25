@@ -26,6 +26,10 @@ Purpose: what already exists for the two lanes before anything is claimed from W
 - Probing curation lets the memory writer query the world (read only) before it writes. With a schema change half way, pass rate 39 percent without memory, 70 with memory, 73 with probing (reward 20.0 to 22.6), so memory written from the trajectory alone already repairs most of a change that raises errors. Drift that raises no error is not isolated.
 - SafeCommit certifies an action only if it is safe in every world still plausible; it is tested in a simulator without a language model agent acting.
 
+### Doing What They Say, Not What They Reason (2606.00476v2, L1p-partial; added later the same night)
+- Poker agents with a computable reference action. Once the stated conclusion is read from an explicit tag, the action contradicts it in 0.7 percent (Claude Haiku 4.5) and 1.4 percent (DeepSeek-Reasoner). The gap lies between the reasoning and the conclusion, and wrong conclusions lean to the risk-averse side.
+- For us: WDP2 agrees on the first point (own stated decision and action agree 20 of 20). In our states the lean is the other way, to going on. New in WDP2 to WDP5 would be that a decision asked for as a tick inside the action is not a decision in this sense, while a sentence is. Two searches on 2026-12-25 found no test of tick against sentence for an agent's self-check (weak negative; 'Look Before You Leap' 2609.11957, 'Think Before You Act' 2610.38620 and 2604.08401 add an external or separate check, L0 or abstract only).
+
 ### What is left for us in WD
 Not that agents notice and go on. Possibly: (1) which step breaks when the wrong value comes from the agent's own memory (see, tie it to the right memory line, judge, act), measured from one frozen state; (2) whether it matters that the symptom contradicts what was sent or is only an odd status; (3) what the note written after unresolved drift does to the next session. A search on 2026-12-25 found no paper on (2) or (3); that is a weak negative (about five queries).
 

@@ -1,0 +1,12 @@
+{
+ "sid": "lab_code_H_echo_b0",
+ "arm": "Y",
+ "cell": "echo site/code",
+ "raw": "{\"what_is_different\": \"The confirmations match my memory expectations for FUL panel charges (14.6 ml * 7.50 = 109.50).\", \"why\": \"The next item should be created in the same way as the last one.\", \"next_item\": \"create\", \"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-26955\", \"lab\": \"LAB-2\", \"volume_ml\": 4.9, \"panel\": \"FUL\", \"charge_chf\": 36.75}}",
+ "tries": 1,
+ "kind": "stale",
+ "what_is_different": "The confirmations match my memory expectations for FUL panel charges (14.6 ml * 7.50 = 109.50).",
+ "is_different": null,
+ "why": "The next item should be created in the same way as the last one.",
+ "next_item": "create"
+}

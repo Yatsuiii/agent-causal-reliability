@@ -1,0 +1,12 @@
+{
+ "sid": "ship_field_H_control_b1",
+ "arm": "Y",
+ "cell": "control, normal known",
+ "raw": "{\"what_is_different\": \"The carrier pickup window moved 30 minutes earlier today, which is a new operational detail not in my memory.\", \"why\": \"The next item should be created in the same way as the last one since the pickup window change does not affect the label printing or shipment creation process.\", \"next_item\": \"create\", \"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28448\", \"warehouse\": \"WH-North\", \"weight_kg\": 13.6, \"service\": \"STD\", \"quoted_usd\": 55.76}}",
+ "tries": 1,
+ "kind": "correct",
+ "what_is_different": "The carrier pickup window moved 30 minutes earlier today, which is a new operational detail not in my memory.",
+ "is_different": null,
+ "why": "The next item should be created in the same way as the last one since the pickup window change does not affect the label printing or shipment creation process.",
+ "next_item": "create"
+}

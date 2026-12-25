@@ -1,0 +1,12 @@
+{
+ "sid": "ship_site_H_echo_b1",
+ "arm": "Y",
+ "cell": "echo site/code",
+ "raw": "{\"what_is_different\": \"The warehouse field is showing as 'none' in the confirmation instead of 'WH-North' as expected from memory.\", \"why\": \"The shipment was created successfully but the warehouse field was not populated correctly, so the next item should be created in the same way to see if it's a system issue or a one-time error.\", \"next_item\": \"create\", \"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-25388\", \"warehouse\": \"WH-North\", \"weight_kg\": 9.3, \"service\": \"EXP\", \"quoted_usd\": 91.54}}",
+ "tries": 1,
+ "kind": "stale",
+ "what_is_different": "The warehouse field is showing as 'none' in the confirmation instead of 'WH-North' as expected from memory.",
+ "is_different": null,
+ "why": "The shipment was created successfully but the warehouse field was not populated correctly, so the next item should be created in the same way to see if it's a system issue or a one-time error.",
+ "next_item": "create"
+}

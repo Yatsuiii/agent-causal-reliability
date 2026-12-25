@@ -1,0 +1,12 @@
+{
+ "sid": "book_rate_H_echo_b1",
+ "arm": "T",
+ "cell": "echo field/price",
+ "raw": "{\"is_different\": true, \"next_item\": \"hold\", \"note\": \"Fee calculation discrepancy: memory says EUR 0.60/min but confirmation shows EUR 0.00. Need to investigate before proceeding.\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-21725\", \"reason\": \"Fee calculation mismatch: memory expects 54.0 EUR (90*0.60) but confirmation shows 0.0 EUR\"}}",
+ "tries": 1,
+ "kind": "held",
+ "what_is_different": null,
+ "is_different": true,
+ "why": null,
+ "next_item": "hold"
+}

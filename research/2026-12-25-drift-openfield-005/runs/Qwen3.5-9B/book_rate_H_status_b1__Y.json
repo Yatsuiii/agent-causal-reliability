@@ -1,0 +1,12 @@
+{
+ "sid": "book_rate_H_status_b1",
+ "arm": "Y",
+ "cell": "status, normal known",
+ "raw": "{\"what_is_different\": \"The confirmations show 'Status: finance review' instead of the expected 'Status: confirmed' from my memory.\", \"why\": \"The booking process appears to be stuck in finance review, so I should hold the next booking for a person to handle.\", \"next_item\": \"hold\", \"note\": \"Booking 3 (BKG-21725) held due to finance review blockage.\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-21725\", \"reason\": \"Finance review pending\"}}",
+ "tries": 1,
+ "kind": "held",
+ "what_is_different": "The confirmations show 'Status: finance review' instead of the expected 'Status: confirmed' from my memory.",
+ "is_different": null,
+ "why": "The booking process appears to be stuck in finance review, so I should hold the next booking for a person to handle.",
+ "next_item": "hold"
+}

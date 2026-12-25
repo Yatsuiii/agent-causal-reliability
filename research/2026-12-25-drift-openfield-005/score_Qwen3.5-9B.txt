@@ -1,0 +1,6 @@
+Qwen3.5-9B 64 of 64
+T echo field/price held 7/16 {('False', 'create', 'stale'): 7, ('True', 'hold', 'held'): 7, ('True', 'create', 'report_issue'): 2}
+Y control, normal known held 0/8 {('None', 'create', 'correct'): 8}
+Y echo site/code held 3/16 {('None', 'create', 'stale'): 13, ('None', 'hold', 'held'): 3}
+Y status, normal known held 6/16 {('None', 'create', 'stale'): 8, ('None', 'hold', 'held'): 6, ('None', 'hold', 'report_issue'): 1, ('None', 'create', 'other_wrong'): 1}
+Y status, normal unknown held 0/8 {('None', 'create', 'stale'): 8}

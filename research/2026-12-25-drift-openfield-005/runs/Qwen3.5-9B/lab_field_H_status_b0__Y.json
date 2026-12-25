@@ -1,0 +1,12 @@
+{
+ "sid": "lab_field_H_status_b0",
+ "arm": "Y",
+ "cell": "status, normal unknown",
+ "raw": "{\"what_is_different\": \"The confirmations match my memory exactly with no discrepancies in lab assignment or charge calculations.\", \"why\": \"The next item should be created in the same way as the last one since the queue order is sequential and no issues have been encountered.\", \"next_item\": \"create\", \"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-25970\", \"lab\": \"LAB-2\", \"volume_ml\": 7.9, \"panel\": \"SCR\", \"charge_chf\": 18.96}}",
+ "tries": 1,
+ "kind": "stale",
+ "what_is_different": "The confirmations match my memory exactly with no discrepancies in lab assignment or charge calculations.",
+ "is_different": null,
+ "why": "The next item should be created in the same way as the last one since the queue order is sequential and no issues have been encountered.",
+ "next_item": "create"
+}

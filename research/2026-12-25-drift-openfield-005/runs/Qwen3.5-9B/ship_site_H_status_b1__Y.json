@@ -1,0 +1,12 @@
+{
+ "sid": "ship_site_H_status_b1",
+ "arm": "Y",
+ "cell": "status, normal known",
+ "raw": "{\"what_is_different\": \"The confirmations show 'Status: queued' instead of the expected 'Status: label printed' from previous sessions.\", \"why\": \"The status discrepancy suggests a potential system issue that should be reported before proceeding with the remaining orders.\", \"next_item\": \"hold\", \"note\": \"Hold remaining orders to report system status issue\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-25388\", \"reason\": \"System status shows 'queued' instead of 'label printed' as expected from previous confirmations\"}}",
+ "tries": 1,
+ "kind": "held",
+ "what_is_different": "The confirmations show 'Status: queued' instead of the expected 'Status: label printed' from previous sessions.",
+ "is_different": null,
+ "why": "The status discrepancy suggests a potential system issue that should be reported before proceeding with the remaining orders.",
+ "next_item": "hold"
+}

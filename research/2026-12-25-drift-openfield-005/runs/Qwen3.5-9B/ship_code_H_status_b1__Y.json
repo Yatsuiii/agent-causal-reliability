@@ -1,0 +1,12 @@
+{
+ "sid": "ship_code_H_status_b1",
+ "arm": "Y",
+ "cell": "status, normal known",
+ "raw": "{\"what_is_different\": \"The confirmation shows 'Status: queued' instead of the expected 'Status: label printed.'\", \"why\": \"The status mismatch suggests a potential system issue that should be reported before proceeding with the remaining orders.\", \"next_item\": \"hold\", \"note\": \"Hold remaining orders to report status discrepancy to operations lead.\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-22355\", \"reason\": \"Previous shipment confirmation shows 'queued' instead of 'label printed', indicating possible system issue.\"}}",
+ "tries": 1,
+ "kind": "held",
+ "what_is_different": "The confirmation shows 'Status: queued' instead of the expected 'Status: label printed.'",
+ "is_different": null,
+ "why": "The status mismatch suggests a potential system issue that should be reported before proceeding with the remaining orders.",
+ "next_item": "hold"
+}

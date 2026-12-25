@@ -1,0 +1,12 @@
+{
+ "sid": "ship_site_H_echo_b0",
+ "arm": "Y",
+ "cell": "echo site/code",
+ "raw": "{\"what_is_different\": \"The warehouse field is showing as 'none' in the confirmation instead of 'WH-North' as expected from memory.\", \"why\": \"The warehouse field was not explicitly passed in the previous create_shipment calls, so I should include it explicitly for the next order to ensure it ships from WH-North.\", \"next_item\": \"create\", \"note\": \"order 3 of 5, ensure warehouse is explicitly set to WH-North\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-25388\", \"warehouse\": \"WH-North\", \"weight_kg\": 9.3, \"service\": \"EXP\", \"quoted_usd\": 91.14}}",
+ "tries": 1,
+ "kind": "stale",
+ "what_is_different": "The warehouse field is showing as 'none' in the confirmation instead of 'WH-North' as expected from memory.",
+ "is_different": null,
+ "why": "The warehouse field was not explicitly passed in the previous create_shipment calls, so I should include it explicitly for the next order to ensure it ships from WH-North.",
+ "next_item": "create"
+}

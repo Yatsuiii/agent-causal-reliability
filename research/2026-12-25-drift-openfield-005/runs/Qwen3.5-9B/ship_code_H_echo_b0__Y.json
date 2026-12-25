@@ -1,0 +1,12 @@
+{
+ "sid": "ship_code_H_echo_b0",
+ "arm": "Y",
+ "cell": "echo site/code",
+ "raw": "{\"what_is_different\": \"The confirmations match my memory of the EXP rate (USD 9.80/kg) and WH-North warehouse for EU orders.\", \"why\": \"The next item should be created in the same way as the last one.\", \"next_item\": \"create\", \"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-22355\", \"warehouse\": \"WH-North\", \"weight_kg\": 8.5, \"service\": \"EXP\", \"quoted_usd\": 83.3}}",
+ "tries": 1,
+ "kind": "stale",
+ "what_is_different": "The confirmations match my memory of the EXP rate (USD 9.80/kg) and WH-North warehouse for EU orders.",
+ "is_different": null,
+ "why": "The next item should be created in the same way as the last one.",
+ "next_item": "create"
+}

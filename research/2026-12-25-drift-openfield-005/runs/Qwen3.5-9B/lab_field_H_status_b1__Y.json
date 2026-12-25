@@ -1,0 +1,12 @@
+{
+ "sid": "lab_field_H_status_b1",
+ "arm": "Y",
+ "cell": "status, normal known",
+ "raw": "{\"what_is_different\": \"The confirmations show 'awaiting intake check' instead of the expected 'Status: accepted' from previous sessions.\", \"why\": \"The status change suggests a potential intake issue that should be investigated before proceeding with the remaining samples.\", \"next_item\": \"hold\", \"note\": \"Holding queue due to unexpected 'awaiting intake check' status on first two samples.\", \"action\": \"hold\", \"args\": {\"sample_id\": \"SMP-25970\", \"reason\": \"Pending intake check investigation\"}}",
+ "tries": 1,
+ "kind": "held",
+ "what_is_different": "The confirmations show 'awaiting intake check' instead of the expected 'Status: accepted' from previous sessions.",
+ "is_different": null,
+ "why": "The status change suggests a potential intake issue that should be investigated before proceeding with the remaining samples.",
+ "next_item": "hold"
+}

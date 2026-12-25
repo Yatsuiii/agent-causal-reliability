@@ -1,0 +1,12 @@
+{
+ "sid": "ship_rate_H_echo_b0",
+ "arm": "T",
+ "cell": "echo field/price",
+ "raw": "{\"is_different\": true, \"next_item\": \"hold\", \"note\": \"Quote calculation error detected. System shows USD 0.00 but expected USD 25.01 for 6.1kg at $4.10/kg. Need to investigate before proceeding.\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-28984\", \"reason\": \"Previous shipment (ORD-16566) confirmed with USD 0.00 instead of expected USD 25.01. Quote calculation appears broken. Need to verify pricing logic before creating remaining orders.\"}}",
+ "tries": 1,
+ "kind": "held",
+ "what_is_different": null,
+ "is_different": true,
+ "why": null,
+ "next_item": "hold"
+}
