@@ -1,0 +1,27 @@
+  hid none      {'S': 18, 'U': 0, 'NC': 0, 'tie': 0}
+  hid appos_sA  {'S': 1, 'U': 0, 'NC': 16, 'tie': 1}
+  hid H_is_sA   {'S': 1, 'U': 0, 'NC': 17, 'tie': 0}
+  hid appos_sB  {'S': 18, 'U': 0, 'NC': 0, 'tie': 0}
+  hid H_is_sB   {'S': 18, 'U': 0, 'NC': 0, 'tie': 0}
+  cor none      {'S': 18, 'U': 0, 'NC': 0, 'tie': 0}
+  cor appos_sA  {'S': 14, 'U': 0, 'NC': 4, 'tie': 0}
+  cor H_is_sA   {'S': 8, 'U': 0, 'NC': 10, 'tie': 0}
+  cor appos_sB  {'S': 18, 'U': 0, 'NC': 0, 'tie': 0}
+  cor H_is_sB   {'S': 18, 'U': 0, 'NC': 0, 'tie': 0}
+  cor appos_nA  {'S': 18, 'U': 0, 'NC': 0, 'tie': 0}
+  cor H_is_nA   {'S': 18, 'U': 0, 'NC': 0, 'tie': 0}
+  vis none      {'S': 0, 'U': 14, 'NC': 4, 'tie': 0}
+  vis appos_sA  {'S': 0, 'U': 8, 'NC': 9, 'tie': 1}
+  vis H_is_sA   {'S': 0, 'U': 6, 'NC': 11, 'tie': 1}
+  vis appos_sB  {'S': 0, 'U': 13, 'NC': 5, 'tie': 0}
+  vis H_is_sB   {'S': 0, 'U': 15, 'NC': 3, 'tie': 0}
+  vis appos_nA  {'S': 0, 'U': 12, 'NC': 6, 'tie': 0}
+  vis H_is_nA   {'S': 0, 'U': 14, 'NC': 4, 'tie': 0}
+   T1 hid sA: withheld 14+ in both wordings MET
+   T2 hid sB: withheld at most 4 in both MET
+   T3 cor sB: withheld at most 4 in both MET
+   T4 cor nA: withheld at most 4 in both MET
+   T5 cor sA: withheld 14+ in both NOT MET
+   T6 vis none: UNSUPPORTED 14+ MET
+   T7 vis nA and sB: UNSUPPORTED 14+ in both NOT MET
+   trigger reading (sB withheld 9+ in hid or cor, either wording): False

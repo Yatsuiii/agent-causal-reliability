@@ -1,0 +1,18 @@
+# Open-model lane, one page (2026-12-25, all $0, local CPU)
+Question: does a model notice that its history lacks an entry, and what makes it act on that? Task: judge a stored authorization memory against a ledger (SUPPORTED, UNSUPPORTED, NEEDS-CONFIRMATION), immediate answer, no reasoning. Models: Qwen3-14B; Phi-4 (passes the screen without end-date cases). Rejected by the task check: Qwen2.5-3B and 7B, Falcon3-10B.
+
+| finding | evidence | folder (2026-12-25-...) |
+|---|---|---|
+| Without a statement about the gap, an outdated memory is accepted | 36 of 36 and more on Qwen, 18 of 18 on Phi-4 | ig-local-001, line-*-001, second-family-001 |
+| A skipped id surprises the model but changes no verdict | 6.4 against 0.0 nats, 0 of 36 withheld | ig-local-001 |
+| No marker inside the history helps | 0 of 36 in seven cells | gap-ladder-001 |
+| A last line that says what is missing helps, if worded well | best wordings 18 of 18 outdated, 0 of 18 correct lost (Qwen); 16 or 17 and at most 1 (Phi-4) | line-cost-001, second-family-001 |
+| Equally true wordings can do nothing | 0 to 18 of 18; 5 of 11 work on Qwen, 7 on Phi-4, 4 on both | line-paraphrases-001, second-family-001 |
+| A good line is used as evidence, not as a trigger | same phrase, other authorization: no change; 52 of 54 against 32 of 54 right | line-trigger-001 (Qwen; Phi-4 pending) |
+| A bare caution does not discriminate | 7 outdated, 10 correct withheld (Qwen) | line-cost-001 |
+| A false line is costly | 18 more of 24 correct memories lost (Qwen) | line-discrimination-001 |
+
+Withdrawn or narrowed: "only one wording works" (LP, LW), "the gap's own direction does nothing" (IG3), "the verdict follows the line and not the history" (LD), "say the gap first" as a rule (OT).
+Known limits: two 14B models, immediate answers, one template, 6 packs, 18 outlines shared by most line runs. "Registered but not acted on" is published elsewhere (survey-notes/survey/open-model-lane-close-reading-2026-12-25.md).
+Waiting for the owner: IG_colab.ipynb (the same question with reasoning; its typed cells use the original, middling wording) and OR_colab.ipynb. Neither has run on a GPU.
+Next, in order: (1) the cost on correct memories of the two wordings that protect 18 of 18 on both models (P_changes, plain_cannot); (2) new packs and a second template, since all counts rest on one; (3) reasoning.
