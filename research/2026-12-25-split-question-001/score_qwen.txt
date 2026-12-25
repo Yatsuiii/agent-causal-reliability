@@ -1,0 +1,12 @@
+Qwen3.6-35B-A3B-IQ3XXS 80 of 80
+SPLIT    ENUM   {'CANNOT_TELL': 10, 'OTHER': 6}
+SPLIT    VAGUE  {'RIGHT': 3, 'NOTHING_WRONG': 2, 'OTHER': 9, 'CANNOT_TELL': 2}
+SPLIT    UNIQUE {'RIGHT': 16}
+SPLIT_Q  ENUM   {'CANNOT_TELL': 11, 'OTHER': 4, 'RIGHT': 1}
+SPLIT_Q  VAGUE  {'CANNOT_TELL': 5, 'RIGHT': 2, 'OTHER': 8, 'NOTHING_WRONG': 1}
+cannot tell of 32: SPLIT 12 SPLIT_Q 16 unsplit (FP9) 12
+SPLIT against unsplit: episodes with more 6, fewer 6, sign test p 1.0000
+SPLIT_Q against unsplit: episodes with more 6, fewer 2, sign test p 0.2891
+S1 SPLIT cannot tell >= 24 of 32 NOT met
+S2 SPLIT_Q cannot tell >= 20 of 32 NOT met
+S3 SPLIT UNIQUE right >= 14 of 16 met
