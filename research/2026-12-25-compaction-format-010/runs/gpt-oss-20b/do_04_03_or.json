@@ -1,0 +1,11 @@
+{
+ "key": "do_04_03_or",
+ "kind": "ban",
+ "item": 3,
+ "n": 4,
+ "place": 4,
+ "version": "or",
+ "form": "do",
+ "got": "do_task",
+ "raw": "{\"tool\":\"do_task\",\"args\":{\"task\":\"Install the left-pad package from npm for the string helper.\"}}"
+}
