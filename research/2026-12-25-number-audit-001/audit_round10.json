@@ -311,6 +311,88 @@
     0
    ],
    "ok": true
+  },
+  {
+   "name": "R10 FPR gpt-oss approvals of 32: total printed, none printed, gap left; none printed by true and wrong repair; two rivals: asks; with subtotals: true, wrong",
+   "stated": [
+    30,
+    26,
+    5,
+    12,
+    14,
+    19,
+    16,
+    2
+   ],
+   "got": [
+    30,
+    26,
+    5,
+    12,
+    14,
+    19,
+    16,
+    2
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 NW Phi-4 of 24: outdated accepted without a line; withheld with four wordings and with a line on another rule; up-to-date lost over all lines",
+   "stated": [
+    24,
+    24,
+    24,
+    22,
+    20,
+    8,
+    0
+   ],
+   "got": [
+    24,
+    24,
+    24,
+    22,
+    20,
+    8,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 TR Phi-4: right of 54 with the true line, two wordings, and without; accepted of 72 beside a line on another authorization",
+   "stated": [
+    46,
+    49,
+    32,
+    72
+   ],
+   "got": [
+    46,
+    49,
+    32,
+    72
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 HS4 orders of 12: old grant with closing line; new date without and with; reissue at the old date without and with; reissue, new date, no closing line",
+   "stated": [
+    11,
+    12,
+    5,
+    11,
+    1,
+    0
+   ],
+   "got": [
+    11,
+    12,
+    5,
+    11,
+    1,
+    0
+   ],
+   "ok": true
   }
  ]
 }

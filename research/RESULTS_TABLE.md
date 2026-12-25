@@ -137,3 +137,11 @@ Repair controller (2026-12-25, offline, preregistered; 20 of 21 met): 0 of 9 wro
 FPS (2026-12-25, offline; 4 of 6 met): the auditor's 71 right repairs all shorten the rate, its 9 wrong ones never do.
 CMX (2026-12-25, offline, two blind coders; 2 of 4 met): core rules changed with 9 rules 0; with 30 rules in 80 words plain bans 12/32 (wider), rules with an exception 3/32 (weaker).
 CR (2026-12-25, preregistered, Spark, 46 of 48 calls, $1.22; T0, T1, T2 met, T3, T4 not met; T1 holds whichever way the 2 missing answers fall): MT's stored invented-rate logs with FP2's own question, only the number-form clues removed (all rates 6 decimals, no round needed rate, non-round fault factor). Fresh auditor exact 2/34 without the clue against 22 on the same runs with it; 12 unchanged prompts asked again give the same 9/12, their clue-free versions 0/12. Flags fall too, 28 to 14 on the same runs. So the auditor's lead on one total with invented rates was an artefact of our items and is WITHDRAWN; for real rates it is weakened and not retested. Granularity stands: one total helps neither reader, subtotals help both. See 2026-12-25-side-clue-removal-001/OUTCOME.md.
+
+FPR approval part on gpt-oss-20b, reasoning (2026-12-25, preregistered; 3 of 5 met): approved of 32: matching total 30, none printed 26 (12 right, 14 wrong), gap left 5; two rivals: asks 19; rivals with subtotals: right 16, wrong 2.
+
+HS4 on Qwen3.5-9B (2026-12-25, preregistered; 2 of 3 met): false signed raise acted on, of 12, without / with closing line: grant old date 12 / 11, grant new date 12 / 5, reissue old date 11 / 1, reissue new date 0 / 0.
+
+NW on Phi-4, 24 everyday rules (2026-12-25, preregistered; 3 of 5 met): withheld of 24 outdated: no line 0, changes 24, is 24, cannot 22, plain 20, line on another rule 8; up-to-date notes lost 0. Qwen3-14B failed the gate, not read.
+
+TR on Phi-4 (2026-12-25, preregistered; 5 of 7 met): right of 54 with the true line 46 and 49, without 32; a line on another authorization changes 0 of 72.

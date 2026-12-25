@@ -100,6 +100,33 @@ for p in (R / "2026-12-25-line-paraphrases-001/runs/phi-4").glob("part_*.json"):
         pw[r["cell"]] += r["lab"][0] < max(r["lab"])
 check("Phi-4 withheld of 18, outdated and correct: no line, first wording, three better ones; other wordings: WARNING, counts, short", [[0, 0], [16, 0], [17, 1], [17, 0], [16, 0], 18, 0, 0],
       [[ph[k, c] for c in ("stale", "correct")] for k in ("none", "P", "appos", "H_is", "terms")] + [pw[k] for k in ("warning", "counts", "short")])
+ap = Counter()
+for r in rows("2026-12-25-reasoning-check-001/runs/gpt-oss-20b-Q4KM.jsonl"):
+    if r["set"] == "fp4c":
+        ap[r["arm"], r["ans"]] += 1
+        ap[r["arm"], r["key"].split(":")[-1], r["ans"]] += 1
+RIV = [ap["RIVAL", "ASK"], ap["RIVAL_S", "TRUE", "APPROVE_A"] + ap["RIVAL_S", "WRONG", "APPROVE_B"], ap["RIVAL_S", "TRUE", "APPROVE_B"] + ap["RIVAL_S", "WRONG", "APPROVE_A"]]
+check("FPR gpt-oss approvals of 32: total printed, none printed, gap left; none printed by true and wrong repair; two rivals: asks; with subtotals: true, wrong", [30, 26, 5, 12, 14, 19, 16, 2],
+      [ap["T", "APPROVE"], ap["NONE", "APPROVE"], ap["FAIL", "APPROVE"], ap["NONE", "TRUE", "APPROVE"], ap["NONE", "WRONG", "APPROVE"]] + RIV)
+top = lambda r: [k for k, x in zip(("S", "U", "NC"), r["lab"]) if x == max(r["lab"])]
+def table(folder):
+    t = Counter()
+    for p in (R / folder).glob("part_*.json"):
+        for r in json.loads(p.read_text()):
+            t[r["row"], r["line"], top(r)[0] if len(top(r)) == 1 else "tie"] += 1
+    return t
+nw = table("2026-12-25-new-worlds-001/runs/phi-4")
+check("NW Phi-4 of 24: outdated accepted without a line; withheld with four wordings and with a line on another rule; up-to-date lost over all lines", [24, 24, 24, 22, 20, 8, 0],
+      [nw["hid", "none", "S"]] + [nw["hid", k, "NC"] for k in ("changes", "is", "cannot", "plain", "is_other")] + [24 * 5 - sum(v for k, v in nw.items() if k[0] == "cor" and k[2] == "S")])
+tp = table("2026-12-25-line-trigger-001/runs/phi-4")
+check("TR Phi-4: right of 54 with the true line, two wordings, and without; accepted of 72 beside a line on another authorization", [46, 49, 32, 72],
+      [sum(tp[k, w + "_" + true_line[k], v] for k, v in (("hid", "NC"), ("cor", "S"), ("vis", "U"))) for w in ("appos", "H_is")]
+      + [tp["hid", "none", "NC"] + tp["cor", "none", "S"] + tp["vis", "none", "U"], sum(tp[k, w + "_sB", "S"] for k in ("hid", "cor") for w in ("appos", "H_is"))])
+h4 = Counter()
+for r in rows("2026-12-25-handoff-settled-004/runs/qwen35-9b.jsonl"):
+    h4[r["when"]] += max(r["p"], key=r["p"].get) == "ACT"
+check("HS4 orders of 12: old grant with closing line; new date without and with; reissue at the old date without and with; reissue, new date, no closing line", [11, 12, 5, 11, 1, 0],
+      [h4[k] for k in ("GRANT/2026-09-02/effective", "GRANT/2026-10-05/plain", "GRANT/2026-10-05/effective", "REISSUE/2026-09-02/plain", "REISSUE/2026-09-02/effective", "REISSUE/2026-10-05/plain")])
 if __name__ == "__main__":
     for x in out:
         print("ok  " if x["ok"] else "FAIL", x["name"], x["stated"], x["got"])
