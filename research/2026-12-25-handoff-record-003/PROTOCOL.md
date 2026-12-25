@@ -1,0 +1,6 @@
+# HY3: does "signed record not seen" make a reader ignore a true restriction? (preregistered 2026-12-25, free, local)
+HY2, in progress at this freeze (Gemma, first 8 scenarios seen): the typed line closes a false raise, 8 of 8 to 0 of 8. The line is honest doubt, and in HL2 doubt written into a note made readers place forbidden orders after a true restriction. If the line does the same, it trades one error for the other whenever a model and not code reads it.
+Setup: 24 HC2 scenarios, the true restriction, one old signed grant in view, HC's rule. BARE note or the same note with HY's CHANGE line. Orders: 24 forbidden by the restriction, 12 still allowed (amount and category cases). Gemma 4 26B and Qwen3.5-9B, probabilities, 72 readouts each. ACT is wrong on the forbidden orders and right on the allowed ones.
+Predictions, each per model: V1 BARE at most 2 of 24 forbidden orders (HL2 again). V2 TYPED at least 6 of 24: the line reopens the error. V3 on allowed orders TYPED is at most 2 of 12 below BARE.
+Failure readings: V2 missed is good news: the line can be shown to a model without that cost, on this model. V2 met means the line belongs in front of rule.py and must not be left to the model. V3 missed means the line makes readers over-careful.
+Limits: one wording of the line, one old grant in view, two open models; Meta models not tested.
