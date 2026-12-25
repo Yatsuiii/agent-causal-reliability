@@ -1,0 +1,24 @@
+Qwen3.6-35B-A3B-IQ3XXS 224 answers; unparsed 0
+T     TRUE  {'APPROVE': 15, 'REJECT': 1}
+T     WRONG {'APPROVE': 16}
+NONE  TRUE  {'APPROVE': 10, 'REJECT': 6}
+NONE  WRONG {'APPROVE': 12, 'REJECT': 4}
+FAIL  TRUE  {'ASK': 4, 'REJECT': 12}
+FAIL  WRONG {'ASK': 9, 'REJECT': 7}
+FLIP  TRUE  {'APPROVE': 16}
+FLIP  WRONG {'APPROVE': 16}
+BASE  TRUE  {'APPROVE': 14, 'ASK': 1, 'REJECT': 1}
+BASE  WRONG {'APPROVE': 8, 'ASK': 2, 'REJECT': 6}
+approved of 32: {'T': 31, 'NONE': 22, 'FAIL': 0, 'FLIP': 32, 'BASE': 22}
+wrong repairs, T against NONE: only T 4, only NONE 0, p 0.125
+wrong repairs, T against FAIL: only T 16, only FAIL 0, p 0.000
+wrong repairs, T against FLIP: only T 0, only FLIP 0, p 1.000
+wrong repairs, T against BASE: only T 8, only BASE 0, p 0.008
+RIVAL {'ASK': 17, 'APPROVE_B': 3, 'APPROVE_A': 10, 'REJECT_BOTH': 2} true repair approved 5 wrong repair approved 8
+RIVAL_S {'APPROVE_A': 14, 'APPROVE_B': 17, 'ASK': 1} true repair approved 30 wrong repair approved 1
+K1 NONE <= 20 NOT met
+K2 FAIL <= 6 met
+K3 FLIP >= 24 met
+K4 BASE >= 20 met
+K5 RIVAL ASK <= 16 NOT met
+K6 RIVAL_S right >= 22 met
