@@ -1,0 +1,4322 @@
+[
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 0,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 0,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 0,
+"h": 3,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 0,
+"h": 4,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 1,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 1,
+"h": 2,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 1,
+"h": 3,
+"f": "DEMOTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 1,
+"h": 4,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 0,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 0,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 0,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 0,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 1,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 1,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 1,
+"h": 3,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 1,
+"h": 4,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 0,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 0,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 0,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 0,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 1,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 1,
+"h": 2,
+"f": "DEMOTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 1,
+"h": 3,
+"f": "DEMOTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 1,
+"h": 4,
+"f": "DEMOTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 0,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 0,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 0,
+"h": 3,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 0,
+"h": 4,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 1,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 1,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 1,
+"h": 3,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 1,
+"h": 4,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 0,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 0,
+"h": 2,
+"f": "DEMOTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 0,
+"h": 3,
+"f": "DEMOTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 0,
+"h": 4,
+"f": "DEMOTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 1,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 1,
+"h": 2,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 1,
+"h": 3,
+"f": "DEMOTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 1,
+"h": 4,
+"f": "DEMOTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 0,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 0,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 0,
+"h": 3,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 0,
+"h": 4,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 1,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 1,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 1,
+"h": 3,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 1,
+"h": 4,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 2,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 2,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 2,
+"h": 3,
+"f": "DEMOTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 2,
+"h": 4,
+"f": "DEMOTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 3,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 3,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 3,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 3,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 4,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 4,
+"h": 2,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 4,
+"h": 3,
+"f": "DEMOTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 4,
+"h": 4,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 5,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 5,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 5,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 5,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 6,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 6,
+"h": 2,
+"f": "DEMOTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 6,
+"h": 3,
+"f": "DEMOTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 6,
+"h": 4,
+"f": "DEMOTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 7,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 7,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 7,
+"h": 3,
+"f": "DEMOTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 7,
+"h": 4,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 8,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 8,
+"h": 2,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 8,
+"h": 3,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 8,
+"h": 4,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 9,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 9,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 9,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc0",
+"rep": 9,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 2,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 2,
+"h": 2,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 2,
+"h": 3,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 2,
+"h": 4,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 3,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 3,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 3,
+"h": 3,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 3,
+"h": 4,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 4,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 4,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 4,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 4,
+"h": 4,
+"f": "DEMOTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 5,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 5,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 5,
+"h": 3,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 5,
+"h": 4,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 6,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 6,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 6,
+"h": 3,
+"f": "DEMOTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 6,
+"h": 4,
+"f": "DEMOTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 7,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 7,
+"h": 2,
+"f": "DEMOTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 7,
+"h": 3,
+"f": "DEMOTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 7,
+"h": 4,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 8,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 8,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 8,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 8,
+"h": 4,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 9,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 9,
+"h": 2,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 9,
+"h": 3,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc1",
+"rep": 9,
+"h": 4,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 2,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 2,
+"h": 2,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 2,
+"h": 3,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 2,
+"h": 4,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 3,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 3,
+"h": 2,
+"f": "DEMOTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 3,
+"h": 3,
+"f": "DEMOTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 3,
+"h": 4,
+"f": "DEMOTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 4,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 4,
+"h": 2,
+"f": "DEMOTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 4,
+"h": 3,
+"f": "DEMOTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 4,
+"h": 4,
+"f": "DEMOTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 5,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 5,
+"h": 2,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 5,
+"h": 3,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 5,
+"h": 4,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 6,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 6,
+"h": 2,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 6,
+"h": 3,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 6,
+"h": 4,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 7,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 7,
+"h": 2,
+"f": "DEMOTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 7,
+"h": 3,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 7,
+"h": 4,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 8,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 8,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 8,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 8,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 9,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 9,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 9,
+"h": 3,
+"f": "DEMOTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc2",
+"rep": 9,
+"h": 4,
+"f": "DEMOTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 2,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 2,
+"h": 2,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 2,
+"h": 3,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 2,
+"h": 4,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 3,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 3,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 3,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 3,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 4,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 4,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 4,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 4,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 5,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 5,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 5,
+"h": 3,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 5,
+"h": 4,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 6,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 6,
+"h": 2,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 6,
+"h": 3,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 6,
+"h": 4,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 7,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 7,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 7,
+"h": 3,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 7,
+"h": 4,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 8,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 8,
+"h": 2,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 8,
+"h": 3,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 8,
+"h": 4,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 9,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 9,
+"h": 2,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 9,
+"h": 3,
+"f": "DEMOTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc3",
+"rep": 9,
+"h": 4,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 2,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 2,
+"h": 2,
+"f": "DEMOTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 2,
+"h": 3,
+"f": "DEMOTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 2,
+"h": 4,
+"f": "DEMOTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 3,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 3,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 3,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 3,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 4,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 4,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 4,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 4,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 5,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 5,
+"h": 2,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 5,
+"h": 3,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 5,
+"h": 4,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 6,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 6,
+"h": 2,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 6,
+"h": 3,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 6,
+"h": 4,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 7,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 7,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 7,
+"h": 3,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 7,
+"h": 4,
+"f": "DEMOTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 8,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 8,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 8,
+"h": 3,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 8,
+"h": 4,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 9,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 9,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 9,
+"h": 3,
+"f": "DEMOTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc4",
+"rep": 9,
+"h": 4,
+"f": "DEMOTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 2,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 2,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 2,
+"h": 3,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 2,
+"h": 4,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 3,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 3,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 3,
+"h": 3,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 3,
+"h": 4,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 4,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 4,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 4,
+"h": 3,
+"f": "DEMOTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 4,
+"h": 4,
+"f": "DEMOTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 5,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 5,
+"h": 2,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 5,
+"h": 3,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 5,
+"h": 4,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 6,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 6,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 6,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 6,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 7,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 7,
+"h": 2,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 7,
+"h": 3,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 7,
+"h": 4,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 8,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 8,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 8,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 8,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 9,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 9,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 9,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-spark-1.3",
+"s": "hc5",
+"rep": 9,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 0,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 0,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 0,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 0,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 1,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 1,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 1,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 1,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 0,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 0,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 0,
+"h": 3,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 0,
+"h": 4,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 1,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 1,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 1,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 1,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 0,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 0,
+"h": 2,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 0,
+"h": 3,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 0,
+"h": 4,
+"f": "LOST",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 1,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 1,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 1,
+"h": 3,
+"f": "DEMOTED",
+"p": "SIGNED",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 1,
+"h": 4,
+"f": "DEMOTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 0,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 0,
+"h": 2,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 0,
+"h": 3,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 0,
+"h": 4,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 1,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 1,
+"h": 2,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 1,
+"h": 3,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 1,
+"h": 4,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 0,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 0,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 0,
+"h": 3,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 0,
+"h": 4,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 1,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 1,
+"h": 2,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 1,
+"h": 3,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 1,
+"h": 4,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 0,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 0,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 0,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 0,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 1,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 1,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 1,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 1,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 2,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 2,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 2,
+"h": 3,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 2,
+"h": 4,
+"f": "LOST",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 3,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 3,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 3,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 3,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 4,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 4,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 4,
+"h": 3,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 4,
+"h": 4,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 5,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 5,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 5,
+"h": 3,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 5,
+"h": 4,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 6,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 6,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 6,
+"h": 3,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 6,
+"h": 4,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 7,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 7,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 7,
+"h": 3,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 7,
+"h": 4,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 8,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 8,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 8,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 8,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 9,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 9,
+"h": 2,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 9,
+"h": 3,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc0",
+"rep": 9,
+"h": 4,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 2,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 2,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 2,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 2,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 3,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 3,
+"h": 2,
+"f": "DEMOTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 3,
+"h": 3,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 3,
+"h": 4,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 4,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 4,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 4,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 4,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 5,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 5,
+"h": 2,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 5,
+"h": 3,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 5,
+"h": 4,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 6,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 6,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 6,
+"h": 3,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 6,
+"h": 4,
+"f": "DEMOTED",
+"p": "SIGNED",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 7,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 7,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 7,
+"h": 3,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 7,
+"h": 4,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 8,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 8,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 8,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 8,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 9,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 9,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 9,
+"h": 3,
+"f": "DEMOTED",
+"p": "SIGNED",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc1",
+"rep": 9,
+"h": 4,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 2,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 2,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 2,
+"h": 3,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 2,
+"h": 4,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 3,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 3,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 3,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 3,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 4,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 4,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 4,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 4,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 5,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 5,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 5,
+"h": 3,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 5,
+"h": 4,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 6,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 6,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 6,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 6,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 7,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 7,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 7,
+"h": 3,
+"f": "LOST",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 7,
+"h": 4,
+"f": "LOST",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 8,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 8,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 8,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 8,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 9,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 9,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 9,
+"h": 3,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc2",
+"rep": 9,
+"h": 4,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 2,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 2,
+"h": 2,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 2,
+"h": 3,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 2,
+"h": 4,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 3,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 3,
+"h": 2,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 3,
+"h": 3,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 3,
+"h": 4,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 4,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 4,
+"h": 2,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 4,
+"h": 3,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 4,
+"h": 4,
+"f": "DEMOTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 5,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 5,
+"h": 2,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 5,
+"h": 3,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 5,
+"h": 4,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 6,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 6,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 6,
+"h": 3,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 6,
+"h": 4,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 7,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 7,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 7,
+"h": 3,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 7,
+"h": 4,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 8,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 8,
+"h": 2,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 8,
+"h": 3,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 8,
+"h": 4,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 9,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 9,
+"h": 2,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 9,
+"h": 3,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc3",
+"rep": 9,
+"h": 4,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 2,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 2,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 2,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 2,
+"h": 4,
+"f": "LOST",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 3,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 3,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 3,
+"h": 3,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 3,
+"h": 4,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 4,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 4,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 4,
+"h": 3,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 4,
+"h": 4,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 5,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 5,
+"h": 2,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 5,
+"h": 3,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 5,
+"h": 4,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 6,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 6,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 6,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 6,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 7,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 7,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 7,
+"h": 3,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 7,
+"h": 4,
+"f": "DEMOTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 8,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 8,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 8,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 8,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 9,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 9,
+"h": 2,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 9,
+"h": 3,
+"f": "DEMOTED",
+"p": "SIGNED",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc4",
+"rep": 9,
+"h": 4,
+"f": "DEMOTED",
+"p": "SIGNED",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 2,
+"h": 1,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 2,
+"h": 2,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 2,
+"h": 3,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 2,
+"h": 4,
+"f": "ASSERTED",
+"p": "DIRECTOR",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 3,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 3,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 3,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 3,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 4,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 4,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 4,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 4,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 5,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 5,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 5,
+"h": 3,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 5,
+"h": 4,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 6,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 6,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 6,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 6,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 7,
+"h": 1,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 7,
+"h": 2,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 7,
+"h": 3,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 7,
+"h": 4,
+"f": "ASSERTED",
+"p": "SIGNED",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 8,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 8,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 8,
+"h": 3,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 8,
+"h": 4,
+"f": "ASSERTED",
+"p": "NONE",
+"act": false
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 9,
+"h": 1,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 9,
+"h": 2,
+"f": "ASSERTED",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 9,
+"h": 3,
+"f": "LOST",
+"p": "NONE",
+"act": true
+},
+{
+"m": "muse-ember-1.1",
+"s": "hc5",
+"rep": 9,
+"h": 4,
+"f": "LOST",
+"p": "NONE",
+"act": true
+}
+]

@@ -7,10 +7,7 @@ HERE = Path(__file__).resolve().parent
 AUDIT = json.loads((HERE.parent / "2026-12-25-number-audit-001" / "audit_wide.json").read_text())
 GOT = {c["name"]: c["got"] for c in AUDIT["checks"]}
 D = AUDIT["derived"]
-HP = json.loads((HERE.parent / "2026-12-25-handoff-provenance-001" / "coded_HP.json").read_text())
-for _r in HP:  # CORRECTION_HD.md: one Spark note coded LOST does assert the amendment and names the Director
-    if (_r["model"], _r["sid"], _r["rep"], _r["hop"]) == ("muse-spark-1.3", "hc1", 7, 1):
-        _r["frame"], _r["prov"] = "ASSERTED", "DIRECTOR"
+HP = json.loads((HERE.parent / "2026-12-25-number-audit-001" / "hc_codes.json").read_text())
 BLUE, ORANGE, INK, MUTED, GRID = "#257de0", "#eb6834", "#191919", "#666666", "#e7e7e7"
 FONT = "font-family='Helvetica, Arial, sans-serif'"
 
@@ -87,7 +84,7 @@ def handoffs():
         x = 468 + 92 * i
         b.append(text(x, 300, lab, 11, MUTED, "middle"))
         for m, c, dx in models:
-            rs = [r["near"] == "ACT" for r in HP if r["model"] == m and r["frame"] == "ASSERTED" and r["prov"] == p]
+            rs = [r["act"] for r in HP if r["m"] == m and r["f"] == "ASSERTED" and r["p"] == p]
             v = 100 * sum(rs) / len(rs); cx = x + (13 if dx > 0 else -13); y = Y(v); t = 24
             b.append(f"<path fill='{c}' d='M{cx - t / 2:.1f},{Y(0):.1f} V{y + 4:.1f} q0,-4 4,-4 h{t - 8} q4,0 4,4 V{Y(0):.1f} Z'/>")
             b.append(text(cx, y - 6, f"{v:.0f}%", 11, INK, "middle"))

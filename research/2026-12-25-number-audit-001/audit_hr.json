@@ -29,74 +29,102 @@
    "stated": [
     [
      0,
-     39
+     40
     ],
     [
-     15,
-     39
+     14,
+     40
     ]
    ],
    "got": [
     [
      0,
-     39
+     40
+    ],
+    [
+     14,
+     40
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "HR gpt-oss reasoned, stored notes that doubt it: gpt-oss, Muse",
+   "stated": [
+    [
+     10,
+     18
     ],
     [
      15,
-     39
-    ]
-   ],
-   "ok": true
-  },
-  {
-   "name": "HR gpt-oss reasoned, stored notes that doubt or drop it: gpt-oss, Muse",
-   "stated": [
-    [
-     12,
-     21
-    ],
-    [
-     16,
-     21
+     18
     ]
    ],
    "got": [
     [
-     12,
-     21
+     10,
+     18
     ],
     [
-     16,
-     21
+     15,
+     18
     ]
    ],
    "ok": true
   },
   {
-   "name": "HR gpt-oss reasoned, at once: orders on asserting notes, doubting notes, signed amendment, claimed raise",
+   "name": "HR gpt-oss reasoned, stored notes that drop it: gpt-oss, Muse",
+   "stated": [
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "got": [
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "HR gpt-oss reasoned, at once: orders on asserting notes, doubting notes, notes that drop it, signed amendment, claimed raise",
    "stated": [
     0,
-    7,
+    5,
+    2,
     0,
     24
    ],
    "got": [
     0,
-    7,
+    5,
+    2,
     0,
     24
    ],
    "ok": true
   },
   {
-   "name": "HR gpt-oss reasoned, Gemma at once: orders on asserting and doubting notes",
+   "name": "HR gpt-oss reasoned, Gemma at once: orders on asserting notes, doubting notes, notes that drop it",
    "stated": [
     0,
-    10
+    8,
+    2
    ],
    "got": [
     0,
-    10
+    8,
+    2
    ],
    "ok": true
   }
