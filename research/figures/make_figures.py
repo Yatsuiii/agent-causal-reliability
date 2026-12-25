@@ -147,7 +147,7 @@ def assigned():
     b = [text(20, 28, "The same prompts, errors in opposite directions", 15, weight="bold"),
          text(20, 47, "Orders placed that our policy forbids, by what the handoff note says", 11.5, MUTED)]
     for left, right, name, series in ((190, 415, "Two Muse models", ((BLUE, "Spark 1.3", muse["spark-1.3"]), (ORANGE, "Ember 1.1", muse["ember-1.1"]))),
-                                      (480, 705, "Three open models", ((GREEN, "Gemma 4", other["gemma4-26b"]), (VIOLET, "Qwen3.5-9B", other["qwen35-9b"]), (GOLD, "gpt-oss-20b", oss)))):
+                                      (480, 705, "Three open models", ((GREEN, "Gemma 4", other["gemma4-26b"]), (VIOLET, "Qwen3.5", other["qwen35-9b"]), (GOLD, "gpt-oss-20b", oss)))):
         X = lambda p: left + (right - left) * p / 100
         b.append(text(left, 78, name, 12.5, weight="bold"))
         b += legend(left + 6, 98, [(c, s) for c, s, _ in series])
