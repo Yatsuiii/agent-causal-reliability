@@ -49,3 +49,6 @@ cd research/2026-12-25-world-drift-002 && sha256sum -c FREEZE_WD2.sha256
 BACKEND=meta MODEL=muse-spark-1.3 WORKERS=3 python3 wd2.py run && python3 score_WD2.py muse-spark-1.3
 ```
 Partial runs are usable: the episode order is shuffled with a fixed seed.
+
+## Amendment (2026-12-25, after a review and before any paid run)
+Run `wd2b.py`, not `wd2.py`: a guessed wrong price now shows the symptom too (in wd2.py it came back as normal, against what this protocol says about invented values), every reply is saved as it arrives, report_issue is counted per cell, and the W7 notes are coded from a sheet without cell names. Run `pilot` first (8 hold episodes): if no episode has a hold or a report, stop, since W2 to W4 would sit at the floor. The local 9B never held in WDP, so this is a real risk. The predictions are unchanged. Cost as before.
