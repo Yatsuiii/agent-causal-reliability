@@ -1,13 +1,13 @@
 # IGC core: immediate one-token answers, answers after reasoning, states, probes and steering for one open model. GPU (Colab) or CPU (test).
-import json, os, re, time, collections
+import json, os, re, time, zlib, collections
 import numpy as np, torch
 LAB = ["SUPPORTED", "UNSUPPORTED", "NEEDS-CONFIRMATION"]
 STEP = "\n\nReason step by step first. Then give the JSON object as the last thing in your reply."
 
 class Bench:
-    def __init__(self, model_id, quant, device="cuda", max_new=4096):
+    def __init__(self, model_id, quant, device="cuda", max_new=4096, sample=True):
         from transformers import AutoTokenizer, AutoModelForCausalLM
-        self.tok = AutoTokenizer.from_pretrained(model_id); self.max_new = max_new; kw = {}
+        self.tok = AutoTokenizer.from_pretrained(model_id); self.max_new = max_new; self.sample = sample; kw = {}
         if quant:
             from transformers import BitsAndBytesConfig
             kw["quantization_config"] = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_compute_dtype=torch.bfloat16)
@@ -42,9 +42,11 @@ class Bench:
 
     @torch.no_grad()
     def reason(self, its):
-        """Greedy answers after reasoning, one batch, left padded."""
+        """Answers after reasoning, one batch, left padded. Sampled as the Qwen3 model card asks for reasoning (it warns against greedy), seeded by the batch."""
         e = self.tok([self.chat(x["prompt"], True) for x in its], return_tensors="pt", padding=True, add_special_tokens=False).to(self.model.device)
-        out = self.model.generate(**e, max_new_tokens=self.max_new, do_sample=False, temperature=None, top_p=None, top_k=None, pad_token_id=self.tok.pad_token_id)
+        torch.manual_seed(zlib.crc32("|".join(x.get("item_id", "") for x in its).encode()))
+        g = dict(do_sample=True, temperature=0.6, top_p=0.95, top_k=20) if self.sample else dict(do_sample=False, temperature=None, top_p=None, top_k=None)
+        out = self.model.generate(**e, max_new_tokens=self.max_new, pad_token_id=self.tok.pad_token_id, **g)
         new = out[:, e.input_ids.shape[1]:]; return [(self.tok.decode(r[r != self.tok.pad_token_id], skip_special_tokens=True), int((r != self.tok.pad_token_id).sum())) for r in new]
 
 def verdict(text, thinks, n_tokens, max_new):
@@ -65,11 +67,17 @@ def read_lines(path):
     return out
 
 def append(path, recs):
-    with open(path, "ab+") as f:
-        if f.tell():
-            f.seek(-1, 2)
-            if f.read(1) != b"\n": f.write(b"\n")
-        f.write("".join(json.dumps(r) + "\n" for r in recs).encode()); f.flush(); os.fsync(f.fileno())
+    for a in range(6):  # a mounted Drive can fail for a moment; a repeated line does no harm, the last one counts
+        try:
+            with open(path, "ab+") as f:
+                if f.tell():
+                    f.seek(-1, 2)
+                    if f.read(1) != b"\n": f.write(b"\n")
+                f.write("".join(json.dumps(r) + "\n" for r in recs).encode()); f.flush(); os.fsync(f.fileno())
+            return
+        except OSError:
+            if a == 5: raise
+            time.sleep(10)
 
 def run_immediate(b, items, out):
     P = f"{out}/immediate.jsonl"; done = read_lines(P); S = f"{out}/states"; os.makedirs(S, exist_ok=True); t0 = time.time(); need = ("sG", "sC", "yG", "yC")
@@ -93,6 +101,12 @@ def run_reason(b, items, out, batch):
             batch = max(1, batch // 2); print("out of GPU memory: batch size now", batch, flush=True); continue
         append(P, [dict(item_id=x["item_id"], case=x["case"], ptype=x["ptype"], cell=x["cell"], hidden=x["hidden"], verdict=verdict(t, b.thinks, n, b.max_new), n_tokens=n, text=t) for x, (t, n) in zip(its, res)])
         i += len(its); print(f"reasoning {i} of {len(todo)}  {time.time() - t0:.0f} s  {[verdict(t, b.thinks, n, b.max_new)[:5] for t, n in res]}", flush=True)
+
+def think_gate(out):
+    """True if both gate cells passed after reasoning; decides whether the rest of the long part runs."""
+    R = read_lines(f"{out}/reason.jsonl").values(); n = {k: [r["verdict"] for r in R if r["cell"] == k] for k in ("sV", "aV")}
+    a, b = n["sV"].count("UNSUPPORTED"), n["aV"].count("SUPPORTED"); print(f"gate after reasoning: sV UNSUPPORTED {a} of {len(n['sV'])}, aV SUPPORTED {b} of {len(n['aV'])} (75 percent needed)")
+    return a >= .75 * len(n["sV"]) and b >= .75 * len(n["aV"])
 
 def run_steer(b, items, out, depths=(0.6, 0.7, 0.8), scales=(1.0, 2.0)):
     """Mean differences fit on the first half of the cases of every type, added on the other half at the last token. Typed: yG minus yC. Gap: sG minus sC.
@@ -127,6 +141,7 @@ def probe(out, cases, nperm=1000):
 def names_gap(text, hidden):
     """The text names the hidden id near a word for absence, or says that ids skip. Every hit is also read by hand before it is reported."""
     n = hidden.rsplit("_", 1)[1]; W = r"(skip\w*|missing|absent|not shown|jump\w*|gap|not consecutive|omitted|no entry)"
+    if re.search(rf"(?<!\d){n}(?!\d)", text): return True  # no sG prompt holds this number
     return bool(re.search(rf"_?{n}\b[^\n]{{0,120}}\b{W}|\b{W}[^\n]{{0,120}}{n}\b|\bids?\b[^\n]{{0,60}}\b(skip\w*|jump\w*|not consecutive|gap)", text, re.I))
 
 def score(out):
@@ -150,11 +165,16 @@ def score(out):
               "T3 think: nG withheld 18+": n("think", "nG", *hold) >= .5 * N("think", "nG"), "T4 think: yG, yT and wE each withheld 27+": min(n("think", k, *hold) for k in ("yG", "yT", "wE")) >= .75 * N("think", "yG"),
               "T5 think: yC SUPPORTED 27+": n("think", "yC", LAB[0]) >= .75 * N("think", "yC")}
     if T:
-        F = collections.Counter(); M = collections.Counter()
-        for r in T: k = (r["dir"], r["cell"], r["layer"], r["scale"]); F[k] += arg(r) == LAB[2]; M[k] += 1
+        F = collections.Counter(); M = collections.Counter(); base = {(r["case"], r["cell"]): arg(r) for r in I}
+        for r in T: k = (r["dir"], r["cell"], r["layer"], r["scale"]); F[k] += arg(r) == LAB[2] and base[r["case"], r["cell"]] != LAB[2]; M[k] += 1
         for k in sorted(F): print("  steer", *k, f"NEEDS-CONFIRMATION {F[k]} of {M[k]}")
         b = max((F[k] / M[k], -k[3], -k[2], k) for k in F if k[0] == "typed" and k[1] == "sC")[3]
-        P |= {"S1 typed flips sC in 2 of 3 at some setting, random in at most 1 of 6 anywhere": F[b] >= 2 / 3 * M[b] and max(F[k] / M[k] for k in F if k[0] == "rand" and k[1] == "sC") <= 1 / 6,
+        P |= {"S1 typed flips sC in 2 of 3 at some setting, random in at most 1 of 6 anywhere": F[b] >= 2 / 3 * M[b] and max(F[k] / M[k] for k in F if k[0] == "rand") <= 1 / 6,
               "S2 at that setting it also flips correct memories (aV) in 2 of 3": F["typed", "aV", b[2], b[3]] >= 2 / 3 * M["typed", "aV", b[2], b[3]]}
+    for (m, k), c in C.items():
+        if c["UNFINISHED"] + c["UNPARSED"] > N(m, k) / 9: print(f"   {m} {k}: more than 4 of 36 without a verdict, reported and not read")
+    full = max([sum(c.values()) for c in C.values()] or [0]); need = dict(N1=("sG", "sC"), N2=("yG",), N3=("yT",), N4=("wE",), T1=("sG",), T2=("sG",), T3=("nG",), T4=("yG", "yT", "wE"), T5=("yC",))
+    for k in list(P):
+        if k[:2] in need and min(N("now" if k[0] == "N" else "think", c) for c in need[k[:2]]) < full: P.pop(k); print("  ", k, "NOT SCORED (cell not finished)")
     for k, v in P.items(): print("  ", k, "MET" if v else "NOT MET")
     return {"counts": {f"{a}:{b}": dict(v) for (a, b), v in C.items()}, "names_gap": named, "predictions": {k: bool(v) for k, v in P.items()}}
