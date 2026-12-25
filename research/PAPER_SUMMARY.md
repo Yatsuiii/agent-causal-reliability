@@ -25,5 +25,5 @@ Plain-language summary of PAPER_DRAFT.md. All numbers come from our own construc
 **What only you can do**
 - Label 30 handoff notes by hand (about 20 minutes): research/2026-12-25-handoff-label-packet-001/PACKET.md.
 - Write the "Process" part in your own words and check the claims against the runs.
-- Decide whether the paper should be rebuilt around the handoff result, with the other two studies shortened. An independent review advises it.
+- Choose which version to continue: the long draft with three studies, or PAPER_SHORT.md, built around the handoff result. An independent review advises the short one.
 - The $90 test budget is used up (89.85). Separating "Director" from "signed" on Muse would need a little more.
