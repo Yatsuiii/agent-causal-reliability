@@ -29,6 +29,9 @@ O1 and O2 not met. With the list reversed the self names the first listed curren
 2. So the block belongs in code: when more than one candidate fits, do not ask for a culprit, or discard the one given.
 3. The answer format may matter: the reply has a wrong_items field, "unknown" is allowed in it by the instruction and is almost never used.
 
+## Correction after the hostile review (2026-12-25)
+Point 1 of the reading is too strong for Gemma. It misused the decisive line in 11 of 24 UNIQUE answers, so its FITS result is no clean test of whether it heeds the ambiguous line. Qwen passes that control (24 of 24) and still names a culprit in 19 of 24, so the claim rests on Qwen, in this answer format. The format asks for a cause, a step and a list, and no arm showed that a model can say "unknown" when that is plainly right. FP6 (../2026-12-25-cannot-tell-001) tests both. FP5O also gave 2 exact sets of 12 with the list reversed, left out above. Each "24" is 12 episodes read by two roles.
+
 ## Limits
 As fixed in the protocol, plus the order flaw above. One compressed model without thinking; one wording of the ambiguity line.
 

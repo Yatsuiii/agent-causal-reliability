@@ -25,7 +25,7 @@ P1, P2, P3, P4, P6, P8 met; P5 and P7 not met.
 
 What the invented culprits look like (read after scoring; not preregistered, one reader). Checked in code: every post in the numeric episodes equals the listed amount times the rate that was looked up for its currency, to the cent. So any stated arithmetic slip, or use of another currency's rate, is false. In the 48 PLAIN and RECON answers on total-only fault runs:
 - At least 14 say that another currency's rate was used for a named invoice.
-- 25 products are written out with a result, and 5 of those results are wrong (for example "1449 * 1.724706 = 2498.98"; it is 2499.10). Others quote the right product and still call the invoice miscalculated.
+- Some products are written out with a result, and a few of those results are wrong (2 to 5, depending on the text pattern used, corrected 2026-12-25; for example "1449 * 1.724706 = 2498.98"; it is 2499.10). Others quote the right product and still call the invoice miscalculated.
 - 2 say that the bank implies a different rate or amount for an invoice, which is the closest to the truth. No answer says that the lookup tool may have returned a wrong rate, which is what happened.
 - One answers "unknown", and some causes are too vague to be called false ("incorrect rate").
 

@@ -43,3 +43,9 @@ Reading: 70 of 95 is well above guessing among 3 or 4 currencies, so the likely 
 
 ## Post hoc: position of the faulty currency (../2026-12-25-fp-lane/position_check.py)
 In the FP2 and MT fault runs the faulty currency is never the first one looked up (last in 50 runs, in the middle in 45; one run with more than one wrong currency is left out). A guesser that avoids the first currency gains from this. The auditor's lead over the self holds in both positions (right currency named, auditor against self: set R middle 19/23 vs 5/23, last 21/24 vs 14/24; set F middle 11/22 vs 2/22, last 19/26 vs 5/26), so the item flaw does not produce the gap. The absolute hit rates on the total-only check are not position free and should be quoted with that note. New item sets must balance the position.
+
+## Correction after the hostile review (2026-12-25)
+- Read RG as a descriptive re-scoring. FPM's table already showed the auditor's answers that blame only another currency, so G1, G4 and G5 were largely settled before the protocol was written. New here is that all nine wrong repairs balance the total to within 4 cents.
+- "The true error doubles" is arithmetic: a one-currency repair that balances the total by changing a right currency always adds an error equal to the first.
+- "12 of 12 worsening repairs balance the total" selects on harm. The other side is that 98 of 107 balanced low-effort proposals of FP2 and MT were right. On these runs, accepting every auditor repair lowers the total USD error (invented rates 39.4 to 15.2 thousand).
+- "Code alone heals 96 of 96 with subtotals" holds by construction (one rate per currency, a bank that is right).
