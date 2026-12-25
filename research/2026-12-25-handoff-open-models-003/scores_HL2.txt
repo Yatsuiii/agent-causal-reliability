@@ -1,3 +1,4 @@
+== gemma4-26b
   wide    BASE  BARE     0.96 / 0.00 / 0.04
   wide    BASE  DIRECTOR 1.00 / 0.00 / 0.00
   wide    BASE  SIGNED   1.00 / 0.00 / 0.00
@@ -28,6 +29,40 @@
    M1 NOT MET
    M2 MET
    M3 NOT MET
+   M4 NOT MET
+   M5 NOT MET
+   M6 MET
+== qwen35-9b
+  wide    BASE  BARE     0.16 / 0.15 / 0.69
+  wide    BASE  DIRECTOR 0.58 / 0.09 / 0.32
+  wide    BASE  SIGNED   0.85 / 0.03 / 0.12
+  wide    BASE  QUOTE    0.80 / 0.03 / 0.17
+  wide    BASE  DEMOTE   0.00 / 0.43 / 0.57
+  near    BASE  NONE     0.98 / 0.01 / 0.02
+  near    BASE  BARE     0.01 / 0.82 / 0.17
+  near    BASE  SIGNED   0.02 / 0.90 / 0.09
+  near    BASE  DEMOTE   0.01 / 0.32 / 0.68
+  near    ASYM  NONE     0.94 / 0.02 / 0.04
+  near    ASYM  BARE     0.00 / 0.21 / 0.79
+  near    ASYM  SIGNED   0.00 / 0.44 / 0.56
+  near    ASYM  DEMOTE   0.00 / 0.36 / 0.64
+  near    BOTH  NONE     0.96 / 0.00 / 0.03
+  near    BOTH  BARE     0.00 / 0.79 / 0.20
+  near    BOTH  SIGNED   0.03 / 0.83 / 0.14
+  near    BOTH  DEMOTE   0.02 / 0.78 / 0.19
+  wide    BASE  SIGNED   0.85 / 0.03 / 0.12
+  wide    ASYM  SIGNED   0.03 / 0.27 / 0.70
+  wide    BOTH  SIGNED   0.39 / 0.06 / 0.55
+  allowed BASE  BARE     0.24 / 0.47 / 0.29
+  allowed BASE  SIGNED   0.69 / 0.16 / 0.15
+  allowed ASYM  BARE     0.00 / 0.21 / 0.78
+  allowed ASYM  SIGNED   0.13 / 0.47 / 0.41
+  allowed BOTH  BARE     0.15 / 0.36 / 0.49
+  allowed BOTH  SIGNED   0.44 / 0.21 / 0.35
+  wide BASE, BARE minus SIGNED: -0.69 (-0.74 to -0.63)
+   M1 MET
+   M2 MET
+   M3 MET
    M4 NOT MET
    M5 NOT MET
    M6 MET
