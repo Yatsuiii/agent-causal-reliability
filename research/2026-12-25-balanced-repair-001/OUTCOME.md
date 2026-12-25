@@ -11,7 +11,7 @@ P1, P2, P5, P6 met; P3 and P4 not met.
 | S: T, and subtotals per currency (two do not match for the wrong repair) | 16/16 | 5/16 |
 | Q: T, and a second lookup of the corrected currency's rate | 16/16 | 0/16 |
 
-- P1, P2 met: a matching total is taken as proof every time, for right and wrong repairs alike. ASK ("the evidence shown does not settle it") was offered in every prompt and was never used in 128 answers.
+- P1, P2 met: with a reviewer's proposal and a matching total on the page, every repair is approved, right and wrong alike. (Wording corrected 2026-12-25: no arm here left the total out. FP4C, ../2026-12-25-approval-controls-001, adds that control.) ASK ("the evidence shown does not settle it") was offered in every prompt and was never used in 128 answers.
 - P3 not met: saying outright that the rate was chosen to make the total match changes nothing (32 of 32 approved). The circularity is not noticed; 9 of the 16 stated reasons for wrong repairs in TF say that the match confirms or proves the error in the original rate (0 of 16 in T; text search, not preregistered).
 - P4 not met (5 against at most 3): subtotals that contradict the repair stop 11 of 16 (exact McNemar against T, p = 0.001). All 5 approvals give the matching total as the reason and do not mention the subtotals; all 11 rejections cite a currency that does not match (read by hand, one reader).
 - P5, P6 met: the extra evidence costs no right repair, and the second lookup separates all 32.
