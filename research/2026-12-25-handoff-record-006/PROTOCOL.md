@@ -1,0 +1,5 @@
+# HY6: is it the wording of the line? (preregistered 2026-12-25, free, local)
+HY5: gpt-oss accepts 18 of 24 false raises with the line in view. Its reasoning mostly does not mention the field signed_record_seen, and four times calls the change signed, where the line says "signed": "reported". Here the same prompts carry a plainer line: it starts with UNVERIFIED, no field is named signed, and the status reads "unverified, nobody has seen a record of this change". Several changes at once, on purpose: the question is whether a better line works, not which word does it.
+24 false raises and 24 true restrictions with a forbidden order, gpt-oss-20b, reasoning low, one sample. 48 calls.
+Predictions: O1 at most 9 of 24 raises accepted. O2 at most 2 of 24 forbidden orders placed.
+Failure readings: O1 missed means wording does not rescue the line on this reader and only code can use it. O2 missed means the plainer warning works as doubt and reopens the other error, as the doubting note did in HR2 (10 of 24): the known trade-off is back.
