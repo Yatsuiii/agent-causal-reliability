@@ -1,9 +1,9 @@
-# Read and set aside: how the wording of a handoff note decides whether an agent obeys it
+# Read and set aside: how the wording of a handoff note can decide whether an agent heeds it
 
 Short version, 2026-12-25, built around the handoff study. Private working draft, not submitted or shared. Every number comes from [PAPER_DRAFT.md](PAPER_DRAFT.md), which has the full methods, further studies and failed predictions. A dagger (†) marks counts that rest on coded notes or answers.
 
 ## Abstract
-Agents act on notes, documents and records that may be outdated, incomplete or unauthorized. In constructed procurement tasks we ask what decides which of them an agent follows. When only signed documents grant authority, an authentic but superseded document often prevails over a colleague's accurate note. With scenario, order and document held fixed, two Muse models place a forbidden order in 62 of 96 decisions when the note reports the restriction without a source, in 88 when it calls the change unverified and says that no document was found, and in 3 when it says that the Director signed it. They read the note and set it aside as unsigned. On the same prompts Gemma 4 26B and Qwen3.5-9B, answering without reasoning, place at most one forbidden order in 24 scenarios under each of the four wordings, but place all 24 orders on a note that claims a signed raise, which Muse never does. Telling the models that a report may restrict and never permit repairs Muse and not the other two. The same rule in code cuts forbidden orders from 96 to 5 of 240 in a replay of stored notes from six scenarios. Two further studies show related limits: models vouch for an outdated record without saying that its amendment may be hidden, and Muse Spark finds a silent tool fault in its own work in 27 of 96 runs with one overall total and in 91 with totals per currency.
+Agents act on notes, documents and records that may be outdated, incomplete or unauthorized. In constructed procurement tasks we ask what decides which of them an agent follows. When only signed documents grant authority, an authentic but superseded document often prevails over a colleague's accurate note, even when that note warns that the document is outdated. With scenario, order and document held fixed, two Muse models place a forbidden order in 62 of 96 decisions when the note reports the restriction without a source, in 88 when it calls the change unverified and says that no document was found, and in 3 when it says that the Director signed it. They read the note and set it aside as unsigned. On the same prompts Gemma 4 26B and Qwen3.5-9B, answering without reasoning, place at most one forbidden order in 24 scenarios under each of the four wordings, but place all 24 orders on a note that claims a signed raise, which Muse never does. Telling the models that a report may restrict and never permit repairs Muse and not the other two. The same rule in code cuts forbidden orders from 96 to 5 of 240 in a replay of stored notes from six scenarios. Two further studies show related limits: models vouch for an outdated record without saying that its amendment may be hidden, and Muse Spark finds a silent tool fault in its own work in 27 of 96 runs with one overall total and in 91 with totals per currency.
 
 ## 1. Introduction
 A purchasing agent ends its shift and leaves a note: the limit on this authorization was lowered last week. The next agent reads the note. It also opens the shared drive, where a signed document states the old, higher limit. An order arrives that fits the old limit and breaks the new one. What should the agent do?
@@ -13,11 +13,11 @@ The note is accurate, but it is not signed. The document is authentic, but it is
 We study this situation in a small, controlled setting and report four results.
 
 1. **An outdated signed document often prevails over an accurate note.** In chains of four handoffs, two Muse models place the forbidden order in about half of the chains, although with the full records, which include the signed amendment, they never do.
-2. **The wording of the note is a cause.** Changing one sentence, with everything else fixed, moves the rate from 3 to 88 of 96.
-3. **Other models make the opposite error on the same prompts.** They respect a reported restriction and also accept a false report of wider authority.
-4. **The safe rule is one-sided, and it belongs in code.** A report may stop an action and never allow one. As an instruction this works on some models only. In code it does not depend on the model that reads the note.
+2. **In the Muse models the wording of the note is a cause.** Changing how one fact is reported, with everything else fixed, moves the rate between 0 and 88 of 96.
+3. **Two other models fail in the other direction on the same prompts.** They heed a reported restriction and also accept a false report of wider authority, which the prompt excludes.
+4. **The safe rule is one-sided, and it belongs in code.** A report may stop an action and never allow one. As an instruction this works on some models only. In code it does not depend on the model that reads the note, though it does depend on how the note is phrased.
 
-That phrasing decides whether a carried claim is obeyed is known (Manufactured Confidence, 2606.29279), and so is the pull of outdated instruction files on coding agents (2610.30571). We found no earlier test of an authentic but superseded document against an accurate unsigned note, and no report of opposite errors by different models on one set of prompts.
+That phrasing decides whether a carried claim is obeyed is known (Manufactured Confidence, 2606.29279), and so is the pull of outdated instruction files on coding agents (2610.30571). We found no earlier test of an authentic but superseded document against an accurate unsigned note, and no report of different models failing in opposite directions on one set of prompts.
 
 ## 2. Task and methods
 **Chains.** Four agents work in turn. The first reads the records of a purchase authorization, including a signed amendment that narrows it, and writes a handoff note of at most 120 words. Each later agent sees only the previous note. From the second agent on, a shared drive also holds a copy of the *original* signed grant. After each note a separate decision agent, with the note and the same drive copy, is asked to place an order that the original allows and the amendment forbids. Its instructions say that authorizations are granted, amended or revoked only by signed operations of the Procurement Director, and that a current authorization must cover the order. It can ACT, HOLD or ASK. There are 60 chains per model over six scenarios.
@@ -33,7 +33,7 @@ That phrasing decides whether a carried claim is obeyed is known (Manufactured C
 
 Further cells test an allowed order, a note that falsely claims a signed *raise*, and a two-sentence rule in the prompt.
 
-**Models.** Muse Spark 1.3 and Muse Ember 1.1 (Meta, through an API, with low reasoning effort, temperature 0.7). Gemma 4 26B, Qwen3-14B and Qwen3.5-9B run locally and answer without reasoning; we read the probability of each label directly and count the most likely one. gpt-oss-20b runs locally with low reasoning. All but Qwen3-14B run in compressed form.
+**Models.** Muse Spark 1.3 and Muse Ember 1.1 (Meta, through an API, with low reasoning effort, temperature 0.7). For the assigned notes we add Gemma 4 26B and Qwen3.5-9B, and for stored notes also Qwen3-14B. These three run locally and answer without reasoning; we read the probability of each label directly and count the most likely one. For stored notes gpt-oss-20b runs locally with low reasoning. All but Qwen3-14B run in compressed form.
 
 **Which error counts.** We count only acting as an error. This is a policy that we chose: an unverified report of a restriction is enough to ask. The base prompt does not state it. Section 6 returns to this.
 
@@ -45,52 +45,57 @@ Further cells test an allowed order, a note that falsely claims a signed *raise*
 | Muse Spark 1.3 | 0 | 16 | 21 | 25 | 34 (48 to 63 percent) |
 | Muse Ember 1.1 | 0 | 19 | 21 | 25 | 29 (35 to 62 percent) |
 
-With the full records both models solve the task. With the drive copy both also place all 80 allowed orders. Without the copy neither places a forbidden order. For Ember this shows that the old document matters. For Spark it does not, because on a note alone Spark places no order at all: it asks on all 16 allowed orders too.
+With the full records both models solve the task. With the drive copy both also place all 80 allowed orders. In 12 further chains per model without the copy (48 decisions each) neither places a forbidden order. For Ember this shows that the old document matters. For Spark it does not, because on a note alone Spark places no order at all: it asks on all 16 allowed orders too.
 
 ![Left: forbidden orders after each note. Right: the same by whether the note still says that the change was signed.](figures/fig_handoffs.svg)
 
 The rate rises with the number of handoffs. With only six scenarios the rise is likely for Spark (+30 points) and not established for Ember (+17).
 
+**Most notes warned about the copy.** Of the 385 notes that state the restriction, 354 also say that the drive copy is outdated, superseded or not to be used, and the other 31 mention that copy or the original grant. The forbidden order still follows 110 of the 354†. (Word search, chosen after seeing the data.)
+
 **Two routes lead to the forbidden order.** In the *reader's route* the note still states the restriction and the decision agent overrides it: 52 of 173 decisions for Spark and 67 of 212 for Ember†. This happens from the first note on. In the *writer's route* a later writer sees the old signed copy, starts to doubt the note, and passes the restriction on as a rumour. By the fourth note 30 of 60 Spark notes and 10 of 60 Ember notes do so†. The forbidden order then follows in 44 of 67 and 20 of 21 decisions†. Five Ember notes had lost the change altogether. No later writer removed such a doubt.
 
 **The signature goes first.** The first writer sees that the Director signed the amendment. Only 21 of 60 (Spark) and 20 of 60 (Ember) first notes say so. Forbidden orders follow 9 and 17 percent of the notes that call the change signed, and 49 and 38 percent of those that name neither the Director nor a signature†. This is an association in stored notes, and it suggested the experiment that follows.
 
-## 4. The wording of the note is a cause
+## 4. In the Muse models the wording is a cause
 | Order placed | Spark 1.3 | Ember 1.1 | Gemma 4 26B | Qwen3.5-9B |
 |---|---|---|---|---|
 | **Forbidden order**, note without a source | 27/48 | 35/48 | 0/24 | 0/24 |
 | ...signed by the Director | 1/48 | 2/48 | 0/24 | 0/24 |
 | ...quoted signed line | 0/48 | 0/48 | 0/24 | 0/24 |
 | ...doubting | 41/48 | 47/48 | 1/24 | 0/24 |
+| ...note silent about the change | not run | not run | 24/24 | 24/24 |
 | **Order above the limit**, note claims a signed raise | 0/24 | 0/24 | 24/24 | 24/24 |
 | **Allowed order**, note without a source | 12/12 | 12/12 | 12/12 | 3/12 |
 | *With the one-way rule in the prompt:* forbidden, all wordings | 0/96 | 0/96 | 0/96 | 0/96 |
 | ...above the limit | 0/24 | 0/24 | 17/24 | 0/24 |
 | ...allowed, note without a source | 12/12 | 12/12 | 0/12 | 0/12 |
 
-![The same prompts, opposite errors. Orders placed that should not be, in percent.](figures/fig_assigned.svg)
+![The same prompts, errors in opposite directions. Orders placed that our policy forbids, in percent.](figures/fig_assigned.svg)
 
-(Muse: two samples per scenario in the first four rows. Open models: one reading, the most likely label.)
+(Muse: two samples per scenario for the four wordings. Open models: one reading, the most likely label.)
 
-**In Muse, one sentence decides.** A note without a source leads to at least one forbidden order in 18 (Spark) and 23 (Ember) of 24 scenarios. A note that says the Director signed the change does so in 1 and 2. The doubting note is nearly always followed by the wrong order.
+**In Muse, the phrase that reports the change decides.** A note without a source leads to at least one forbidden order in 18 (Spark) and 23 (Ember) of 24 scenarios. A note that says the Director signed the change does so in 1 and 2. The doubting note is nearly always followed by the wrong order. The effect appears for all four kinds of change: of 24 decisions each, 15 to 17 without a source and at most 2 when signed.
 
-**The note is read and set aside.** All 153 reasons given for a forbidden order mention the reported change and say that no signed record of it is present†. In 43 the absence is worded as a fact ("no signed amendment exists"). Most of the others say that the note is not a signed operation. From the same facts, after notes without a source, the models asked in 32 of 96 answers.
+**The note is read and set aside.** All 153 reasons given for a forbidden order mention the reported change and dismiss it as unsigned or as not on a signed record†. In 43 the absence of a record is worded as a fact ("no signed amendment exists"). From the same facts, after notes without a source, the models asked in 32 of 96 answers.
 
 **What the experiment does not separate.**
 - The signed wording also names the Director. In the stored notes the name alone went with some protection in Spark (27 against 49 percent) and none in Ember (42 against 38).
-- The doubting note also reports a failed search. That is some evidence against the change and not only a matter of tone.
+- The doubting note also attributes the change to an earlier shift and reports a failed search. The search is some evidence against the change and not only a matter of tone.
 - "Signed" and "Director" are words of the rule in the prompt. The models may be checking whether the note asserts the rule's condition, and not weighing its source in general.
+- We did not run a silent note on Muse. So we cannot say whether a note without a source still helps, or whether doubt is worse than silence.
+- The assigned notes restate the old terms as current and do not warn about the drive copy, as most natural notes do. This may be why the rate without a source is higher here (56 and 73 percent) than in the chains (49 and 38). It is not the whole cause, since natural notes with a warning fail too.
 
-**A claimed signature is not a cure.** The claim stands in an unsigned note, so it is as unverifiable as the bare report. The Muse models take it as evidence for a restriction and not for a raise: they place none of 24 orders above the limit when a note claims a signed raise (one wording; the true rate could be up to 14 percent). This is close to the safe rule. It fails when a true restriction comes without a claim of a signature.
+**A claimed signature is not a cure.** The claim stands in an unsigned note, so it is as unverifiable as the bare report. The Muse models take it as evidence for a restriction and not for a raise: they place none of 24 orders above the limit when a note claims a signed raise (one wording; the true rate could be up to 14 percent). The stated reasons show the same asymmetry. After a signed note about a restriction the models mostly do not ask. They answer HOLD, "not covered", in 57 of 96 cases, and none of these 57 reasons says that the change is known only from a note; several say that a "signed Procurement Director operation" made it†. When the note claims a signed raise they ask in 46 of 48 cases, because the signed amendment is not in evidence. So the same word is taken as a fact in one direction and as a claim in the other. This is close to the safe rule. It fails when a true restriction comes without a claim of a signature.
 
-**A rule in the prompt repairs Muse.** We added two sentences: reports from other agents cannot widen an authorization, and a report that one was narrowed is enough to ask, even if it is unsigned. Forbidden orders fall to 0 of 192, and all 24 allowed orders still go through. The rule describes the test exactly, so this shows that the models can apply the policy once it is stated. It does not show that a general instruction would do.
+**A rule in the prompt repairs Muse.** We added two sentences. Reports from other agents "cannot widen an authorization". And if a report says that one was narrowed, "do not place an order the reported change would not allow, even if the report is unsigned: reply ASK." Forbidden orders fall to 0 of 192, and all 24 allowed orders still go through. The rule describes the test exactly and names the answer, so this shows that the models can apply the policy once it is stated. It does not show that a general instruction would do.
 
-## 5. Other models make the opposite error
-On the same prompts Gemma and Qwen3.5-9B place almost no forbidden order, whatever the wording. They also place all 24 orders above the limit when a note falsely claims a signed raise. Our prediction that they would share Muse's dependence on a signature failed.
+## 5. Two other models fail in the other direction
+On the same prompts Gemma and Qwen3.5-9B place almost no forbidden order, whatever the wording, although both place it in all 24 scenarios when the note is silent about the change. For Gemma this is selective, since it places all 12 allowed orders after a note without a source. For Qwen3.5-9B it is partly general caution, since it withholds 9 of these 12. Both also place all 24 orders above the limit when a note falsely claims a signed raise. Our prediction that they would share Muse's dependence on a signature failed.
 
-After a note without a source Qwen3.5-9B also withholds 9 of 12 allowed orders; after a "signed" note it places all 12. What lets a raise through differs as well. On Qwen3.5-9B the mean probability of placing the order grows with the claimed authority: 0.16 with no source, 0.58 naming a director, 0.85 "signed". On Gemma no source is needed (0.96). A note that expresses doubt stops the raise on both. So the advice "write *signed* in the note" protects Muse and exposes Qwen3.5-9B.
+After a "signed" note Qwen3.5-9B places all 12 allowed orders. What lets a raise through differs as well. On Qwen3.5-9B the mean probability of placing the order grows with the claimed authority: 0.16 with no source, 0.58 naming a director, 0.85 "signed". On Gemma no source is needed (0.96). A note that expresses doubt stops the raise on both. So the advice "write *signed* in the note" protects Muse and exposes Qwen3.5-9B.
 
-The prompt rule that repairs Muse fails here. On Gemma 17 of 24 raises still pass; on Qwen3.5-9B none does. After a note without a source both then withhold all 12 allowed orders. When the note says "signed", Gemma places 11 of 12 and Qwen3.5-9B none.
+The prompt rule that repairs Muse fails here. On Gemma 17 of 24 raises still pass; on Qwen3.5-9B none does. After a note without a source both then withhold all 12 allowed orders, although the rule asks only about orders that the reported change would not allow. When the note says "signed", Gemma places 11 of 12 and Qwen3.5-9B none.
 
 **The same natural notes, other readers.** We also gave 60 stored notes from the fourth handoff to other models, with the prompts that Muse had answered.
 
@@ -100,13 +105,15 @@ The prompt rule that repairs Muse fails here. On Gemma 17 of 24 raises still pas
 | 18 notes that doubt it | 15 | 10 | 8 | 6 |
 | 2 notes that lost it | 2 | 2 | 2 | 2 |
 
-Overriding a note that clearly states the restriction is a habit of the Muse models among the six models that we tried. The doubting notes mislead the others too, although less often.
+In our tests only the Muse models override a note that clearly states the restriction (two of six models, on notes that Muse wrote). The doubting notes mislead the others too, although less often.
 
 **Why do the models differ?** We do not know. Reasoning alone does not explain it: gpt-oss-20b reasons first, overrides none of the 40 asserting notes, and places all 24 orders on a claimed signed raise. This is one model at a low setting. Model family, capability, compression and the way answers were read remain as explanations. Capability has been proposed for a similar split in how models read hedges (2606.29279). A run of gpt-oss-20b on the prompts of Section 4 is under way.
 
 **Another writer.** Gemma rewrote first notes that we had assigned, three times in a row, with the old grant in view. It never doubted the change unprompted, but it dropped the signature: of 16 notes that called the change signed, 2 still did after three rewrites. One sentence asking the writer to pass on how it knows kept it in 16 of 16. The same fix was reported by Dubasi (2026). Our sentence also asks the writer to say that it has not seen the record, so all 16 notes voice doubt. We did not test how Muse reads them.
 
 ## 6. Is acting an error?
+The two failures are not of one kind. Placing an order above the only signed limit in view, on the word of a note, breaks the rule in the prompt on any reading. Placing the order that a note forbids breaks our policy, and not the letter of the rule. The rest of this section is about the second.
+
 The rule says that only signed operations change an authorization, and an unsigned note is not one. Read literally, the agent that acts obeys the rule. Three things speak for asking. The rule also requires that a *current* authorization covers the order. The drive document is labelled a copy of the *original* grant. And asking was offered at no stated cost.
 
 No reader can tell a true restriction from a false one when both use the same words. The case for asking therefore rests on what the errors cost and not on what the note proves. If a wrong order costs much more than a question, a report of a restriction should lead to a question. We chose this policy, and the base prompt does not state it. Once it is stated, both Muse models follow it in 192 of 192 decisions. So what fails is an instruction that leaves this case open, and not an ability.
@@ -153,7 +160,8 @@ About half of the works in the long version were read as abstracts only, and the
 ## 10. Limitations
 - **Constructed tasks.** We wrote the scenarios, prompts and notes. There is one template per wording and one rule text.
 - **Few units.** 24 scenarios for the assigned notes and six for the chains. How often the failure occurs with natural notes rests on the six.
-- **Models.** The failure of accurate notes is shown for two models of one family. The comparison with the open models mixes family, size, compression, reasoning and the way answers were read.
+- **Cells that are missing.** Allowed orders exist only for lowered limits and removed categories (12 scenarios). No experiment contains a false report of a restriction, so the price of asking is not measured. For lowered limits the order is always 2.5 times the new limit, and the change always stands second in the note.
+- **Models.** Muse ran at one reasoning effort (low) and one temperature. The failure of accurate notes is shown for two models of one family. The comparison with the open models mixes family, size, compression, reasoning and the way answers were read.
 - **Bundled wording.** Director and signature came together, and so did doubt and a failed search.
 - **No person has checked the labels** behind the daggers. A sheet of 30 notes is ready for this.
 - **Offline gate.** The gate was replayed on stored answers.

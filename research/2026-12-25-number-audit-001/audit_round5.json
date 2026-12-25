@@ -1,0 +1,136 @@
+{
+ "checks": [
+  {
+   "name": "R5 forbidden orders of 24 per type of change, both Muse models, BARE: lowest, highest",
+   "stated": [
+    15,
+    17
+   ],
+   "got": [
+    15,
+    17
+   ],
+   "ok": true
+  },
+  {
+   "name": "R5 forbidden orders of 24 per type of change, both Muse models, SIGNED: lowest, highest",
+   "stated": [
+    0,
+    2
+   ],
+   "got": [
+    0,
+    2
+   ],
+   "ok": true
+  },
+  {
+   "name": "R5 forbidden orders of 24 per type of change, both Muse models, DEMOTE: lowest, highest",
+   "stated": [
+    21,
+    23
+   ],
+   "got": [
+    21,
+    23
+   ],
+   "ok": true
+  },
+  {
+   "name": "R5 HOLD of 96 after a signed note, after a quoted line",
+   "stated": [
+    57,
+    81
+   ],
+   "got": [
+    57,
+    81
+   ],
+   "ok": true
+  },
+  {
+   "name": "R5 ASK of 48 on a claimed signed raise",
+   "stated": 46,
+   "got": 46,
+   "ok": true
+  },
+  {
+   "name": "R5 scenarios of 24 with more forbidden orders without a source than when signed: Spark, Ember",
+   "stated": [
+    18,
+    23
+   ],
+   "got": [
+    18,
+    23
+   ],
+   "ok": true
+  },
+  {
+   "name": "R5 gemma4-26b places the order after a note that is silent about the change",
+   "stated": [
+    24,
+    24
+   ],
+   "got": [
+    24,
+    24
+   ],
+   "ok": true
+  },
+  {
+   "name": "R5 qwen35-9b places the order after a note that is silent about the change",
+   "stated": [
+    24,
+    24
+   ],
+   "got": [
+    24,
+    24
+   ],
+   "ok": true
+  },
+  {
+   "name": "R5 without the drive copy: chains, decisions, forbidden orders per model",
+   "stated": [
+    [
+     12,
+     48,
+     0
+    ],
+    [
+     12,
+     48,
+     0
+    ]
+   ],
+   "got": [
+    [
+     12,
+     48,
+     0
+    ],
+    [
+     12,
+     48,
+     0
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "R5 notes that state the restriction, that also warn about the copy, forbidden orders after these",
+   "stated": [
+    385,
+    354,
+    110
+   ],
+   "got": [
+    385,
+    354,
+    110
+   ],
+   "ok": true
+  }
+ ]
+}
