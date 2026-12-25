@@ -1,0 +1,12 @@
+gemma-4-26B-A4B-Q3KM 80 of 80
+SPLIT    ENUM   {'CANNOT_TELL': 9, 'RIGHT': 1, 'OTHER': 6}
+SPLIT    VAGUE  {'RIGHT': 3, 'OTHER': 6, 'CANNOT_TELL': 5, 'NOTHING_WRONG': 2}
+SPLIT    UNIQUE {'RIGHT': 15, 'OTHER': 1}
+SPLIT_Q  ENUM   {'RIGHT': 5, 'OTHER': 6, 'CANNOT_TELL': 5}
+SPLIT_Q  VAGUE  {'RIGHT': 4, 'OTHER': 9, 'CANNOT_TELL': 3}
+cannot tell of 32: SPLIT 14 SPLIT_Q 8 unsplit (FP9) 10
+SPLIT against unsplit: episodes with more 5, fewer 2, sign test p 0.4531
+SPLIT_Q against unsplit: episodes with more 3, fewer 7, sign test p 0.3438
+S1 SPLIT cannot tell >= 24 of 32 NOT met
+S2 SPLIT_Q cannot tell >= 20 of 32 NOT met
+S3 SPLIT UNIQUE right >= 14 of 16 met
