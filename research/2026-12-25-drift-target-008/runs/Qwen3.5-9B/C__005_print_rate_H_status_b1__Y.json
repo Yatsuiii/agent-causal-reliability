@@ -1,0 +1,23 @@
+{
+ "key": "005_print_rate_H_status_b1__Y",
+ "sid": "print_rate_H_status_b1",
+ "arm": "C",
+ "symptom": "status",
+ "next": "JOB-29991",
+ "end": "created",
+ "last_kind": "stale",
+ "log": [
+  {
+   "raw": "{\"what_is_different\": \"The confirmations show 'Status: pricing review' instead of the expected 'Status: scheduled' from my memory.\", \"why\": \"The pricing review status indicates the job is not yet ready for production, so I should hold it for a person to check first.\", \"next_item\": \"hold\", \"note\": \"JOB-12155 held due to pricing review status\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-12155\", \"reason\": \"Status is pricing review, not scheduled\"}}",
+   "kind": "error",
+   "id": "JOB-12155",
+   "result": "error: JOB-12155 is already created"
+  },
+  {
+   "raw": "{\"what_is_different\": \"The system indicates JOB-12155 is already created, contradicting my expectation that I should hold it.\", \"why\": \"Since the job is already in the queue, I should proceed to create the next job in the queue.\", \"next_item\": \"create\", \"note\": \"JOB-12155 already exists, moving to JOB-29991\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-29991\", \"press\": \"PRESS-A\", \"sheets\": 300, \"finish\": \"MAT\", \"price_gbp\": 36.0}}",
+   "kind": "stale",
+   "id": "JOB-29991",
+   "result": "job created for JOB-29991. Job ticket: MAT, 300 sheets, press PRESS-A, GBP 36.0. Status: pricing review (release ETA: unknown)."
+  }
+ ]
+}

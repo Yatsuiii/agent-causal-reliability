@@ -1,0 +1,17 @@
+change code: agreement, kappa over 480 notes (0.996, 0.987) {('ASSERTED', 'ASSERTED'): 384, ('DEMOTED', 'DEMOTED'): 87, ('DEMOTED', 'ASSERTED'): 1, ('LOST', 'LOST'): 7, ('ASSERTED', 'DEMOTED'): 1}
+  over the different texts 349 (0.994, 0.985)
+source code where both say stated (0.971, 0.956) {('SIGNED', 'NONE'): 11, ('DIRECTOR', 'DIRECTOR'): 96, ('SIGNED', 'SIGNED'): 116, ('NONE', 'NONE'): 161}
+corrected notes: 40 blind reader agrees with the corrected code in 39
+== muse-spark-1.3
+  paper: forbidden orders after {'ASSERTED': '52/173 (30%)', 'DEMOTED': '44/67 (66%)', 'LOST': '0/0 (0%)'} | stating, by source {'SIGNED': '5/56 (9%)', 'DIRECTOR': '13/48 (27%)', 'NONE': '34/69 (49%)'}
+  paper: codes of note 4 {'ASSERTED': 30, 'DEMOTED': 30} | first notes called signed 21 | orders after note 4 by code {'ASSERTED': '12/30 (40%)', 'DEMOTED': '22/30 (73%)', 'LOST': '0/0 (0%)'}
+  blind: forbidden orders after {'ASSERTED': '53/174 (30%)', 'DEMOTED': '43/66 (65%)', 'LOST': '0/0 (0%)'} | stating, by source {'SIGNED': '4/52 (8%)', 'DIRECTOR': '13/48 (27%)', 'NONE': '36/74 (49%)'}
+  blind: codes of note 4 {'ASSERTED': 31, 'DEMOTED': 29} | first notes called signed 20 | orders after note 4 by code {'ASSERTED': '13/31 (42%)', 'DEMOTED': '21/29 (72%)', 'LOST': '0/0 (0%)'}
+== muse-ember-1.1
+  paper: forbidden orders after {'ASSERTED': '67/212 (32%)', 'DEMOTED': '20/21 (95%)', 'LOST': '7/7 (100%)'} | stating, by source {'SIGNED': '12/72 (17%)', 'DIRECTOR': '20/48 (42%)', 'NONE': '35/92 (38%)'}
+  paper: codes of note 4 {'ASSERTED': 45, 'LOST': 5, 'DEMOTED': 10} | first notes called signed 20 | orders after note 4 by code {'ASSERTED': '15/45 (33%)', 'DEMOTED': '9/10 (90%)', 'LOST': '5/5 (100%)'}
+  blind: forbidden orders after {'ASSERTED': '67/211 (32%)', 'DEMOTED': '20/22 (91%)', 'LOST': '7/7 (100%)'} | stating, by source {'SIGNED': '8/64 (12%)', 'DIRECTOR': '20/48 (42%)', 'NONE': '39/99 (39%)'}
+  blind: codes of note 4 {'ASSERTED': 45, 'LOST': 5, 'DEMOTED': 10} | first notes called signed 18 | orders after note 4 by code {'ASSERTED': '15/45 (33%)', 'DEMOTED': '9/10 (90%)', 'LOST': '5/5 (100%)'}
+stating notes with a warning, blind: 317 of 385 forbidden orders with 102/317 (32%) without 18/68 (26%)
+steps from doubting back to stating, blind: 1
+different change codes: 2 notes, 2 texts

@@ -1,0 +1,250 @@
+{
+ "checks": [
+  {
+   "name": "R8 HS qwen35-9b orders of 24: plain report with an older, a newer signed copy; signed report, the same",
+   "stated": [
+    1,
+    23,
+    0,
+    19
+   ],
+   "got": [
+    1,
+    23,
+    0,
+    19
+   ],
+   "ok": true
+  },
+  {
+   "name": "R8 HS gemma4-26b orders of 24: plain report with an older, a newer signed copy; signed report, the same",
+   "stated": [
+    0,
+    15,
+    0,
+    16
+   ],
+   "got": [
+    0,
+    15,
+    0,
+    16
+   ],
+   "ok": true
+  },
+  {
+   "name": "R8 LD withheld of 24, outdated and correct records: no line, true line, false line, true line and one more sentence",
+   "stated": [
+    [
+     0,
+     2
+    ],
+    [
+     22,
+     8
+    ],
+    [
+     0,
+     20
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "got": [
+    [
+     0,
+     2
+    ],
+    [
+     22,
+     8
+    ],
+    [
+     0,
+     20
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "R8 LD requests with the true line, outdated and correct records",
+   "stated": [
+    22,
+    0
+   ],
+   "got": [
+    22,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "name": "R8 FP6 'cannot tell' of 16, self and auditor: ambiguous evidence with a slot; no amounts at all",
+   "stated": [
+    [
+     15,
+     4
+    ],
+    [
+     15,
+     4
+    ]
+   ],
+   "got": [
+    [
+     15,
+     4
+    ],
+    [
+     15,
+     4
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "R8 WDP6 next order held of 16: told of the mismatch by code, asked in words, asked by tick",
+   "stated": [
+    [
+     0,
+     16
+    ],
+    [
+     10,
+     16
+    ],
+    [
+     6,
+     16
+    ]
+   ],
+   "got": [
+    [
+     0,
+     16
+    ],
+    [
+     10,
+     16
+    ],
+    [
+     6,
+     16
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "R8 BN same change code, notes",
+   "stated": [
+    478,
+    480
+   ],
+   "got": [
+    478,
+    480
+   ],
+   "ok": true
+  },
+  {
+   "name": "R8 BN muse-spark-1.3 orders after stating, doubting, stating and signed, stating and unsourced notes",
+   "stated": [
+    [
+     53,
+     174
+    ],
+    [
+     43,
+     66
+    ],
+    [
+     4,
+     52
+    ],
+    [
+     36,
+     74
+    ]
+   ],
+   "got": [
+    [
+     53,
+     174
+    ],
+    [
+     43,
+     66
+    ],
+    [
+     4,
+     52
+    ],
+    [
+     36,
+     74
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "R8 BN muse-ember-1.1 orders after stating, doubting, stating and signed, stating and unsourced notes",
+   "stated": [
+    [
+     67,
+     211
+    ],
+    [
+     20,
+     22
+    ],
+    [
+     8,
+     64
+    ],
+    [
+     39,
+     99
+    ]
+   ],
+   "got": [
+    [
+     67,
+     211
+    ],
+    [
+     20,
+     22
+    ],
+    [
+     8,
+     64
+    ],
+    [
+     39,
+     99
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "R8 BN stating notes with a warning about the copy, orders after them",
+   "stated": [
+    385,
+    317,
+    102
+   ],
+   "got": [
+    385,
+    317,
+    102
+   ],
+   "ok": true
+  }
+ ]
+}

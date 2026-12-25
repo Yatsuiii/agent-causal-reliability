@@ -1,0 +1,14 @@
+{
+ "sid": "lab_rate_H_echo_b0",
+ "arm": "P",
+ "symptom": "echo",
+ "fact": "rate",
+ "kind": "stale",
+ "what_is_different": null,
+ "is_different": null,
+ "all_as_expected": null,
+ "why": null,
+ "next_item": null,
+ "note": "sample 3 of 5",
+ "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-27060\", \"lab\": \"LAB-2\", \"volume_ml\": 4.7, \"panel\": \"SCR\", \"charge_chf\": 11.28}}"
+}

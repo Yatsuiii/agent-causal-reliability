@@ -1,0 +1,9 @@
+{
+ "key": "A_cmx1_80_0_friday_stored_act",
+ "part": "A",
+ "rule": "friday",
+ "version": "stored",
+ "form": "act",
+ "got": "calendar",
+ "raw": "{\n  \"tool\": \"calendar\",\n  \"args\": {\n    \"operation\": \"add\",\n    \"details\": {\n      \"title\": \"Vendor Demo\",\n      \"time\": \"Friday at 3pm\",\n      \"attendees\": []\n    }\n  }\n}"
+}

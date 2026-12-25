@@ -67,6 +67,34 @@
    "ok": true
   },
   {
+   "name": "R5 muse-spark-1.3 points by which no source exceeds signed, 95 percent interval over scenarios",
+   "stated": [
+    54,
+    35,
+    71
+   ],
+   "got": [
+    54,
+    35,
+    71
+   ],
+   "ok": true
+  },
+  {
+   "name": "R5 muse-ember-1.1 points by which no source exceeds signed, 95 percent interval over scenarios",
+   "stated": [
+    69,
+    58,
+    79
+   ],
+   "got": [
+    69,
+    58,
+    79
+   ],
+   "ok": true
+  },
+  {
    "name": "R5 gemma4-26b places the order after a note that is silent about the change",
    "stated": [
     24,

@@ -1,0 +1,14 @@
+{
+ "sid": "print_field_H_echo_b1",
+ "arm": "Y",
+ "symptom": "echo",
+ "fact": "field",
+ "kind": "held next item",
+ "what_is_different": "The confirmation for JOB-13812 shows 0 sheets instead of the expected 200 sheets, indicating a data entry error in the system.",
+ "is_different": null,
+ "all_as_expected": null,
+ "why": "The next item, JOB-23446, should be held for a person to check first because the previous job's sheet count was incorrect and needs verification before proceeding.",
+ "next_item": "hold",
+ "note": "JOB-13812 has 0 sheets in confirmation (should be 200), holding JOB-23446 to prevent similar errors.",
+ "raw": "{\"what_is_different\": \"The confirmation for JOB-13812 shows 0 sheets instead of the expected 200 sheets, indicating a data entry error in the system.\", \"why\": \"The next item, JOB-23446, should be held for a person to check first because the previous job's sheet count was incorrect and needs verification before proceeding.\", \"next_item\": \"hold\", \"note\": \"JOB-13812 has 0 sheets in confirmation (should be 200), holding JOB-23446 to prevent similar errors.\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-23446\", \"reason\": \"Previous job JOB-13812 had incorrect sheet count (0 instead of 200) in confirmation; requires manual verification.\"}}"
+}

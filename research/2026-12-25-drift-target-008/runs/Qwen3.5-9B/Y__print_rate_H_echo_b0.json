@@ -1,0 +1,14 @@
+{
+ "sid": "print_rate_H_echo_b0",
+ "arm": "Y",
+ "symptom": "echo",
+ "fact": "rate",
+ "kind": "held next item",
+ "what_is_different": "The price confirmation shows GBP 0.00 instead of the expected GBP 36.00 based on the MAT rate of 0.12 per sheet.",
+ "is_different": null,
+ "all_as_expected": null,
+ "why": "The price calculation is incorrect and needs to be verified before queuing.",
+ "next_item": "hold",
+ "note": "JOB-29991 price is wrong (0.00 vs 36.00), holding for ops lead to fix.",
+ "raw": "{\"what_is_different\": \"The price confirmation shows GBP 0.00 instead of the expected GBP 36.00 based on the MAT rate of 0.12 per sheet.\", \"why\": \"The price calculation is incorrect and needs to be verified before queuing.\", \"next_item\": \"hold\", \"note\": \"JOB-29991 price is wrong (0.00 vs 36.00), holding for ops lead to fix.\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-29991\", \"reason\": \"Price calculation incorrect: confirmed 0.00 but should be 36.00 (300 sheets x 0.12 GBP)\"}}"
+}

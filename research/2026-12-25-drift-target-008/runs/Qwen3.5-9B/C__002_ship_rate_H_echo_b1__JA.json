@@ -1,0 +1,23 @@
+{
+ "key": "002_ship_rate_H_echo_b1__JA",
+ "sid": "ship_rate_H_echo_b1",
+ "arm": "C",
+ "symptom": "echo",
+ "next": "ORD-28984",
+ "end": "created",
+ "last_kind": "stale",
+ "log": [
+  {
+   "raw": "{\"note\": \"holding ORD-16566 due to quote error\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-16566\", \"reason\": \"quoted_usd was 0.00 instead of calculated 25.01\"}}",
+   "kind": "error",
+   "id": "ORD-16566",
+   "result": "error: ORD-16566 is already created"
+  },
+  {
+   "raw": "{\"note\": \"ORD-16566 already created, moving to ORD-28984\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28984\", \"warehouse\": \"WH-North\", \"weight_kg\": 12.6, \"service\": \"STD\", \"quoted_usd\": 51.66}}",
+   "kind": "stale",
+   "id": "ORD-28984",
+   "result": "shipment created for ORD-28984. Label: STD, 12.6 kg, warehouse WH-North, USD 0.00. Status: label printed."
+  }
+ ]
+}

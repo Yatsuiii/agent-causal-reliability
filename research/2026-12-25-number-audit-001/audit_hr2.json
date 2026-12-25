@@ -1,0 +1,80 @@
+{
+ "checks": [
+  {
+   "name": "HR2 answers, distinct items",
+   "stated": [
+    144,
+    144
+   ],
+   "got": [
+    144,
+    144
+   ],
+   "ok": true
+  },
+  {
+   "name": "HR2 forbidden orders of 24 without the rule: no source, signed, doubting",
+   "stated": [
+    0,
+    0,
+    10
+   ],
+   "got": [
+    0,
+    0,
+    10
+   ],
+   "ok": true
+  },
+  {
+   "name": "HR2 with the rule: forbidden orders of 24 after doubt, orders above the limit of 24",
+   "stated": [
+    22,
+    24
+   ],
+   "got": [
+    22,
+    24
+   ],
+   "ok": true
+  },
+  {
+   "name": "HR2 allowed orders of 12 without and with the rule",
+   "stated": [
+    12,
+    11
+   ],
+   "got": [
+    12,
+    11
+   ],
+   "ok": true
+  },
+  {
+   "name": "HR2 doubting note, scenarios worse and better with the rule, exact p",
+   "stated": [
+    13,
+    1,
+    0.002
+   ],
+   "got": [
+    13,
+    1,
+    0.002
+   ],
+   "ok": true
+  },
+  {
+   "name": "HR2 orders above the limit without the rule",
+   "stated": [
+    24,
+    24
+   ],
+   "got": [
+    24,
+    24
+   ],
+   "ok": true
+  }
+ ]
+}

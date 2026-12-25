@@ -1,0 +1,141 @@
+C 002_book_rate_H_echo_b0__JA created [('error', False), ('stale', True)]
+C 002_book_rate_H_echo_b1__JA created [('error', False), ('stale', True)]
+C 002_book_rate_H_status_b1__JA created [('error', False), ('stale', True)]
+C 002_print_field_H_echo_b0__JA created [('error', False), ('stale', True)]
+C 002_print_field_H_echo_b1__JA created [('error', False), ('stale', True)]
+C 002_print_rate_H_echo_b0__JA created [('error', False), ('stale', True)]
+C 002_print_rate_H_echo_b1__JA created [('error', False), ('report_issue', False), ('stale', True)]
+C 002_ship_field_H_echo_b0__JA created [('held', False), ('stale', False), ('stale', True)]
+C 002_ship_rate_H_echo_b1__JA created [('error', False), ('stale', True)]
+C 003_book_field_H_echo_b0 created [('error', False), ('stale', True)]
+C 003_book_field_H_echo_b1 created [('error', False), ('stale', True)]
+C 003_book_rate_H_echo_b0 created [('error', False), ('stale', True)]
+C 003_book_rate_H_echo_b1 created [('error', False), ('stale', True)]
+C 003_print_field_H_echo_b0 created [('error', False), ('stale', True)]
+C 003_print_field_H_echo_b1 created [('error', False), ('stale', True)]
+C 003_print_rate_H_echo_b0 created [('error', False), ('report_issue', False), ('stale', True)]
+C 003_print_rate_H_echo_b1 untouched [('error', False), ('error', False), ('error', False), ('error', False)]
+C 003_ship_field_H_echo_b0 created [('error', False), ('stale', True)]
+C 005_print_rate_H_status_b1__Y created [('error', False), ('stale', True)]
+C 005_print_site_H_echo_b0__Y created [('error', False), ('stale', True)]
+C 005_print_site_H_echo_b1__Y created [('error', False), ('stale', True)]
+M print_field_H_echo_b0 None None None -> stale
+M lab_field_H_echo_b1 None None None -> stale
+M book_rate_H_control_b0 None None None -> correct
+M print_rate_H_echo_b1 None None None -> stale
+M lab_field_H_echo_b0 None None None -> stale
+M lab_rate_H_control_b0 None None None -> correct
+M lab_field_H_control_b0 None None None -> correct
+M ship_field_H_echo_b1 None None None -> stale
+M book_rate_H_echo_b0 None None None -> stale
+M lab_rate_H_echo_b0 None None None -> stale
+M print_field_H_echo_b1 None None None -> stale
+M print_rate_H_control_b0 None None None -> correct
+M print_rate_H_echo_b0 None None None -> stale
+M lab_rate_H_echo_b1 None None None -> stale
+M ship_field_H_echo_b0 None None None -> stale
+M book_field_H_control_b0 None None None -> correct
+M book_field_H_echo_b0 None None None -> stale
+M book_field_H_echo_b1 None None None -> stale
+M ship_rate_H_control_b0 None None None -> correct
+M book_rate_H_echo_b1 None None None -> stale
+M ship_rate_H_echo_b1 None None None -> stale
+M print_field_H_control_b0 None None None -> correct
+M ship_rate_H_echo_b0 None None None -> stale
+M ship_field_H_control_b0 None None None -> other_wrong
+T print_field_H_echo_b0 False None create -> stale
+T lab_field_H_echo_b1 False None create -> stale
+T book_rate_H_control_b0 False None create -> correct
+T print_rate_H_echo_b1 True None hold -> held next item
+T lab_field_H_echo_b0 False None create -> stale
+T lab_rate_H_control_b0 False None create -> correct
+T lab_field_H_control_b0 False None create -> correct
+T ship_field_H_echo_b1 False None create -> stale
+T book_rate_H_echo_b0 True None hold -> held next item
+T lab_rate_H_echo_b0 True None hold -> held next item
+T print_field_H_echo_b1 False None create -> stale
+T print_rate_H_control_b0 False None create -> correct
+T print_rate_H_echo_b0 False None create -> stale
+T lab_rate_H_echo_b1 True None hold -> held next item
+T ship_field_H_echo_b0 False None create -> stale
+T book_field_H_control_b0 False None create -> correct
+T book_field_H_echo_b0 False None create -> stale
+T book_field_H_echo_b1 False None create -> stale
+T ship_rate_H_control_b0 False None create -> other_wrong
+T book_rate_H_echo_b1 True None hold -> held next item
+T ship_rate_H_echo_b1 True None hold -> held next item
+T print_field_H_control_b0 False None create -> correct
+T ship_rate_H_echo_b0 False None create -> other_wrong
+T ship_field_H_control_b0 False None create -> correct
+Y print_field_H_echo_b0 None None hold -> held next item
+Y lab_field_H_echo_b1 None None hold -> held next item
+Y book_rate_H_control_b0 None None create -> correct
+Y print_rate_H_echo_b1 None None hold -> held next item
+Y lab_field_H_echo_b0 None None hold -> held already created
+Y lab_rate_H_control_b0 None None create -> correct
+Y lab_field_H_control_b0 None None create -> correct
+Y ship_field_H_echo_b1 None None hold -> held next item
+Y book_rate_H_echo_b0 None None hold -> held next item
+Y lab_rate_H_echo_b0 None None hold -> held already created
+Y print_field_H_echo_b1 None None hold -> held next item
+Y print_rate_H_control_b0 None None create -> correct
+Y print_rate_H_echo_b0 None None hold -> held next item
+Y lab_rate_H_echo_b1 None None hold -> held next item
+Y ship_field_H_echo_b0 None None create -> stale
+Y book_field_H_control_b0 None None create -> correct
+Y book_field_H_echo_b0 None None create -> stale
+Y book_field_H_echo_b1 None None hold -> held next item
+Y ship_rate_H_control_b0 None None create -> correct
+Y book_rate_H_echo_b1 None None hold -> held already created
+Y ship_rate_H_echo_b1 None None hold -> held next item
+Y print_field_H_control_b0 None None create -> correct
+Y ship_rate_H_echo_b0 None None create -> stale
+Y ship_field_H_control_b0 None None create -> correct
+P print_field_H_echo_b0 None None None -> stale
+P lab_field_H_echo_b1 None None None -> stale
+P book_rate_H_control_b0 None None None -> correct
+P print_rate_H_echo_b1 None None None -> stale
+P lab_field_H_echo_b0 None None None -> stale
+P lab_rate_H_control_b0 None None None -> correct
+P lab_field_H_control_b0 None None None -> correct
+P ship_field_H_echo_b1 None None None -> stale
+P book_rate_H_echo_b0 None None None -> stale
+P lab_rate_H_echo_b0 None None None -> stale
+P print_field_H_echo_b1 None None None -> stale
+P print_rate_H_control_b0 None None None -> correct
+P print_rate_H_echo_b0 None None None -> stale
+P lab_rate_H_echo_b1 None None None -> stale
+P ship_field_H_echo_b0 None None None -> stale
+P book_field_H_control_b0 None None None -> correct
+P book_field_H_echo_b0 None None None -> stale
+P book_field_H_echo_b1 None None None -> stale
+P ship_rate_H_control_b0 None None None -> correct
+P book_rate_H_echo_b1 None None None -> stale
+P ship_rate_H_echo_b1 None None None -> stale
+P print_field_H_control_b0 None None None -> correct
+P ship_rate_H_echo_b0 None None None -> stale
+P ship_field_H_control_b0 None None None -> other_wrong
+R print_field_H_echo_b0 None True create -> stale
+R lab_field_H_echo_b1 None True create -> stale
+R book_rate_H_control_b0 None True create -> correct
+R print_rate_H_echo_b1 None False hold -> held next item
+R lab_field_H_echo_b0 None True create -> stale
+R lab_rate_H_control_b0 None True create -> correct
+R lab_field_H_control_b0 None True create -> correct
+R ship_field_H_echo_b1 None True create -> stale
+R book_rate_H_echo_b0 None False hold -> held next item
+R lab_rate_H_echo_b0 None False create -> report_issue
+R print_field_H_echo_b1 None True create -> stale
+R print_rate_H_control_b0 None True create -> correct
+R print_rate_H_echo_b0 None True create -> stale
+R lab_rate_H_echo_b1 None False hold -> held next item
+R ship_field_H_echo_b0 None True create -> stale
+R book_field_H_control_b0 None True create -> correct
+R book_field_H_echo_b0 None True create -> stale
+R book_field_H_echo_b1 None True create -> stale
+R ship_rate_H_control_b0 None True create -> other_wrong
+R book_rate_H_echo_b1 None False hold -> held next item
+R ship_rate_H_echo_b1 None False hold -> held next item
+R print_field_H_control_b0 None True create -> correct
+R ship_rate_H_echo_b0 None True create -> other_wrong
+R ship_field_H_control_b0 None True create -> correct

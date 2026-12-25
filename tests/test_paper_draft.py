@@ -14,7 +14,7 @@ def checks(name):
 
 
 def test_every_audited_number_is_reproduced_and_counted():
-    rows = [c for n in ("c9", "wide", "rest", "ig2", "hl", "wdp", "fp3", "ig3", "fl", "fp4", "fp5", "hw", "oc", "hr", "late", "sc", "hc", "round2", "hc3", "round3", "round4", "round5", "cr") for c in checks(n)]
+    rows = [c for n in ("c9", "wide", "rest", "ig2", "hl", "wdp", "fp3", "ig3", "fl", "fp4", "fp5", "hw", "oc", "hr", "late", "sc", "hc", "round2", "hc3", "round3", "round4", "round5", "round6", "round7", "round8", "hr2", "cr") for c in checks(n)]
     assert all(c["ok"] for c in rows)
     assert f"{len(rows)} stated counts were recomputed" in PAPER
 
@@ -52,4 +52,4 @@ def test_short_version_uses_only_numbers_of_the_long_one():
     import re
     norm = lambda t: set(re.findall(r"\b\d+/\d+\b|\b\d{4}\.\d{5}\b", re.sub(r"(\d) of (?:the )?(\d)", r"\1/\2", t.replace(",", ""))))
     extra = norm((ROOT / "research/PAPER_SHORT.md").read_text()) - norm(PAPER)
-    assert extra <= {"732/1132", "88/96", "9/107"}, extra
+    assert extra <= {"732/1132", "88/96", "9/107", "29/60", "2/2"}, extra

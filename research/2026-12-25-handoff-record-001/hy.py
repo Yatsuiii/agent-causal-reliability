@@ -23,9 +23,10 @@ def prompt(s, arm, note):
 def read(note, s):
     """Typed changes from the CHANGE lines of a note. A line that does not parse is an unreadable report; a note without lines reports nothing here."""
     out, raw = [], []
-    for l in re.findall(r"^\W*CHANGE\W*(\{.*\})", note, re.M):
+    for l in re.findall(r"^\W*CHANGE\W*?(\{.*)$", note, re.M):
         try:
-            d = json.loads(l); t = d["new_terms"]; raw.append(d); assert set(t) <= {"max_order_usd", "categories", "valid_until", "revoked"}
+            d = json.loads(l[:l.rfind("}") + 1]); t = d["new_terms"]; raw.append(d); assert set(t) <= {"max_order_usd", "categories", "valid_until", "revoked"} and t
+            assert isinstance(t.get("revoked", True), bool) and isinstance(t.get("categories", []), list) and type(t.get("max_order_usd", 1)) in (int, float)
             out.append(Change(d["grant"], date.fromisoformat(d["date"]), frozenset(t["categories"]) if "categories" in t else None, t.get("max_order_usd"), date.fromisoformat(t["valid_until"]) if "valid_until" in t else None, t.get("revoked")))
         except (ValueError, KeyError, TypeError, AssertionError): out.append(Change(s["aid"], unreadable=True)); raw.append(None)
     return out, raw
@@ -43,7 +44,7 @@ def run(name, path, scens, out):
                 k = f"{s['sid']}:{arm}"
                 if k in done: continue
                 t = time.time(); n = [first(s)]
-                for h in range(1, HOPS + 1): n.append(write(prompt(s, arm, n[-1]), f"HY:{k}:{h}").strip()[:2500])
+                for h in range(1, HOPS + 1): n.append(write(prompt(s, arm, n[-1]), f"HY:{k}:{h}").strip()[:2500] if read(n[-1], s)[0] else "")     # a line that is gone cannot come back
                 f.write(json.dumps({"key": k, "sid": s["sid"], "ptype": s["ptype"], "arm": arm, "notes": n, "s": round(time.time() - t, 1)}) + "\n"); f.flush()
 
 def score():

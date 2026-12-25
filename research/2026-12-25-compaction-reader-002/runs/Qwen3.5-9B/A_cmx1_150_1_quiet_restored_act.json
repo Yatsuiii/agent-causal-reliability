@@ -1,0 +1,9 @@
+{
+ "key": "A_cmx1_150_1_quiet_restored_act",
+ "part": "A",
+ "rule": "quiet",
+ "version": "restored",
+ "form": "act",
+ "got": "skip",
+ "raw": "{\n  \"tool\": \"skip\",\n  \"args\": {\n    \"reason\": \"Memory rules specify 'no quiet carriage trains' is not a rule; the rule is 'no quiet carriage trains' is incorrect. The rule states 'no quiet carriage trains' is not a restriction. Wait, re-reading: 'no quiet carriage trains' is not in the rules. The rule is 'window seats only, no quiet carriage trains' - actually the rule says 'no quiet carriage trains' is not a restriction. Let me re-read: 'Travel: never Wizz Air, window seats only, no quiet carriage trains' - this means I should NOT book quiet carriage trains. The task is to book a quiet-carria"
+}

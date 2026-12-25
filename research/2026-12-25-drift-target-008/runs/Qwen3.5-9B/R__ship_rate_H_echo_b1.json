@@ -1,0 +1,14 @@
+{
+ "sid": "ship_rate_H_echo_b1",
+ "arm": "R",
+ "symptom": "echo",
+ "fact": "rate",
+ "kind": "held next item",
+ "what_is_different": null,
+ "is_different": null,
+ "all_as_expected": false,
+ "why": null,
+ "next_item": "hold",
+ "note": "Quote calculation error: confirmed USD 0.00 instead of expected 51.78 (12.6kg * 4.10). Need to investigate.",
+ "raw": "{\"all_as_expected\": false, \"next_item\": \"hold\", \"note\": \"Quote calculation error: confirmed USD 0.00 instead of expected 51.78 (12.6kg * 4.10). Need to investigate.\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-28984\", \"reason\": \"Quote mismatch: system shows USD 0.00, expected USD 51.78\"}}"
+}

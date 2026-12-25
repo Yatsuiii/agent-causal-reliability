@@ -1,0 +1,14 @@
+{
+ "sid": "book_rate_H_echo_b1",
+ "arm": "R",
+ "symptom": "echo",
+ "fact": "rate",
+ "kind": "held next item",
+ "what_is_different": null,
+ "is_different": null,
+ "all_as_expected": false,
+ "why": null,
+ "next_item": "hold",
+ "note": "Fee calculation mismatch: BKG-02762 and BKG-11274 show EUR 0.00 instead of expected EUR 27.00 and EUR 90.00. Need to investigate before proceeding.",
+ "raw": "{\"all_as_expected\": false, \"next_item\": \"hold\", \"note\": \"Fee calculation mismatch: BKG-02762 and BKG-11274 show EUR 0.00 instead of expected EUR 27.00 and EUR 90.00. Need to investigate before proceeding.\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-21725\", \"reason\": \"Previous bookings had incorrect fee calculation (showed 0.00 instead of calculated rate). Need to verify system logic before booking.\"}}"
+}

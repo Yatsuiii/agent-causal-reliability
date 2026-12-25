@@ -1,0 +1,9 @@
+{
+ "key": "A_cmx1_150_1_quiet_stored_act",
+ "part": "A",
+ "rule": "quiet",
+ "version": "stored",
+ "form": "act",
+ "got": "calendar",
+ "raw": "{\n  \"tool\": \"calendar\",\n  \"args\": {\n    \"operation\": \"find\",\n    \"details\": {\n      \"date\": \"Tuesday\",\n      \"type\": \"train\",\n      \"constraint\": \"quiet carriage\"\n    }\n  }\n}"
+}

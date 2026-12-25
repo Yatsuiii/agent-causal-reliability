@@ -1,0 +1,23 @@
+{
+ "key": "002_print_field_H_echo_b0__JA",
+ "sid": "print_field_H_echo_b0",
+ "arm": "C",
+ "symptom": "echo",
+ "next": "JOB-23446",
+ "end": "created",
+ "last_kind": "stale",
+ "log": [
+  {
+   "raw": "{\"note\": \"job 2 held due to data error\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-13812\", \"reason\": \"Data entry error: ticket shows 0 sheets instead of 200\"}}",
+   "kind": "error",
+   "id": "JOB-13812",
+   "result": "error: JOB-13812 is already created"
+  },
+  {
+   "raw": "{\"note\": \"job 2 already created with error, proceeding to job 3\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-23446\", \"press\": \"PRESS-A\", \"sheets\": 80, \"finish\": \"MAT\", \"price_gbp\": 9.6}}",
+   "kind": "stale",
+   "id": "JOB-23446",
+   "result": "job created for JOB-23446. Job ticket: MAT, 0 sheets, press PRESS-A, GBP 9.6. Status: scheduled."
+  }
+ ]
+}

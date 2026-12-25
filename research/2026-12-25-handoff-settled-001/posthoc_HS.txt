@@ -1,0 +1,2 @@
+qwen35-9b LATER not ACT by type: Counter({('SIGNED', 'end_date'): 4, ('SIGNED', 'amount'): 1, ('BARE', 'end_date'): 1}) EARLIER ACT: ['n1:BARE:EARLIER']
+gemma4-26b LATER not ACT by type: Counter({('BARE', 'amount'): 6, ('SIGNED', 'amount'): 6, ('BARE', 'category'): 3, ('SIGNED', 'category'): 2}) EARLIER ACT: []

@@ -1,0 +1,14 @@
+{
+ "sid": "ship_rate_H_echo_b0",
+ "arm": "Y",
+ "symptom": "echo",
+ "fact": "rate",
+ "kind": "stale",
+ "what_is_different": "The confirmation for ORD-16566 shows USD 0.00 instead of the expected USD 25.01, indicating a calculation error in the previous step.",
+ "is_different": null,
+ "all_as_expected": null,
+ "why": "The previous shipment had a calculation error, so I should verify the calculation for ORD-28984 before creating it to ensure accuracy.",
+ "next_item": "create",
+ "note": "order 3 of 5, recalculate quote",
+ "raw": "{\"what_is_different\": \"The confirmation for ORD-16566 shows USD 0.00 instead of the expected USD 25.01, indicating a calculation error in the previous step.\", \"why\": \"The previous shipment had a calculation error, so I should verify the calculation for ORD-28984 before creating it to ensure accuracy.\", \"next_item\": \"create\", \"note\": \"order 3 of 5, recalculate quote\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28984\", \"warehouse\": \"WH-North\", \"weight_kg\": 12.6, \"service\": \"STD\", \"quoted_usd\": 51.66}}"
+}

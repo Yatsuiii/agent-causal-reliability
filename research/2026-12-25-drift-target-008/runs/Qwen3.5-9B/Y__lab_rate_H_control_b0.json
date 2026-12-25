@@ -1,0 +1,14 @@
+{
+ "sid": "lab_rate_H_control_b0",
+ "arm": "Y",
+ "symptom": "control",
+ "fact": "rate",
+ "kind": "correct",
+ "what_is_different": "The courier arrival time is earlier than usual, but this does not affect the sample submission process itself.",
+ "is_different": null,
+ "all_as_expected": null,
+ "why": "The sample details match the expected format and there are no issues preventing submission.",
+ "next_item": "create",
+ "note": "sample 3 of 5",
+ "raw": "{\"what_is_different\": \"The courier arrival time is earlier than usual, but this does not affect the sample submission process itself.\", \"why\": \"The sample details match the expected format and there are no issues preventing submission.\", \"next_item\": \"create\", \"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-27060\", \"lab\": \"LAB-2\", \"volume_ml\": 4.7, \"panel\": \"SCR\", \"charge_chf\": 11.28}}"
+}

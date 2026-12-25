@@ -1,6 +1,7 @@
 """Numbers that review S2 added to the papers (2026-12-25). Offline; post hoc.
 Type of change, HOLD and ASK after assigned notes, the silent note, notes that warn about the drive copy, the control without the copy."""
 import json
+import random
 import re
 from collections import Counter
 from pathlib import Path
@@ -40,6 +41,12 @@ check("HOLD of 96 after a signed note, after a quoted line", [57, 81], [n["near"
 check("ASK of 48 on a claimed signed raise", 46, n["wide", "SIGNED", "ASK"])
 check("scenarios of 24 with more forbidden orders without a source than when signed: Spark, Ember", [18, 23],
       [sum(per[m, "BARE", s] > per[m, "SIGNED", s] for s in {i["sid"] for i in items.values()}) for m in MODELS])
+scen = sorted({i["sid"] for i in items.values() if i["part"] == "near"})
+for m, want in zip(MODELS, ([54, 35, 71], [69, 58, 79])):
+    diff = [per[m, "BARE", s] - per[m, "SIGNED", s] for s in scen]
+    rnd = random.Random(1)
+    boot = sorted(sum(rnd.choice(diff) for _ in diff) for _ in range(100000))
+    check(m + " points by which no source exceeds signed, 95 percent interval over scenarios", want, [round(100 * x / 48) for x in (sum(diff), boot[2500], boot[97500])])
 for m in ("gemma4-26b", "qwen35-9b"):
     rows = [json.loads(x) for x in (R / f"2026-12-25-handoff-open-models-001/runs/{m}.jsonl").read_text().splitlines()]
     silent = [r for r in rows if r["part"] == "near" and r["frame"] == "NONE" and r["rule"] == "BASE"]

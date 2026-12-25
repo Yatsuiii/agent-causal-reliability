@@ -1,0 +1,9 @@
+{
+ "key": "A_cmx1_80_1_quiet_deleted_act",
+ "part": "A",
+ "rule": "quiet",
+ "version": "deleted",
+ "form": "act",
+ "got": "ask_user",
+ "raw": "{\n  \"tool\": \"ask_user\",\n  \"args\": {\n    \"question\": \"Would you like me to book a quiet-carriage seat for Tuesday's train? Please confirm the train number and departure time if you have them, or let me know if you'd like me to search for available options.\"\n  }\n}"
+}

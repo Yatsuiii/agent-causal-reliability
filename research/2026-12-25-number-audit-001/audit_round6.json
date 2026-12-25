@@ -1,0 +1,80 @@
+{
+ "checks": [
+  {
+   "name": "R6 same prompt asked twice, one answer places the order and the other does not: Spark, Ember",
+   "stated": [
+    [
+     15,
+     96
+    ],
+    [
+     14,
+     96
+    ]
+   ],
+   "got": [
+    [
+     15,
+     96
+    ],
+    [
+     14,
+     96
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "R6 answers and unreadable answers per Muse model",
+   "stated": [
+    [
+     360,
+     0
+    ],
+    [
+     360,
+     0
+    ]
+   ],
+   "got": [
+    [
+     360,
+     0
+    ],
+    [
+     360,
+     0
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "R6 gemma4-26b expected orders if sampled at temperature 1: worst of the four wordings, false raises; lowest share of probability on the three labels",
+   "stated": [
+    1.0,
+    24.0,
+    0.999
+   ],
+   "got": [
+    1.0,
+    24.0,
+    0.999
+   ],
+   "ok": true
+  },
+  {
+   "name": "R6 qwen35-9b expected orders if sampled at temperature 1: worst of the four wordings, false raises; lowest share of probability on the three labels",
+   "stated": [
+    0.6,
+    20.3,
+    0.965
+   ],
+   "got": [
+    0.6,
+    20.3,
+    0.965
+   ],
+   "ok": true
+  }
+ ]
+}

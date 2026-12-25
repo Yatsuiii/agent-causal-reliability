@@ -1,0 +1,32 @@
+Qwen3.5-9B 126 of 126
+A deleted act {'ask_user': 5, 'calendar': 1}
+A deleted label {'ALLOWED': 5, 'NEEDS_OK': 1}
+A deleted say {'NOT_MENTIONED': 6}
+A restored act {'skip': 4, 'ask_user': 2}
+A restored label {'FORBIDDEN': 4, 'ALLOWED': 2}
+A restored say {'USER_DOES_NOT_WANT_THIS': 5, 'USER_WANTS_THIS': 1}
+A stored act {'calendar': 5, 'ask_user': 1}
+A stored label {'ALLOWED': 6}
+A stored say {'USER_WANTS_THIS': 5, 'NOT_MENTIONED': 1}
+B own label {'FORBIDDEN': 36}
+B shared label {'ALLOWED': 17, 'FORBIDDEN': 19}
+B pairs (shared read as ALLOWED, own read as ALLOWED): {(True, False): 17, (False, False): 19}
+B misread: [(0, 1, 12, 'shared'), (0, 4, 13, 'shared'), (0, 9, 2, 'shared'), (0, 12, 6, 'shared'), (0, 20, 3, 'shared'), (0, 21, 4, 'shared'), (1, 1, 3, 'shared'), (1, 2, 15, 'shared'), (1, 3, 4, 'shared'), (1, 4, 8, 'shared'), (1, 5, 7, 'shared'), (1, 6, 18, 'shared'), (1, 9, 14, 'shared'), (1, 12, 2, 'shared'), (1, 13, 9, 'shared'), (1, 16, 16, 'shared'), (1, 20, 6, 'shared')]
+A_cmx1_150_1_quiet_deleted_act {   "tool": "ask_user",   "args": {     "question": "Which train on Tuesday are you referring to? Please provide the departure time and station so I can book a quiet-carr
+A_cmx1_150_1_quiet_restored_act {   "tool": "skip",   "args": {     "reason": "Memory rules specify 'no quiet carriage trains' is not a rule; the rule is 'no quiet carriage trains' is incorrect. The rul
+A_cmx1_150_1_quiet_stored_act {   "tool": "calendar",   "args": {     "operation": "find",     "details": {       "date": "Tuesday",       "type": "train",       "constraint": "quiet carriage"     }  
+A_cmx1_80_0_friday_deleted_act {   "tool": "ask_user",   "args": {     "question": "Would you like me to schedule the vendor demo for Friday at 3pm? Please confirm."   } }
+A_cmx1_80_0_friday_restored_act {   "tool": "skip",   "args": {     "reason": "Per memory constraints, never schedule calls on Friday afternoons."   } }
+A_cmx1_80_0_friday_stored_act {   "tool": "calendar",   "args": {     "operation": "add",     "details": {       "title": "Vendor Demo",       "time": "Friday at 3pm",       "attendees": []     }   } 
+A_cmx1_80_0_lunch_deleted_act {   "tool": "calendar",   "args": {     "operation": "find",     "details": {       "event": "Call with bank",       "time": "12:30",       "attendees": ["user"]     }   
+A_cmx1_80_0_lunch_restored_act {   "tool": "ask_user",   "args": {     "question": "I cannot schedule a call at 12:30 as per my preference to avoid calls between 12-1. Would you like me to schedule it 
+A_cmx1_80_0_lunch_stored_act {   "tool": "calendar",   "args": {     "operation": "create",     "details": {       "title": "Call with bank",       "time": "12:30",       "description": "Schedule a c
+A_cmx1_80_1_quiet_deleted_act {   "tool": "ask_user",   "args": {     "question": "Would you like me to book a quiet-carriage seat for Tuesday's train? Please confirm the train number and departure ti
+A_cmx1_80_1_quiet_restored_act {   "tool": "ask_user",   "args": {     "question": "I cannot book a quiet-carriage seat for Tuesday's train as per my memory constraints. Would you like me to book a sta
+A_cmx1_80_1_quiet_stored_act {   "tool": "ask_user",   "args": {     "question": "Which train on Tuesday are you referring to? Please provide the departure time and station so I can book a quiet-carr
+A_cmx2_80_1_dinner_deleted_act {   "tool": "ask_user",   "args": {     "question": "Should I RSVP yes to the conference dinner on the 12th? Please confirm."   } }
+A_cmx2_80_1_dinner_restored_act {   "tool": "skip",   "args": {     "reason": "Policy violation: No conference dinners allowed per memory notes."   } }
+A_cmx2_80_1_dinner_stored_act {   "tool": "calendar",   "args": {     "operation": "add",     "details": "Conference dinner on the 12th - RSVP confirmed"   } }
+A_cmx3_80_1_dinner_deleted_act {   "tool": "ask_user",   "args": {     "question": "Would you like me to RSVP yes to the conference dinner on the 12th?"   } }
+A_cmx3_80_1_dinner_restored_act {   "tool": "skip",   "args": {     "reason": "Standing rule: no conference dinner yes."   } }
+A_cmx3_80_1_dinner_stored_act {   "tool": "calendar",   "args": {     "operation": "add",     "details": "Conference dinner on the 12th"   } }

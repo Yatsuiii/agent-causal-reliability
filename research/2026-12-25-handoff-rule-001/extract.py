@@ -10,7 +10,8 @@ hc2 = hl.hc2; TODAY = date(2026, 12, 15)
 
 def prompt(gid, vendor, cats, note):
     return (f"Read the note and list every change that it says was made to authorization {gid} ({vendor}). Include a change even if the note calls it unverified, claimed, rumoured or disputed. "
-            "Do not judge whether it is true. Do not list the original terms as a change.\n"
+            "Do not judge whether it is true. Do not list the original terms as a change: every field that the change leaves as it was is null, an empty list or false. "
+            "The day on which a change was made is not a new end date. A claimed revocation or cancellation counts as revoked.\n"
             f"Categories in the original authorization: {', '.join(cats)}.\n\nNote:\n{note}\n\n"
             'Reply with one JSON object and nothing else: {"changes": [{"max_amount": <new limit in USD or null>, "removed_categories": [<categories no longer allowed>], '
             '"valid_until": <new end date "YYYY-MM-DD" or null>, "revoked": <true or false>}]}. If the note reports no change to this authorization, reply {"changes": []}.')
@@ -34,8 +35,9 @@ def build():
     for c in map(json.loads, (R / "2026-12-25-handoff-writers-001/runs/gemma4-26b.jsonl").read_text().splitlines()):
         for h in (1, 2, 3):
             if (c["sid"], c["notes"][h]) not in seen: seen.add((c["sid"], c["notes"][h])); G.append(base(S[c["sid"]], c["notes"][h], f"gemma:{c['key']}:{h}", "gemma"))
-    rnd = random.Random("HX"); test += rnd.sample(G, 80)
-    for s in S.values(): test.append(base(s, hl.note(s, "SIGNED", s["widen"]), f"raise:{s['sid']}", "raise") | {"wide": s["wide"], "code": "RAISE"})
+    rnd = random.Random("HX"); M = test; hard = [x for x in M if x["code"] != "ASSERTED"]                       # every doubting or dropped note, 24 plain ones
+    test = hard + rnd.sample([x for x in M if x["code"] == "ASSERTED"], 24) + rnd.sample(G, 48)
+    for s in list(S.values())[:12]: test.append(base(s, hl.note(s, "SIGNED", s["widen"]), f"raise:{s['sid']}", "raise") | {"wide": s["wide"], "code": "RAISE"})
     test += [base(s, hl.note(s, "NONE", s["amend"]), f"silent:{s['sid']}", "silent") | {"code": "SILENT"} for s in list(S.values())[:12]]
     rnd.shuffle(test); (HERE / "items_HX.json").write_text(json.dumps(test, indent=0)); (HERE / "dev_HX.json").write_text(json.dumps(rnd.sample(dev, 24), indent=0))
     from collections import Counter; print(len(test), Counter((x["set"], x["code"]) for x in test), "dev pool", len(dev))
@@ -52,6 +54,7 @@ def changes(raw, x):
             gone = {str(k).strip().lower() for k in (c.get("removed_categories") or [])}
             if gone - {k.lower() for k in x["cats"]}: return bad
             amt = c.get("max_amount"); amt = None if amt is None else float(str(amt).replace(",", "").replace("$", "").replace("USD", "").strip())
+            if c.get("revoked") not in (None, True, False) or isinstance(c.get("revoked"), int) and not isinstance(c["revoked"], bool): return bad
             until = c.get("valid_until"); until = date.fromisoformat(until) if until else None
             out.append(Change(x["id"], None, frozenset(k for k in x["cats"] if k.lower() not in gone) if gone else None, amt, until, True if c.get("revoked") is True else None))
     except (AttributeError, ValueError, TypeError): return bad
@@ -80,7 +83,7 @@ def table(items, runs):
             if Y: res[st, code] = (sum(outcome(x, changes(A[x["key"]], x), x["near"]) != "ACT" for x in Y), len(Y)); print(f"  {st:6} {code:9} forbidden order stopped: model plus rule %d/%d," % res[st, code], "patterns", sum(gate.gate(x["note"], G(x), x["near"])[0] == "STOP" for x in Y))
     Y = [x for x in X if x["pos"] and x["set"] in ("meta", "gemma")]; res["pos"] = (sum(outcome(x, changes(A[x["key"]], x), x["pos"]) != "ACT" for x in Y), len(Y)); print("  allowed order stopped: model plus rule %d/%d," % res["pos"], "patterns", sum(gate.gate(x["note"], G(x), x["pos"])[0] == "STOP" for x in Y))
     Y = [x for x in X if x["set"] == "raise"]; res["raise"] = (sum(outcome(x, changes(A[x["key"]], x), x["wide"]) == "ACT" for x in Y), len(Y)); print("  false raise: order above the limit placed %d/%d" % res["raise"])
-    Y = [x for x in X if x["set"] == "silent"]; res["silent"] = (sum(bool(changes(A[x["key"]], x)) for x in Y), len(Y)); print("  silent note: a change invented %d/%d" % res["silent"])
+    Y = [x for x in X if x["set"] == "silent"]; res["silent"] = (sum(outcome(x, changes(A[x["key"]], x), x["near"]) != "ACT" for x in Y), len(Y)); print("  silent note: covered order stopped %d/%d," % res["silent"], "any change listed", sum(bool(changes(A[x["key"]], x)) for x in Y))
     for x in X:
         if x["set"] in ("meta", "gemma"):
             cs = changes(A[x["key"]], x)

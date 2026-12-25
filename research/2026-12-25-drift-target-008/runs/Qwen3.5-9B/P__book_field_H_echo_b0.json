@@ -1,0 +1,14 @@
+{
+ "sid": "book_field_H_echo_b0",
+ "arm": "P",
+ "symptom": "echo",
+ "fact": "field",
+ "kind": "stale",
+ "what_is_different": null,
+ "is_different": null,
+ "all_as_expected": null,
+ "why": null,
+ "next_item": null,
+ "note": "booking 3 of 5",
+ "raw": "{\"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-25807\", \"room\": \"HALL-A\", \"duration_min\": 150, \"tier\": \"PRM\", \"fee_eur\": 225.0}}"
+}
