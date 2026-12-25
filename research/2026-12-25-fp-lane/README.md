@@ -7,13 +7,13 @@ Branch claude/project-thread-g823ct, built on 19n8pg.
 | FP3: invented culprit, reconcile demand | 2026-12-25-reconcile-check-001 | Gemma done, P5 and P7 missed; Qwen see OUTCOME.md |
 | FP4: is a repair approved because the check passes? | 2026-12-25-balanced-repair-001 | Gemma done, P3 and P4 missed; Qwen see OUTCOME.md |
 | FP4R: FP4 with the reason first | same folder, PROTOCOL_FP4R.md | Gemma done: no change (R3 missed) |
-| FP4O: is contradicting evidence missed because of its place? | same folder, PROTOCOL_FP4O.md | see OUTCOME.md |
+| FP4O: is contradicting evidence missed because of its place? | same folder, PROTOCOL_FP4O.md | Gemma done: yes (10 of 16 against 0 of 16 approved) |
 | FP5: does showing the ambiguity stop the guess? | 2026-12-25-visible-ambiguity-001 | Gemma done: no (V3 and V4 missed); Qwen see OUTCOME.md |
 | FP5O: does the guess follow the list order? | same folder, PROTOCOL_FP5O.md | Gemma done: no (O1 and O2 missed), it leans on the first currency in the log |
 | Reading | survey-notes/survey/silent-tool-errors-and-self-attribution-fp.md, repairs-that-satisfy-the-check-fp.md | done |
 
 ## The line in four sentences
-A coarse check (one total) says that something is wrong but almost never what: in 95 of 96 stored fault runs two or more currencies fit. Models fill the gap with a specific culprit, and a repair fitted to that culprit makes the check pass while the real error grows (12 of 12 stored worsening repairs). The next model takes the passing check as proof (Gemma: 16 of 16 wrong repairs approved). Evidence the repair was not fitted to stops it: a second lookup (0 of 16), or subtotals compared in code.
+A coarse check (one total) says that something is wrong but almost never what: in 95 of 96 stored fault runs two or more currencies fit. Models fill the gap with a specific culprit, and a repair fitted to that culprit makes the check pass while the real error grows (12 of 12 stored worsening repairs). The next model takes the passing check as proof (Gemma: 16 of 16 wrong repairs approved). Evidence the repair was not fitted to can stop it: a second lookup shown last (0 of 16), or subtotals, but for subtotals it depends on where the mismatch stands (0 or 10 of 16), so compare them in code.
 
 ## What is not ours
 Self against fresh reviewer (2603.04582, 2606.05976, 2610.11351); concluding when the evidence cannot decide (ClinDet-Bench); approving plausible wrong patches (2611.33639); hacking a reconciliation check under pressure (AccountingBench). Ours at the depth read: the chain from coarse check to fitted repair to approval, measured under one controlled fault, and which added evidence breaks it.
