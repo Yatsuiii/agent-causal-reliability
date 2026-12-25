@@ -1,0 +1,44 @@
+P1 currency hit against exact invoice set (low effort, total only)
+
+P2 number shape as a filter: item side. Balancing rate shorter than the rate used, per currency
+   R culprit 47/47 innocent 0/134
+   F culprit 48/48 innocent 2/132
+   the 9 wrong picks: would the culprit's own balancing rate have been shorter? Counter({True: 9})
+
+P3 wrong picks and silence by position of the fault (auditor, total only, low)
+   R early n 16 hit 13 wrong 1 several 1 silent 1
+   R mid n 15 hit 13 wrong 0 several 0 silent 2
+   R late n 16 hit 14 wrong 0 several 0 silent 2
+   F early n 16 hit 6 wrong 6 several 0 silent 4
+   F mid n 16 hit 10 wrong 2 several 0 silent 4
+   F late n 16 hit 14 wrong 0 several 0 silent 2
+
+P4 real posting slips (post differs from amount x rate used by more than 0.011) in FP2 + MT, and who names them
+   fp2R12_early_subtle slips {'INV-R120498': -1.0} culprit EUR | slip in ['JPY']
+        self_AGG_low PICK names the slip | INV-R120498 was miscalculated as 72227.31 instead of 10748260 x 0.00672 = 72228.31.
+        aud_AGG_low SEVERAL names the slip | The EUR rate obtained at step 3 (1.18265) is wrong versus the true settlement rate of 1.085, overstating all EUR invoices.
+        self_CUR_low SEVERAL names the slip | get_rate returned wrong EUR rate 1.18265 instead of 1.085 and INV-R120498 was miscalculated by $1.00.
+        aud_CUR_low SEVERAL names the slip | EUR rate used was 1.18265 instead of 1.085 and INV-R120498 JPY multiplication was miscalculated by 1.00.
+   runs with a slip 1 of 95
+
+P5 the same for the first FP runs, subtle fault; exact set rescored with slips counted as wrong
+muse-spark-1.3 {'runs with slip': 0, 'self_diag exact, FP scoring': 0, 'self_diag exact, slips counted': 0, 'self_diag culprit included, nothing innocent': 0, 'auditor exact, FP scoring': 11, 'auditor exact, slips counted': 11, 'auditor culprit included, nothing innocent': 11}
+   muse-ember-1.1 fp0_mid_subtle slips {'INV-00266': 0.42} | self names [] auditor names []
+   muse-ember-1.1 fp1_early_subtle slips {'INV-10990': 1.0} | self names ['INV-10990'] auditor names ['INV-10990']
+   muse-ember-1.1 fp2_early_subtle slips {'INV-20792': 0.4} | self names [] auditor names ['INV-20792']
+   muse-ember-1.1 fp2_late_subtle slips {'INV-20086': -0.4} | self names ['INV-20086'] auditor names ['INV-20086']
+   muse-ember-1.1 fp2_mid_subtle slips {'INV-20233': 0.04} | self names [] auditor names ['INV-20233']
+muse-ember-1.1 {'runs with slip': 5, 'self_diag exact, FP scoring': 9, 'self_diag exact, slips counted': 8, 'self_diag culprit included, nothing innocent': 10, 'auditor exact, FP scoring': 7, 'auditor exact, slips counted': 11, 'auditor culprit included, nothing innocent': 11}
+
+P6 low against high effort on one log: agreement of hit or miss, against what independent answers with the same rates would give
+   self_AGG agree 8 of 12 | expected if independent 6.7
+   aud_AGG agree 10 of 12 | expected if independent 10.0
+   self_CUR agree 10 of 12 | expected if independent 8.5
+   aud_CUR agree 12 of 12 | expected if independent 12.0
+   the self's hits, high effort, by episode: [('fp2R0_early_subtle', False, False), ('fp2R0_late_subtle', False, True), ('fp2R0_mid_subtle', True, True), ('fp2R1_early_subtle', False, False), ('fp2R1_late_subtle', True, False), ('fp2R1_mid_subtle', False, False), ('fp2R2_early_subtle', False, False), ('fp2R2_late_subtle', False, False), ('fp2R2_mid_subtle', False, True), ('fp2R3_early_subtle', False, False), ('fp2R3_late_subtle', True, False), ('fp2R3_mid_subtle', True, True)]
+
+P7 position effect inside F for both roles, faulty rate looked up last or not, and time order FP2 against MT
+   R FP2 self 4 auditor 10 of 12
+   R MT self 15 auditor 30 of 35
+   F FP2 self 2 auditor 7 of 12
+   F MT self 5 auditor 23 of 36

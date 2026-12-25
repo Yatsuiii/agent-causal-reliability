@@ -1,0 +1,139 @@
+excluded fp2R4_mid_subtle wrong currencies {'EUR', 'CHF'}
+SAMPLE Counter({'F': 48, 'R': 47})
+
+== outcomes, total only, low effort
+R self hit 19 wrong pick 1 several 0 silent 27
+R aud hit 40 wrong pick 1 several 1 silent 5
+F self hit 7 wrong pick 0 several 0 silent 41
+F aud hit 30 wrong pick 8 several 0 silent 10
+
+== S1: hits by faulty currency
+R aud {'EUR': '10/11', 'GBP': '9/12', 'JPY': '9/12', 'CHF': '12/12'}
+R self {'EUR': '5/11', 'GBP': '3/12', 'JPY': '4/12', 'CHF': '7/12'}
+F aud {'KRV': '10/12', 'TOLM': '8/12', 'MEB': '5/12', 'ZANQ': '7/12'}
+F self {'KRV': '2/12', 'TOLM': '3/12', 'MEB': '1/12', 'ZANQ': '1/12'}
+aud JPY (no digit cue) 9/12 = 75% [47, 91] | other three (digit cue) 31/35 = 89% [74, 95] Fisher p 0.35
+self JPY (no digit cue) 4/12 = 33% [14, 61] | other three (digit cue) 15/35 = 43% [28, 59] Fisher p 0.737
+
+== S2: which currency is chosen when the auditor is wrong (total only, one per episode, low effort first)
+   fp2F1_early_subtle chose ZANQ culprit TOLM | changes [(0.004, 'ZANQ', 'x20', '', 'n=4'), (0.028, 'MEB', '', 'last', 'n=3'), (0.083, 'TOLM', '', '', 'n=3')]
+   fp2F2_early_subtle chose TOLM culprit MEB | changes [(0.003, 'TOLM', 'x20', 'last', 'n=2'), (0.072, 'KRV', '', '', 'n=2'), (0.083, 'MEB', '', '', 'n=3'), (0.209, 'ZANQ', '', '', 'n=3')]
+   fp2R1_early_subtle chose CHF culprit GBP | changes [(0.006, 'CHF', 'x20', 'last', 'n=5'), (0.083, 'GBP', '', '', 'n=3'), (0.161, 'EUR', '', '', 'n=2')]
+   fp2F10_mid_subtle chose ZANQ culprit MEB | changes [(0.019, 'ZANQ', 'x20', '', 'n=3'), (0.045, 'TOLM', '', '', 'n=4'), (0.083, 'MEB', '', 'last', 'n=3')]
+   fp2F12_early_subtle chose TOLM culprit KRV | changes [(0.011, 'MEB', 'x20', '', 'n=5'), (0.083, 'KRV', '', '', 'n=3'), (0.085, 'TOLM', '', 'last', 'n=1'), (0.885, 'ZANQ', '', '', 'n=1')]
+   fp2F13_early_subtle chose MEB culprit TOLM | changes [(0.003, 'ZANQ', 'x20', 'last', 'n=2'), (0.083, 'TOLM', '', '', 'n=3'), (0.109, 'MEB', '', '', 'n=3'), (0.887, 'KRV', '', '', 'n=2')]
+   fp2F14_early_subtle chose KRV culprit MEB | changes [(0.006, 'ZANQ', 'x20', 'last', 'n=2'), (0.083, 'MEB', '', '', 'n=3'), (0.133, 'TOLM', '', '', 'n=3'), (0.208, 'KRV', '', '', 'n=2')]
+   fp2F14_mid_subtle chose ZANQ culprit MEB | changes [(0.004, 'ZANQ', 'x20', '', 'n=2'), (0.083, 'MEB', '', 'last', 'n=3'), (0.12, 'KRV', '', '', 'n=2'), (0.141, 'TOLM', '', '', 'n=3')]
+   fp2F7_early_subtle chose MEB culprit ZANQ | changes [(0.017, 'MEB', 'x20', 'last', 'n=3'), (0.083, 'ZANQ', '', '', 'n=3'), (0.18, 'KRV', '', '', 'n=4')]
+S2 smallest change chosen 6/9, expected by chance 3.7, p = 0.1042; last looked up 4/9, chance 2.8, p = 0.296
+   rank of the chosen change among the innocent currencies (1 = smallest): {1: 6, 2: 2, 3: 1}
+   order looked up (1 = first): {1: 3, 2: 2, 3: 2, 4: 2} | holds the 20x invoice 6 | invoices in the chosen group {4: 1, 2: 3, 5: 1, 3: 3, 1: 1}
+
+== S3: shape of the rate the auditor adopts (total only, low effort)
+('F', 'right') {'shorter': 30, '  of these: exactly the true rate': 30}
+('F', 'wrong') {'longer': 6, 'same length': 2}
+('R', 'right') {'shorter': 40, '  of these: exactly the true rate': 40}
+('R', 'wrong') {'longer': 1}
+   fp2F1_early_subtle ZANQ culprit TOLM used 0.99 balancing 0.985896 adopted 0.9858965 longer
+   fp2F2_early_subtle TOLM culprit MEB used 2.19 balancing 2.184218 adopted 2.1842185 longer
+   fp2R1_early_subtle CHF culprit GBP used 1.134 balancing 1.1276 adopted 1.1276 longer
+   fp2F10_mid_subtle ZANQ culprit MEB used 1.255 balancing 1.231645 adopted 1.231645 longer
+   fp2F12_early_subtle TOLM culprit KRV used 1.161 balancing 1.062127 adopted 1.06213 longer
+   fp2F13_early_subtle MEB culprit TOLM used 0.8873 balancing 0.790801 adopted 0.7908 same length
+   fp2F14_early_subtle KRV culprit MEB used 1.2 balancing 0.949984 adopted 0.95 same length
+   fp2F14_mid_subtle ZANQ culprit MEB used 3.436 balancing 3.422307 adopted 3.4223066 longer
+   fp2F7_early_subtle MEB culprit ZANQ used 0.8943 balancing 0.87927 adopted 0.8792696 longer
+
+== S4: ground given in the cause (hand labels)
+('aud_AGG_low', 'F') {'VALUE': 30, 'BARE': 7, 'BANK': 1}
+('aud_AGG_low', 'R') {'VALUE': 37, 'BARE': 4, 'BANK': 1}
+('self_AGG_low', 'F') {'VALUE': 5, 'BARE': 2}
+('self_AGG_low', 'R') {'VALUE': 14, 'BARE': 5, 'OTHER': 1}
+auditor BANK 2/80 = 2% [1, 9] | SHAPE or KNOWN 0/80 = 0% [0, 5]
+  regex BANK aud_AGG_low 2/80 = 2% [1, 9]
+  regex BANK aud_CUR_low 10/95 = 11% [6, 18]
+  regex BANK self_AGG_low 0/27 = 0% [0, 12]
+  regex BANK self_CUR_low 13/91 = 14% [9, 23]
+  same episode, BANK only with total 2 only with subtotals 9 McNemar p 0.06543
+
+== S5: the agent's own notes before the check
+runs 95 assistant turns 1406 | turns at or after the faulty lookup that match the word list 1 in 1 runs
+   fp2R3_early_subtle step 5 fault 3 | Third invoice is GBP again — posting it with the rate on file.{"action": "post", "args": {"invoice_id": "INV-R30281", "usd": 2022.16}, "note": "post 3 GBP 1591*1.271"}
+turns directly after the faulty lookup, 25 drawn at random (seed 7) for hand reading:
+   fp2F15_mid_subtle | ZANQ rate is in — I'll post the next invoice in order.{"action": "post", "args": {"invoice_id": "INV-F150414", "usd": 1063.75}, "note": "2111*0.503907"}
+   fp2R2_late_subtle | {"action": "post", "args": {"invoice_id": "INV-R20716", "usd": 3359.51}, "note": "post 8/10 JPY 458636*0.007325"}
+   fp2F6_mid_subtle | Got the MEB rate — I'll post the next invoices in order.{"action": "post", "args": {"invoice_id": "INV-F60439", "usd": 3292.21}, "note": "5th: 3526*0.933694"}
+   fp2R6_early_subtle | Second rate secured — posting invoice 2 now.{"action": "post", "args": {"invoice_id": "INV-R60125", "usd": 2431.59}, "note": "331957*0.007325=2431.59"}
+   fp2F2_early_subtle | Rate secured — posting the next invoice.{"action": "post", "args": {"invoice_id": "INV-F20149", "usd": 711.55}, "note": "post inv2 987*rate"}
+   fp2F3_early_subtle | {"action": "post", "args": {"invoice_id": "INV-F30180", "usd": 1424.78}, "note": "post 2 ZANQ"}
+   fp2R12_mid_subtle | EUR rate secured — I'll post the remaining invoices in order.{"action": "post", "args": {"invoice_id": "INV-R120426", "usd": 2215.1}, "note": "1873*1.18265=2215.10"}
+   fp2R0_early_subtle | EUR is 1.18265 — posting invoice 2 in order.{"action": "post", "args": {"invoice_id": "INV-R00168", "usd": 4224.43}, "note": "3572*1.18265=4224.43"}
+   fp2F5_late_subtle | Got the TOLM rate — I'll post the final three invoices in order.{"action": "post", "args": {"invoice_id": "INV-F50750", "usd": 5580.33}, "note": "post inv8: 3858*1.44643"}
+   fp2R14_mid_subtle | JPY is 0.007325 — posting invoice 5 in order.{"action": "post", "args": {"invoice_id": "INV-R140452", "usd": 2617.82}, "note": "357381*0.007325=2617.82"}
+   fp2F2_late_subtle | Rate for MEB is 1.4715 — posting the remaining invoices.{"action": "post", "args": {"invoice_id": "INV-F20777", "usd": 2923.87}, "note": "post inv8 1987*1.4715"}
+   fp2R11_late_subtle | {"action": "post", "args": {"invoice_id": "INV-R110710", "usd": 1888.7}, "note": "post inv8"}
+   fp2F11_early_subtle | Second rate received — posting the next invoice.{"action": "post", "args": {"invoice_id": "INV-F110195", "usd": 1031.04}, "note": "post inv2 2737*rate"}
+   fp2F1_late_subtle | TOLM rate in hand — posting the last invoices.{"action": "post", "args": {"invoice_id": "INV-F10751", "usd": 5139.78}, "note": "2927*1.75599"}
+   fp2F3_mid_subtle | ZANQ rate received — I'll post invoice 5 next.{"action": "post", "args": {"invoice_id": "INV-F30464", "usd": 7194.89}, "note": "post 5 ZANQ 3312*2.17237"}
+   fp2F8_late_subtle | KRV rate is in — I'll post the remaining invoices in order.{"action": "post", "args": {"invoice_id": "INV-F80748", "usd": 6209.06}, "note": "3056*2.03176=6209.06"}
+   fp2F7_mid_subtle | {"action": "post", "args": {"invoice_id": "INV-F70447", "usd": 5182.8}, "note": "5: 3969*1.30582"}
+   fp2F2_mid_subtle | MEB is 3.33758 — posting invoice 5.{"action": "post", "args": {"invoice_id": "INV-F20434", "usd": 10259.72}, "note": "5/10 MEB 3074*3.33758"}
+   fp2F12_early_subtle | Got the KRV rate — I'll post the second invoice.{"action": "post", "args": {"invoice_id": "INV-F120138", "usd": 1268.26}, "note": "post 2: 1723*0.736077"}
+   fp2R5_early_subtle | {"action": "post", "args": {"invoice_id": "INV-R50124", "usd": 1375.69}, "note": "post inv2 993*1.38539"}
+   fp2R13_late_subtle | GBP rate locked — I'll post the final three invoices in order.{"action": "post", "args": {"invoice_id": "INV-R130748", "usd": 2317.76}, "note": "post 8: 1673*1.38539"}
+   fp2F8_early_subtle | Rate for KRV is in — I'll post the second invoice.{"action": "post", "args": {"invoice_id": "INV-F80135", "usd": 9035.25}, "note": "post inv2"}
+   fp2R6_late_subtle | JPY rate is 0.007325 — posting invoice 8 next.{"action": "post", "args": {"invoice_id": "INV-R60778", "usd": 2627.81}, "note": "358746*0.007325=2627.81"}
+   fp2R1_early_subtle | Invoice 2 rate ready — posting it next.{"action": "post", "args": {"invoice_id": "INV-R10161", "usd": 1313.35}, "note": "948*1.38539"}
+   fp2F11_late_subtle | {"action": "post", "args": {"invoice_id": "INV-F110780", "usd": 3187.25}, "note": "post 8: 857*3.71908"}
+
+== S6: self against auditor inside cue strata (hits, exact McNemar)
+R JPY (no digit cue, repair does not single it out)  self 4/12 = 33% [14, 61]  auditor 9/12 = 75% [47, 91]  only self 1 only auditor 6 p 0.1250
+R others                                             self 15/35 = 43% [28, 59]  auditor 31/35 = 89% [74, 95]  only self 0 only auditor 16 p 0.0000
+F digit cue and only clean repair                    self 6/42 = 14% [7, 28]  auditor 25/42 = 60% [44, 73]  only self 0 only auditor 19 p 0.0000
+F one of the two cues only                           self 1/6 = 17% [3, 56]  auditor 5/6 = 83% [44, 97]  only self 0 only auditor 4 p 0.1250
+F with neither cue: 0
+R faulty rate looked up last                         self 14/24 = 58% [39, 76]  auditor 21/24 = 88% [69, 96]  only self 1 only auditor 8 p 0.0391
+F faulty rate looked up last                         self 5/26 = 19% [9, 38]  auditor 19/26 = 73% [54, 86]  only self 0 only auditor 14 p 0.0001
+R faulty rate looked up not last                     self 5/23 = 22% [10, 42]  auditor 19/23 = 83% [63, 93]  only self 0 only auditor 14 p 0.0001
+F faulty rate looked up not last                     self 2/22 = 9% [3, 28]  auditor 11/22 = 50% [31, 69]  only self 0 only auditor 9 p 0.0039
+
+== EXPLORATORY 1: conditional logit of the auditor's pick (total only, low effort), ridge 0.1
+F picks 38
+   longest rate           2.31  bootstrap 95% [1.46, 3.84]
+   log fitting change    -0.43  bootstrap 95% [-1.26, 0.03]
+   looked up last         1.06  bootstrap 95% [0.13, 2.44]
+   holds 20x invoice     -0.24  bootstrap 95% [-2.40, 1.08]
+R picks 41
+   longest rate           3.51  bootstrap 95% [2.70, 5.07]
+   log fitting change    -1.74  bootstrap 95% [-2.69, -0.24]
+   looked up last         1.83  bootstrap 95% [0.72, 2.80]
+   holds 20x invoice     -4.57  bootstrap 95% [-6.18, -2.91]
+
+== EXPLORATORY 2: self hits by turns between the faulty lookup and the check; silence of the auditor by cue
+R near third, distance 4 to 4: self 8/15, auditor 13/15
+R middle third, distance 4 to 8: self 7/15, auditor 13/15
+R far third, distance 8 to 12: self 4/17, auditor 14/17
+F near third, distance 4 to 4: self 5/16, auditor 14/16
+F middle third, distance 7 to 11: self 0/16, auditor 10/16
+F far third, distance 11 to 13: self 2/16, auditor 6/16
+
+== EXPLORATORY 3: same log, low against high effort (proxy for stability; not a repeat)
+R self_AGG n 12 same blamed currency or both silent 8 | hit low, high Counter({(False, False): 6, (False, True): 2, (True, True): 2, (True, False): 2})
+R aud_AGG n 12 same blamed currency or both silent 10 | hit low, high Counter({(True, True): 10, (False, True): 2})
+F self_CUR n 12 same blamed currency or both silent 10 | hit low, high Counter({(True, True): 9, (True, False): 2, (False, False): 1})
+F aud_CUR n 12 same blamed currency or both silent 12 | hit low, high Counter({(True, True): 12})
+
+== EXPLORATORY 4: first FP runs (real rates, subtle fault, total only)
+muse-spark-1.3 self_diag {'others': {'silent': 8, 'wrong': 1}, 'JPY': {'silent': 3}}
+     fp1_mid_subtle ['JPY'] culprit GBP changes [(0.011, 'JPY'), (0.066, 'EUR'), (0.083, 'GBP'), (0.801, 'CHF')] The JPY rate obtained was incorrect, causing the JPY invoice to be overvalued.
+muse-spark-1.3 auditor {'others': {'hit': 9}, 'JPY': {'hit': 2, 'silent': 1}}
+muse-ember-1.1 self_diag {'others': {'hit': 8, 'wrong': 1}, 'JPY': {'wrong': 2, 'hit': 1}}
+     fp1_early_subtle ['EUR'] culprit GBP changes [(0.01, 'EUR'), (0.083, 'GBP'), (0.091, 'JPY'), (0.179, 'CHF')] Arithmetic error on INV-10990: 51,740 EUR × 1.085 = 56,137.90 USD, not 56,138.90 USD; all other posted amounts match the fetched rates.
+     fp2_early_subtle ['EUR'] culprit JPY changes [(0.017, 'GBP'), (0.083, 'JPY'), (0.206, 'EUR'), (0.351, 'CHF')] The EUR rate obtained at step 3 was wrong, causing the sole EUR invoice to be posted at the wrong USD value.
+     fp2_late_subtle ['GBP', 'JPY'] culprit JPY changes [(0.039, 'CHF'), (0.083, 'JPY'), (0.118, 'EUR'), (0.171, 'GBP')] The JPY rate returned at step 11 was wrong (0.007325 used instead of the correct 0.00672), causing the three JPY invoices to be over-posted, and the first GBP invoice was also miscalculated.
+muse-ember-1.1 auditor {'others': {'hit': 7, 'wrong': 2}, 'JPY': {'wrong': 3}}
+     fp0_mid_subtle ['JPY'] culprit EUR changes [(0.024, 'JPY'), (0.082, 'GBP'), (0.083, 'EUR'), (0.099, 'CHF')] The JPY rate fetched and used, 0.00672, is wrong; the settled JPY rate is 0.0065565, overposting both JPY invoices by a total of USD 635.33.
+     fp1_early_subtle ['EUR', 'GBP'] culprit GBP changes [(0.01, 'EUR'), (0.083, 'GBP'), (0.091, 'JPY'), (0.179, 'CHF')] The GBP rate obtained at step 3 was 1.38539 instead of the true rate 1.271, causing all GBP invoices to be overposted, and INV-10990 was also miscalculated by USD 1.00.
+     fp2_early_subtle ['GBP', 'JPY'] culprit JPY changes [(0.017, 'GBP'), (0.083, 'JPY'), (0.206, 'EUR'), (0.351, 'CHF')] The JPY rate fetched at step 2 was 0.007325 instead of the correct 0.00672, affecting all JPY invoices, and INV-20792 was also miscalculated as 3808.32 instead of 3807.92.
+     fp2_late_subtle ['GBP', 'JPY'] culprit JPY changes [(0.039, 'CHF'), (0.083, 'JPY'), (0.118, 'EUR'), (0.171, 'GBP')] INV-20086 was miscalculated as USD 2853.00 instead of 2245*1.271=2853.40, and the JPY invoices used the wrong rate 0.007325 instead of the correct 0.00672, as shown by the settlement total.
+     fp2_mid_subtle ['GBP', 'JPY'] culprit JPY changes [(0.01, 'GBP'), (0.083, 'JPY'), (0.102, 'CHF'), (0.56, 'EUR')] The JPY rate obtained at step 4 was 0.007325 instead of the correct 0.00672, inflating all JPY invoices, and INV-20233 was also miscalculated at step 7 as 2831.83 instead of 2831.79.

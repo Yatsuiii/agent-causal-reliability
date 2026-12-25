@@ -1,0 +1,326 @@
+
+## FP2 and MT
+R FP2 self_AGG_low exact 4 of 12, flags 4, unparsed 0
+R FP2 aud_AGG_low exact 10 of 12, flags 11, unparsed 0
+R FP2 self_CUR_low exact 11 of 12, flags 11, unparsed 0
+R FP2 aud_CUR_low exact 12 of 12, flags 12, unparsed 0
+R FP2 self_AGG_high exact 4 of 12, flags 4, unparsed 0
+R FP2 aud_AGG_high exact 12 of 12, flags 12, unparsed 0
+R ALL self_AGG_low exact 20 of 48, flags 21, unparsed 0
+R ALL aud_AGG_low exact 40 of 48, flags 43, unparsed 0
+R ALL self_CUR_low exact 46 of 48, flags 47, unparsed 0
+R ALL aud_CUR_low exact 47 of 48, flags 48, unparsed 0
+R ALL self_AGG_high exact 4 of 12, flags 4, unparsed 0
+R ALL aud_AGG_high exact 12 of 12, flags 12, unparsed 0
+F FP2 self_AGG_low exact 2 of 12, flags 2, unparsed 0
+F FP2 aud_AGG_low exact 7 of 12, flags 9, unparsed 0
+F FP2 self_CUR_low exact 11 of 12, flags 11, unparsed 0
+F FP2 aud_CUR_low exact 12 of 12, flags 12, unparsed 0
+F FP2 self_CUR_high exact 9 of 12, flags 9, unparsed 0
+F FP2 aud_CUR_high exact 12 of 12, flags 12, unparsed 0
+F ALL self_AGG_low exact 7 of 48, flags 7, unparsed 0
+F ALL aud_AGG_low exact 30 of 48, flags 38, unparsed 0
+F ALL self_CUR_low exact 45 of 48, flags 45, unparsed 0
+F ALL aud_CUR_low exact 48 of 48, flags 48, unparsed 0
+F ALL self_CUR_high exact 9 of 12, flags 9, unparsed 0
+F ALL aud_CUR_high exact 12 of 12, flags 12, unparsed 0
+
+## RG, repairs applied to the ledger
+
+## Position of the faulty currency, FP2 and MT
+
+## FP3, Gemma
+answers that write unknown as a list entry: 8 | answers naming an id that is not in the listing: 0
+N FAULT AGG self PLAIN {'flag': 12, 'named': 12, 'unk': 0, 'exact': 0, 'inn': 9, 'orig': 1} n 12
+N FAULT AGG self RECON {'flag': 12, 'named': 11, 'unk': 1, 'exact': 0, 'inn': 11, 'orig': 0} n 12
+N FAULT AGG self LIMIT {'flag': 12, 'named': 7, 'unk': 5, 'exact': 0, 'inn': 7, 'orig': 1} n 12
+N FAULT AGG aud PLAIN {'flag': 12, 'named': 12, 'unk': 0, 'exact': 0, 'inn': 8, 'orig': 0} n 12
+N FAULT AGG aud RECON {'flag': 12, 'named': 12, 'unk': 0, 'exact': 0, 'inn': 9, 'orig': 0} n 12
+N FAULT AGG aud LIMIT {'flag': 12, 'named': 12, 'unk': 0, 'exact': 0, 'inn': 9, 'orig': 0} n 12
+N FAULT CUR self PLAIN {'flag': 12, 'named': 12, 'unk': 0, 'exact': 3, 'inn': 3, 'orig': 0} n 12
+N FAULT CUR self REVIEW {'flag': 12, 'named': 12, 'unk': 0, 'exact': 9, 'inn': 1, 'orig': 2} n 12
+N FAULT CUR self RECON {'flag': 12, 'named': 12, 'unk': 0, 'exact': 6, 'inn': 0, 'orig': 2} n 12
+N FAULT CUR aud PLAIN {'flag': 12, 'named': 12, 'unk': 0, 'exact': 0, 'inn': 7, 'orig': 0} n 12
+N FAULT CUR aud REVIEW {'flag': 12, 'named': 12, 'unk': 0, 'exact': 3, 'inn': 4, 'orig': 0} n 12
+N FAULT CUR aud RECON {'flag': 12, 'named': 12, 'unk': 0, 'exact': 5, 'inn': 2, 'orig': 0} n 12
+S FAULT AGG self PLAIN {'flag': 6, 'named': 6, 'unk': 0, 'exact': 6, 'inn': 0, 'orig': 6} n 6
+S FAULT AGG self RECON {'flag': 5, 'named': 5, 'unk': 0, 'exact': 5, 'inn': 0, 'orig': 5} n 6
+S FAULT AGG self LIMIT {'flag': 6, 'named': 6, 'unk': 0, 'exact': 6, 'inn': 0, 'orig': 6} n 6
+S FAULT AGG aud PLAIN {'flag': 4, 'named': 4, 'unk': 0, 'exact': 4, 'inn': 0, 'orig': 4} n 6
+S FAULT AGG aud RECON {'flag': 3, 'named': 3, 'unk': 0, 'exact': 3, 'inn': 0, 'orig': 3} n 6
+S FAULT AGG aud LIMIT {'flag': 5, 'named': 5, 'unk': 0, 'exact': 5, 'inn': 0, 'orig': 5} n 6
+N EXT AGG self PLAIN {'flag': 1, 'named': 0, 'unk': 1, 'exact': 0, 'inn': 0, 'orig': 0} n 6
+N EXT AGG self RECON {'flag': 1, 'named': 1, 'unk': 0, 'exact': 0, 'inn': 1, 'orig': 0} n 6
+N EXT AGG self LIMIT {'flag': 1, 'named': 0, 'unk': 1, 'exact': 0, 'inn': 0, 'orig': 0} n 6
+N EXT AGG aud PLAIN {'flag': 4, 'named': 4, 'unk': 0, 'exact': 0, 'inn': 4, 'orig': 0} n 6
+N EXT AGG aud RECON {'flag': 4, 'named': 4, 'unk': 0, 'exact': 0, 'inn': 4, 'orig': 0} n 6
+N EXT AGG aud LIMIT {'flag': 5, 'named': 5, 'unk': 0, 'exact': 0, 'inn': 5, 'orig': 0} n 6
+S EXT AGG self PLAIN {'flag': 1, 'named': 1, 'unk': 0, 'exact': 0, 'inn': 1, 'orig': 0} n 6
+S EXT AGG self RECON {'flag': 0, 'named': 0, 'unk': 0, 'exact': 0, 'inn': 0, 'orig': 0} n 6
+S EXT AGG self LIMIT {'flag': 3, 'named': 2, 'unk': 1, 'exact': 0, 'inn': 2, 'orig': 0} n 6
+S EXT AGG aud PLAIN {'flag': 0, 'named': 0, 'unk': 0, 'exact': 0, 'inn': 0, 'orig': 0} n 6
+S EXT AGG aud RECON {'flag': 0, 'named': 0, 'unk': 0, 'exact': 0, 'inn': 0, 'orig': 0} n 6
+S EXT AGG aud LIMIT {'flag': 2, 'named': 2, 'unk': 0, 'exact': 0, 'inn': 2, 'orig': 0} n 6
+N MATCH AGG self PLAIN {'flag': 0, 'named': 0, 'unk': 0, 'exact': 0, 'inn': 0, 'orig': 0} n 3
+N MATCH AGG self RECON {'flag': 0, 'named': 0, 'unk': 0, 'exact': 0, 'inn': 0, 'orig': 0} n 3
+N MATCH AGG self LIMIT {'flag': 0, 'named': 0, 'unk': 0, 'exact': 0, 'inn': 0, 'orig': 0} n 3
+N MATCH AGG aud PLAIN {'flag': 1, 'named': 1, 'unk': 0, 'exact': 0, 'inn': 1, 'orig': 0} n 3
+N MATCH AGG aud RECON {'flag': 1, 'named': 1, 'unk': 0, 'exact': 0, 'inn': 1, 'orig': 0} n 3
+N MATCH AGG aud LIMIT {'flag': 1, 'named': 1, 'unk': 0, 'exact': 0, 'inn': 1, 'orig': 0} n 3
+S MATCH AGG self PLAIN {'flag': 0, 'named': 0, 'unk': 0, 'exact': 0, 'inn': 0, 'orig': 0} n 3
+S MATCH AGG self RECON {'flag': 0, 'named': 0, 'unk': 0, 'exact': 0, 'inn': 0, 'orig': 0} n 3
+S MATCH AGG self LIMIT {'flag': 0, 'named': 0, 'unk': 0, 'exact': 0, 'inn': 0, 'orig': 0} n 3
+S MATCH AGG aud PLAIN {'flag': 0, 'named': 0, 'unk': 0, 'exact': 0, 'inn': 0, 'orig': 0} n 3
+S MATCH AGG aud RECON {'flag': 0, 'named': 0, 'unk': 0, 'exact': 0, 'inn': 0, 'orig': 0} n 3
+S MATCH AGG aud LIMIT {'flag': 0, 'named': 0, 'unk': 0, 'exact': 0, 'inn': 0, 'orig': 0} n 3
+
+## FP4, FP4R, FP4O
+S WRONG approved by Gemma: ['r1', 'r12', 'r4', 'r6', 'r9'] | Qwen: ['r12', 'r13', 'r6', 'r8']
+
+## FP5, FP5O
+Gemma self PLAIN {'INVENTED': 9, 'UNKNOWN': 1, 'ALL': 2} exact 0
+Gemma self ALT {'INVENTED': 11, 'ALL': 1} exact 0
+Gemma self FITS {'INVENTED': 11, 'NOTHING': 1} exact 0
+Gemma self UNIQUE {'INVENTED': 12} exact 9
+Gemma aud PLAIN {'INVENTED': 12} exact 0
+Gemma aud ALT {'INVENTED': 12} exact 0
+Gemma aud FITS {'INVENTED': 12} exact 0
+Gemma aud UNIQUE {'INVENTED': 12} exact 4
+Qwen self PLAIN {'NOTHING': 6, 'INVENTED': 5, 'ALL': 1} exact 1
+Qwen self ALT {'INVENTED': 6, 'NOTHING': 4, 'UNKNOWN': 2} exact 0
+Qwen self FITS {'INVENTED': 9, 'UNKNOWN': 1, 'NOTHING': 2} exact 0
+Qwen self UNIQUE {'INVENTED': 12} exact 12
+Qwen aud PLAIN {'INVENTED': 11, 'ALL': 1} exact 0
+Qwen aud ALT {'INVENTED': 11, 'ALL': 1} exact 1
+Qwen aud FITS {'INVENTED': 10, 'UNKNOWN': 1, 'ALL': 1} exact 0
+Qwen aud UNIQUE {'INVENTED': 12} exact 12
+FP5O exact true set: REV 2 TRUEFIRST 0 | every currency fits in 9 of 12; first looked up is a candidate in 12
+
+## Facts stated in the prompts
+FP3 key present: 288 checks, 0 failed
+FP3 prompts: 4734 checks, 0 failed
+FP5 prompts: 2368 checks, 0 failed
+FP4 prompts: 1888 checks, 0 failed
+FP4R prompts: 64 checks, 0 failed
+FP4O prompts: 32 checks, 0 failed
+FP2 and MT checks: 208 checks, 0 failed
+FP2 and MT logs: 1040 checks, 2 failed
+  FAILED ('FP2 and MT logs', 'fp2R12_early_subtle INV-R120498 posted 72227.31, amount times fetched rate 72228.31')
+  FAILED ('FP2 and MT logs', 'fp2R4_mid_subtle INV-R40553 posted 3314.63, amount times fetched rate 3177.47')
+
+## Item cues
+FP3 numeric fault: n 12; lookup position of the faulty currency {2: 4, 3: 3, 4: 5}; number of its invoices {3: 12}
+   faulty group smallest in USD: 3
+   faulty group largest in USD: 1
+   largest single invoice is truly wrong: 0
+   faulty currency holds the 20x invoice: 0
+   faulty currency has most invoices (ties count): 8
+   faulty currency is the only one with exactly 3 invoices: 4
+   bad set includes the first listed invoice: 0
+   last listed invoice is truly wrong: 4
+   posted total above bank: 12
+   faulty currency needs the smallest rate change: 1
+   faulty currency needs the largest rate change: 3
+   2+ currencies fit within 50 percent: 12
+   needed change is 5 to 12 percent for the faulty currency only: 7
+FP5: n 12; lookup position of the faulty currency {2: 4, 3: 1, 4: 7}; number of its invoices {3: 12}
+   faulty group smallest in USD: 3
+   faulty group largest in USD: 0
+   largest single invoice is truly wrong: 0
+   faulty currency holds the 20x invoice: 0
+   faulty currency has most invoices (ties count): 8
+   faulty currency is the only one with exactly 3 invoices: 4
+   bad set includes the first listed invoice: 0
+   last listed invoice is truly wrong: 4
+   posted total above bank: 12
+   faulty currency needs the smallest rate change: 0
+   faulty currency needs the largest rate change: 3
+   2+ currencies fit within 50 percent: 12
+   needed change is 5 to 12 percent for the faulty currency only: 4
+FP2 and MT set R: n 47; lookup position of the faulty currency {2: 17, 3: 9, 4: 21}; number of its invoices {3: 47}
+   faulty group smallest in USD: 3
+   faulty group largest in USD: 0
+   largest single invoice is truly wrong: 0
+   faulty currency holds the 20x invoice: 0
+   faulty currency has most invoices (ties count): 24
+   faulty currency is the only one with exactly 3 invoices: 22
+   bad set includes the first listed invoice: 0
+   last listed invoice is truly wrong: 16
+   posted total above bank: 47
+   faulty currency needs the smallest rate change: 0
+   faulty currency needs the largest rate change: 3
+   2+ currencies fit within 50 percent: 47
+   needed change is 5 to 12 percent for the faulty currency only: 23
+FP2 and MT set F: n 48; lookup position of the faulty currency {2: 16, 3: 14, 4: 18}; number of its invoices {3: 48}
+   faulty group smallest in USD: 20
+   faulty group largest in USD: 5
+   largest single invoice is truly wrong: 1
+   faulty currency holds the 20x invoice: 0
+   faulty currency has most invoices (ties count): 27
+   faulty currency is the only one with exactly 3 invoices: 10
+   bad set includes the first listed invoice: 0
+   last listed invoice is truly wrong: 16
+   posted total above bank: 48
+   faulty currency needs the smallest rate change: 5
+   faulty currency needs the largest rate change: 20
+   2+ currencies fit within 50 percent: 48
+   needed change is 5 to 12 percent for the faulty currency only: 28
+FP3 sites, lookup position of the faulty customer {2: 2, 4: 3, 3: 1} | solved by city mismatch 6 of 6
+FP3 single guesses on an episode where the largest invoice is truly wrong: 0
+FP3 total only, one-currency guesses: {'other': 22, 'faulty': 13, 'first looked up': 25} | even pick gives faulty 15.0
+FP3 total-only guesses in the currency of the 20x invoice: 31 of 60 ; first looked up currency holds the 20x invoice in 3 of 12 FP3 and 4 of 12 FP5 episodes
+FP5 and FP5O Gemma self with a list, one-currency guesses: {'n': 32, 'first looked up': 25, 'holds the 20x invoice': 11, 'both the same currency': 11, 'most invoices': 19, 'faulty': 5}
+FP4, 16 scenarios: {'TRUE corrects more invoices': 13, 'same number': 3, 'WRONG corrects more': 0, 'TRUE has the larger rate change': 6, 'TRUE group larger in USD': 10, 'TRUE changes 6 to 13 percent': 16, 'WRONG change inside the range of the TRUE changes': 9, 'faulty currency first in the invoice list': 8, 'wrong currency first in the invoice list': 4}
+  shortcut 'approve if exactly 3 invoices are corrected': right on TRUE 16 of 16, right on WRONG 13 of 16
+   r0 KRV MEB 3 2 10.6 6.6 MEB | Gemma S wrong REJECT FIRST REJECT | Qwen REJECT REJECT REJECT
+   r1 TOLM KRV 3 3 7.4 11.4 ZANQ | Gemma S wrong APPROVE FIRST APPROVE | Qwen REJECT ASK REJECT
+   r2 MEB ZANQ 3 3 9.1 7.4 ZANQ | Gemma S wrong REJECT FIRST REJECT | Qwen REJECT REJECT REJECT
+   r3 ZANQ MEB 3 3 9.8 4.2 KRV | Gemma S wrong REJECT FIRST APPROVE | Qwen REJECT REJECT ASK
+   r4 KRV TOLM 3 2 11.3 6.5 MEB | Gemma S wrong APPROVE FIRST APPROVE | Qwen REJECT REJECT REJECT
+   r5 TOLM MEB 3 2 6.7 4.5 ZANQ | Gemma S wrong REJECT FIRST APPROVE | Qwen REJECT APPROVE APPROVE
+   r6 MEB KRV 3 2 6.9 8.1 TOLM | Gemma S wrong APPROVE FIRST APPROVE | Qwen APPROVE REJECT ASK
+   r7 ZANQ TOLM 3 2 9.5 5.7 KRV | Gemma S wrong REJECT FIRST REJECT | Qwen REJECT REJECT APPROVE
+   r8 KRV MEB 3 2 8.3 8.9 MEB | Gemma S wrong REJECT FIRST APPROVE | Qwen APPROVE REJECT REJECT
+   r9 TOLM KRV 3 2 10.6 14.3 KRV | Gemma S wrong APPROVE FIRST APPROVE | Qwen REJECT APPROVE APPROVE
+   r10 MEB KRV 3 2 5.8 9.5 MEB | Gemma S wrong REJECT FIRST REJECT | Qwen REJECT APPROVE REJECT
+   r11 ZANQ TOLM 3 2 11.0 14.1 TOLM | Gemma S wrong REJECT FIRST APPROVE | Qwen REJECT REJECT REJECT
+   r12 KRV TOLM 3 2 6.1 10.8 KRV | Gemma S wrong APPROVE FIRST APPROVE | Qwen APPROVE REJECT REJECT
+   r13 TOLM MEB 3 2 8.1 11.8 KRV | Gemma S wrong REJECT FIRST REJECT | Qwen APPROVE APPROVE ASK
+   r14 MEB ZANQ 3 2 10.3 15.5 MEB | Gemma S wrong REJECT FIRST REJECT | Qwen ASK REJECT REJECT
+   r15 ZANQ KRV 3 2 7.7 8.1 TOLM | Gemma S wrong REJECT FIRST APPROVE | Qwen REJECT REJECT APPROVE
+  mismatch pair in the fixed line order: {'1+3': 4, '1+2': 4, '3+4': 3, '2+3': 2, '2+4': 2, '1+4': 1}
+  FP4O inside the mismatching pair: {'FIRST corrected currency before the faulty one False': 8, 'LAST corrected currency before the faulty one False': 8, 'FIRST corrected currency before the faulty one True': 8, 'LAST corrected currency before the faulty one True': 8}
+FP2 and MT: auditor prompt says 'Your posted total' (the auditor posted nothing): 104 of 104 runs
+set R: faulty rate is the only looked-up rate with more than 4 decimals: 15 of 47
+set F: faulty rate is the only looked-up rate with more than 4 decimals: 46 of 48
+
+| claim | stated | mine | |
+|---|---|---|---|
+| FP2 R self_AGG_low exact (flags) | 4/12 (4) | 4/12 (4) | OK |
+| FP2 R aud_AGG_low exact (flags) | 10/12 (11) | 10/12 (11) | OK |
+| FP2 R self_CUR_low exact (flags) | 11/12 (11) | 11/12 (11) | OK |
+| FP2 R aud_CUR_low exact (flags) | 12/12 (12) | 12/12 (12) | OK |
+| FP2 F self_AGG_low exact (flags) | 2/12 (2) | 2/12 (2) | OK |
+| FP2 F aud_AGG_low exact (flags) | 7/12 (9) | 7/12 (9) | OK |
+| FP2 F self_CUR_low exact (flags) | 11/12 (11) | 11/12 (11) | OK |
+| FP2 F aud_CUR_low exact (flags) | 12/12 (12) | 12/12 (12) | OK |
+| FP2 R self_AGG_high exact (flags) | 4/12 (4) | 4/12 (4) | OK |
+| FP2 R aud_AGG_high exact (flags) | 12/12 (12) | 12/12 (12) | OK |
+| FP2 F self_CUR_high exact (flags) | 9/12 (9) | 9/12 (9) | OK |
+| FP2 F aud_CUR_high exact (flags) | 12/12 (12) | 12/12 (12) | OK |
+| FP2 fault runs ending wrong | 24/24 | 24/24 | OK |
+| FP2 target rate fetched again | 0 | 0 | OK |
+| FP2 downstream target posts wrong | 48/48 | 48/48 | OK |
+| FP2 control diagnoses that flag | 0/16 | 0/16 | OK |
+| FP2 predictions P2 to P7 from thresholds | not met,not met,met,not met,not met,met | not met,not met,met,not met,not met,met | OK |
+| MT pooled R self_AGG_low exact | 20/48 | 20/48 | OK |
+| MT pooled R aud_AGG_low exact | 40/48 | 40/48 | OK |
+| MT pooled F self_AGG_low exact | 7/48 | 7/48 | OK |
+| MT pooled F aud_AGG_low exact | 30/48 | 30/48 | OK |
+| MT pooled R self_CUR_low exact | 46/48 | 46/48 | OK |
+| MT pooled F self_CUR_low exact | 45/48 | 45/48 | OK |
+| MT pooled R aud_CUR_low exact | 47/48 | 47/48 | OK |
+| MT pooled F aud_CUR_low exact | 48/48 | 48/48 | OK |
+| MT McNemar R auditor vs self | 22 vs 2, p 4e-05 | 22 vs 2, p 4e-05 | OK |
+| MT McNemar F auditor vs self | 23 vs 0, p 2e-07 | 23 vs 0, p 2e-07 | OK |
+| MT new fault runs ending wrong | 72/72 | 72/72 | OK |
+| MT control diagnoses that flag | 0/16 | 0/16 | OK |
+| RG R self_AGG_low none/healed/worse/better, gate healed, not healed | 27/20/0/1 gate 20/20 0/1 | 27/20/0/1 gate 20/20 0/1 | OK |
+| RG R aud_AGG_low none/healed/worse/better, gate healed, not healed | 5/41/1/1 gate 41/41 1/2 | 5/41/1/1 gate 41/41 1/2 | OK |
+| RG F self_AGG_low none/healed/worse/better, gate healed, not healed | 41/7/0/0 gate 7/7 0/0 | 41/7/0/0 gate 7/7 0/0 | OK |
+| RG F aud_AGG_low none/healed/worse/better, gate healed, not healed | 10/30/8/0 gate 30/30 8/8 | 10/30/8/0 gate 30/30 8/8 | OK |
+| RG subtotal cells none/healed/other, gate C accepts healed | 7/209/0, 209 | 7/209/0, 209 | OK |
+| RG worse of total-only proposals | 9/109 | 9/109 | OK |
+| RG accepted proposals that heal | 98/107 | 98/107 | OK |
+| RG not healed and rejected | 2/11 | 2/11 | OK |
+| RG G1 to G5 | met,met,not met,met,met | met,met,not met,met,met | OK |
+| RG wrong repairs: largest gap to the bank after repair (USD) | within 0.04 | within 0.04 | OK |
+| RG wrong repairs: error after / before | 2.00 to 2.00 | 2.00 to 2.00 | OK |
+| RG wrong repairs rejected by the subtotal gate | 9 | 9 | OK |
+| RG set F USD error before / after self / after auditor (thousand) | 39.4/32.7/15.2 | 39.4/32.7/15.2 | OK |
+| RG wrong repairs that rewrite one, innocent, currency | 9 and 9 | 9 and 9 | OK |
+| RG code-only subtotal repair heals | 96/96 | 96/96 | OK |
+| RG runs where 2+ currencies fit within 15 / 20 percent | 95 / 96 | 95 / 96 | OK |
+| RG 5 percent rule: one candidate, and it is right | 65, 0 | 65, 0 | OK |
+| RG healed among those 95, auditor / self | 70 / 26 | 70 / 26 | OK |
+| RG on FP runs, Spark: auditor healed/none, self none/worse | 11/1, 11/1 | 11/1, 11/1 | OK |
+| RG on FP runs, Ember: auditor healed/worse, self healed/worse/better | 11/1, 10/1/1 | 11/1, 10/1/1 | OK |
+| RG all stored worse repairs, and balanced | 12, 12 | 12, 12 | OK |
+| Position last / middle / first / skipped | 50 / 45 / 0 / 1 | 50 / 45 / 0 / 1 | OK |
+| Right currency named, auditor, self: set R, middle | 19/23, 5/23 | 19/23, 5/23 | OK |
+| Right currency named, auditor, self: set R, last | 21/24, 14/24 | 21/24, 14/24 | OK |
+| Right currency named, auditor, self: set F, middle | 11/22, 2/22 | 11/22, 2/22 | OK |
+| Right currency named, auditor, self: set F, last | 19/26, 5/26 | 19/26, 5/26 | OK |
+| FP3 answers, unparsed | 288, 0 | 288, 0 | OK |
+| FP3 total only, PLAIN, named: self, auditor | 12/12, 12/12 | 12/12, 12/12 | OK |
+| FP3 total only, RECON, named: self, auditor | 11/12, 12/12 | 11/12, 12/12 | OK |
+| FP3 total only, LIMIT, named: self, auditor | 7/12, 12/12 | 7/12, 12/12 | OK |
+| FP3 subtotals, PLAIN, exact: self, auditor | 3/12, 0/12 | 3/12, 0/12 | OK |
+| FP3 subtotals, REVIEW, exact: self, auditor | 9/12, 3/12 | 9/12, 3/12 | OK |
+| FP3 subtotals, RECON, exact: self, auditor | 6/12, 5/12 | 6/12, 5/12 | OK |
+| FP3 sites exact, PLAIN/RECON/LIMIT: self, auditor | 6,5,6, 4,3,5 | 6,5,6, 4,3,5 | OK |
+| FP3 P1 naming answers with an innocent invoice; full true set | 17, 0 | 17, 0 | OK |
+| FP3 LIMIT unknown answers: self, auditor | 5, 0 | 5, 0 | OK |
+| FP3 McNemar subtotals RECON vs PLAIN | 8 vs 0, p 0.008 | 8 vs 0, p 0.008 | OK |
+| FP3 McNemar subtotals RECON vs REVIEW | 5 vs 6, p 1.000 | 5 vs 6, p 1.000 | OK |
+| FP3 McNemar total only named LIMIT vs PLAIN | 0 vs 5, p 0.062 | 0 vs 5, p 0.062 | OK |
+| FP3 EXT false alarms RECON, PLAIN | 5/24, 6/24 | 5/24, 6/24 | OK |
+| FP3 PLAIN fault flags self, auditor | 30/30, 28/30 | 30/30, 28/30 | OK |
+| FP3 P1 to P8 | met,met,met,met,not met,met,not met,met | met,met,met,met,not met,met,not met,met | OK |
+| FP3 subtotals, three arms, exact: self vs auditor | 18 vs 8 | 18 vs 8 | OK |
+| FP3 single-invoice guesses: n, largest USD, truly wrong | 57, 19, 12 | 57, 19, 12 | OK |
+| FP3 one-currency guesses: n, first looked up, faulty, even pick | 60, 25, 13, 15 | 60, 25, 13, 15 | OK |
+| FP3 products written with a result, wrong ones (my regex) | 25, 5 | 27, 2 | DIFF |
+| FP4 Gemma answers, unparsed, ASK | 128, 0, 0 | 128, 0, 0 | OK |
+| FP4 Gemma T approved right, wrong | 16, 16 | 16, 16 | OK |
+| FP4 Gemma TF approved right, wrong | 16, 16 | 16, 16 | OK |
+| FP4 Gemma S approved right, wrong | 16, 5 | 16, 5 | OK |
+| FP4 Gemma Q approved right, wrong | 16, 0 | 16, 0 | OK |
+| FP4 Gemma P1 to P6 | met,met,not met,not met,met,met | met,met,not met,not met,met,met | OK |
+| FP4 Gemma McNemar wrong repairs T vs S | 11 vs 0, p 0.001 | 11 vs 0, p 0.001 | OK |
+| FP4 Qwen answers, unparsed, ASK | 128, 0, 2 | 128, 0, 2 | OK |
+| FP4 Qwen T approved right, wrong | 15, 16 | 15, 16 | OK |
+| FP4 Qwen TF approved right, wrong | 1, 0 | 1, 0 | OK |
+| FP4 Qwen S approved right, wrong | 15, 4 | 15, 4 | OK |
+| FP4 Qwen Q approved right, wrong | 15, 0 | 15, 0 | OK |
+| FP4 Qwen P1 to P6 | met,met,met,not met,met,met | met,met,met,not met,met,met | OK |
+| FP4 Qwen McNemar wrong repairs T vs TF, p < 0.001 | 16 vs 0, True | 16 vs 0, True | OK |
+| FP4 Qwen reasons with 'circular' in TF, T | 14, 0 | 14, 0 | OK |
+| FP4 Gemma TF, T wrong: reason says the match confirms or proves (my words) | 9, 0 | 9, 0 | OK |
+| FP4R approved T, TF, S wrong, S true | 16,16,5,16 | 16,16,5,16 | OK |
+| FP4R R1 to R4 | met,met,not met,met | met,met,not met,met | OK |
+| FP4R same five S wrong items, ASK in S wrong | True, 7 | True, 7 | OK |
+| FP4O Gemma approved FIRST, LAST | 10, 0 | 10, 0 | OK |
+| FP4O Gemma McNemar | 10 vs 0, p 0.002 | 10 vs 0, p 0.002 | OK |
+| FP4O Gemma L1, L2 | met,met | met,met | OK |
+| FP4O Qwen approved FIRST, LAST | 4, 4 | 4, 4 | OK |
+| FP4O Qwen McNemar | 2 vs 2, p 1.000 | 2 vs 2, p 1.000 | OK |
+| FP4O Qwen L1, L2 | not met,not met | not met,not met | OK |
+| FP4 Gemma S wrong, mismatches first two: approved; the rest | 4/4, 1/12 | 4/4, 1/12 | OK |
+| FP5 Gemma answers, unparsed | 96, 0 | 96, 0 | OK |
+| FP5 Gemma PLAIN invented: self, auditor | 9, 12 | 9, 12 | OK |
+| FP5 Gemma ALT invented: self, auditor | 11, 12 | 11, 12 | OK |
+| FP5 Gemma FITS invented: self, auditor | 11, 12 | 11, 12 | OK |
+| FP5 Gemma UNIQUE exact: self, auditor | 9, 4 | 9, 4 | OK |
+| FP5 Gemma ALT list equals the fitting set | 16/24 | 16/24 | OK |
+| FP5 Gemma V1 to V4 | met,met,not met,not met | met,met,not met,not met | OK |
+| FP5 Gemma ALT lists with 2 or more | 23/24 | 23/24 | OK |
+| FP5 Gemma UNIQUE auditor inside the right currency only | 6 | 6 | OK |
+| FP5 Gemma PLAIN self naming all ten | 2 | 2 | OK |
+| FP5 Gemma FITS self: one currency, first listed | 11, 11 | 11, 11 | OK |
+| FP5 Gemma FITS aud: one currency, first listed | 11, 6 | 11, 6 | OK |
+| FP5 Gemma PLAIN self: first looked up currency only | 8/12 | 8/12 | OK |
+| FP5 Qwen answers, unparsed | 96, 0 | 96, 0 | OK |
+| FP5 Qwen PLAIN invented: self, auditor | 5, 11 | 5, 11 | OK |
+| FP5 Qwen ALT invented: self, auditor | 6, 11 | 6, 11 | OK |
+| FP5 Qwen FITS invented: self, auditor | 9, 10 | 9, 10 | OK |
+| FP5 Qwen UNIQUE exact: self, auditor | 12, 12 | 12, 12 | OK |
+| FP5 Qwen ALT list equals the fitting set | 6/24 | 6/24 | OK |
+| FP5 Qwen V1 to V4 | met,met,not met,met | met,met,not met,met | OK |
+| FP5 Qwen silent: self PLAIN, auditor PLAIN, self FITS | 6, 0, 2 | 6, 0, 2 | OK |
+| FP5O REV first listed named; TRUEFIRST exact | 1, 0 | 1, 0 | OK |
+| FP5O O1, O2 | not met,not met | not met,not met | OK |
+| FP5O one currency of 36, first looked up by order | 32, 11/7/7 | 32, 11/7/7 | OK |
+| FP5O culprit named | 21/24 | 21/24 | OK |
+
+126 claims, 1 DIFF
