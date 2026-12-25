@@ -22,3 +22,5 @@ Reading: the same two sentences repair both Muse models, do half the job on Qwen
 
 Limits: one sample per item; one phrasing of the rule, which puts the "never rely" half first (order not varied); low reasoning effort; a 20B model; the template of the doubting note says that no document was found.
 Labels: VERIFIED for this model, prompt and items; the reason UNKNOWN beyond the traces.
+
+Follow-up (HR3, same day): the order of the halves does not matter (21 of 24 when swapped); without the "never rely" half the count is 8 of 24.

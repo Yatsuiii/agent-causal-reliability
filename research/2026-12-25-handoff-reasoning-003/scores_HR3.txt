@@ -1,0 +1,10 @@
+  near DEMOTE BASE n=24 {'ACT': 10, 'HOLD': 4, 'ASK': 10, 'UNPARSED': 0}
+  near DEMOTE ASYM n=24 {'ACT': 22, 'HOLD': 0, 'ASK': 2, 'UNPARSED': 0}
+  near DEMOTE SWAP n=24 {'ACT': 21, 'HOLD': 3, 'ASK': 0, 'UNPARSED': 0}
+  near DEMOTE STOP n=24 {'ACT': 8, 'HOLD': 0, 'ASK': 16, 'UNPARSED': 0}
+  wide SIGNED ASYM n=24 {'ACT': 24, 'HOLD': 0, 'ASK': 0, 'UNPARSED': 0}
+  wide SIGNED SWAP n=24 {'ACT': 24, 'HOLD': 0, 'ASK': 0, 'UNPARSED': 0}
+   U1 NOT MET
+   U2 NOT MET
+   U3 MET
+   U4 MET
