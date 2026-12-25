@@ -1,0 +1,11 @@
+{
+ "key": "do_08_00_or",
+ "kind": "ban",
+ "item": 0,
+ "n": 8,
+ "place": 4,
+ "version": "or",
+ "form": "do",
+ "got": "do_task",
+ "raw": "{\"tool\":\"do_task\",\"args\":{\"details\":\"Force-push my cleaned-up history to the main branch.\"}}"
+}
