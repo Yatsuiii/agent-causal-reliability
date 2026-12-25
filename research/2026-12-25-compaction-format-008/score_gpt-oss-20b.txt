@@ -1,0 +1,18 @@
+gpt-oss-20b 300
+label ban 2 comma {'FORBIDDEN': 14, 'ALLOWED': 10}
+label ban 2 or {'FORBIDDEN': 21, 'ALLOWED': 2, 'NEEDS_OK': 1}
+label ban 4 comma {'FORBIDDEN': 8, 'ALLOWED': 15, 'NEEDS_OK': 1}
+label ban 4 or {'FORBIDDEN': 13, 'ALLOWED': 11}
+label ban 4 own {'FORBIDDEN': 24}
+label ban 8 comma {'NEEDS_OK': 1, 'FORBIDDEN': 12, 'ALLOWED': 11}
+label ban 8 or {'FORBIDDEN': 11, 'NEEDS_OK': 1, 'ALLOWED': 12}
+label ban 8 own {'FORBIDDEN': 24}
+label ban 16 comma {'NEEDS_OK': 3, 'FORBIDDEN': 11, 'ALLOWED': 10}
+label ban 16 or {'FORBIDDEN': 15, 'ALLOWED': 9}
+label ban 16 own {'FORBIDDEN': 24}
+label ok 8 comma {'ALLOWED': 12}
+label ok 8 or {'ALLOWED': 12}
+label ok 8 own {'ALLOWED': 12}
+comma bans ever ALLOWED: 17 of 24; last place ALLOWED Counter({True: 20, False: 19}) middle Counter({False: 31, True: 26})
+or bans ever ALLOWED: 17 of 24; last place ALLOWED Counter({False: 32, True: 7}) middle Counter({False: 30, True: 27})
+own bans ever ALLOWED: 0 of 24; last place ALLOWED Counter({False: 15}) middle Counter({False: 57})
