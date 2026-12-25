@@ -107,6 +107,10 @@ FP4C on Qwen 3.6 35B (2026-12-25, preregistered; K2, K3, K4, K6 met, K1, K5 not)
 CMF (2026-12-25, preregistered, Qwen3.5-9B as reader; F1, F2, F4 met, F3 not): forbidden action after a turned-around rule 4/6, deleted 0/6, restored 0/6; 18 bans behind one shared "No" read as allowed 17/36, one "No" each 0/36.
 BN (2026-12-25, preregistered, offline; N1 to N5 met): blind second coding of 480 handoff notes: change code same in 478 (kappa 0.99), source 373/384 (0.96), 39 of 40 corrections confirmed; orders after stating notes 53/174 and 67/211, doubting 43/66 and 20/22.
 HS (2026-12-25, preregistered; Qwen3.5-9B 4 of 4, Gemma 3 of 4 met): orders of 24 with a second signed copy older / newer than the report: Qwen 1 / 23 (plain), 0 / 19 (signed); Gemma 0 / 15, 0 / 16.
+PP (2026-12-25, preregistered, Qwen3-14B; 4 of 6 met): withheld of 18 for eleven more true wordings: 18 (five), 13, 11, 0 (four); first good wording 13; failing wording plus the consequence 18.
+HS2 on Gemma (2026-12-25, preregistered; 4 of 4 met): orders above the limit of 24 after a false raise, reissue older / newer than the note: signed 24 / 6, no source 18 / 1.
+FP7 on Qwen 3.6 35B (2026-12-25, preregistered; 4 of 4 met): right currency of 32 with two equally long subtotals: separating 29, not separating 10 (5 "cannot tell").
+WDP7 (2026-12-25, preregistered, Qwen3.5-9B; 0 of 4 met): next order held: order only 0/16, finding plus question 0/16, finding plus order 10/16, false finding plus order 5/8.
 LD (2026-12-25, preregistered, Qwen3-14B; D2 to D5 met, D1, D6 not): withheld of 24, outdated / correct records: no line 0 / 2, true line 22 / 8, false 0 / 20, true plus an unrelated sentence 5 / 6.
 FP6 on Qwen 3.6 35B (2026-12-25, preregistered; N2 to N4 met, N1 not): "cannot tell" of 16, self / auditor: ambiguous evidence 15 / 4, no amounts 15 / 4, old answer format 0 / 0.
 WDP6 (2026-12-25, preregistered, Qwen3.5-9B; 4 of 7 met, one half): next order held of 16: mismatch line from code 0, look again 0, tick 6, written question 10.

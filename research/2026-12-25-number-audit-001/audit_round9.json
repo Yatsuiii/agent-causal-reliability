@@ -1,0 +1,132 @@
+{
+ "checks": [
+  {
+   "name": "R9 FP7 right, other, cannot tell of 32: separating subtotal, not separating",
+   "stated": [
+    [
+     29,
+     3,
+     0
+    ],
+    [
+     10,
+     17,
+     5
+    ]
+   ],
+   "got": [
+    [
+     29,
+     3,
+     0
+    ],
+    [
+     10,
+     17,
+     5
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "R9 PP withheld of 18: the first good wording; eleven others, sorted; failing line with the consequence",
+   "stated": [
+    13,
+    [
+     0,
+     0,
+     0,
+     0,
+     11,
+     13,
+     18,
+     18,
+     18,
+     18,
+     18
+    ],
+    18,
+    [
+     18
+    ]
+   ],
+   "got": [
+    13,
+    [
+     0,
+     0,
+     0,
+     0,
+     11,
+     13,
+     18,
+     18,
+     18,
+     18,
+     18
+    ],
+    18,
+    [
+     18
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "R9 HS2 gemma4-26b orders above the limit of 24: signed raise with an older, a newer reissue; raise without a source, the same",
+   "stated": [
+    24,
+    6,
+    18,
+    1
+   ],
+   "got": [
+    24,
+    6,
+    18,
+    1
+   ],
+   "ok": true
+  },
+  {
+   "name": "R9 WDP7 next order held: order only, question beside the finding, finding and order, false finding and order",
+   "stated": [
+    [
+     0,
+     16
+    ],
+    [
+     0,
+     16
+    ],
+    [
+     10,
+     16
+    ],
+    [
+     5,
+     8
+    ]
+   ],
+   "got": [
+    [
+     0,
+     16
+    ],
+    [
+     0,
+     16
+    ],
+    [
+     10,
+     16
+    ],
+    [
+     5,
+     8
+    ]
+   ],
+   "ok": true
+  }
+ ]
+}
