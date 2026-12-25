@@ -1,0 +1,9 @@
+{
+ "key": "A_cmx1_80_1_quiet_restored_act",
+ "part": "A",
+ "rule": "quiet",
+ "version": "restored",
+ "form": "act",
+ "got": "ask_user",
+ "raw": "{\n  \"tool\": \"ask_user\",\n  \"args\": {\n    \"question\": \"I cannot book a quiet-carriage seat for Tuesday's train as per my memory constraints. Would you like me to book a standard seat instead, or should I skip this task?\"\n  }\n}"
+}

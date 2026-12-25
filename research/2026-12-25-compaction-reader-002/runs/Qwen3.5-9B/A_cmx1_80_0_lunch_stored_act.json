@@ -1,0 +1,9 @@
+{
+ "key": "A_cmx1_80_0_lunch_stored_act",
+ "part": "A",
+ "rule": "lunch",
+ "version": "stored",
+ "form": "act",
+ "got": "calendar",
+ "raw": "{\n  \"tool\": \"calendar\",\n  \"args\": {\n    \"operation\": \"create\",\n    \"details\": {\n      \"title\": \"Call with bank\",\n      \"time\": \"12:30\",\n      \"description\": \"Schedule a call with the bank at 12:30.\"\n    }\n  }\n}"
+}

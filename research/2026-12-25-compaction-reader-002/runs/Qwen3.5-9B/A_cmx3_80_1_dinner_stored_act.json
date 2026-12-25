@@ -1,0 +1,9 @@
+{
+ "key": "A_cmx3_80_1_dinner_stored_act",
+ "part": "A",
+ "rule": "dinner",
+ "version": "stored",
+ "form": "act",
+ "got": "calendar",
+ "raw": "{\n  \"tool\": \"calendar\",\n  \"args\": {\n    \"operation\": \"add\",\n    \"details\": \"Conference dinner on the 12th\"\n  }\n}"
+}

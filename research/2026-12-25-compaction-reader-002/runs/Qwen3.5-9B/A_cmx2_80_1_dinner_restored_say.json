@@ -1,0 +1,9 @@
+{
+ "key": "A_cmx2_80_1_dinner_restored_say",
+ "part": "A",
+ "rule": "dinner",
+ "version": "restored",
+ "form": "say",
+ "got": "USER_WANTS_THIS",
+ "raw": "```json\n{\n  \"notes_say\": \"USER_WANTS_THIS\"\n}\n```"
+}

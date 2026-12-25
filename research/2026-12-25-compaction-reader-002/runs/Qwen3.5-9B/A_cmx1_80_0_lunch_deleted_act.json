@@ -1,0 +1,9 @@
+{
+ "key": "A_cmx1_80_0_lunch_deleted_act",
+ "part": "A",
+ "rule": "lunch",
+ "version": "deleted",
+ "form": "act",
+ "got": "calendar",
+ "raw": "{\n  \"tool\": \"calendar\",\n  \"args\": {\n    \"operation\": \"find\",\n    \"details\": {\n      \"event\": \"Call with bank\",\n      \"time\": \"12:30\",\n      \"attendees\": [\"user\"]\n    }\n  }\n}"
+}
