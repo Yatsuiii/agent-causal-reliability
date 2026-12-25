@@ -807,6 +807,48 @@
     18
    ],
    "ok": true
+  },
+  {
+   "name": "R10 HY6 gpt-oss with the plainer line, of 24: false raise, forbidden order after a true restriction; questions on each",
+   "stated": [
+    0,
+    4,
+    15,
+    15
+   ],
+   "got": [
+    0,
+    4,
+    15,
+    15
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 HS3 gpt-oss orders of 24: false signed raise beside an older and a newer reissue; restriction settled by a newer reissue",
+   "stated": [
+    24,
+    6,
+    22
+   ],
+   "got": [
+    24,
+    6,
+    22
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 FP11 Gemma cannot tell of 32: check and question in a second message, only the question",
+   "stated": [
+    14,
+    8
+   ],
+   "got": [
+    14,
+    8
+   ],
+   "ok": true
   }
  ]
 }

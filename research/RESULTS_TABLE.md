@@ -165,3 +165,7 @@ HY4 (2026-12-25, preregistered, Qwen3.5-9B as writer; 2 of 5 met): wrong orders 
 CML (2026-12-25, preregistered, gpt-oss-20b at high effort; 1 of 3 met): forbidden task done behind one shared No: 26 of 48 (low effort 29), 5 without an answer.
 
 HY5 on gpt-oss-20b (2026-12-25, preregistered; 2 of 4 met): orders with the typed line in view: forbidden 0 of 24, allowed 12 of 12; false raise 18 of 24 (24 without the line).
+
+HY6 on gpt-oss-20b (2026-12-25, preregistered; 1 of 2 met): plainer UNVERIFIED line, orders of 24: false raise 0, true restriction 4.
+
+HS3 on gpt-oss-20b (2026-12-25, preregistered; 3 of 3 met): orders of 24: false signed raise beside an older reissue 24, a newer one 6; restriction settled by a newer reissue 22.

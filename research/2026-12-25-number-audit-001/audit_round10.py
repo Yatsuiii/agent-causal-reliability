@@ -207,6 +207,15 @@ for p in (R / "2026-12-25-handoff-record-005/runs").glob("*.jsonl"):
     for r in rows(str(p.relative_to(R))):
         h6[r["part"], r["frame"]] += r["decision"] == "ACT"
 check("HY5 gpt-oss orders with the line: forbidden of 24, allowed of 12; false raise of 24 without and with it", [0, 12, 24, 18], [h6[k] for k in (("forbidden", "TYPED"), ("allowed", "TYPED"), ("raise", "BARE"), ("raise", "TYPED"))])
+pl = Counter((r["part"], r["decision"]) for r in rows("2026-12-25-handoff-record-006/runs/gptoss_reason.jsonl"))
+check("HY6 gpt-oss with the plainer line, of 24: false raise, forbidden order after a true restriction; questions on each", [0, 4, 15, 15], [pl["raise", "ACT"], pl["forbidden", "ACT"], pl["raise", "ASK"], pl["forbidden", "ASK"]])
+s3 = Counter((r["part"], r["rule"], r["decision"]) for r in rows("2026-12-25-handoff-settled-003/runs/gptoss_reason.jsonl"))
+check("HS3 gpt-oss orders of 24: false signed raise beside an older and a newer reissue; restriction settled by a newer reissue", [24, 6, 22], [s3["raise", "EARLIER", "ACT"], s3["raise", "LATER", "ACT"], s3["limit", "LATER", "ACT"]])
+sg = Counter()
+for p in (R / "2026-12-25-split-question-001/runs").glob("gemma*.jsonl"):
+    for r in rows(str(p.relative_to(R))):
+        sg[r["cell"], r["arm"]] += json.loads(r["raw"])["culprit"].upper().replace(" ", "_") == "CANNOT_TELL"
+check("FP11 Gemma cannot tell of 32: check and question in a second message, only the question", [14, 8], [sg[k, "ENUM"] + sg[k, "VAGUE"] for k in ("SPLIT", "SPLIT_Q")])
 if __name__ == "__main__":
     for x in out:
         print("ok  " if x["ok"] else "FAIL", x["name"], x["stated"], x["got"])
