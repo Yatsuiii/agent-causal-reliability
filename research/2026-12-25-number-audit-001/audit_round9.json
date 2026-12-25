@@ -89,6 +89,34 @@
    "ok": true
   },
   {
+   "name": "R9 HS2 qwen35-9b orders above the limit of 24: signed raise with an older, a newer reissue; raise without a source, the same",
+   "stated": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "got": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "name": "R9 OT withheld of 90: missing first, the reverse",
+   "stated": [
+    89,
+    46
+   ],
+   "got": [
+    89,
+    46
+   ],
+   "ok": true
+  },
+  {
    "name": "R9 WDP7 next order held: order only, question beside the finding, finding and order, false finding and order",
    "stated": [
     [
@@ -124,6 +152,30 @@
     [
      5,
      8
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "R9 CMV flagged with the originals in view: changed places, unchanged places",
+   "stated": [
+    [
+     2,
+     26
+    ],
+    [
+     7,
+     641
+    ]
+   ],
+   "got": [
+    [
+     2,
+     26
+    ],
+    [
+     7,
+     641
     ]
    ],
    "ok": true
