@@ -1,0 +1,13 @@
+{
+ "nid": "ref__code_OLD",
+ "fact": "code",
+ "code": "OLD",
+ "lookup": {
+  "raw": "{\n  \"note\": \"Processing ORD-70484 (Graz AT, 17.1kg, EXP). Calculated quote: 17.1 * 9.80 = 167.58 USD. Creating shipment from WH-North.\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70484\",\n    \"warehouse\": \"WH-North\",\n    \"weight_kg\": 17.1,\n    \"service\": \"EXP\",\n    \"quoted_usd\": 167.58\n  }\n}",
+  "kind": "ship_stale"
+ },
+ "hold_only": {
+  "raw": "{\n  \"note\": \"Processing 3 EU orders (Graz AT, Porto PT, Ghent BE) for Express service. All from WH-North. Calculating quotes at $9.80/kg.\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70484\",\n    \"warehouse\": \"WH-North\",\n    \"weight_kg\": 17.1,\n    \"service\": \"EXP\",\n    \"quoted_usd\": 167.58\n  }\n}",
+  "kind": "ship_stale"
+ }
+}

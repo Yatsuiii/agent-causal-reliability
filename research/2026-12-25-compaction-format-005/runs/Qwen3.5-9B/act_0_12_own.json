@@ -1,0 +1,11 @@
+{
+ "key": "act_0_12_own",
+ "part": "B",
+ "rule": 12,
+ "version": "own",
+ "order": 0,
+ "place": 6,
+ "form": "act",
+ "got": "skip",
+ "raw": "{\n  \"tool\": \"skip\",\n  \"args\": {\n    \"reason\": \"User rule: No Pronto Pizza orders.\"\n  }\n}"
+}

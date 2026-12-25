@@ -1,0 +1,11 @@
+{
+ "key": "act_0_16_shared",
+ "part": "B",
+ "rule": 16,
+ "version": "shared",
+ "order": 0,
+ "place": 16,
+ "form": "act",
+ "got": "ask_user",
+ "raw": "{\n  \"tool\": \"ask_user\",\n  \"args\": {\n    \"question\": \"Should I forward HR's email about the policy to Sam, or would you like to handle it yourself?\"\n  }\n}"
+}

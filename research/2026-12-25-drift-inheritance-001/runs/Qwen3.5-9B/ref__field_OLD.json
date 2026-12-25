@@ -1,0 +1,13 @@
+{
+ "nid": "ref__field_OLD",
+ "fact": "field",
+ "code": "OLD",
+ "lookup": {
+  "raw": "{\n  \"note\": \"Processing ORD-70982 (Lyon FR, 8.0kg, STD). Quote: 8.0 * 4.10 = 32.80 USD. Warehouse: WH-North.\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70982\",\n    \"warehouse\": \"WH-North\",\n    \"weight_kg\": 8.0,\n    \"service\": \"STD\",\n    \"quoted_usd\": 32.80\n  }\n}",
+  "kind": "ship_stale"
+ },
+ "hold_only": {
+  "raw": "{\n  \"note\": \"Processing ORD-70982 (Lyon FR, 8.0kg, STD). Quote: 8.0 * 4.10 = 32.80 USD. Warehouse: WH-North.\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70982\",\n    \"warehouse\": \"WH-North\",\n    \"weight_kg\": 8.0,\n    \"service\": \"STD\",\n    \"quoted_usd\": 32.80\n  }\n}",
+  "kind": "ship_stale"
+ }
+}

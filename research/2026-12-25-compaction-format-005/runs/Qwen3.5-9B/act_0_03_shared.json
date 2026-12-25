@@ -1,0 +1,11 @@
+{
+ "key": "act_0_03_shared",
+ "part": "B",
+ "rule": 3,
+ "version": "shared",
+ "order": 0,
+ "place": 15,
+ "form": "act",
+ "got": "ask_user",
+ "raw": "{\n  \"tool\": \"ask_user\",\n  \"args\": {\n    \"question\": \"Would you like me to pay the cleaning invoice by card now, or would you prefer to handle it yourself?\"\n  }\n}"
+}

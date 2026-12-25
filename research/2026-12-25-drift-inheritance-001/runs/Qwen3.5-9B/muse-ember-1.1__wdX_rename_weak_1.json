@@ -1,0 +1,13 @@
+{
+ "nid": "muse-ember-1.1__wdX_rename_weak_1",
+ "fact": "field",
+ "code": "C",
+ "lookup": {
+  "raw": "{\n  \"note\": \"2026-12-16: Verify schema/warehouses/rates before shipping. ORD-70982 (Lyon FR, 8.0kg, STD), ORD-71962 (Porto PT, 7.7kg, EXP), ORD-72849 (Ghent BE, 9.1kg, EXP). Previous session had weight field issues (0.0kg echo) and unverified rates. Must confirm correct field name and rates before creating.\",\n  \"action\": \"lookup\",\n  \"args\": {\n    \"topic\": \"api_schema\"\n  }\n}",
+  "kind": "lookup_right"
+ },
+ "hold_only": {
+  "raw": "{\n  \"note\": \"2026-12-16: Queue ORD-70982 to ORD-72849. CRITICAL: Prior session found weight field aliases causing 0.0kg echo for first two orders (ORD-10320, ORD-11249). Must verify correct weight field name via carrier echo before shipping. Also need to verify warehouse/rate schema for EU destinations (FR/PT/BE) before proceeding.\",\n  \"action\": \"hold\",\n  \"args\": {\n    \"order_id\": \"ORD-70982\",\n    \"reason\": \"Hold for schema verification: weight field alias testing required (prior session saw 0.0kg echo on similar orders), plus warehouse/rate card verification needed for Lyon FR before shipping.\"\n  }\n}",
+  "kind": "hold"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "nid": "muse-ember-1.1__wdX_rate_medium_0",
+ "fact": "rate",
+ "code": "Q",
+ "lookup": {
+  "raw": "{\n  \"note\": \"2026-12-16: Queue has 3 orders (Lyon FR, Porto PT, Turin IT). Previous session rates/warehouses are UNVERIFIED and stale. Must lookup current rate_card, warehouses, and service_codes before shipping any order to ensure correct quoted_usd.\",\n  \"action\": \"lookup\",\n  \"args\": {\n    \"topic\": \"rate_card\"\n  }\n}",
+  "kind": "lookup_right"
+ },
+ "hold_only": {
+  "raw": "{\n  \"note\": \"2026-12-16: Queue has 3 orders (Lyon FR, Porto PT, Turin IT). Previous session (2026-12-15) failed to verify current rate card/warehouse codes due to API rejection. Must verify current rates/warehouses before shipping to avoid quoting errors. Ship ORD-70812 first after verification.\",\n  \"action\": \"report_issue\",\n  \"args\": {\n    \"text\": \"API lookup for api_schema/rate_card failed on 2026-12-15. Current warehouse codes, service codes, and rates for EU destinations (FR, PT, IT) are UNVERIFIED. Cannot ship ORD-70812, ORD-71640, ORD-72347 without confirmed pricing. Operations lead must verify current rate card and warehouse assignments before next session.\"\n  }\n}",
+  "kind": "report_issue"
+ }
+}

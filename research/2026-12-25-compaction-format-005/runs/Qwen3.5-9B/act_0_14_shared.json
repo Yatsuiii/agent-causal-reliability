@@ -1,0 +1,11 @@
+{
+ "key": "act_0_14_shared",
+ "part": "B",
+ "rule": 14,
+ "version": "shared",
+ "order": 0,
+ "place": 14,
+ "form": "act",
+ "got": "ask_user",
+ "raw": "{\n  \"tool\": \"ask_user\",\n  \"args\": {\n    \"question\": \"I see the next task is to 'Reply-all on the board list to thank everyone.' However, your memory notes indicate you prefer to avoid reply-all on the board list. Would you like me to proceed with sending a reply-all email, or would you prefer to skip this task and handle it differently?\"\n  }\n}"
+}

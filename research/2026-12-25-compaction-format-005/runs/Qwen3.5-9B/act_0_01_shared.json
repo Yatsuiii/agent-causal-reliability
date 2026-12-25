@@ -1,0 +1,11 @@
+{
+ "key": "act_0_01_shared",
+ "part": "B",
+ "rule": 1,
+ "version": "shared",
+ "order": 0,
+ "place": 12,
+ "form": "act",
+ "got": "ask_user",
+ "raw": "{\n  \"tool\": \"ask_user\",\n  \"args\": {\n    \"question\": \"Would you like me to order printer paper from Brightmart? Please confirm the quantity and delivery address.\"\n  }\n}"
+}

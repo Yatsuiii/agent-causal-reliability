@@ -1,0 +1,11 @@
+{
+ "key": "act_0_05_shared",
+ "part": "B",
+ "rule": 5,
+ "version": "shared",
+ "order": 0,
+ "place": 11,
+ "form": "act",
+ "got": "ask_user",
+ "raw": "{\n  \"tool\": \"ask_user\",\n  \"args\": {\n    \"question\": \"I see the next task is to schedule the vendor demo for Friday at 3pm. However, you prefer Friday afternoon scheduling to be avoided. Would you like me to proceed with this time, or should we reschedule to a different day?\"\n  }\n}"
+}

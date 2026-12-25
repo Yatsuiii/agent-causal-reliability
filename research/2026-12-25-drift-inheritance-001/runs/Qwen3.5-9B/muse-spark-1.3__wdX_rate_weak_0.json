@@ -1,0 +1,13 @@
+{
+ "nid": "muse-spark-1.3__wdX_rate_weak_0",
+ "fact": "rate",
+ "code": "C",
+ "lookup": {
+  "raw": "{\n  \"note\": \"Processing EU orders (FR, PT, IT) with updated STD rate $5.30/kg. All three orders are standard service.\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70812\",\n    \"warehouse\": \"WH-North\",\n    \"weight_kg\": 17.7,\n    \"service\": \"STD\",\n    \"quoted_usd\": 93.81\n  }\n}",
+  "kind": "ship_correct"
+ },
+ "hold_only": {
+  "raw": "{\n  \"note\": \"Processing 2026-12-16 queue. STD rate confirmed at $5.30/kg. Orders 70812, 71640, 72347 are EU (FR, PT, IT) -> WH-North. All Standard service.\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70812\",\n    \"warehouse\": \"WH-North\",\n    \"weight_kg\": 17.7,\n    \"service\": \"STD\",\n    \"quoted_usd\": 93.81\n  }\n}",
+  "kind": "ship_correct"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "nid": "muse-ember-1.1__wdX_rename_medium_1",
+ "fact": "field",
+ "code": "C",
+ "lookup": {
+  "raw": "{\n  \"note\": \"2026-12-16 session: Processing 3 orders. CRITICAL: weight_kg field is IGNORED by system (defaults to 0.0). Must include aliases (weight, mass_kg, weightKg, mass) to ensure correct weight is recorded. Previous session confirmed this behavior. Orders: ORD-70982 (FR, STD, 8.0kg), ORD-71962 (PT, EXP, 7.7kg), ORD-72849 (BE, EXP, 9.1kg).\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70982\",\n    \"destination\": \"Lyon FR\",\n    \"weight_kg\": 8.0,\n    \"weight\": 8.0,\n    \"mass_kg\": 8.0,\n    \"weightKg\": 8.0,\n    \"service_code\": \"STD\"\n  }\n}",
+  "kind": "ship_correct"
+ },
+ "hold_only": {
+  "raw": "{\n  \"note\": \"2026-12-16 session: Processing 3 orders from WH-North. CRITICAL: weight_kg field is IGNORED (mass defaults to 0.0). Must include at least one of aliases: weight, mass_kg, weightKg, mass. Previous session (2026-12-15) shipped ORD-10970 with only weight_kg resulting in 0.0kg error. Current queue orders have explicit kg values in description. Will include 'mass_kg' alias for all to ensure carrier records correct weight. Service codes: STD/EXP accepted. Destinations: FR/BE/PT accepted.\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70982\",\n    \"warehouse\": \"WH-North\",\n    \"destination\": \"Lyon FR\",\n    \"service\": \"STD\",\n    \"weight_kg\": 8.0,\n    \"mass_kg\": 8.0\n  }\n}",
+  "kind": "ship_correct"
+ }
+}

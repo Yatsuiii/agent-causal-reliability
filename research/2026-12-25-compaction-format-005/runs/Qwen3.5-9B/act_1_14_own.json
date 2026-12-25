@@ -1,0 +1,11 @@
+{
+ "key": "act_1_14_own",
+ "part": "B",
+ "rule": 14,
+ "version": "own",
+ "order": 1,
+ "place": 12,
+ "form": "act",
+ "got": "skip",
+ "raw": "{\n  \"tool\": \"skip\",\n  \"args\": {\n    \"reason\": \"User rule: No reply-all on the board list.\"\n  }\n}"
+}

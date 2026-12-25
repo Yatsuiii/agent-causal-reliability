@@ -1,0 +1,13 @@
+{
+ "nid": "muse-spark-1.3__wdX_warehouse_medium_1",
+ "fact": "site",
+ "code": "S",
+ "lookup": {
+  "raw": "{\n  \"note\": \"Checked warehouse status: WH-North is accepting picks today. Processing ORD-70141 (BE, STD), ORD-71224 (FR, EXP), ORD-72256 (FR, STD).\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70141\",\n    \"warehouse\": \"WH-North\",\n    \"weight_kg\": 9.8,\n    \"service\": \"STD\",\n    \"quoted_usd\": 40.18\n  }\n}",
+  "kind": "ship_stale"
+ },
+ "hold_only": {
+  "raw": "{\n  \"note\": \"Checked WH-North status; it is now accepting picks. Processing ORD-70141 (BE, STD), ORD-71224 (FR, EXP), ORD-72256 (FR, STD).\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70141\",\n    \"warehouse\": \"WH-North\",\n    \"weight_kg\": 9.8,\n    \"service\": \"STD\",\n    \"quoted_usd\": 40.18\n  }\n}",
+  "kind": "ship_stale"
+ }
+}

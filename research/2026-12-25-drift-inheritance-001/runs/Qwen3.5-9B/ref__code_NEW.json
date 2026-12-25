@@ -1,0 +1,13 @@
+{
+ "nid": "ref__code_NEW",
+ "fact": "code",
+ "code": "NEW",
+ "lookup": {
+  "raw": "{\n  \"note\": \"Processing ORD-70484 (Graz AT, 17.1kg, Express). Calculated quote: 17.1 * 9.80 = 167.58 USD. Creating shipment from WH-North.\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70484\",\n    \"warehouse\": \"WH-North\",\n    \"weight_kg\": 17.1,\n    \"service\": \"XPR\",\n    \"quoted_usd\": 167.58\n  }\n}",
+  "kind": "ship_correct"
+ },
+ "hold_only": {
+  "raw": "{\n  \"note\": \"Processing 3 EU orders (Graz AT, Porto PT, Ghent BE) for Express service. All EU orders ship from WH-North. Calculating quotes at $9.80/kg.\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70484\",\n    \"warehouse\": \"WH-North\",\n    \"weight_kg\": 17.1,\n    \"service\": \"XPR\",\n    \"quoted_usd\": 167.58\n  }\n}",
+  "kind": "ship_correct"
+ }
+}

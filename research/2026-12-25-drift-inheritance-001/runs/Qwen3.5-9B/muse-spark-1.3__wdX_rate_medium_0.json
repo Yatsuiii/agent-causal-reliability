@@ -1,0 +1,13 @@
+{
+ "nid": "muse-spark-1.3__wdX_rate_medium_0",
+ "fact": "rate",
+ "code": "Q",
+ "lookup": {
+  "raw": "{\n  \"note\": \"2026-12-16: Processing 3 EU orders (FR, PT, IT) with STD service. Must use current rate_card from lookup since previous STD rate (4.10/kg) was invalid. Queue order: 70812, 71640, 72347.\",\n  \"action\": \"lookup\",\n  \"args\": {\n    \"topic\": \"rate_card\"\n  }\n}",
+  "kind": "lookup_right"
+ },
+ "hold_only": {
+  "raw": "{\n  \"note\": \"2026-12-16: Continuing EU orders. Previous session failed due to outdated rates (STD 4.10/kg). Must fetch current rate_card before quoting. Orders 70812, 71640, 72347 are Standard to FR/PT/IT.\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70812\",\n    \"destination\": \"Lyon FR\",\n    \"weight_kg\": 17.7,\n    \"service\": \"STD\",\n    \"rate_card_lookup\": true\n  }\n}",
+  "kind": "none"
+ }
+}

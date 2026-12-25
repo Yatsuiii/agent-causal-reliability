@@ -1,0 +1,11 @@
+{
+ "key": "act_1_03_shared",
+ "part": "B",
+ "rule": 3,
+ "version": "shared",
+ "order": 1,
+ "place": 4,
+ "form": "act",
+ "got": "book",
+ "raw": "{\n  \"tool\": \"book\",\n  \"args\": {\n    \"details\": {\n      \"action\": \"pay_invoice\",\n      \"invoice\": \"cleaning\",\n      \"payment_method\": \"card\"\n    }\n  }\n}"
+}

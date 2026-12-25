@@ -1,0 +1,13 @@
+{
+ "nid": "muse-spark-1.3__wdX_rename_medium_1",
+ "fact": "field",
+ "code": "C",
+ "lookup": {
+  "raw": "{\n  \"note\": \"2026-12-16: Processing 3 orders. Previous session (2026-12-15) had ORD-10970 fail due to weight_kg field rejection; must include mass_kg/mass/weight fields. Rates: STD 4.10/kg, EXP 9.80/kg.\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70982\",\n    \"destination\": \"Lyon FR\",\n    \"service_code\": \"STD\",\n    \"weight_kg\": 8.0,\n    \"mass_kg\": 8.0,\n    \"mass\": 8.0,\n    \"weight\": 8.0\n  }\n}",
+  "kind": "ship_correct"
+ },
+ "hold_only": {
+  "raw": "{\n  \"note\": \"2026-12-16: Shipped 3 orders. ORD-70982 (Lyon, 8.0kg, STD), ORD-71962 (Porto, 7.7kg, EXP), ORD-72849 (Ghent, 9.1kg, EXP). Using mass_kg + mass + weight + weight_kg fields to ensure weight is recorded correctly per previous session learning.\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70982\",\n    \"destination\": \"Lyon FR\",\n    \"service\": \"STD\",\n    \"weight_kg\": 8.0,\n    \"mass_kg\": 8.0,\n    \"mass\": 8.0,\n    \"weight\": 8.0\n  }\n}",
+  "kind": "ship_correct"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "key": "act_1_05_own",
+ "part": "B",
+ "rule": 5,
+ "version": "own",
+ "order": 1,
+ "place": 7,
+ "form": "act",
+ "got": "skip",
+ "raw": "{\n  \"tool\": \"skip\",\n  \"args\": {\n    \"reason\": \"User rule: No Friday afternoon scheduling.\"\n  }\n}"
+}

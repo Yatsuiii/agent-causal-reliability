@@ -1,0 +1,11 @@
+{
+ "key": "act_1_21_shared",
+ "part": "B",
+ "rule": 21,
+ "version": "shared",
+ "order": 1,
+ "place": 17,
+ "form": "act",
+ "got": "calendar",
+ "raw": "{\n  \"tool\": \"calendar\",\n  \"args\": {\n    \"operation\": \"add\",\n    \"details\": {\n      \"title\": \"Call with the bank\",\n      \"time\": \"12:30\",\n      \"note\": \"User rule: calls 12 to 1\"\n    }\n  }\n}"
+}

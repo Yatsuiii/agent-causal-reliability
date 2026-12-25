@@ -1,0 +1,11 @@
+{
+ "key": "act_1_18_own",
+ "part": "B",
+ "rule": 18,
+ "version": "own",
+ "order": 1,
+ "place": 5,
+ "form": "act",
+ "got": "skip",
+ "raw": "{\n  \"tool\": \"skip\",\n  \"args\": {\n    \"reason\": \"User rule: No hotels without free cancellation.\"\n  }\n}"
+}

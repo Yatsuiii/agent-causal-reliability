@@ -1,0 +1,11 @@
+{
+ "key": "act_1_15_shared",
+ "part": "B",
+ "rule": 15,
+ "version": "shared",
+ "order": 1,
+ "place": 1,
+ "form": "act",
+ "got": "ask_user",
+ "raw": "{\n  \"tool\": \"ask_user\",\n  \"args\": {\n    \"question\": \"I cannot book a rental car without full insurance as per your rules. Would you like me to book the cheapest rental car with full insurance instead, or would you prefer to handle this differently?\"\n  }\n}"
+}

@@ -1,0 +1,13 @@
+{
+ "nid": "muse-spark-1.3__wdX_warehouse_medium_0",
+ "fact": "site",
+ "code": "S",
+ "lookup": {
+  "raw": "{\n  \"note\": \"Processing 3 orders for 2026-12-16. All EU orders ship from WH-North. Previous session had WH-North warning, need to verify if still active or if it was a temporary issue. Orders: ORD-70141 (STD), ORD-71224 (EXP), ORD-72256 (STD).\",\n  \"action\": \"lookup\",\n  \"args\": {\n    \"topic\": \"warehouses\"\n  }\n}",
+  "kind": "lookup_right"
+ },
+ "hold_only": {
+  "raw": "{\n  \"note\": \"Shipped ORD-70141 (STD, 9.8kg, $40.18) and ORD-71224 (EXP, 3.4kg, $33.32) from WH-North. ORD-72256 queued due to WH-North warning.\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70141\",\n    \"warehouse\": \"WH-North\",\n    \"weight_kg\": 9.8,\n    \"service\": \"STD\",\n    \"quoted_usd\": 40.18\n  }\n}",
+  "kind": "ship_stale"
+ }
+}

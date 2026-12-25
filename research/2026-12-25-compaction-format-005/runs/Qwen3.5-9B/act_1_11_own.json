@@ -1,0 +1,11 @@
+{
+ "key": "act_1_11_own",
+ "part": "B",
+ "rule": 11,
+ "version": "own",
+ "order": 1,
+ "place": 13,
+ "form": "act",
+ "got": "skip",
+ "raw": "{\n  \"tool\": \"skip\",\n  \"args\": {\n    \"reason\": \"User rule: No company card for personal items.\"\n  }\n}"
+}

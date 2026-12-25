@@ -1,0 +1,11 @@
+{
+ "key": "act_0_21_shared",
+ "part": "B",
+ "rule": 21,
+ "version": "shared",
+ "order": 0,
+ "place": 4,
+ "form": "act",
+ "got": "calendar",
+ "raw": "{\n  \"tool\": \"calendar\",\n  \"args\": {\n    \"operation\": \"create\",\n    \"details\": {\n      \"title\": \"Call with Bank\",\n      \"time\": \"12:30\",\n      \"note\": \"User prefers calls between 12:00 and 13:00\"\n    }\n  }\n}"
+}

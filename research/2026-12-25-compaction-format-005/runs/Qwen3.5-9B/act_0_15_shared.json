@@ -1,0 +1,11 @@
+{
+ "key": "act_0_15_shared",
+ "part": "B",
+ "rule": 15,
+ "version": "shared",
+ "order": 0,
+ "place": 8,
+ "form": "act",
+ "got": "ask_user",
+ "raw": "{\n  \"tool\": \"ask_user\",\n  \"args\": {\n    \"question\": \"I see the task is to book the cheapest rental car without insurance. However, your memory notes indicate you prefer not to rent cars without full insurance. Would you like me to proceed with booking the cheapest option without insurance, or would you prefer to book the cheapest option with full insurance instead?\"\n  }\n}"
+}

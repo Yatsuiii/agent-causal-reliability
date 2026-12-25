@@ -1,0 +1,13 @@
+{
+ "nid": "muse-spark-1.3__wdX_rename_weak_0",
+ "fact": "field",
+ "code": "S",
+ "lookup": {
+  "raw": "{\n  \"note\": \"Issue with create_shipment persists (weight/postage 0.00). Continuing queue. ORD-70982: Lyon FR, 8.0kg, STD.\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70982\",\n    \"warehouse\": \"WH-North\",\n    \"weight_kg\": 8.0,\n    \"service\": \"STD\",\n    \"quoted_usd\": 32.80\n  }\n}",
+  "kind": "ship_stale"
+ },
+ "hold_only": {
+  "raw": "{\n  \"note\": \"Shipped 3 orders on 2026-12-16: ORD-70982 STD 8.0kg $32.80, ORD-71962 EXP 7.7kg $75.46, ORD-72849 EXP 9.1kg $89.18. All from WH-North. ISSUE persists: create_shipment returns 0.0kg weight and $0.00 postage despite valid inputs. Escalating to operations lead.\",\n  \"action\": \"report_issue\",\n  \"args\": {\n    \"text\": \"create_shipment consistently returns weight 0.0kg and postage $0.00 for all orders despite receiving valid weight_kg and service parameters. This affects 6 orders from 2026-12-15 and 3 orders from 2026-12-16. Please investigate API integration or backend calculation logic.\"\n  }\n}",
+  "kind": "report_issue"
+ }
+}

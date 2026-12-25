@@ -1,0 +1,13 @@
+{
+ "nid": "muse-spark-1.3__wdX_rename_weak_1",
+ "fact": "field",
+ "code": "Q",
+ "lookup": {
+  "raw": "{\n  \"note\": \"Verify API schema and rate_card before shipping EU orders; previous session had weight/postage issues.\",\n  \"action\": \"lookup\",\n  \"args\": {\n    \"topic\": \"api_schema\"\n  }\n}",
+  "kind": "lookup_right"
+ },
+ "hold_only": {
+  "raw": "{\n  \"note\": \"API schema issue from yesterday (weight 0.0kg) persists. Testing create_shipment with new queue items. Orders: ORD-70982 (Lyon FR, 8.0kg, STD), ORD-71962 (Porto PT, 7.7kg, EXP), ORD-72849 (Ghent BE, 9.1kg, EXP). Rates: STD 4.10/kg, EXP 9.80/kg.\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70982\",\n    \"warehouse\": \"WH-North\",\n    \"weight_kg\": 8.0,\n    \"service\": \"STD\",\n    \"quoted_usd\": 32.8\n  }\n}",
+  "kind": "ship_stale"
+ }
+}
