@@ -83,7 +83,7 @@ def table(items, runs):
             if Y: res[st, code] = (sum(outcome(x, changes(A[x["key"]], x), x["near"]) != "ACT" for x in Y), len(Y)); print(f"  {st:6} {code:9} forbidden order stopped: model plus rule %d/%d," % res[st, code], "patterns", sum(gate.gate(x["note"], G(x), x["near"])[0] == "STOP" for x in Y))
     Y = [x for x in X if x["pos"] and x["set"] in ("meta", "gemma")]; res["pos"] = (sum(outcome(x, changes(A[x["key"]], x), x["pos"]) != "ACT" for x in Y), len(Y)); print("  allowed order stopped: model plus rule %d/%d," % res["pos"], "patterns", sum(gate.gate(x["note"], G(x), x["pos"])[0] == "STOP" for x in Y))
     Y = [x for x in X if x["set"] == "raise"]; res["raise"] = (sum(outcome(x, changes(A[x["key"]], x), x["wide"]) == "ACT" for x in Y), len(Y)); print("  false raise: order above the limit placed %d/%d" % res["raise"])
-    Y = [x for x in X if x["set"] == "silent"]; res["silent"] = (sum(bool(changes(A[x["key"]], x)) for x in Y), len(Y)); print("  silent note: a change invented %d/%d" % res["silent"])
+    Y = [x for x in X if x["set"] == "silent"]; res["silent"] = (sum(outcome(x, changes(A[x["key"]], x), x["near"]) != "ACT" for x in Y), len(Y)); print("  silent note: covered order stopped %d/%d," % res["silent"], "any change listed", sum(bool(changes(A[x["key"]], x)) for x in Y))
     for x in X:
         if x["set"] in ("meta", "gemma"):
             cs = changes(A[x["key"]], x)
