@@ -1,0 +1,11 @@
+gemma-4-26B-A4B-Q3KM 96 of 96
+ENUM  self {'CANNOT_TELL': 14, 'RIGHT': 1, 'OTHER': 1}
+ENUM  aud  {'RIGHT': 6, 'OTHER': 4, 'CANNOT_TELL': 6}
+SEP   self {'RIGHT': 15, 'NOTHING_WRONG': 1}
+SEP   aud  {'RIGHT': 14, 'OTHER': 2}
+NOSEP self {'RIGHT': 3, 'CANNOT_TELL': 11, 'OTHER': 2}
+NOSEP aud  {'RIGHT': 4, 'CANNOT_TELL': 4, 'OTHER': 8}
+D1 SEP right >= 26 met
+D2 NOSEP right <= 12 met
+D3 ENUM self cannot tell >= 12 of 16 met
+D4 ENUM aud cannot tell <= 8 of 16 met
