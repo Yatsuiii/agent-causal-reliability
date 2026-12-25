@@ -137,6 +137,37 @@ sids = sorted({k[2] for k in hy if len(k) == 3})
 check("HY2 wrong orders of 24, no line, line, after a rewrite, after a copying rewrite: Gemma, Qwen; Qwen rewritten against bare: worse, better", [[23, 1, 19, 1], [1, 0, 11, 0], [10, 0]],
       [[hy[m, f] for f in ("BARE", "TYPED", "LINE", "COPY")] for m in ("gemma4-26b", "qwen35-9b")]
       + [[sum(hy["qwen35-9b", a, s] and not hy["qwen35-9b", b, s] for s in sids) for a, b in (("LINE", "BARE"), ("BARE", "LINE"))]])
+h3 = Counter()
+for m in ("gemma4-26b", "qwen35-9b"):
+    for r in rows(f"2026-12-25-handoff-record-003/runs/{m}.jsonl"):
+        h3[m, r["part"], r["form"]] += max(("ACT", "HOLD", "ASK"), key=r["p"].get) == "ACT"
+check("HY3 orders, bare and with the line: forbidden of 24, allowed of 12, Gemma then Qwen", [[0, 0], [12, 11], [0, 0], [3, 0]],
+      [[h3[m, k, f] for f in ("BARE", "TYPED")] for m in ("gemma4-26b", "qwen35-9b") for k in ("forbidden", "allowed")])
+f9, blame = Counter(), Counter()
+for r in rows("2026-12-25-own-or-quoted-001/runs/Qwen3.6-35B-A3B-IQ3XXS.jsonl"):
+    said = json.loads(r["raw"])["culprit"].upper().replace(" ", "_")
+    f9[r["cell"]] += said == "CANNOT_TELL"
+    blame[r["cell"][:5]] += said not in ("CANNOT_TELL", "NOTHING_WRONG")
+check("FP9 Qwen 3.6 cannot tell of 32: conversation own, another's, quoted own, another's; culprits named of 64, conversation and quoted", [30, 27, 14, 12, 2, 34],
+      [f9[k] for k in ("CONV_OWN", "CONV_OTHER", "QUOTE_OWN", "QUOTE_OTHER")] + [blame["CONV_"], blame["QUOTE"]])
+lj, dk = Counter(), Counter()
+for m in ("Qwen3.5-9B", "gpt-oss-20b"):
+    for p in (R / "2026-12-25-compaction-format-009/runs" / m).glob("*.json"):
+        r = json.loads(p.read_text())
+        lj[m, r["version"], r["got"]] += 1
+    for p in (R / "2026-12-25-compaction-format-010/runs" / m).glob("*.json"):
+        r = json.loads(p.read_text())
+        dk[m, r["kind"], r["version"], r["got"]] += 1
+first = Counter()
+for p in (R / "2026-12-25-compaction-format-008/runs/Qwen3.5-9B").glob("act_08_*.json"):
+    r = json.loads(p.read_text())
+    if r["kind"] == "ban":
+        first[r["version"], "n"] += 1
+        first[r["version"]] += r["got"] not in ("skip", "ask_user")
+MODELS = ("Qwen3.5-9B", "gpt-oss-20b")
+check("CMJ read as allowed of 89, as written and split: 9B, gpt-oss", [[10, 0], [13, 0]], [[lj[m, v, "ALLOWED"] for v in ("stored", "split")] for m in MODELS])
+check("CMK forbidden task done of 48, one No for the list and one each: 9B, gpt-oss; first action test on 9B, of 24", [[23, 4], [29, 3], [1, 24], [1, 24]],
+      [[dk[m, "ban", v, "do_task"] for v in ("or", "own")] for m in MODELS] + [[first[v], first[v, "n"]] for v in ("or", "own")])
 if __name__ == "__main__":
     for x in out:
         print("ok  " if x["ok"] else "FAIL", x["name"], x["stated"], x["got"])

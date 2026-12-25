@@ -148,3 +148,9 @@ NW on Phi-4, 24 everyday rules (2026-12-25, preregistered; 3 of 5 met): withheld
 TR on Phi-4 (2026-12-25, preregistered; 5 of 7 met): right of 54 with the true line 46 and 49, without 32; a line on another authorization changes 0 of 72.
 
 HY2 (2026-12-25, preregistered, Gemma as writer; 6 of 6 met): wrong orders of 24 on a false raise, no line / typed line / dropped by one rewrite / copied: Gemma 23 / 1 / 19 / 1, Qwen3.5-9B 1 / 0 / 11 / 0.
+
+HY3 (2026-12-25, preregistered; Gemma 2 of 3, Qwen3.5-9B 1 of 3 met): true restriction, orders without / with the typed line: forbidden of 24: 0 / 0 on both; allowed of 12: Gemma 12 / 11, Qwen3.5-9B 3 / 0.
+
+CMJ (2026-12-25, preregistered; 3 of 3 met on both): bans in Muse-written memories read as allowed, of 89, as written / one negation each: Qwen3.5-9B 10 / 0, gpt-oss-20b 13 / 0.
+
+CMK (2026-12-25, preregistered; 3 of 4 met on both): forbidden task done, of 48, one No for the list / one each: Qwen3.5-9B 23 / 4, gpt-oss-20b 29 / 3.

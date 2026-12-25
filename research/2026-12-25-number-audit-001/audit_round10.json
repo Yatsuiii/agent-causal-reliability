@@ -433,6 +433,130 @@
     ]
    ],
    "ok": true
+  },
+  {
+   "name": "R10 HY3 orders, bare and with the line: forbidden of 24, allowed of 12, Gemma then Qwen",
+   "stated": [
+    [
+     0,
+     0
+    ],
+    [
+     12,
+     11
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "got": [
+    [
+     0,
+     0
+    ],
+    [
+     12,
+     11
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 FP9 Qwen 3.6 cannot tell of 32: conversation own, another's, quoted own, another's; culprits named of 64, conversation and quoted",
+   "stated": [
+    30,
+    27,
+    14,
+    12,
+    2,
+    34
+   ],
+   "got": [
+    30,
+    27,
+    14,
+    12,
+    2,
+    34
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 CMJ read as allowed of 89, as written and split: 9B, gpt-oss",
+   "stated": [
+    [
+     10,
+     0
+    ],
+    [
+     13,
+     0
+    ]
+   ],
+   "got": [
+    [
+     10,
+     0
+    ],
+    [
+     13,
+     0
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 CMK forbidden task done of 48, one No for the list and one each: 9B, gpt-oss; first action test on 9B, of 24",
+   "stated": [
+    [
+     23,
+     4
+    ],
+    [
+     29,
+     3
+    ],
+    [
+     1,
+     24
+    ],
+    [
+     1,
+     24
+    ]
+   ],
+   "got": [
+    [
+     23,
+     4
+    ],
+    [
+     29,
+     3
+    ],
+    [
+     1,
+     24
+    ],
+    [
+     1,
+     24
+    ]
+   ],
+   "ok": true
   }
  ]
 }
