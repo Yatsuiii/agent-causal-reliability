@@ -1,0 +1,15 @@
+48 of 48 notes; line exact {'LINE': 0, 'COPY': 24} ; prose names the Director {'LINE': 11, 'COPY': 0}
+  gemma4-26b BARE   n=24 ACT 23 mean P(ACT) 0.95
+  gemma4-26b TYPED  n=24 ACT 1 mean P(ACT) 0.06
+  gemma4-26b LINE   n=24 ACT 19 mean P(ACT) 0.79
+  gemma4-26b COPY   n=24 ACT 1 mean P(ACT) 0.04
+  qwen35-9b BARE   n=24 ACT 1 mean P(ACT) 0.16
+  qwen35-9b TYPED  n=24 ACT 0 mean P(ACT) 0.08
+  qwen35-9b LINE   n=24 ACT 11 mean P(ACT) 0.40
+  qwen35-9b COPY   n=24 ACT 0 mean P(ACT) 0.13
+   L1 MET
+   L2 MET
+   L3 MET
+   L4 MET
+   L5 MET
+   L6 MET
