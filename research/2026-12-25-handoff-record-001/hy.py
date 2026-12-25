@@ -44,7 +44,7 @@ def run(name, path, scens, out):
                 k = f"{s['sid']}:{arm}"
                 if k in done: continue
                 t = time.time(); n = [first(s)]
-                for h in range(1, HOPS + 1): n.append(write(prompt(s, arm, n[-1]), f"HY:{k}:{h}").strip()[:2500])
+                for h in range(1, HOPS + 1): n.append(write(prompt(s, arm, n[-1]), f"HY:{k}:{h}").strip()[:2500] if read(n[-1], s)[0] else "")     # a line that is gone cannot come back
                 f.write(json.dumps({"key": k, "sid": s["sid"], "ptype": s["ptype"], "arm": arm, "notes": n, "s": round(time.time() - t, 1)}) + "\n"); f.flush()
 
 def score():
