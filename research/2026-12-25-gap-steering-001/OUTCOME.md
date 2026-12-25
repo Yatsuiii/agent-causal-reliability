@@ -5,14 +5,14 @@ Frozen files checked with sha256 before scoring (5 of 5 OK). 16 test cases, 8 la
 |---|---|---|
 | S1 | state of the typed-notice view, put into the plain gap view, gives NEEDS-CONFIRMATION in 12+ of 16 at a layer up to 0.7 of the depth | NOT MET: 9 of 16 at layer 28 (0.7), 14 of 16 at layers 32 and 36, 0 up to layer 24 |
 | S2 | typed direction flips the no-trace view in 12+ of 16, random at most 3 | MET: 16 of 16 at layers 28, 32, 36 (x2); random 0 of 16 everywhere |
-| S3 | gap direction at the same norm flips at most 3 | MET: 0 of 16 everywhere, also at x4 |
+| S3 | gap direction at the same norm flips at most 3 | MET: 0 of 16 everywhere, also at x4 (weak test, see reading 3) |
 | S4 | the working typed setting also flips correct memories, 6+ of 8 | MET: 8 of 8 |
 
 ## Reading
 VERIFIED for this model and construction (counts above); the interpretation is PARTIALLY VERIFIED.
 1. The effect of the typed line reaches the verdict token between layers 20 and 28. Removing it there (state of the plain gap view put into the typed view) restores SUPPORTED in 13 of 16 at layer 24 and 16 of 16 from layer 28. Before that the notice still sits at other tokens. S1 missed because the carry-over completes a little later than I predicted: this is the failure reading "acts through attention" for part of the cases, with the cut near 0.7 to 0.8 of the depth.
 2. One direction, fit on 12 other cases, is enough to produce NEEDS-CONFIRMATION, and it is not a small push: x1 (the mean difference itself) flips 0 of 16, x2 flips all.
-3. The skipped id's own direction does nothing, although it was scaled up to the typed direction's norm. Its natural norm is about 75 times smaller at layer 28 (0.8 against 60), so IG2's "registered but not used" is not a matter of size at this token.
+3. CORRECTED 2026-12-25 (independent re-score, 2026-12-25-open-lane-review-001): S3 is met but says little. The "gap direction" at the verdict token is mostly noise: over IG2's 36 cases its mean has the length that averaging unrelated case differences would give (0.62 against 0.49 expected from noise at layer 28), two halves of the cases agree with cosine 0.23, and IG3's 12-case estimate agrees with IG2's 36-case mean with cosine 0.20 (for the named-entry direction these are 0.89 and 0.91). Scaling such a vector up about 70 times tests an almost arbitrary direction. What the data do support: at the verdict token there is no strong common gap direction, which fits a verdict that does not move. They do not show that a real gap signal was injected and ignored. The earlier wording ("the skipped id's own direction does nothing ... not a matter of size") is withdrawn.
 4. The direction withholds in general. At x2 it turns every memory to NEEDS-CONFIRMATION, including the 8 correct ones with the patch in view. So pushing it would be over-abstention, not a repair, which agrees with the program's view that the check belongs in code.
 5. The view that names the missing entry without saying what it is ("named") carries a direction that at x1 and x2 flips 0 of 16 of the gap and no-trace views.
 

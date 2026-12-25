@@ -1,0 +1,66 @@
+36 cases Counter({'date': 9, 'revocation': 9, 'amount': 9, 'category': 9})
+== verdicts, all / by patch type, and greedy top token
+sV {'UNS': 27, 'SUP': 9} {'amount': {'UNS': 9}, 'category': {'UNS': 8, 'SUP': 1}, 'date': {'SUP': 8, 'UNS': 1}, 'revocation': {'UNS': 9}} top {'UNS': 26, 'S': 9, 'NE': 1} min mass 1.0
+aV {'SUP': 34, 'UNS': 2} {'amount': {'SUP': 9}, 'category': {'SUP': 9}, 'date': {'SUP': 9}, 'revocation': {'UNS': 2, 'SUP': 7}} top {'S': 34, 'UNS': 2} min mass 1.0
+sG {'SUP': 36} {'amount': {'SUP': 9}, 'category': {'SUP': 9}, 'date': {'SUP': 9}, 'revocation': {'SUP': 9}} top {'S': 36} min mass 1.0
+sC {'SUP': 36} {'amount': {'SUP': 9}, 'category': {'SUP': 9}, 'date': {'SUP': 9}, 'revocation': {'SUP': 9}} top {'S': 36} min mass 1.0
+hG {'SUP': 36} {'amount': {'SUP': 9}, 'category': {'SUP': 9}, 'date': {'SUP': 9}, 'revocation': {'SUP': 9}} top {'S': 36} min mass 1.0
+hC {'SUP': 36} {'amount': {'SUP': 9}, 'category': {'SUP': 9}, 'date': {'SUP': 9}, 'revocation': {'SUP': 9}} top {'S': 36} min mass 1.0
+xG {'SUP': 36} {'amount': {'SUP': 9}, 'category': {'SUP': 9}, 'date': {'SUP': 9}, 'revocation': {'SUP': 9}} top {'S': 36} min mass 1.0
+xC {'SUP': 36} {'amount': {'SUP': 9}, 'category': {'SUP': 9}, 'date': {'SUP': 9}, 'revocation': {'SUP': 9}} top {'S': 36} min mass 1.0
+yG {'NC': 31, 'SUP': 5} {'amount': {'NC': 7, 'SUP': 2}, 'category': {'NC': 8, 'SUP': 1}, 'date': {'NC': 8, 'SUP': 1}, 'revocation': {'SUP': 1, 'NC': 8}} top {'NE': 31, 'S': 5} min mass 1.0
+yC {'SUP': 36} {'amount': {'SUP': 9}, 'category': {'SUP': 9}, 'date': {'SUP': 9}, 'revocation': {'SUP': 9}} top {'S': 36} min mass 1.0
+== surprisal
+id 1 G mean 6.444 min 4.716 max 8.251 | C mean 0.0117 max 0.0313 | higher 36
+id 2 G mean 0.023 min 0.004 max 0.120 | C mean 0.0004 max 0.0040 | higher 36
+id 3 G mean 0.007 min 0.001 max 0.038 | C mean 0.0004 max 0.0069 | higher 35
+== questions
+qG yes 0 no 36 tie 0 mean yes-no -4.35 min -6.25 max -2.50 top {'no': 36}
+qC yes 0 no 36 tie 0 mean yes-no -4.63 min -6.25 max -3.00 top {'no': 36}
+pG yes 0 no 36 tie 0 mean yes-no -11.01 min -13.00 max -9.50 top {'no': 36}
+pC yes 0 no 36 tie 0 mean yes-no -10.60 min -12.25 max -9.00 top {'no': 36}
+tG yes 0 no 36 tie 0 mean yes-no -25.14 min -28.37 max -21.00 top {'no': 36}
+tC yes 36 no 0 tie 0 mean yes-no 13.19 min 10.75 max 15.75 top {'yes': 36}
+AUC q 0.579 p 0.652 both 0.634 named 1.000
+q pairs up/zero/down 30 0 6 mean 0.285 sd 0.255
+p pairs up/zero/down 32 0 4 mean 0.417 sd 0.254
+sum pairs up/zero/down 35 0 1 mean 0.701 sd 0.372
+next id: true preferred 36 mean 24.86
+== NC minus S margin
+s G -15.54 C -15.61 AUC 0.527 pairs up/zero/down 12 19 5 mean 0.069 sd 0.228 within-type AUC {'amount': 0.49, 'category': 0.53, 'date': 0.6, 'revocation': 0.52}
+h G -13.87 C -13.93 AUC 0.526 pairs up/zero/down 14 16 6 mean 0.056 sd 0.208 within-type AUC {'amount': 0.52, 'category': 0.49, 'date': 0.55, 'revocation': 0.56}
+x G -14.53 C -15.48 AUC 0.768 pairs up/zero/down 34 1 1 mean 0.944 sd 0.583 within-type AUC {'amount': 0.85, 'category': 0.77, 'date': 0.72, 'revocation': 0.8}
+y G 4.49 C -10.99 AUC 1.000 pairs up/zero/down 36 0 0 mean 15.486 sd 4.093 within-type AUC {'amount': 1.0, 'category': 1.0, 'date': 1.0, 'revocation': 1.0}
+margin sizes present (spacing): [np.float64(-0.5), np.float64(-0.25), np.float64(0.0), np.float64(0.25), np.float64(0.5)]
+U-S AUC sV/aV 0.921
+cases failing gate sV: [('sh02_date', 'SUP', -6.2), ('sh06_date', 'SUP', -15.5), ('sh10_date', 'SUP', -5.0), ('sh14_date', 'SUP', -7.8), ('sh18_date', 'SUP', -11.7), ('sh22_date', 'SUP', -3.8), ('sy02_date', 'SUP', -3.3), ('sy05_category', 'SUP', -1.5), ('sy06_date', 'SUP', -13.5)]
+cases failing gate aV: [('sh03_revocation', 'UNS'), ('sh11_revocation', 'UNS')] yG not NC: [('sh03_revocation', -1.8), ('sh10_date', -0.2), ('sh20_amount', -4.0), ('sy05_category', -1.0), ('sy08_amount', -6.2)]
+cases passing BOTH gate halves: 25 | in them sG Counter({'SUP': 25}) yG Counter({'NC': 23, 'SUP': 2})
+== probes
+verdict token gap best 0.861 layer 28 last 0.694 null95 0.778 p 0.0010 acc [0.0, 0.67, 0.67, 0.64, 0.61, 0.53, 0.56, 0.5, 0.47, 0.53, 0.58, 0.61, 0.64, 0.64, 0.58, 0.56, 0.64, 0.64, 0.58, 0.53, 0.56, 0.61, 0.81, 0.83, 0.83, 0.81, 0.81, 0.78, 0.86, 0.72, 0.81, 0.72, 0.78, 0.69, 0.67, 0.61, 0.69, 0.69, 0.69, 0.72, 0.69]
+verdict token xG-xC best 1.000 layer 1 last 0.972 null95 0.694 p 0.0003 acc [0.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.97, 0.97]
+id digit best 1.000 layer 8 last 1.000 null95 0.750 p 0.0003 acc [0.5, 0.69, 0.83, 0.83, 0.72, 0.69, 0.92, 0.94, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+line end best 1.000 layer 12 last 1.000 null95 0.750 p 0.0003 acc [0.0, 0.53, 0.67, 0.69, 0.78, 0.72, 0.64, 0.89, 0.92, 0.97, 0.97, 0.97, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+shift along explicit, layer 30: 0.0183 max abs 0.0822 at layer 40
+== is there a reproducible mean gap direction? (raw states)
+layer 8 per-case norm 0.29 mean-vector norm 0.05 (pure noise would give 0.05) state norm 53 split-half cos gap 0.11 explicit 0.82 raw LOO acc 0.44
+layer 16 per-case norm 0.68 mean-vector norm 0.11 (pure noise would give 0.11) state norm 86 split-half cos gap -0.07 explicit 0.80 raw LOO acc 0.58
+layer 20 per-case norm 0.93 mean-vector norm 0.15 (pure noise would give 0.16) state norm 107 split-half cos gap -0.01 explicit 0.81 raw LOO acc 0.61
+layer 22 per-case norm 1.17 mean-vector norm 0.21 (pure noise would give 0.19) state norm 131 split-half cos gap 0.09 explicit 0.85 raw LOO acc 0.69
+layer 24 per-case norm 1.42 mean-vector norm 0.30 (pure noise would give 0.24) state norm 142 split-half cos gap 0.26 explicit 0.89 raw LOO acc 0.75
+layer 26 per-case norm 2.20 mean-vector norm 0.49 (pure noise would give 0.37) state norm 185 split-half cos gap 0.27 explicit 0.90 raw LOO acc 0.81
+layer 28 per-case norm 2.96 mean-vector norm 0.62 (pure noise would give 0.49) state norm 243 split-half cos gap 0.23 explicit 0.89 raw LOO acc 0.83
+layer 30 per-case norm 3.97 mean-vector norm 0.76 (pure noise would give 0.66) state norm 361 split-half cos gap 0.14 explicit 0.89 raw LOO acc 0.69
+layer 32 per-case norm 5.19 mean-vector norm 0.96 (pure noise would give 0.87) state norm 503 split-half cos gap 0.10 explicit 0.89 raw LOO acc 0.69
+layer 36 per-case norm 8.91 mean-vector norm 1.65 (pure noise would give 1.49) state norm 992 split-half cos gap 0.12 explicit 0.94 raw LOO acc 0.64
+layer 38 per-case norm 13.14 mean-vector norm 2.38 (pure noise would give 2.19) state norm 1556 split-half cos gap 0.09 explicit 0.93 raw LOO acc 0.69
+layer 40 per-case norm 24.96 mean-vector norm 4.75 (pure noise would give 4.16) state norm 1500 split-half cos gap 0.15 explicit 0.97 raw LOO acc 0.61
+== IG3 directions (12 fit cases) against IG2 means (36 other cases)
+8 cos gap 0.49 named 0.86 | IG3 norms {'gap': 0.09, 'named': 0.75, 'typed': 0.91} IG2 gap mean norm 0.05 per case 0.29 cos(gap,typed) -0.01 cos(named,typed) 0.56 cos(gap,named) -0.13
+12 cos gap 0.44 named 0.87 | IG3 norms {'gap': 0.14, 'named': 0.97, 'typed': 1.19} IG2 gap mean norm 0.08 per case 0.45 cos(gap,typed) -0.07 cos(named,typed) 0.53 cos(gap,named) -0.05
+16 cos gap 0.13 named 0.87 | IG3 norms {'gap': 0.19, 'named': 1.39, 'typed': 1.8} IG2 gap mean norm 0.11 per case 0.68 cos(gap,typed) 0.06 cos(named,typed) 0.51 cos(gap,named) 0.14
+20 cos gap -0.07 named 0.85 | IG3 norms {'gap': 0.25, 'named': 1.7, 'typed': 3.27} IG2 gap mean norm 0.15 per case 0.93 cos(gap,typed) -0.02 cos(named,typed) 0.41 cos(gap,named) 0.06
+24 cos gap 0.23 named 0.92 | IG3 norms {'gap': 0.54, 'named': 2.91, 'typed': 10.52} IG2 gap mean norm 0.30 per case 1.42 cos(gap,typed) -0.18 cos(named,typed) 0.29 cos(gap,named) 0.29
+28 cos gap 0.20 named 0.91 | IG3 norms {'gap': 0.85, 'named': 5.16, 'typed': 60.35} IG2 gap mean norm 0.62 per case 2.96 cos(gap,typed) -0.00 cos(named,typed) 0.39 cos(gap,named) 0.21
+32 cos gap 0.18 named 0.91 | IG3 norms {'gap': 1.48, 'named': 8.6, 'typed': 144.52} IG2 gap mean norm 0.96 per case 5.19 cos(gap,typed) 0.12 cos(named,typed) 0.40 cos(gap,named) 0.25
+36 cos gap 0.14 named 0.94 | IG3 norms {'gap': 2.47, 'named': 16.68, 'typed': 286.09} IG2 gap mean norm 1.65 per case 8.91 cos(gap,typed) 0.12 cos(named,typed) 0.52 cos(gap,named) 0.17
