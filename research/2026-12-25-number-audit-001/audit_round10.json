@@ -223,6 +223,94 @@
     ]
    ],
    "ok": true
+  },
+  {
+   "name": "R10 HY line exact after rewrites 1 to 4 of 16, nothing said and told to copy; first rewrites naming the Director",
+   "stated": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     16,
+     16,
+     16,
+     16
+    ],
+    12
+   ],
+   "got": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     16,
+     16,
+     16,
+     16
+    ],
+    12
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 Phi-4 withheld of 18, outdated and correct: no line, first wording, three better ones; other wordings: WARNING, counts, short",
+   "stated": [
+    [
+     0,
+     0
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     17,
+     0
+    ],
+    [
+     16,
+     0
+    ],
+    18,
+    0,
+    0
+   ],
+   "got": [
+    [
+     0,
+     0
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     17,
+     0
+    ],
+    [
+     16,
+     0
+    ],
+    18,
+    0,
+    0
+   ],
+   "ok": true
   }
  ]
 }

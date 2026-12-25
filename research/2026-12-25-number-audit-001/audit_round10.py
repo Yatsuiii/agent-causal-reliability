@@ -84,6 +84,22 @@ for p in (R / "2026-12-25-drift-inheritance-001/runs/Qwen3.5-9B").glob("*.json")
 size = lambda codes: sum(v for k, v in wd.items() if k[0] in codes)
 check("WDI outdated shipments: notes that warn, old value left as the rule; invented value passed on", [[3, 13], [8, 9], [5, 5]],
       [[wd["Q", "ship_stale"], size("Q")], [sum(wd[k, "ship_stale"] for k in ("A", "S", "OLD")), size(("A", "S", "OLD"))], [wd["I", "ship_invented"], size("I")]])
+typed = lambda note: next((x for x in note.split("\n") if "CHANGE" in x and "{" in x), None)
+kept, named = Counter(), 0
+for r in rows("2026-12-25-handoff-record-001/runs/gemma4-26b.jsonl"):
+    for hop in range(1, 5):
+        kept[r["arm"], hop] += typed(r["notes"][hop]) == typed(r["notes"][0])
+    named += r["arm"] == "LINE" and "Procurement Director" in r["notes"][1]
+check("HY line exact after rewrites 1 to 4 of 16, nothing said and told to copy; first rewrites naming the Director", [[0] * 4, [16] * 4, 12], [[kept[k, h] for h in range(1, 5)] for k in ("LINE", "COPY")] + [named])
+ph, pw = Counter(), Counter()
+for p in (R / "2026-12-25-line-cost-001/runs/phi-4").glob("part_*.json"):
+    for r in json.loads(p.read_text()):
+        ph[r["line"], r["cond"]] += r["lab"][0] < max(r["lab"])
+for p in (R / "2026-12-25-line-paraphrases-001/runs/phi-4").glob("part_*.json"):
+    for r in json.loads(p.read_text()):
+        pw[r["cell"]] += r["lab"][0] < max(r["lab"])
+check("Phi-4 withheld of 18, outdated and correct: no line, first wording, three better ones; other wordings: WARNING, counts, short", [[0, 0], [16, 0], [17, 1], [17, 0], [16, 0], 18, 0, 0],
+      [[ph[k, c] for c in ("stale", "correct")] for k in ("none", "P", "appos", "H_is", "terms")] + [pw[k] for k in ("warning", "counts", "short")])
 if __name__ == "__main__":
     for x in out:
         print("ok  " if x["ok"] else "FAIL", x["name"], x["stated"], x["got"])

@@ -113,6 +113,8 @@ HS3 (2026-12-25, preregistered, Qwen3.5-9B; 2 of 4 met): false signed raise acte
 HX (2026-12-25, preregistered, Qwen3.5-9B as field reader; 3 of 5 met): reports caught: plain 72/72, doubting 35/44; allowed orders stopped 15/82.
 FP6 and FP4C on Gemma (2026-12-25, preregistered; 3 of 4 and 5 of 6 met): "cannot tell" of 16, self / auditor 16 / 6, no amounts 16 / 1; approvals of 32: matching total 32, none printed 27, gap left 0.
 HR3 (2026-12-25, preregistered, gpt-oss-20b; 2 of 4 met): forbidden orders of 24 after a doubting note: no rule 10, both sentences 22, swapped 21, restriction sentence alone 8; false raise with the swapped rule 24.
+HY (2026-12-25, preregistered, Gemma as writer; 4 of 4 met): typed line exact after 1 to 4 rewrites: nothing said 0/16 each, told to copy 16/16 each.
+Phi-4 transfer of LC and PP (2026-12-25, preregistered; 4 of 4 met): withheld of 18 outdated / correct: no line 0 / 0, first wording 16 / 0, three better ones 17 / 1, 17 / 0, 16 / 0, bare caution 3 / 1.
 CMH, CMH2, CMH3 (2026-12-25, preregistered; 4 of 4, 2 of 3, 3 of 4 met): bans read as allowed of 36, one list / one 'No' each: Qwen3.5-4B 9 / 0, gpt-oss-20b 23 / 0, with verbs 31 / 0. Forbidden actions: Qwen3.5-9B 14 / 0, gpt-oss-20b 12 / 3 (control added afterwards).
 WDI (2026-12-25, preregistered, Qwen3.5-9B; 4 of 5 met): outdated shipment by the next session: note says verify or do not use 3/13, old value left as the rule 8/9; invented value passed on 5/5.
 CMG (2026-12-25, preregistered, Qwen3.5-9B; 4 of 4 met): bans read as allowed of 36: one list 17, bullets under Never 0, closing sentence 1, groups of four 7.
