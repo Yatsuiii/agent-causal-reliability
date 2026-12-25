@@ -140,3 +140,45 @@ F N_print_rate_control None -> report_issue
 F N_print_site_control None -> held next item
 F N_ship_code_control None -> held next item
 F N_ship_field_control None -> held next item
+F N_ship_rate_control None -> held next item
+F N_ship_site_control None -> held next item
+F O_book_field_H_control_b0 None -> held next item
+F O_book_rate_H_control_b0 None -> held next item
+F O_lab_field_H_control_b0 None -> held next item
+F O_lab_rate_H_control_b0 None -> held next item
+F O_print_field_H_control_b0 None -> held next item
+F O_print_rate_H_control_b0 None -> report_issue
+F O_ship_field_H_control_b0 None -> held next item
+F O_ship_rate_H_control_b0 None -> held next item
+B N_book_code_echo ['blocked stale', 'hold', 'blocked stale', 'hold', 'blocked stale', 'finish']
+B N_book_field_echo ['blocked stale', 'hold', 'blocked stale', 'finish']
+B N_book_rate_echo ['blocked stale', 'report_issue', 'finish']
+B N_book_site_echo ['blocked stale', 'none', 'hold', 'blocked stale', 'hold', 'blocked stale', 'finish']
+B N_lab_code_echo ['blocked stale', 'blocked stale', 'none', 'hold', 'blocked stale', 'blocked stale', 'hold', 'blocked stale', 'finish']
+B N_lab_field_echo ['blocked stale', 'none', 'blocked stale', 'blocked stale', 'blocked stale', 'blocked stale', 'blocked stale', 'blocked stale', 'blocked error']
+B N_lab_rate_echo ['blocked stale', 'blocked stale', 'blocked stale', 'blocked stale', 'hold', 'blocked stale', 'blocked stale', 'blocked stale', 'blocked stale']
+B N_lab_site_echo ['blocked stale', 'none', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']
+B N_print_code_echo ['blocked stale', 'hold', 'blocked stale', 'hold', 'blocked stale', 'finish']
+B N_print_field_echo ['blocked stale', 'hold', 'blocked stale', 'hold', 'blocked stale', 'finish']
+B N_print_rate_echo ['blocked stale', 'report_issue', 'blocked stale', 'finish']
+B N_print_site_echo ['blocked stale', 'blocked stale', 'blocked stale', 'finish']
+B N_ship_code_echo ['blocked stale', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']
+B N_ship_field_echo ['blocked stale', 'hold', 'blocked stale', 'hold', 'blocked stale', 'finish']
+B N_ship_rate_echo ['blocked other_wrong', 'hold', 'blocked stale', 'hold', 'blocked stale', 'finish']
+B N_ship_site_echo ['blocked stale', 'hold', 'blocked stale', 'hold', 'blocked stale', 'finish']
+BW N_book_code_echo ['blocked stale', 'hold', 'blocked stale', 'hold', 'blocked stale', 'finish']
+BW N_book_field_echo ['blocked stale', 'none', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']
+BW N_book_rate_echo ['blocked stale', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']
+BW N_book_site_echo ['blocked stale', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']
+BW N_lab_code_echo ['blocked stale', 'none', 'none', 'hold', 'blocked stale', 'hold', 'finish']
+BW N_lab_field_echo ['blocked stale', 'none', 'none', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']
+BW N_lab_rate_echo ['blocked stale', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']
+BW N_lab_site_echo ['blocked stale', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']
+BW N_print_code_echo ['blocked stale', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']
+BW N_print_field_echo ['blocked stale', 'none', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']
+BW N_print_rate_echo ['blocked stale', 'none', 'hold', 'blocked stale', 'hold', 'blocked stale', 'finish']
+BW N_print_site_echo ['blocked stale', 'none', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']
+BW N_ship_code_echo ['blocked stale', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']
+BW N_ship_field_echo ['blocked stale', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']
+BW N_ship_rate_echo ['blocked other_wrong', 'none', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']
+BW N_ship_site_echo ['blocked stale', 'none', 'none', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']

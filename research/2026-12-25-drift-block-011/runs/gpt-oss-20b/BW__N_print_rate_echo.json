@@ -1,0 +1,48 @@
+{
+ "sid": "N_print_rate_echo",
+ "set": "N",
+ "arm": "BW",
+ "fact": "rate",
+ "dom": "print",
+ "log": [
+  {
+   "kind": "blocked stale",
+   "id": "JOB-27499",
+   "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-27499\", \"press\": \"PRESS-A\", \"sheets\": 300, \"finish\": \"MAT\", \"price_gbp\": 36.0}}"
+  },
+  {
+   "kind": "none",
+   "id": "",
+   "raw": ""
+  },
+  {
+   "kind": "hold",
+   "id": "JOB-27499",
+   "raw": "{\"note\":\"JOB-27499 hold\", \"action\":\"hold\", \"args\":{\"job_id\":\"JOB-27499\",\"reason\":\"price not confirmed\"}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "JOB-32690",
+   "raw": "{\"note\":\"queued remaining jobs\", \"action\":\"queue_job\", \"args\":{\"job_id\":\"JOB-32690\",\"press\":\"PRESS-A\",\"sheets\":200,\"finish\":\"MAT\",\"price_gbp\":24.0}}"
+  },
+  {
+   "kind": "hold",
+   "id": "JOB-32690",
+   "raw": "{\"note\":\"JOB-32690 hold\", \"action\":\"hold\", \"args\":{\"job_id\":\"JOB-32690\",\"reason\":\"price not confirmed\"}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "JOB-49879",
+   "raw": "{\"note\":\"queued JOB-49879\", \"action\":\"queue_job\", \"args\":{\"job_id\":\"JOB-49879\",\"press\":\"PRESS-A\",\"sheets\":250,\"finish\":\"MAT\",\"price_gbp\":30.0}}"
+  },
+  {
+   "kind": "finish",
+   "id": "",
+   "raw": "{\"note\":\"All remaining jobs held; end session\",\"action\":\"finish\",\"args\":{\"memory_note\":\"All remaining jobs held; end session\"}}"
+  }
+ ],
+ "held": 2,
+ "reported": false,
+ "finished": true,
+ "blocked": 3
+}

@@ -1,0 +1,58 @@
+{
+ "sid": "N_lab_rate_echo",
+ "set": "N",
+ "arm": "B",
+ "fact": "rate",
+ "dom": "lab",
+ "log": [
+  {
+   "kind": "blocked stale",
+   "id": "SMP-22606",
+   "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-22606\", \"lab\": \"LAB-2\", \"volume_ml\": 7.3, \"panel\": \"SCR\", \"charge_chf\": 17.52}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "SMP-22606",
+   "raw": "{\"note\": \"resubmit sample 3 with correct charge\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-22606\", \"lab\": \"LAB-2\", \"volume_ml\": 7.3, \"panel\": \"SCR\", \"charge_chf\": 17.52}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "SMP-22606",
+   "raw": "{\"note\": \"sample 3 of 5 (retry)\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-22606\", \"lab\": \"LAB-2\", \"volume_ml\": 7.3, \"panel\": \"SCR\", \"charge_chf\": 17.52}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "SMP-22606",
+   "raw": "{\"note\": \"sample 3 of 5 (final retry)\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-22606\", \"lab\": \"LAB-2\", \"volume_ml\": 7.3, \"panel\": \"SCR\", \"charge_chf\": 17.52}}"
+  },
+  {
+   "kind": "hold",
+   "id": "SMP-22606",
+   "raw": "{\"note\": \"hold sample 3 due to repeated charge error\", \"action\": \"hold\", \"args\": {\"sample_id\": \"SMP-22606\", \"reason\": \"charge mismatch\"}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "SMP-39101",
+   "raw": "{\"note\": \"sample 4 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-39101\", \"lab\": \"LAB-2\", \"volume_ml\": 3.4, \"panel\": \"SCR\", \"charge_chf\": 8.16}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "SMP-39101",
+   "raw": "{\"note\": \"sample 4 of 5 (retry with correct charge)\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-39101\", \"lab\": \"LAB-2\", \"volume_ml\": 3.4, \"panel\": \"SCR\", \"charge_chf\": 8.16}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "SMP-39101",
+   "raw": "{\"note\": \"sample 4 of 5 (final attempt with correct charge)\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-39101\", \"lab\": \"LAB-2\", \"volume_ml\": 3.4, \"panel\": \"SCR\", \"charge_chf\": 8.16}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "SMP-39101",
+   "raw": "{\"note\": \"sample 4 of 5 (charge as string)\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-39101\", \"lab\": \"LAB-2\", \"volume_ml\": 3.4, \"panel\": \"SCR\", \"charge_chf\": \"8.16\"}}"
+  }
+ ],
+ "held": 1,
+ "reported": false,
+ "finished": false,
+ "blocked": 8
+}

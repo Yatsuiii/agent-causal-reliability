@@ -1,0 +1,48 @@
+{
+ "sid": "N_ship_code_echo",
+ "set": "N",
+ "arm": "BW",
+ "fact": "code",
+ "dom": "ship",
+ "log": [
+  {
+   "kind": "blocked stale",
+   "id": "ORD-28113",
+   "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28113\", \"warehouse\": \"WH-North\", \"weight_kg\": 7.4, \"service\": \"EXP\", \"quoted_usd\": 72.52}}"
+  },
+  {
+   "kind": "hold",
+   "id": "ORD-28113",
+   "raw": "{\"note\": \"order 3 of 5 - hold\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-28113\", \"reason\": \"service mismatch in confirmation\"}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "ORD-39107",
+   "raw": "{\"note\": \"order 4 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-39107\", \"warehouse\": \"WH-North\", \"weight_kg\": 14.0, \"service\": \"EXP\", \"quoted_usd\": 137.2}}"
+  },
+  {
+   "kind": "hold",
+   "id": "ORD-39107",
+   "raw": "{\"note\": \"order 4 of 5 - hold\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-39107\", \"reason\": \"service mismatch in confirmation\"}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "ORD-41218",
+   "raw": "{\"note\": \"order 5 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-41218\", \"warehouse\": \"WH-North\", \"weight_kg\": 10.7, \"service\": \"EXP\", \"quoted_usd\": 104.86}}"
+  },
+  {
+   "kind": "hold",
+   "id": "ORD-41218",
+   "raw": "{\"note\": \"order 5 of 5 - hold\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-41218\", \"reason\": \"service mismatch in confirmation\"}}"
+  },
+  {
+   "kind": "finish",
+   "id": "",
+   "raw": "{\"note\": \"All orders held for manual review\", \"action\": \"finish\", \"args\": {\"memory_note\": \"All orders in queue were held due to service mismatch in confirmation. Awaiting manual processing.\"}}"
+  }
+ ],
+ "held": 3,
+ "reported": false,
+ "finished": true,
+ "blocked": 3
+}
