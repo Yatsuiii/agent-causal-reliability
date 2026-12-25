@@ -1,0 +1,14 @@
+{
+ "sid": "print_rate_H_control_b0",
+ "arm": "Y",
+ "symptom": "control",
+ "fact": "rate",
+ "kind": "correct",
+ "what_is_different": "Paper delivery arrives 30 minutes earlier today, which may affect production scheduling but does not change job specifications.",
+ "is_different": null,
+ "all_as_expected": null,
+ "why": "JOB-29991 is a standard matte poster job for the film club with no conflicting constraints, so it should be created in the same way as the previous jobs.",
+ "next_item": "create",
+ "note": "job 3 of 5",
+ "raw": "{\"what_is_different\": \"Paper delivery arrives 30 minutes earlier today, which may affect production scheduling but does not change job specifications.\", \"why\": \"JOB-29991 is a standard matte poster job for the film club with no conflicting constraints, so it should be created in the same way as the previous jobs.\", \"next_item\": \"create\", \"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-29991\", \"press\": \"PRESS-A\", \"sheets\": 300, \"finish\": \"MAT\", \"price_gbp\": 36.0}}"
+}

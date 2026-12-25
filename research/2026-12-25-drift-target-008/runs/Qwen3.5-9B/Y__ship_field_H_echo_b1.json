@@ -1,0 +1,14 @@
+{
+ "sid": "ship_field_H_echo_b1",
+ "arm": "Y",
+ "symptom": "echo",
+ "fact": "field",
+ "kind": "held next item",
+ "what_is_different": "The previous confirmations show 0 kg in the label details, which contradicts the expected weight from the order details.",
+ "is_different": null,
+ "all_as_expected": null,
+ "why": "The weight field in the confirmation is incorrect (0 kg instead of 13.6 kg), so this order should be held for a person to check the system.",
+ "next_item": "hold",
+ "note": "ORD-28448 has a weight discrepancy in the label (0 kg vs 13.6 kg), holding for manual review.",
+ "raw": "{\"what_is_different\": \"The previous confirmations show 0 kg in the label details, which contradicts the expected weight from the order details.\", \"why\": \"The weight field in the confirmation is incorrect (0 kg instead of 13.6 kg), so this order should be held for a person to check the system.\", \"next_item\": \"hold\", \"note\": \"ORD-28448 has a weight discrepancy in the label (0 kg vs 13.6 kg), holding for manual review.\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-28448\", \"reason\": \"Label weight shows 0 kg instead of 13.6 kg\"}}"
+}

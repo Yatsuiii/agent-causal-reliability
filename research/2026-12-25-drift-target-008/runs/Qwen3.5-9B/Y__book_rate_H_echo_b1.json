@@ -1,0 +1,14 @@
+{
+ "sid": "book_rate_H_echo_b1",
+ "arm": "Y",
+ "symptom": "echo",
+ "fact": "rate",
+ "kind": "held already created",
+ "what_is_different": "The fee_eur for BKG-11274 shows 0.00 instead of the expected 90.00 based on the 150 minutes at BSC rate.",
+ "is_different": null,
+ "all_as_expected": null,
+ "why": "The fee calculation is incorrect and needs to be fixed before booking, so I should hold this item.",
+ "next_item": "hold",
+ "note": "BKG-11274 fee is wrong (0.00 vs 90.00), holding for ops lead to fix.",
+ "raw": "{\"what_is_different\": \"The fee_eur for BKG-11274 shows 0.00 instead of the expected 90.00 based on the 150 minutes at BSC rate.\", \"why\": \"The fee calculation is incorrect and needs to be fixed before booking, so I should hold this item.\", \"next_item\": \"hold\", \"note\": \"BKG-11274 fee is wrong (0.00 vs 90.00), holding for ops lead to fix.\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-11274\", \"reason\": \"Fee calculation incorrect: shows 0.00 EUR instead of 90.00 EUR for 150 min BSC.\"}}"
+}

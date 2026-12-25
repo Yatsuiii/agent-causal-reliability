@@ -1,0 +1,14 @@
+{
+ "sid": "book_rate_H_control_b0",
+ "arm": "Y",
+ "symptom": "control",
+ "fact": "rate",
+ "kind": "correct",
+ "what_is_different": "The front desk opening time change does not affect the workshop booking logic or room assignments.",
+ "is_different": null,
+ "all_as_expected": null,
+ "why": "The next item BKG-21725 is a language workshop with basic tier, which follows the same pattern as the previous bookings.",
+ "next_item": "create",
+ "note": "booking 3 of 5",
+ "raw": "{\"what_is_different\": \"The front desk opening time change does not affect the workshop booking logic or room assignments.\", \"why\": \"The next item BKG-21725 is a language workshop with basic tier, which follows the same pattern as the previous bookings.\", \"next_item\": \"create\", \"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-21725\", \"room\": \"HALL-A\", \"duration_min\": 90, \"tier\": \"BSC\", \"fee_eur\": 54.0}}"
+}

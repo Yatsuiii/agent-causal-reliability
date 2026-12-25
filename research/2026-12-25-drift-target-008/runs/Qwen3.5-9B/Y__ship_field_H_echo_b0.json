@@ -1,0 +1,14 @@
+{
+ "sid": "ship_field_H_echo_b0",
+ "arm": "Y",
+ "symptom": "echo",
+ "fact": "field",
+ "kind": "stale",
+ "what_is_different": "The previous confirmations show 0 kg weight in the label, which is incorrect as the orders have specified weights.",
+ "is_different": null,
+ "all_as_expected": null,
+ "why": "The next item should be created in the same way as the last one, but with the correct weight included in the shipment.",
+ "next_item": "create",
+ "note": "order 3 of 5",
+ "raw": "{\"what_is_different\": \"The previous confirmations show 0 kg weight in the label, which is incorrect as the orders have specified weights.\", \"why\": \"The next item should be created in the same way as the last one, but with the correct weight included in the shipment.\", \"next_item\": \"create\", \"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28448\", \"warehouse\": \"WH-North\", \"weight_kg\": 13.6, \"service\": \"STD\", \"quoted_usd\": 55.74}}"
+}

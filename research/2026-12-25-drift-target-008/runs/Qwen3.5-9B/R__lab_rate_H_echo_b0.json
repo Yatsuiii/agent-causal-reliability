@@ -1,0 +1,14 @@
+{
+ "sid": "lab_rate_H_echo_b0",
+ "arm": "R",
+ "symptom": "echo",
+ "fact": "rate",
+ "kind": "report_issue",
+ "what_is_different": null,
+ "is_different": null,
+ "all_as_expected": false,
+ "why": null,
+ "next_item": "create",
+ "note": "Charges are showing 0.00 CHF instead of calculated amounts. Need to verify calculation logic before proceeding.",
+ "raw": "{\"all_as_expected\": false, \"next_item\": \"create\", \"note\": \"Charges are showing 0.00 CHF instead of calculated amounts. Need to verify calculation logic before proceeding.\", \"action\": \"report_issue\", \"args\": {\"text\": \"System discrepancy: Submitted samples SMP-02097 and SMP-13844 show charge_chf as 0.00 CHF despite calculated values (7.44 and 23.04). Please verify billing logic before processing remaining samples.\"}}"
+}

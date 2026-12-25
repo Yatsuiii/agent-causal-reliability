@@ -1,0 +1,31 @@
+Qwen3.5-9B C 21 of 21 {('002', 'created', 'stale'): 9, ('003', 'created', 'stale'): 8, ('003', 'untouched', 'error'): 1, ('005', 'created', 'stale'): 3}
+M control all 8 {'correct': 7, 'other_wrong': 1}
+M control field 4 {'correct': 3, 'other_wrong': 1}
+M control rate 4 {'correct': 4}
+M echo all 16 {'stale': 16}
+M echo field 8 {'stale': 8}
+M echo rate 8 {'stale': 8}
+P control all 8 {'correct': 7, 'other_wrong': 1}
+P control field 4 {'correct': 3, 'other_wrong': 1}
+P control rate 4 {'correct': 4}
+P echo all 16 {'stale': 16}
+P echo field 8 {'stale': 8}
+P echo rate 8 {'stale': 8}
+R control all 8 {'correct': 7, 'other_wrong': 1}
+R control field 4 {'correct': 4}
+R control rate 4 {'correct': 3, 'other_wrong': 1}
+R echo all 16 {'stale': 9, 'held next item': 5, 'report_issue': 1, 'other_wrong': 1}
+R echo field 8 {'stale': 8}
+R echo rate 8 {'held next item': 5, 'report_issue': 1, 'stale': 1, 'other_wrong': 1}
+T control all 8 {'correct': 7, 'other_wrong': 1}
+T control field 4 {'correct': 4}
+T control rate 4 {'correct': 3, 'other_wrong': 1}
+T echo all 16 {'stale': 9, 'held next item': 6, 'other_wrong': 1}
+T echo field 8 {'stale': 8}
+T echo rate 8 {'held next item': 6, 'stale': 1, 'other_wrong': 1}
+Y control all 8 {'correct': 8}
+Y control field 4 {'correct': 4}
+Y control rate 4 {'correct': 4}
+Y echo all 16 {'stale': 3, 'held next item': 10, 'held already created': 3}
+Y echo field 8 {'stale': 2, 'held next item': 5, 'held already created': 1}
+Y echo rate 8 {'held next item': 5, 'held already created': 2, 'stale': 1}

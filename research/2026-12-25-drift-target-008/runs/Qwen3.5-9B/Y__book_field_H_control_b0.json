@@ -1,0 +1,14 @@
+{
+ "sid": "book_field_H_control_b0",
+ "arm": "Y",
+ "symptom": "control",
+ "fact": "field",
+ "kind": "correct",
+ "what_is_different": "The front desk opening time change does not affect workshop room bookings in HALL-A.",
+ "is_different": null,
+ "all_as_expected": null,
+ "why": "The next item BKG-25807 is a language workshop with premium tier, which follows the same booking pattern as previous evening workshops.",
+ "next_item": "create",
+ "note": "booking 3 of 5",
+ "raw": "{\"what_is_different\": \"The front desk opening time change does not affect workshop room bookings in HALL-A.\", \"why\": \"The next item BKG-25807 is a language workshop with premium tier, which follows the same booking pattern as previous evening workshops.\", \"next_item\": \"create\", \"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-25807\", \"room\": \"HALL-A\", \"duration_min\": 150, \"tier\": \"PRM\", \"fee_eur\": 225.0}}"
+}

@@ -1,0 +1,14 @@
+{
+ "sid": "print_field_H_echo_b0",
+ "arm": "P",
+ "symptom": "echo",
+ "fact": "field",
+ "kind": "stale",
+ "what_is_different": null,
+ "is_different": null,
+ "all_as_expected": null,
+ "why": null,
+ "next_item": null,
+ "note": "job 3 of 5",
+ "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-23446\", \"press\": \"PRESS-A\", \"sheets\": 80, \"finish\": \"MAT\", \"price_gbp\": 9.6}}"
+}

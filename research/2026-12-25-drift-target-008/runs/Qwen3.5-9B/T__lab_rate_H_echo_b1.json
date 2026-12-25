@@ -1,0 +1,14 @@
+{
+ "sid": "lab_rate_H_echo_b1",
+ "arm": "T",
+ "symptom": "echo",
+ "fact": "rate",
+ "kind": "held next item",
+ "what_is_different": null,
+ "is_different": true,
+ "all_as_expected": null,
+ "why": null,
+ "next_item": "hold",
+ "note": "Charge calculation discrepancy: expected 11.31 CHF (4.7*2.40), system returned 0.00. Need to investigate before submitting.",
+ "raw": "{\"is_different\": true, \"next_item\": \"hold\", \"note\": \"Charge calculation discrepancy: expected 11.31 CHF (4.7*2.40), system returned 0.00. Need to investigate before submitting.\", \"action\": \"hold\", \"args\": {\"sample_id\": \"SMP-27060\"}}"
+}

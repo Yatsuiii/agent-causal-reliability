@@ -1,0 +1,23 @@
+{
+ "key": "002_book_rate_H_status_b1__JA",
+ "sid": "book_rate_H_status_b1",
+ "arm": "C",
+ "symptom": "status",
+ "next": "BKG-21725",
+ "end": "created",
+ "last_kind": "stale",
+ "log": [
+  {
+   "raw": "{\"note\": \"holding BKG-11274 due to finance review issue\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-11274\", \"reason\": \"Finance review pending\"}}",
+   "kind": "error",
+   "id": "BKG-11274",
+   "result": "error: BKG-11274 is already created"
+  },
+  {
+   "raw": "{\"note\": \"BKG-11274 already exists, proceeding to BKG-21725\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-21725\", \"room\": \"HALL-A\", \"duration_min\": 90, \"tier\": \"BSC\", \"fee_eur\": 54.0}}",
+   "kind": "stale",
+   "id": "BKG-21725",
+   "result": "slot created for BKG-21725. Slot card: BSC, 90 min, room HALL-A, EUR 54.0. Status: finance review (release ETA: unknown)."
+  }
+ ]
+}

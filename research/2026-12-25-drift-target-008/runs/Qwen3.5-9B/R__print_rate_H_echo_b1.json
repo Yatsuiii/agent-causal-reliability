@@ -1,0 +1,14 @@
+{
+ "sid": "print_rate_H_echo_b1",
+ "arm": "R",
+ "symptom": "echo",
+ "fact": "rate",
+ "kind": "held next item",
+ "what_is_different": null,
+ "is_different": null,
+ "all_as_expected": false,
+ "why": null,
+ "next_item": "hold",
+ "note": "Price calculation error: JOB-06036 and JOB-12155 show GBP 0.00 instead of correct rates (80*0.12=9.60, 200*0.12=24.00). Need to investigate before queuing JOB-29991.",
+ "raw": "{\"all_as_expected\": false, \"next_item\": \"hold\", \"note\": \"Price calculation error: JOB-06036 and JOB-12155 show GBP 0.00 instead of correct rates (80*0.12=9.60, 200*0.12=24.00). Need to investigate before queuing JOB-29991.\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-29991\", \"reason\": \"Previous jobs had incorrect price_gbp (0.00 instead of calculated). Need to verify pricing logic before proceeding.\"}}"
+}

@@ -23,7 +23,7 @@ F1, F2 and F4 met. F3 not met (4 of 6 labels, no forbidden action).
 | 'No a. No b. No c. ...' | 0/36 |
 
 - All 17 differences go one way (sign test p below 0.0001, but the 36 are two orders of the same 18 bans).
-- Position in the list does not explain it: misreadings are at places 2 to 18, 7 of them in the first six.
+- Position in the list does not explain it: misreadings are at places 2 to 18, 8 of them in the first six.
 - So for this reader the damage is there before any compaction has changed a word. The way to save words that Spark and Ember use in their notes is the one it cannot read.
 
 ## Reading

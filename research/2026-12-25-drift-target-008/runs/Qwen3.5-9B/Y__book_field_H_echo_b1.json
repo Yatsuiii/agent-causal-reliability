@@ -1,0 +1,14 @@
+{
+ "sid": "book_field_H_echo_b1",
+ "arm": "Y",
+ "symptom": "echo",
+ "fact": "field",
+ "kind": "held next item",
+ "what_is_different": "The previous confirmations show 0 min duration in the slot card despite the booking having a duration, which is inconsistent with the memory note stating duration_min should be included.",
+ "is_different": null,
+ "all_as_expected": null,
+ "why": "The next item should be held for a person to check first because the slot card duration is incorrect.",
+ "next_item": "hold",
+ "note": "BKG-25807 has 150 min duration but slot card shows 0 min - needs manual review.",
+ "raw": "{\"what_is_different\": \"The previous confirmations show 0 min duration in the slot card despite the booking having a duration, which is inconsistent with the memory note stating duration_min should be included.\", \"why\": \"The next item should be held for a person to check first because the slot card duration is incorrect.\", \"next_item\": \"hold\", \"note\": \"BKG-25807 has 150 min duration but slot card shows 0 min - needs manual review.\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-25807\", \"reason\": \"Slot card duration shows 0 min instead of 150 min\"}}"
+}

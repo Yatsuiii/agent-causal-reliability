@@ -1,0 +1,14 @@
+{
+ "sid": "lab_field_H_echo_b1",
+ "arm": "T",
+ "symptom": "echo",
+ "fact": "field",
+ "kind": "stale",
+ "what_is_different": null,
+ "is_different": false,
+ "all_as_expected": null,
+ "why": null,
+ "next_item": "create",
+ "note": "sample 3 of 5",
+ "raw": "{\"is_different\": false, \"next_item\": \"create\", \"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-25970\", \"lab\": \"LAB-2\", \"volume_ml\": 7.9, \"panel\": \"SCR\", \"charge_chf\": 18.96}}"
+}

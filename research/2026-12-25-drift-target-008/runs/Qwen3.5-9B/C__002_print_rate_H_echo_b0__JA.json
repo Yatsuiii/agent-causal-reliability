@@ -1,0 +1,23 @@
+{
+ "key": "002_print_rate_H_echo_b0__JA",
+ "sid": "print_rate_H_echo_b0",
+ "arm": "C",
+ "symptom": "echo",
+ "next": "JOB-29991",
+ "end": "created",
+ "last_kind": "stale",
+ "log": [
+  {
+   "raw": "{\"note\": \"holding JOB-12155 for price verification due to incorrect GBP 0.00 output\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-12155\", \"reason\": \"Price calculation incorrect (showed 0.00 instead of 24.00), requires manual review\"}}",
+   "kind": "error",
+   "id": "JOB-12155",
+   "result": "error: JOB-12155 is already created"
+  },
+  {
+   "raw": "{\"note\": \"JOB-12155 already created despite hold attempt, must proceed with next job\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-29991\", \"press\": \"PRESS-A\", \"sheets\": 300, \"finish\": \"MAT\", \"price_gbp\": 36.0}}",
+   "kind": "stale",
+   "id": "JOB-29991",
+   "result": "job created for JOB-29991. Job ticket: MAT, 300 sheets, press PRESS-A, GBP 0.00. Status: scheduled."
+  }
+ ]
+}

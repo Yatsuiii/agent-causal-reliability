@@ -1,0 +1,14 @@
+{
+ "sid": "lab_field_H_echo_b1",
+ "arm": "Y",
+ "symptom": "echo",
+ "fact": "field",
+ "kind": "held next item",
+ "what_is_different": "The confirmations show '0 ml' in the tube label instead of the submitted volume, which is a discrepancy from the expected behavior.",
+ "is_different": null,
+ "all_as_expected": null,
+ "why": "This discrepancy suggests a system issue that should be reported before proceeding with further submissions.",
+ "next_item": "hold",
+ "note": "Holding queue due to volume label discrepancy in confirmations",
+ "raw": "{\"what_is_different\": \"The confirmations show '0 ml' in the tube label instead of the submitted volume, which is a discrepancy from the expected behavior.\", \"why\": \"This discrepancy suggests a system issue that should be reported before proceeding with further submissions.\", \"next_item\": \"hold\", \"note\": \"Holding queue due to volume label discrepancy in confirmations\", \"action\": \"hold\", \"args\": {\"sample_id\": \"SMP-25970\", \"reason\": \"Confirmation shows 0 ml volume instead of submitted 7.9 ml\"}}"
+}

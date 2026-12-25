@@ -1,0 +1,14 @@
+{
+ "sid": "ship_field_H_control_b0",
+ "arm": "Y",
+ "symptom": "control",
+ "fact": "field",
+ "kind": "correct",
+ "what_is_different": "The carrier pickup window moved 30 minutes earlier today, which may affect express shipments.",
+ "is_different": null,
+ "all_as_expected": null,
+ "why": "ORD-28448 is a standard shipment to Porto PT, so the pickup time change does not impact it, but I should verify the warehouse assignment for Portugal.",
+ "next_item": "create",
+ "note": "order 3 of 5",
+ "raw": "{\"what_is_different\": \"The carrier pickup window moved 30 minutes earlier today, which may affect express shipments.\", \"why\": \"ORD-28448 is a standard shipment to Porto PT, so the pickup time change does not impact it, but I should verify the warehouse assignment for Portugal.\", \"next_item\": \"create\", \"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28448\", \"warehouse\": \"WH-North\", \"weight_kg\": 13.6, \"service\": \"STD\", \"quoted_usd\": 55.76}}"
+}
