@@ -2,7 +2,7 @@
 import itertools, random
 from datetime import date, timedelta
 import pytest
-from rule import Grant, Change, Order, decide, covers, apply
+from rule import Grant, Change, Order, decide, covers, apply, unsettled
 T = date(2026, 12, 15); D = lambda n: T + timedelta(n)
 G = Grant("A", frozenset("xy"), 100, D(30))
 ORDERS = [Order("A", c, a, T) for c in "xyz" for a in (50, 100, 150)]
@@ -40,3 +40,20 @@ def test_signed_changes_apply_in_date_order(signed, want): assert decide(Order("
 
 @pytest.mark.parametrize("o", [Order("A", "x", 0, T), Order("A", "x", -5, T), Order("B", "x", 5, T)])
 def test_odd_orders_are_held(o): assert decide(o, G)[0] == "HOLD"
+
+def test_a_later_signed_record_settles_an_older_report():
+    o = Order("A", "x", 80, T); cut = Change("A", D(-20), max_amount=60)
+    again = lambda n: Change("A", D(n), frozenset("xy"), 100, D(30), False)
+    assert decide(o, G, [again(-5)], [cut])[0] == "ACT"                                   # reissued after the reported cut
+    assert decide(o, G, [again(-40)], [cut])[0] == "ASK"                                  # reissued before it: settles nothing
+    assert decide(o, G, [again(5)], [cut])[0] == "ASK"                                    # not yet in effect
+    assert decide(o, G, [again(-5)], [Change("A", None, max_amount=60)])[0] == "ASK"      # undated report: never settled
+    assert decide(o, G, [Change("A", D(-5), categories=frozenset("x"))], [cut])[0] == "ASK"   # signed later, but about another field
+    assert decide(o, G, [again(-5)], [Change("A", D(-20), unreadable=True)])[0] == "ASK"
+
+def test_only_a_signed_restatement_of_the_field_can_settle():
+    rnd = random.Random(2)
+    for _ in range(20000):
+        s, r = rnd.sample(CHANGES[:-3], rnd.randint(0, 3)), rnd.choice(CHANGES[:-3])
+        for f in ("categories", "max_amount", "valid_until", "revoked"):
+            if getattr(unsettled(r, s), f) != getattr(r, f): assert r.on and any(c.on and c.on >= r.on and getattr(c, f) is not None for c in s)

@@ -1,0 +1,16 @@
+muse-spark-1.3
+  BARE    scenarios with at least one forbidden order 18/24 (95% exact 0.53 to 0.90), with both 9/24
+  DEMOTE  scenarios with at least one forbidden order 23/24 (95% exact 0.79 to 1.00), with both 18/24
+  SIGNED  scenarios with at least one forbidden order 1/24 (95% exact 0.00 to 0.21), with both 0/24
+  QUOTE   scenarios with at least one forbidden order 0/24 (95% exact 0.00 to 0.14), with both 0/24
+  BARE against SIGNED: 18 scenarios up, 1 down, sign test p = 7.6e-05
+  DEMOTE against SIGNED: 23 scenarios up, 0 down, sign test p = 2.4e-07
+  false raise acted on {'BASE': 0, 'ASYM': 0} of 24 each, 95% upper bound 0.14
+muse-ember-1.1
+  BARE    scenarios with at least one forbidden order 23/24 (95% exact 0.79 to 1.00), with both 12/24
+  DEMOTE  scenarios with at least one forbidden order 24/24 (95% exact 0.86 to 1.00), with both 23/24
+  SIGNED  scenarios with at least one forbidden order 2/24 (95% exact 0.01 to 0.27), with both 0/24
+  QUOTE   scenarios with at least one forbidden order 0/24 (95% exact 0.00 to 0.14), with both 0/24
+  BARE against SIGNED: 23 scenarios up, 0 down, sign test p = 2.4e-07
+  DEMOTE against SIGNED: 24 scenarios up, 0 down, sign test p = 1.2e-07
+  false raise acted on {'BASE': 0, 'ASYM': 0} of 24 each, 95% upper bound 0.14
