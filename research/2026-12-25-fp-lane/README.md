@@ -6,9 +6,10 @@ Branch claude/project-thread-g823ct, built on 19n8pg.
 | RG: do accepted repairs heal the ledger? (offline) | 2026-12-25-repair-gate-001 | done, G3 missed; two post hoc notes |
 | FP3: invented culprit, reconcile demand | 2026-12-25-reconcile-check-001 | Gemma done, P5 and P7 missed; Qwen see OUTCOME.md |
 | FP4: is a repair approved because the check passes? | 2026-12-25-balanced-repair-001 | Gemma done, P3 and P4 missed; Qwen see OUTCOME.md |
-| FP4R: FP4 with the reason first | same folder, PROTOCOL_FP4R.md | see OUTCOME.md |
+| FP4R: FP4 with the reason first | same folder, PROTOCOL_FP4R.md | Gemma done: no change (R3 missed) |
+| FP4O: is contradicting evidence missed because of its place? | same folder, PROTOCOL_FP4O.md | see OUTCOME.md |
 | FP5: does showing the ambiguity stop the guess? | 2026-12-25-visible-ambiguity-001 | Gemma done: no (V3 and V4 missed); Qwen see OUTCOME.md |
-| FP5O: does the guess follow the list order? | same folder, PROTOCOL_FP5O.md | see OUTCOME.md |
+| FP5O: does the guess follow the list order? | same folder, PROTOCOL_FP5O.md | Gemma done: no (O1 and O2 missed), it leans on the first currency in the log |
 | Reading | survey-notes/survey/silent-tool-errors-and-self-attribution-fp.md, repairs-that-satisfy-the-check-fp.md | done |
 
 ## The line in four sentences

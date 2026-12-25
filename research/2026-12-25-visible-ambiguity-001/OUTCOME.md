@@ -17,7 +17,12 @@ V1 and V2 met; V3 and V4 not met. V3 was the prediction the experiment was built
 - In PLAIN two self answers name all ten invoices; they are counted as "all", as fixed in the protocol, and are hardly a statement of ambiguity.
 
 ## Post hoc: the guess follows the list order (fp5o.py, not preregistered)
-In FITS the self stays within one currency in 11 of 12 answers, and it is the first currency in the list in all 11 (about 3.4 if picked evenly); the auditor in 6 of 11. The list follows the lookup order. By my construction the faulty currency is never looked up first, in FP5 or in FP3, so "exact 0" in FITS is partly made by the items. FP5O (PROTOCOL_FP5O.md) tests the order directly.
+In FITS the self stays within one currency in 11 of 12 answers, and it is the first currency in the list in all 11 (about 3.4 if picked evenly); the auditor in 6 of 11. The list follows the lookup order. By my construction the faulty currency is never looked up first, in FP5 or in FP3, so "exact 0" in FITS is partly made by the items. FP5O tests the order directly, and the list order is not the reason (next section).
+
+## FP5O: the list order (24 of 24 answers, 0 unparsed; score_gemma_order.txt)
+O1 and O2 not met. With the list reversed the self names the first listed currency in 1 of 12 (predicted at least 8); with the faulty currency listed first it names the exact true set in 0 of 12 (predicted at least 8). So my post hoc explanation was wrong: the guess does not follow the list.
+- As the failure reading said, the pull is toward the first currency looked up in the log. Over the three list orders the self stays within one currency in 32 of 36 answers, and that is the first one looked up in 25 (11, 7, 7 of 12); in PLAIN 8 of 12. Post hoc.
+- It also repeats V3's miss twice: a culprit is named in 21 of these 24 answers although every prompt says that the check cannot tell the candidates apart.
 
 ## Reading
 1. For this model neither its own list of alternatives nor a computed statement of ambiguity turns into an "unknown" verdict. The limit is not missing information about the ambiguity; it is that the answer slot for a culprit gets filled.
