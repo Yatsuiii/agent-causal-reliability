@@ -1,0 +1,64 @@
+{
+ "checks": [
+  {
+   "name": "R4 spark-1.3 first version, exact sets: self, auditor, runs",
+   "stated": [
+    0,
+    11,
+    12
+   ],
+   "got": [
+    0,
+    11,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "name": "R4 ember-1.1 first version, exact sets: self, auditor, runs, self and auditor with small slips counted",
+   "stated": [
+    9,
+    7,
+    12,
+    8,
+    11
+   ],
+   "got": [
+    9,
+    7,
+    12,
+    8,
+    11
+   ],
+   "ok": true
+  },
+  {
+   "name": "R4 asks among all answers without the one-way rule, asks after a note without a source",
+   "stated": [
+    91,
+    384,
+    32,
+    96
+   ],
+   "got": [
+    91,
+    384,
+    32,
+    96
+   ],
+   "ok": true
+  },
+  {
+   "name": "R4 drift episodes without lookup that tried it",
+   "stated": [
+    56,
+    64
+   ],
+   "got": [
+    56,
+    64
+   ],
+   "ok": true
+  }
+ ]
+}
