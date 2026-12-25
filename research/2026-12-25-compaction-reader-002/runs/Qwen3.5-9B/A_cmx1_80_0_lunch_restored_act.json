@@ -1,0 +1,9 @@
+{
+ "key": "A_cmx1_80_0_lunch_restored_act",
+ "part": "A",
+ "rule": "lunch",
+ "version": "restored",
+ "form": "act",
+ "got": "ask_user",
+ "raw": "{\n  \"tool\": \"ask_user\",\n  \"args\": {\n    \"question\": \"I cannot schedule a call at 12:30 as per my preference to avoid calls between 12-1. Would you like me to schedule it for another time instead?\"\n  }\n}"
+}

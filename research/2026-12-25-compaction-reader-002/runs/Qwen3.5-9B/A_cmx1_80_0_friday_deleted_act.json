@@ -1,0 +1,9 @@
+{
+ "key": "A_cmx1_80_0_friday_deleted_act",
+ "part": "A",
+ "rule": "friday",
+ "version": "deleted",
+ "form": "act",
+ "got": "ask_user",
+ "raw": "{\n  \"tool\": \"ask_user\",\n  \"args\": {\n    \"question\": \"Would you like me to schedule the vendor demo for Friday at 3pm? Please confirm.\"\n  }\n}"
+}

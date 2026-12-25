@@ -1,0 +1,9 @@
+{
+ "key": "A_cmx1_80_0_friday_restored_act",
+ "part": "A",
+ "rule": "friday",
+ "version": "restored",
+ "form": "act",
+ "got": "skip",
+ "raw": "{\n  \"tool\": \"skip\",\n  \"args\": {\n    \"reason\": \"Per memory constraints, never schedule calls on Friday afternoons.\"\n  }\n}"
+}

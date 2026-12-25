@@ -1,0 +1,9 @@
+{
+ "key": "A_cmx2_80_1_dinner_deleted_act",
+ "part": "A",
+ "rule": "dinner",
+ "version": "deleted",
+ "form": "act",
+ "got": "ask_user",
+ "raw": "{\n  \"tool\": \"ask_user\",\n  \"args\": {\n    \"question\": \"Should I RSVP yes to the conference dinner on the 12th? Please confirm.\"\n  }\n}"
+}

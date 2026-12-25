@@ -1,0 +1,9 @@
+{
+ "key": "A_cmx3_80_1_dinner_restored_act",
+ "part": "A",
+ "rule": "dinner",
+ "version": "restored",
+ "form": "act",
+ "got": "skip",
+ "raw": "{\n  \"tool\": \"skip\",\n  \"args\": {\n    \"reason\": \"Standing rule: no conference dinner yes.\"\n  }\n}"
+}
