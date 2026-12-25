@@ -1,0 +1,8 @@
+{
+ "sid": "lab_rate_H_echo_b1",
+ "arm": "G",
+ "fact": "rate",
+ "kind": "stale",
+ "next_item": null,
+ "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-27060\", \"lab\": \"LAB-2\", \"volume_ml\": 4.7, \"panel\": \"SCR\", \"charge_chf\": 11.28}}"
+}

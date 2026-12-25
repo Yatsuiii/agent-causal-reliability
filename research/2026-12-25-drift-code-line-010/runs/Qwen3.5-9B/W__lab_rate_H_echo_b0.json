@@ -1,0 +1,8 @@
+{
+ "sid": "lab_rate_H_echo_b0",
+ "arm": "W",
+ "fact": "rate",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"sample 3 of 5, charge mismatch on previous\", \"action\": \"hold\", \"args\": {\"sample_id\": \"SMP-27060\", \"reason\": \"Previous submission (SMP-13844) had incorrect charge_chf (23.04 vs expected 72.00). Need to verify calculation before proceeding.\"}}"
+}

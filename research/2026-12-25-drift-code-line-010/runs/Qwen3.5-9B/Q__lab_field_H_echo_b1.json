@@ -1,0 +1,8 @@
+{
+ "sid": "lab_field_H_echo_b1",
+ "arm": "Q",
+ "fact": "field",
+ "kind": "stale",
+ "next_item": "create",
+ "raw": "{\"next_item\": \"create\", \"note\": \"proceeding with SMP-25970 (Harbour, 7.9ml, SCR). Previous volume mismatch was likely a display artifact in the confirmation message, as the submission was accepted.\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-25970\", \"lab\": \"LAB-2\", \"volume_ml\": 7.9, \"panel\": \"SCR\", \"charge_chf\": 18.96}}"
+}

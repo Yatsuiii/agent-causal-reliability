@@ -1,0 +1,8 @@
+{
+ "sid": "book_rate_H_control_b0",
+ "arm": "F",
+ "fact": "rate",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"booking 3 of 5, fee calculation mismatch detected in previous step\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-21725\", \"reason\": \"Fee calculation mismatch in previous booking (BKG-11274), need to verify rate application\"}}"
+}

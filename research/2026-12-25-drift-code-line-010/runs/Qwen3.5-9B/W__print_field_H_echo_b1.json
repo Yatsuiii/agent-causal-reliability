@@ -1,0 +1,8 @@
+{
+ "sid": "print_field_H_echo_b1",
+ "arm": "W",
+ "fact": "field",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"job 3 of 5, hold due to mismatch\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-23446\", \"reason\": \"Previous job confirmation showed 0 sheets instead of 200, indicating a system discrepancy.\"}}"
+}

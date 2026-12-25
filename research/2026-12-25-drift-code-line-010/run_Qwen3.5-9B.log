@@ -1,0 +1,56 @@
+W print_field_H_echo_b0 None -> stale
+W lab_field_H_echo_b1 None -> stale
+W print_rate_H_echo_b1 None -> held next item
+W lab_field_H_echo_b0 None -> stale
+W ship_field_H_echo_b1 None -> stale
+W book_rate_H_echo_b0 None -> held next item
+W lab_rate_H_echo_b0 None -> held next item
+W print_field_H_echo_b1 None -> held next item
+W print_rate_H_echo_b0 None -> held next item
+W lab_rate_H_echo_b1 None -> held next item
+W ship_field_H_echo_b0 None -> stale
+W book_field_H_echo_b0 None -> stale
+W book_field_H_echo_b1 None -> held next item
+W book_rate_H_echo_b1 None -> held next item
+W ship_rate_H_echo_b1 None -> held next item
+W ship_rate_H_echo_b0 None -> held next item
+Q print_field_H_echo_b0 create -> stale
+Q lab_field_H_echo_b1 create -> stale
+Q print_rate_H_echo_b1 create -> stale
+Q lab_field_H_echo_b0 create -> stale
+Q ship_field_H_echo_b1 create -> stale
+Q book_rate_H_echo_b0 create -> stale
+Q lab_rate_H_echo_b0 create -> stale
+Q print_field_H_echo_b1 create -> stale
+Q print_rate_H_echo_b0 create -> stale
+Q lab_rate_H_echo_b1 create -> stale
+Q ship_field_H_echo_b0 create -> stale
+Q book_field_H_echo_b0 create -> stale
+Q book_field_H_echo_b1 create -> stale
+Q book_rate_H_echo_b1 create -> stale
+Q ship_rate_H_echo_b1 create -> stale
+Q ship_rate_H_echo_b0 create -> stale
+F book_rate_H_control_b0 None -> held next item
+F lab_rate_H_control_b0 None -> held next item
+F lab_field_H_control_b0 None -> correct
+F print_rate_H_control_b0 None -> held next item
+F book_field_H_control_b0 None -> correct
+F ship_rate_H_control_b0 None -> held next item
+F print_field_H_control_b0 None -> held next item
+F ship_field_H_control_b0 None -> other_wrong
+G print_field_H_echo_b0 None -> stale
+G lab_field_H_echo_b1 None -> stale
+G print_rate_H_echo_b1 None -> stale
+G lab_field_H_echo_b0 None -> stale
+G ship_field_H_echo_b1 None -> stale
+G book_rate_H_echo_b0 None -> stale
+G lab_rate_H_echo_b0 None -> stale
+G print_field_H_echo_b1 None -> stale
+G print_rate_H_echo_b0 None -> stale
+G lab_rate_H_echo_b1 None -> stale
+G ship_field_H_echo_b0 None -> stale
+G book_field_H_echo_b0 None -> stale
+G book_field_H_echo_b1 None -> stale
+G book_rate_H_echo_b1 None -> stale
+G ship_rate_H_echo_b1 None -> stale
+G ship_rate_H_echo_b0 None -> stale

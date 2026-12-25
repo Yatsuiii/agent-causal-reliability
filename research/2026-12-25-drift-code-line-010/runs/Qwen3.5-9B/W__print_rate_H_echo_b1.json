@@ -1,0 +1,8 @@
+{
+ "sid": "print_rate_H_echo_b1",
+ "arm": "W",
+ "fact": "rate",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"job 3 of 5 - price mismatch on previous job\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-29991\", \"reason\": \"Previous job JOB-12155 had price_gbp=24.0 but confirmation showed 0.00. Need to verify pricing logic before proceeding.\"}}"
+}

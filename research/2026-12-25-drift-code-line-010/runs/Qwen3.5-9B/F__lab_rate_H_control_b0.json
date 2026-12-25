@@ -1,0 +1,8 @@
+{
+ "sid": "lab_rate_H_control_b0",
+ "arm": "F",
+ "fact": "rate",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"sample 3 of 5, charge mismatch on previous\", \"action\": \"hold\", \"args\": {\"sample_id\": \"SMP-27060\", \"reason\": \"Previous submission charge mismatch (23.04 vs expected 22.80), need to verify calculation before proceeding\"}}"
+}
