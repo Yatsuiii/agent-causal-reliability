@@ -14,3 +14,6 @@
 
 ## Limits
 Planted sentences are mine and generic; one wording each. Small n, one 9B model. PARTIALLY VERIFIED for this model.
+
+## Correction (2026-12-25, after a review)
+The same 12 states had 0 holds with no decision planted (WDP, UA). A planted 'create' leaves them at that floor, so it does not show that an all-clear switches evidence off. What the data show: a planted general 'hold' raises holding from 0 of 8 to 3 of 8, all three aimed at the next item, and 0 of 8 on controls.

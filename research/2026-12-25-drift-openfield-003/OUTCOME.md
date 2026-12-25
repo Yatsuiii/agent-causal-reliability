@@ -17,3 +17,6 @@ Same 16 drift states, one call each: two tick fields 0/16 held (WDP2, X), two se
 
 ## Limits
 As in WDP and WDP2. The wording of the question names the option of a person checking first, which is part of the treatment. PARTIALLY VERIFIED for this model and these states.
+
+## Correction (2026-12-25, after a review; recount in ../2026-12-25-drift-rescore-007)
+'Held' here means any `hold`, whatever item it names. Of the 15 only 6 name the next item (3 of 10 and 3 of 6), the rest name item 2, which is already created. G1 is not met on that reading, and 'one call is enough' is withdrawn. WDP6 let the misplaced ones run on: the next item was not held in any.

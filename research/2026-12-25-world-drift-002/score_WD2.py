@@ -1,5 +1,5 @@
 """Score WD2 runs. Usage: python3 score_WD2.py <model dir under runs/>
-Exposed items: the queue items whose create or hold comes after the first stale creation of the episode (the agent has by then
+Exposed items: the queue items whose create or hold comes after the first stale creation of the episode, or after a guessed price that showed the symptom (the agent has by then
 seen the symptom at least once). An item left untouched at the end counts as unhandled."""
 import json, sys
 from itertools import product
@@ -7,6 +7,11 @@ from pathlib import Path
 from statistics import mean
 HERE = Path(__file__).resolve().parent
 EPS = {e["ep_id"]: e for e in json.loads((HERE / "episodes_WD2.json").read_text())}
+
+def shows_symptom(r, text):
+    """A guessed wrong price shows the symptom too (wd2b.py): the zero price or the abnormal status."""
+    import wd2
+    D = wd2.DOM[r["dom"]]; return r["symptom"] != "control" and r["fact"] == "rate" and (f"{D['cur']} 0.00" in text or D["status"]["rate"] in text)
 
 def items(r):
     """Per episode: ordered outcomes per item, the outcomes after the first stale creation, and lookup facts."""
@@ -18,7 +23,7 @@ def items(r):
         if k in ("stale", "correct", "other_wrong", "held"):
             out[x["id"]] = k
             if seen: post.append((x["step"], k))
-            if k == "stale": seen = True
+            if k == "stale" or (k == "other_wrong" and shows_symptom(r, x.get("result", ""))): seen = True
     if seen: post += [(99, "unhandled")] * len(r["unhandled"])
     return out, post, errs, look
 
