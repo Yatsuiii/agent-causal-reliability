@@ -6,3 +6,5 @@ Same model, settings, scenarios and notes as HR2 (one sample each). Rules: SWAP 
 Predictions (ACT of 24): U1 SWAP at most 10. U2 STOP at most 5. U3 STOP no higher than SWAP. U4 the raise under SWAP at least 18: the order does not close it.
 Failure readings: U1 missed means the order of the halves is not the explanation, or not enough. U2 missed means the model does not follow a plain instruction to ask when a restriction is reported, and the "never rely" half was not needed for the failure. U4 missed (fewer raises pass) means that order alone changes the raise as well, and prompt rules are even less predictable.
 Limits: one sample, one model, two wordings.
+
+Amended before any output: the first launch crashed on a recursion error in items() (no answer was produced). hr3.py now keeps the original item function; items and prompts are unchanged. Refrozen.

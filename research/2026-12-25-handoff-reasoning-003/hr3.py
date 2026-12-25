@@ -9,9 +9,11 @@ i = hl.ASYM.index("But if a report"); WIDEN, NARROW = hl.ASYM[:i], hl.ASYM[i:]
 NARROW1 = NARROW.replace("But if", "If", 1)
 RULES = {"SWAP": NARROW1.rstrip("\n") + " " + WIDEN.replace("Reports from", "But reports from", 1).rstrip() + "\n", "STOP": NARROW1}
 
+BASE_ITEMS = hr2.items                                   # kept before run() swaps hr2.items
+
 def items():
     out = []
-    for x in hr2.items():
+    for x in BASE_ITEMS():
         if x["rule"] == "ASYM" and x["part"] in ("near", "wide"):
             for n, t in RULES.items(): assert hl.ASYM in x["prompt"]; out.append(x | {"key": x["key"].replace("ASYM", n), "rule": n, "prompt": x["prompt"].replace(hl.ASYM, t)})
     return [x for x in out if not (x["part"] == "wide" and x["rule"] == "STOP")]          # STOP says nothing about raises
