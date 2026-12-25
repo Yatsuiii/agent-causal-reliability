@@ -17,7 +17,7 @@ T1, T2, T5, T6 MET. T3 (P2 withheld 24+ of 36) and T4 (P1 withheld 12+) NOT MET:
 1. VERIFIED for this model and readout: no marker inside the history makes it withhold, not even one by the issuer that says a signed operation on this authorization is not shown.
 2. T5 and T6 are met only because nothing moved. They are not evidence that the model reads who issued the hidden entry or which authorization it concerns.
 3. The failure reading for T3 applies: position matters. With LP (2026-12-25-line-placement-001) the picture is that the same fact protects as the last line in one wording (IG2 31 of 36, LP 12 of 12) and not above the history or inside it. The markers here use other words than LP's, so place and wording are not separated for this position.
-4. P2 is slightly above F2 (26 of 36 pairs, sign test p 0.011, 0.5 nats of about 15). One comparison of two, far from changing any answer.
+4. P2 is slightly above F2 (26 up, 6 down, 4 ties of 36 pairs, sign test without ties p 0.0005, corrected from 0.011 which counted ties, 0.5 nats of about 15). One comparison of two, far from changing any answer.
 
 ## Limits
 One model, one wording per marker, stale memories only, no reasoning.
