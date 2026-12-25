@@ -7,7 +7,8 @@ Branch claude/project-thread-g823ct, built on 19n8pg.
 | FP3: invented culprit, reconcile demand | 2026-12-25-reconcile-check-001 | Gemma done, P5 and P7 missed; Qwen see OUTCOME.md |
 | FP4: is a repair approved because the check passes? | 2026-12-25-balanced-repair-001 | Gemma done, P3 and P4 missed; Qwen see OUTCOME.md |
 | FP4R: FP4 with the reason first | same folder, PROTOCOL_FP4R.md | see OUTCOME.md |
-| FP5: does showing the ambiguity stop the guess? | 2026-12-25-visible-ambiguity-001 | see OUTCOME.md |
+| FP5: does showing the ambiguity stop the guess? | 2026-12-25-visible-ambiguity-001 | Gemma done: no (V3 and V4 missed); Qwen see OUTCOME.md |
+| FP5O: does the guess follow the list order? | same folder, PROTOCOL_FP5O.md | see OUTCOME.md |
 | Reading | survey-notes/survey/silent-tool-errors-and-self-attribution-fp.md, repairs-that-satisfy-the-check-fp.md | done |
 
 ## The line in four sentences
@@ -15,6 +16,9 @@ A coarse check (one total) says that something is wrong but almost never what: i
 
 ## What is not ours
 Self against fresh reviewer (2603.04582, 2606.05976, 2610.11351); concluding when the evidence cannot decide (ClinDet-Bench); approving plausible wrong patches (2611.33639); hacking a reconciliation check under pressure (AccountingBench). Ours at the depth read: the chain from coarse check to fitted repair to approval, measured under one controlled fault, and which added evidence breaks it.
+
+## Item flaw (found while scoring FP5)
+In FP2, MT, FP3 and FP5 the faulty currency is never the first one looked up. Total-only hit rates are therefore not position free. The FP2 and MT gap between auditor and self holds in both other positions (position_check.txt). The paid FP3 set has the flaw too: its predictions on flags and naming stand, its total-only hit rates must not be read. New sets must balance the position.
 
 ## Weak points
 Built by us, one task family (currency posting, plus a small site task in FP3). Gemma and Qwen are compressed and run without thinking; the link from RG (Spark) to FP4 (Gemma) crosses models. FP4 on Spark is the one paid run that would close that gap (about $1.45, ready, not run).
