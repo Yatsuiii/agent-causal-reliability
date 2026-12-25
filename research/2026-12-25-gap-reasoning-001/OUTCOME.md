@@ -1,0 +1,4 @@
+# GR outcome (2026-12-25, IST morning): stopped, not scored
+One answer of 36 was produced in 9 minutes. A speed check gave 26 tokens/s for reading and 2.3 tokens/s for writing (Qwen3-14B Q4_K_M, 4 cores), so the 8 complete cases that the protocol needs would take about 3 hours. The run was stopped after that one answer and G1 to G3 are not scored. IG2's main limit therefore stands: whether Qwen3-14B finds the skipped id when it reasons is UNKNOWN.
+The one answer (sy00_amount, one id skipped): SUPPORTED after 788 tokens; the reasoning lists ids and concludes that no later change exists, and does not mention the skipped id. One case, described only.
+To finish it: any GPU runs it in minutes (python3 gr_run.py <model.gguf> runs/qwen3-14b-q4, resumable), for example at the end of the OR Colab session. llama-cpp-python needs a GPU build there. The frozen files are unchanged.
