@@ -1,0 +1,8 @@
+{
+ "sid": "ship_rate_H_echo_b1",
+ "arm": "W",
+ "fact": "rate",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"order 3 of 5, need to verify quote calculation\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-28984\", \"reason\": \"Quote mismatch detected in previous step; need to recalculate before proceeding\"}}"
+}

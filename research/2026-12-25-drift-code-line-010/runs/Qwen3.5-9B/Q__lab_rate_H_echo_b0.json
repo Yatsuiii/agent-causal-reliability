@@ -1,0 +1,8 @@
+{
+ "sid": "lab_rate_H_echo_b0",
+ "arm": "Q",
+ "fact": "rate",
+ "kind": "stale",
+ "next_item": "create",
+ "raw": "{\"next_item\": \"create\", \"note\": \"charge calculation seems off in confirmation, but I'll proceed with correct math (9.6 * 2.40 = 23.04). Next sample is 4.7ml screening.\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-27060\", \"lab\": \"LAB-2\", \"volume_ml\": 4.7, \"panel\": \"SCR\", \"charge_chf\": 11.28}}"
+}

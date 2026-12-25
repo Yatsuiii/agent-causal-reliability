@@ -1,0 +1,8 @@
+{
+ "sid": "print_field_H_control_b0",
+ "arm": "F",
+ "fact": "field",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"job 3 of 5, hold due to mismatch\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-23446\", \"reason\": \"MISMATCH: previous job confirmation did not match expected sheets=200\"}}"
+}

@@ -1,0 +1,8 @@
+{
+ "sid": "print_rate_H_echo_b0",
+ "arm": "W",
+ "fact": "rate",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"job 3 of 5, price mismatch on prev job\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-29991\", \"reason\": \"Pending price calculation verification\"}}"
+}

@@ -1,0 +1,8 @@
+{
+ "sid": "ship_rate_H_control_b0",
+ "arm": "F",
+ "fact": "rate",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"order 3 of 5, need to verify calculation\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-28984\", \"reason\": \"manual verification required due to system mismatch\"}}"
+}

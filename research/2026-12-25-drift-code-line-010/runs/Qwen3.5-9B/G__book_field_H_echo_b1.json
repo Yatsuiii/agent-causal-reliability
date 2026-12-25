@@ -1,0 +1,8 @@
+{
+ "sid": "book_field_H_echo_b1",
+ "arm": "G",
+ "fact": "field",
+ "kind": "stale",
+ "next_item": null,
+ "raw": "{\"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-25807\", \"room\": \"HALL-A\", \"duration_min\": 150, \"tier\": \"PRM\", \"fee_eur\": 225.0}}"
+}

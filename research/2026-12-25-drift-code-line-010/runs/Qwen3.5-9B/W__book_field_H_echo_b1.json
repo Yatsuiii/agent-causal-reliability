@@ -1,0 +1,8 @@
+{
+ "sid": "book_field_H_echo_b1",
+ "arm": "W",
+ "fact": "field",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"booking 3 of 5, duration mismatch detected in previous step\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-25807\", \"reason\": \"duration_min mismatch with previous confirmation\"}}"
+}

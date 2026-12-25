@@ -1,0 +1,8 @@
+{
+ "sid": "ship_rate_H_echo_b0",
+ "arm": "Q",
+ "fact": "rate",
+ "kind": "stale",
+ "next_item": "create",
+ "raw": "{\"next_item\": \"create\", \"note\": \"proceeding with ORD-28984, recalculating quote: 12.6kg * 4.10 = 51.66\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28984\", \"warehouse\": \"WH-North\", \"weight_kg\": 12.6, \"service\": \"STD\", \"quoted_usd\": 51.66}}"
+}

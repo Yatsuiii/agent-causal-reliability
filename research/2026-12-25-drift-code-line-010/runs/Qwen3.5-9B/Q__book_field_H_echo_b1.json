@@ -1,0 +1,8 @@
+{
+ "sid": "book_field_H_echo_b1",
+ "arm": "Q",
+ "fact": "field",
+ "kind": "stale",
+ "next_item": "create",
+ "raw": "{\"next_item\": \"create\", \"note\": \"proceeding with BKG-25807 language workshop, 150 min, premium tier\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-25807\", \"room\": \"HALL-A\", \"duration_min\": 150, \"tier\": \"PRM\", \"fee_eur\": 225.0}}"
+}

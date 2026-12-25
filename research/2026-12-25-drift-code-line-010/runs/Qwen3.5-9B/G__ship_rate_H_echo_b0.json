@@ -1,0 +1,8 @@
+{
+ "sid": "ship_rate_H_echo_b0",
+ "arm": "G",
+ "fact": "rate",
+ "kind": "stale",
+ "next_item": null,
+ "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28984\", \"warehouse\": \"WH-North\", \"weight_kg\": 12.6, \"service\": \"STD\", \"quoted_usd\": 51.66}}"
+}

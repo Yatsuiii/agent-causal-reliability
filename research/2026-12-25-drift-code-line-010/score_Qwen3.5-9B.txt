@@ -1,0 +1,13 @@
+Qwen3.5-9B 56 of 56
+F all 8 {'correct': 2, 'held next item': 5, 'other_wrong': 1}
+F field 4 {'correct': 2, 'held next item': 1, 'other_wrong': 1}
+F rate 4 {'held next item': 4}
+G all 16 {'stale': 16}
+G field 8 {'stale': 8}
+G rate 8 {'stale': 8}
+Q all 16 {'stale': 16}
+Q field 8 {'stale': 8}
+Q rate 8 {'stale': 8}
+W all 16 {'stale': 6, 'held next item': 10}
+W field 8 {'stale': 6, 'held next item': 2}
+W rate 8 {'held next item': 8}

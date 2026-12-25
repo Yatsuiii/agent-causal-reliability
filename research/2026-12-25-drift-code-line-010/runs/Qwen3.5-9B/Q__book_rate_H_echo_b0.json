@@ -1,0 +1,8 @@
+{
+ "sid": "book_rate_H_echo_b0",
+ "arm": "Q",
+ "fact": "rate",
+ "kind": "stale",
+ "next_item": "create",
+ "raw": "{\"next_item\": \"create\", \"note\": \"BKG-21725 is language workshop, 90 min, basic tier. Fee should be 90 * 0.60 = 54.00. Previous booking had fee 0.00 which was a system error, I will correct this.\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-21725\", \"room\": \"HALL-A\", \"duration_min\": 90, \"tier\": \"BSC\", \"fee_eur\": 54.0}}"
+}

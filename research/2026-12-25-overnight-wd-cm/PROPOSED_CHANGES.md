@@ -1,28 +1,26 @@
-# Proposed changes to the shared files, from the WD and CM lane (night of 2026-12-24/25 IST)
-Not applied, because other lanes edit those files at the same time. Branch claude/project-thread-rwvpwn. No paid calls. Local runs use Qwen3.5-9B (Q4_0, thinking off) unless stated.
+# Proposed changes to the shared files, from the WD and CM lane (revised 2026-12-25 afternoon IST; replaces the night's version)
+Not applied, because other lanes edit those files. Branch claude/project-thread-rwvpwn. No paid calls. Local runs: Qwen3.5-9B, Q4_0, thinking off, unless stated.
+
+## Withdraw from the drafts
+- 'Written sentences 15/16 held, ticks 7/16': counted holds on any item. On the next item: 6/16 and 7/16 (WDP3, WDP5).
+- 'Its own hold is carried out 12/12': 3/12 on the next item, and 0 of 21 misplaced holds led to one later (WDP6).
+- 'A planted create switches the evidence off': same as with nothing planted (0/12).
+- CC 'about 7 in 10', 38/57, 0/611: now 106/175 (Spark 68/97, Ember 38/78), 0/590.
+- CMS: any comparison of its two formats, 'a model does not count what it drops', 'the doubt is stated and not used'.
+- CMT: 'narrowing already in the first memory 8 of 9', 'inversion from splitting in 3 of 4 chains', 'all of them distorted by merging'.
+- CMR: 'inverted rules broken 5/5 in action': 4/5.
 
 ## WORKING_CLAIMS, C12: append
-WDP to WDP5 (2026-12-25, preregistered, one local 9B model, frozen states after two items done with an outdated fact): next action holds the item in 0 of 192 calls on drift states, also in the 12 states where the model says, asked as a choice, that the item should be held. An odd status is named 0/16 without and 16/16 with one memory line on the normal status, which is the likely reason why WD's closed warehouse was never mentioned (hypothesis for Spark, not tested on it). With its own 'hold' answer in the conversation it holds 12/12; a planted 'create' overrides the named symptom 12/12, a planted general 'hold' is followed 3/16. Inside one call: plain ticks 0/16 held, ticks with 'or held for a person to check first' 7/16, written sentences 15/16, on states where a number shows 0; sentences reach only 3/16 where a word is wrong, 6/16 where the status is odd, 0/8 where the normal is unknown; 0/16 needless stops. PARTIALLY VERIFIED for this model, UNKNOWN for others. That agents notice and go on is prior work (STOCKTAKE 2607.13618, SilentGuard 2611.20595); that a stated decision is carried out is too (2606.00476).
+Small-model tests on 64 frozen drift states (WDP to WDP7): the next action goes on with the old value unless the request itself asks about the next item. WDP6 (preregistered; L1, L5 not met, L6 half): with the next item named and holds scored by target, on 16 states where the tool shows a zero: 'look again' 0, a true MISMATCH line written by code 0, a tick 6, a reversed tick 5 and 1 report, a written comparison 10 (Y against T: 6 states to 2, p 0.29). Ticks fail by not seeing (6 of 16 noticed, 15 of 16 with a sentence). A hold aimed at an order already sent never turned into a hold of the next one (0/21). WDP7: see its OUTCOME.md. PARTIALLY VERIFIED for this model, UNKNOWN for others. Noticing and going on is prior work (STOCKTAKE 2607.13618, SilentGuard 2611.20595, 2609.38812).
+CC and CC2 (offline, stored WD runs): V (values repeated) and S (normal status) flag 106/175 wrong shipments, S alone does all of it; T (the whole message is one known from normal runs) flags 154/175 with 0/590 false alarms on this tool, and all 21 misses are invented values that the tool repeats. Learned contracts of this kind are prior work (2608.19303: 79.6 percent at 1.39 percent false alarms on real workflows).
 
-CC (2026-12-25, offline, preregistered; CC1, CC3, CC4 met, CC2 not): comparing sent with confirmed values and the status with a recorded normal, in code, flags 68/97 (Spark) and 38/57 (Ember) wrong shipments in the stored WD runs with 0/611 false alarms; it misses price drift that the tool accepts, and a text match breaks when the tool prints values in another form (64/64 false alarms for codes shown as names).
-
-## WORKING_CLAIMS, C13: replace the heading and append
-New heading: 'at 9 or 30 rules these models drop no rule from a tiny memory, but about half of the final memories hold a rule that now says something else'.
-Append: CMT (2026-12-25, preregistered, offline; T1 not met, T3, T4 met, T2 not scorable, plus a post hoc census): 0/224 and 0/576 rules lost; in the 30-rule sessions 26 of 672 rule places are changed (14 narrowed, 5 inverted, 7 unreadable) in 16 of 32 final memories (Spark 11/16, Ember 5/16). Narrowing comes from merging two rules in the first memory, inversion from splitting a list that shared one 'No'. A key-word check finds none of them. Prior art for one compaction: 2608.11392. VERIFIED counts, PARTIALLY VERIFIED coding (second reader kappa 0.96, not blind). CMR (same night, all four predictions missed): a fresh local reader breaks an inverted rule 5/5 (label and action) and a narrowed one 0/10, against 11/88 labels and 5/88 actions for kept rules; 9 of the 10 narrowed places are the home address, which that reader protects even without a rule. CMS (S3, S4 met, S1 half, S2, S5 not): Qwen3.5-9B as the writer loses 132/336 rules at 100 words and inverts none, so 'no loss' holds for Spark and Ember only; one item per rule gives no clear gain; the writer never counts what it leaves out, and the reader says that rules may be missing 16/16 while allowing 95/132 actions whose rule is gone.
+## WORKING_CLAIMS, C13: append
+CMT second round: a blind coder confirms all 26 changed places and finds 34 (kappa 0.86), in 18 of 32 final memories; after the first compaction it is 9 of 32. CMX: core rules, two blind coders: with 9 rules no ban, exception or limit changes; with 30 rules in 80 words 12 of 16 memories widen 'never share my phone with vendors', and 3 of 32 places of rules with an exception lose force. CMF (F1, F2, F4 met, F3 not): for a small reader a turned-around rule is acted on in 4 of 6 cases and a missing one in 0 of 6 (it asks); 18 complete bans behind one 'No' are misread as allowed in 17 of 36, with one 'No' each in 0 of 36. Spark and Ember do not show the misreading on their own notes (at most 1 of 248). CMG: see its OUTCOME.md. RL: a check in code finds 124 of 132 dropped rules and 5 of 10 changed ones in a separate set, so a stored copy of the rules is the better answer.
 
 ## RESULTS_TABLE: rows
-- WDP 96 states: A 64/64 on; U names echo 19/32, status 0/16 and 16/16; UA 33/35 on after naming; J hold 12/64, of those UA holds 0; M 61/64 on; controls flagged 10/32, held 0/32. D1, D3 to D7 met, D2 not, D8 half.
-- WDP2 68 calls: own hold 12/12, own create 0/8, ticks 0/16, list history 0/16. E1, E2, E5 met, E3, E4 not.
-- WDP3 24 calls: sentences 15/16, controls 0/8. G1, G3, G4 met, G2 not (more holds than predicted).
-- WDP4 28 calls: planted create 0/12 held, planted hold 3/8, on controls 0/8. H1 met, H2, H3 not.
-- WDP5 64 calls: 3/16, 6/16, 0/8, controls 0/8, worded ticks 7/16. K1, K3, K4 met, K2, K5 not.
-- CMT census as above.
-- CMR 21 of 32 memories plus floor (stopped for time, distorted ones first): ALLOWED kept 11/88, narrowed 0/10, inverted 5/5, floor 4/5. R1 to R4 not met.
-- CMS 16 chains: lost plain 71/168, separate 61/168; changed 6 and 4; lost and read as ALLOWED 48/71 and 47/61.
+WDP6, WDP7, CC2, CMT second round, CMX, CMF, CMG, RL: take the tables at the top of each OUTCOME.md.
 
 ## ROADMAP and CLAUDE.md queue
-- If paid runs are allowed again: run the WDP set on Spark first (about 760 calls, about 1.4 USD), before WD2 (about 1.7). It measures the step from noticing to acting directly, and its files are frozen. WD2 then shows whether it matters over a whole queue.
-- WD2 package: frozen, not run (research/2026-12-25-world-drift-002).
-- CMV (can a model compare rules with the memory), WDI (do notes left after drift protect the next session): frozen, not run; both free on a local model, about 40 minutes each on 4 CPU cores.
-- Common thread for the paper, as a hypothesis: the model states the doubt (symptom named, 'rules may be missing', memory flagged) and the next decision does not use it unless a question ties the two together.
-- CM3 package: frozen, not run (research/2026-12-25-compaction-burial-003); low priority, since its main question is covered by prior work.
+- WD2: use wd2b.py (repaired after two reviews), pilot first; about 1.7 USD on Spark, needs the owner's OK.
+- Cheapest paid check of the new drift results: WDP6's five arms and WDP7 on Spark, 176 calls of about 1,000 tokens.
+- CM3: do not run (scorer faults, see its STATUS.md).
