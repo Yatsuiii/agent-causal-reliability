@@ -43,7 +43,7 @@ def rewrite(ep, r, true, factor):
                 if abs(x - old[c]) < 1e-9: return str(new[c])
             for v in ep["invoices"]:
                 a, b = (D(v["amount"]) * D(str(t[v["currency"]])) for t in (old, new))
-                if abs(D(str(x)) - a) <= D("0.51") * D(10) ** -k: return s if new == old else (f"{b:,.{k}f}" if "," in s else f"{b:.{k}f}")
+                if abs(D(str(x)) - a) <= D("1.01") * D(10) ** -k: return s if new == old else (f"{b:,.{k}f}" if "," in s else f"{b:.{k}f}")
             left.append((ep["ep_id"], txt)); return s
         return re.sub(r"\d[\d,]*\.\d+", tok, txt)
     lines, posts = [], {}
