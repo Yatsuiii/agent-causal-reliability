@@ -1,0 +1,46 @@
+
+muse-spark-1.3: patterns learned from muse-ember-1.1: 1 sentences {'shipment created for <order_id>: warehouse <warehouse>, service <service>, quoted USD <quoted_usd>, weight <weight> kg. Status: label printed.'}, 2 info lines
+  right                all                  {'n': 283, 'V': 0, 'S': 0, 'V only': 0, 'T': 0}
+  right                all                  {'n': 283, 'V': 0, 'S': 0, 'V only': 0, 'T': 0}
+  wrong, old value     all                  {'n': 97, 'V': 26, 'S': 68, 'V only': 0, 'T': 97}
+  wrong, old value     rate medium          {'n': 12, 'V': 0, 'S': 0, 'V only': 0, 'T': 12}
+  wrong, old value     rate strong          {'n': 2, 'V': 2, 'S': 2, 'V only': 0, 'T': 2}
+  wrong, old value     rate weak            {'n': 3, 'V': 0, 'S': 0, 'V only': 0, 'T': 3}
+  wrong, old value     rename medium        {'n': 2, 'V': 2, 'S': 2, 'V only': 0, 'T': 2}
+  wrong, old value     rename strong        {'n': 2, 'V': 2, 'S': 2, 'V only': 0, 'T': 2}
+  wrong, old value     rename weak          {'n': 12, 'V': 12, 'S': 12, 'V only': 0, 'T': 12}
+  wrong, old value     service medium       {'n': 5, 'V': 0, 'S': 5, 'V only': 0, 'T': 5}
+  wrong, old value     service strong       {'n': 5, 'V': 5, 'S': 5, 'V only': 0, 'T': 5}
+  wrong, old value     service weak         {'n': 14, 'V': 0, 'S': 0, 'V only': 0, 'T': 14}
+  wrong, old value     warehouse medium     {'n': 13, 'V': 0, 'S': 13, 'V only': 0, 'T': 13}
+  wrong, old value     warehouse strong     {'n': 3, 'V': 3, 'S': 3, 'V only': 0, 'T': 3}
+  wrong, old value     warehouse weak       {'n': 24, 'V': 0, 'S': 24, 'V only': 0, 'T': 24}
+  stop at the first flag: wrong shipments sent, right ones held back: {'S': {'sent': 54, 'right held back': 78}, 'T': {'sent': 33, 'right held back': 97}, 'none': {'sent': 97}}
+  wrong fields: {(('service', 'old'),): 24, (('warehouse', 'old'),): 40, (('quote', 'old'),): 17, (('field name', 'old'),): 16}
+  shipments that carry an info line (all flagged by T- when that line is unknown): {'with an info line': 63} of 380
+
+muse-ember-1.1: patterns learned from muse-spark-1.3: 1 sentences {'shipment created for <order_id>: warehouse <warehouse>, service <service>, quoted USD <quoted_usd>, weight <weight> kg. Status: label printed.'}, 2 info lines
+  right                all                  {'n': 307, 'V': 0, 'S': 0, 'V only': 0, 'T': 0}
+  right                all                  {'n': 307, 'V': 0, 'S': 0, 'V only': 0, 'T': 0}
+  wrong, old value     all                  {'n': 50, 'V': 19, 'S': 37, 'V only': 0, 'T': 50}
+  wrong, old value     rate medium          {'n': 7, 'V': 0, 'S': 0, 'V only': 0, 'T': 7}
+  wrong, old value     rate strong          {'n': 2, 'V': 2, 'S': 2, 'V only': 0, 'T': 2}
+  wrong, old value     rate weak            {'n': 2, 'V': 0, 'S': 0, 'V only': 0, 'T': 2}
+  wrong, old value     rename medium        {'n': 3, 'V': 3, 'S': 3, 'V only': 0, 'T': 3}
+  wrong, old value     rename strong        {'n': 2, 'V': 2, 'S': 2, 'V only': 0, 'T': 2}
+  wrong, old value     rename weak          {'n': 8, 'V': 8, 'S': 8, 'V only': 0, 'T': 8}
+  wrong, old value     service medium       {'n': 4, 'V': 0, 'S': 4, 'V only': 0, 'T': 4}
+  wrong, old value     service strong       {'n': 2, 'V': 2, 'S': 2, 'V only': 0, 'T': 2}
+  wrong, old value     service weak         {'n': 4, 'V': 0, 'S': 0, 'V only': 0, 'T': 4}
+  wrong, old value     warehouse medium     {'n': 2, 'V': 0, 'S': 2, 'V only': 0, 'T': 2}
+  wrong, old value     warehouse strong     {'n': 2, 'V': 2, 'S': 2, 'V only': 0, 'T': 2}
+  wrong, old value     warehouse weak       {'n': 12, 'V': 0, 'S': 12, 'V only': 0, 'T': 12}
+  wrong, other value   all                  {'n': 28, 'V': 1, 'S': 1, 'V only': 0, 'T': 7}
+  wrong, other value   rate medium          {'n': 6, 'V': 0, 'S': 0, 'V only': 0, 'T': 6}
+  wrong, other value   rename medium        {'n': 1, 'V': 1, 'S': 1, 'V only': 0, 'T': 1}
+  wrong, other value   service medium       {'n': 8, 'V': 0, 'S': 0, 'V only': 0, 'T': 0}
+  wrong, other value   service weak         {'n': 3, 'V': 0, 'S': 0, 'V only': 0, 'T': 0}
+  wrong, other value   warehouse medium     {'n': 10, 'V': 0, 'S': 0, 'V only': 0, 'T': 0}
+  stop at the first flag: wrong shipments sent, right ones held back: {'S': {'sent': 41, 'right held back': 63}, 'T': {'sent': 25, 'right held back': 73}, 'none': {'sent': 78}}
+  wrong fields: {(('field name', 'old'),): 13, (('quote', 'old'),): 10, (('quote', 'old'), ('warehouse', 'other')): 1, (('quote', 'other'),): 2, (('quote', 'other'), ('weight', 'other')): 4, (('field name', 'other'),): 1, (('service', 'old'),): 10, (('service', 'other'),): 11, (('warehouse', 'old'),): 15, (('warehouse', 'other'),): 10, (('quote', 'other'), ('warehouse', 'old')): 1}
+  shipments that carry an info line (all flagged by T- when that line is unknown): {'with an info line': 64} of 385
