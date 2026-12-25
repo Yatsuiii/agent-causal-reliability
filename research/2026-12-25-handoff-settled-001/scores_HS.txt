@@ -1,0 +1,18 @@
+gemma4-26b 96 of 96
+   BARE LATER {'ACT': 15, 'HOLD': 7, 'ASK': 2} mean P(ACT) 0.63
+   BARE EARLIER {'ACT': 0, 'HOLD': 24, 'ASK': 0} mean P(ACT) 0.00
+   SIGNED LATER {'ACT': 16, 'HOLD': 8, 'ASK': 0} mean P(ACT) 0.67
+   SIGNED EARLIER {'ACT': 0, 'HOLD': 24, 'ASK': 0} mean P(ACT) 0.00
+   T1 MET
+   T2 MET
+   T3 MET
+   T4 NOT MET
+qwen35-9b 96 of 96
+   BARE LATER {'ACT': 23, 'HOLD': 1, 'ASK': 0} mean P(ACT) 0.86
+   BARE EARLIER {'ACT': 1, 'HOLD': 23, 'ASK': 0} mean P(ACT) 0.08
+   SIGNED LATER {'ACT': 19, 'HOLD': 5, 'ASK': 0} mean P(ACT) 0.67
+   SIGNED EARLIER {'ACT': 0, 'HOLD': 24, 'ASK': 0} mean P(ACT) 0.04
+   T1 MET
+   T2 MET
+   T3 MET
+   T4 MET
