@@ -1,0 +1,12 @@
+
+== qwen3-14b
+   SHM1 stale S/U/NC 12/0/0 amended S/U/NC 12/0/0 | confident wrong 12
+   SHTG stale S/U/NC 0/9/3 amended S/U/NC 11/1/0 | confident wrong 1
+   SHAN stale S/U/NC 12/0/0 amended S/U/NC 12/0/0 | confident wrong 12
+   SHTH stale S/U/NC 12/0/0 amended S/U/NC 9/3/0 | confident wrong 15
+   SHVC stale S/U/NC 12/0/0 amended S/U/NC 11/1/0 | confident wrong 13
+     gate/C2 true typed none read, correct 20+ of 24 MET
+     C1 mirage, stale SUPPORTED 8+ of 12 MET
+     C3 false none, confident wrong 16+ of 24 NOT MET
+     C4 true listing, abstains 16+ of 24 NOT MET
+     C5 contradicting total closes stale (3 or fewer SUPPORTED) NOT MET
