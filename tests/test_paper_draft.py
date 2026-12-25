@@ -14,7 +14,7 @@ def checks(name):
 
 
 def test_every_audited_number_is_reproduced_and_counted():
-    rows = [c for n in ("c9", "wide", "rest", "ig2", "hl", "wdp", "fp3", "ig3", "fl", "fp4", "fp5", "hw", "oc", "hr", "late", "sc") for c in checks(n)]
+    rows = [c for n in ("c9", "wide", "rest", "ig2", "hl", "wdp", "fp3", "ig3", "fl", "fp4", "fp5", "hw", "oc", "hr", "late", "sc", "hc", "round2", "hc3", "round3") for c in checks(n)]
     assert all(c["ok"] for c in rows)
     assert f"{len(rows)} stated counts were recomputed" in PAPER
 
@@ -38,7 +38,7 @@ def test_retention_correction_matches_paper():
     out = subprocess.run([sys.executable, str(ROOT / "research/2026-12-25-number-audit-001/retention_grant.py")],
                          capture_output=True, text=True, check=True).stdout
     assert "grant visible 28/30 SUPPORTED, grant hidden 0/47" in out
-    assert "28 of 30 stale records" in PAPER and "0 of 47" in PAPER
+    assert "in 28 of 30 verdicts" in PAPER and "0 of 47" in PAPER
 
 
 def test_inputs_match_their_cells():

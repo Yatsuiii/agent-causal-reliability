@@ -105,38 +105,6 @@
     336
    ],
    "ok": true
-  },
-  {
-   "name": "CC wrong shipments flagged, of, false alarms, of: Spark, Ember",
-   "stated": [
-    [
-     68,
-     97,
-     0,
-     283
-    ],
-    [
-     38,
-     57,
-     0,
-     328
-    ]
-   ],
-   "got": [
-    [
-     68,
-     97,
-     0,
-     283
-    ],
-    [
-     38,
-     57,
-     0,
-     328
-    ]
-   ],
-   "ok": true
   }
  ]
 }

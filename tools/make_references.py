@@ -20,6 +20,7 @@ OTHER = """Not on arXiv:
 - Penrose (2025). Can LLMs Do Accounting? (AccountingBench). Web page.
 - Razniewski, S. and Nutt, W. (2011). Completeness of Queries over Incomplete Databases. PVLDB. doi:10.14778/3402707.3402715.
 - Rivest, R. L. (1998). Can We Eliminate Certificate Revocation Lists? Financial Cryptography 1998.
+- Tamhane, A. C. and Mah, R. S. H. (1985). Data Reconciliation and Gross Error Detection in Chemical Process Networks. Technometrics 27(4), 409 to 422.
 - Zhou et al. (2026). Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety. EMNLP 2026. doi:10.18653/2026.emnlp-main.1005.
 """
 
