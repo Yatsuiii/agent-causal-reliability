@@ -1,0 +1,2 @@
+# Note before the run (2026-12-25, morning IST)
+The owner approved the run. PROTOCOL.md, items, runner and scorer are unchanged and the freeze checks out. Its disclosure is out of date: since it was frozen, HL (Qwen3.5-9B, Gemma 4 26B), HL2, HW, HG2 and HR were completed and read. Four open models never override a clear report of a restriction and act on a note claiming a signed raise in 24 of 24 scenarios. The predictions are not changed. No Meta model has seen any item.
