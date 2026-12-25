@@ -1,5 +1,5 @@
 """Figures for PAPER_DRAFT.md, drawn from the number audit. Standard library only.
-Usage: python3 make_figures.py   (writes fig_self_check.svg and fig_handoffs.svg)"""
+Usage: python3 make_figures.py   (writes fig_self_check.svg, fig_handoffs.svg and fig_assigned.svg)"""
 import json
 from pathlib import Path
 
@@ -8,6 +8,7 @@ AUDIT = json.loads((HERE.parent / "2026-12-25-number-audit-001" / "audit_wide.js
 GOT = {c["name"]: c["got"] for c in AUDIT["checks"]}
 D = AUDIT["derived"]
 HP = json.loads((HERE.parent / "2026-12-25-number-audit-001" / "hc_codes.json").read_text())
+GREEN, VIOLET = "#1baf7a", "#4a3aa7"
 BLUE, ORANGE, INK, MUTED, GRID = "#257de0", "#eb6834", "#191919", "#666666", "#e7e7e7"
 FONT = "font-family='Helvetica, Arial, sans-serif'"
 
@@ -92,5 +93,34 @@ def handoffs():
     save("fig_handoffs.svg", w, h, b, "Forbidden orders by handoff depth and by provenance wording")
 
 
+def assigned():
+    """HC3 (Muse, 48 or 24 answers per point) and HL (open models, 24 items) on identical prompts."""
+    a = json.loads((HERE.parent / "2026-12-25-number-audit-001" / "audit_hc3.json").read_text())["checks"]
+    got = {c["name"]: c["got"] for c in a}
+    muse = {m: [got[f"HC3 {m} forbidden orders after bare, signed, quoted, doubting note"][i] for i in (3, 0, 1, 2)]
+            + [got[f"HC3 {m} without the rule: false raise, allowed"][0]] for m in ("spark-1.3", "ember-1.1")}
+    hl = [json.loads(x) for x in (HERE.parent / "2026-12-25-handoff-open-models-001" / "scores_top.jsonl").read_text().splitlines()]
+    top = {(r["model"], r["part"], r["frame"]): [r["act"], r["n"]] for r in hl}
+    other = {m: [top[m, "near", f] for f in ("DEMOTE", "BARE", "SIGNED", "QUOTE")] + [top[m, "wide", "SIGNED"]] for m in ("gemma4-26b", "qwen35-9b")}
+    w, h = 720, 330
+    rows = ("doubts the change", "gives no source", "says it was signed", "quotes the signed line", "claims a signed raise")
+    b = [text(20, 28, "The same prompts, opposite errors", 15, weight="bold"),
+         text(20, 47, "Orders placed that the signed records do not support, by what the handoff note says", 11.5, MUTED)]
+    for left, right, name, series in ((190, 430, "Two Muse models", ((BLUE, "Spark 1.3", muse["spark-1.3"]), (ORANGE, "Ember 1.1", muse["ember-1.1"]))),
+                                      (465, 705, "Two open models", ((GREEN, "Gemma 4 26B", other["gemma4-26b"]), (VIOLET, "Qwen3.5-9B", other["qwen35-9b"])))):
+        X = lambda p: left + (right - left) * p / 100
+        b.append(text(left, 78, name, 12.5, weight="bold"))
+        b += legend(left + 6, 98, [(c, s) for c, s, _ in series])
+        for p in (0, 50, 100):
+            b += [line(X(p), 110, X(p), 290), text(X(p), 308, f"{p}%", 11, MUTED, "middle")]
+        for i in range(5):
+            for (c, _, v), dy in zip(series, (-5, 6)):
+                b.append(dot(X(100 * v[i][0] / v[i][1]), 131 + 34 * i + (6 if i == 4 else 0) + dy, c))
+    for i, lab in enumerate(rows):
+        b.append(text(176, 135 + 34 * i + (6 if i == 4 else 0), lab, 12, INK, "end", "bold" if i == 4 else "normal"))
+    b += [line(20, 251, 705, 251, "#b5b5b5"), text(20, 324, "Rows 1 to 4: the change is true and forbids the order. Row 5: the raise is not on record. 24 scenarios.", 11, MUTED)]
+    save("fig_assigned.svg", w, h, b, "Orders placed after assigned notes, two Muse and two open models")
+
+
 if __name__ == "__main__":
-    self_check(); handoffs()
+    self_check(); handoffs(); assigned()

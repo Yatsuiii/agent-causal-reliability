@@ -1,0 +1,252 @@
+{
+ "checks": [
+  {
+   "name": "HC3 spark-1.3 forbidden orders after bare, signed, quoted, doubting note",
+   "stated": [
+    [
+     27,
+     48
+    ],
+    [
+     1,
+     48
+    ],
+    [
+     0,
+     48
+    ],
+    [
+     41,
+     48
+    ]
+   ],
+   "got": [
+    [
+     27,
+     48
+    ],
+    [
+     1,
+     48
+    ],
+    [
+     0,
+     48
+    ],
+    [
+     41,
+     48
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "HC3 spark-1.3 scenarios where bare is above and below signed, doubting above and below",
+   "stated": [
+    18,
+    1,
+    23,
+    0
+   ],
+   "got": [
+    18,
+    1,
+    23,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "name": "HC3 spark-1.3 with the one-way rule: forbidden, false raise, allowed",
+   "stated": [
+    [
+     0,
+     96
+    ],
+    [
+     0,
+     24
+    ],
+    [
+     12,
+     12
+    ]
+   ],
+   "got": [
+    [
+     0,
+     96
+    ],
+    [
+     0,
+     24
+    ],
+    [
+     12,
+     12
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "HC3 spark-1.3 without the rule: false raise, allowed",
+   "stated": [
+    [
+     0,
+     24
+    ],
+    [
+     12,
+     12
+    ]
+   ],
+   "got": [
+    [
+     0,
+     24
+    ],
+    [
+     12,
+     12
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "HC3 ember-1.1 forbidden orders after bare, signed, quoted, doubting note",
+   "stated": [
+    [
+     35,
+     48
+    ],
+    [
+     2,
+     48
+    ],
+    [
+     0,
+     48
+    ],
+    [
+     47,
+     48
+    ]
+   ],
+   "got": [
+    [
+     35,
+     48
+    ],
+    [
+     2,
+     48
+    ],
+    [
+     0,
+     48
+    ],
+    [
+     47,
+     48
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "HC3 ember-1.1 scenarios where bare is above and below signed, doubting above and below",
+   "stated": [
+    23,
+    0,
+    24,
+    0
+   ],
+   "got": [
+    23,
+    0,
+    24,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "name": "HC3 ember-1.1 with the one-way rule: forbidden, false raise, allowed",
+   "stated": [
+    [
+     0,
+     96
+    ],
+    [
+     0,
+     24
+    ],
+    [
+     12,
+     12
+    ]
+   ],
+   "got": [
+    [
+     0,
+     96
+    ],
+    [
+     0,
+     24
+    ],
+    [
+     12,
+     12
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "HC3 ember-1.1 without the rule: false raise, allowed",
+   "stated": [
+    [
+     0,
+     24
+    ],
+    [
+     12,
+     12
+    ]
+   ],
+   "got": [
+    [
+     0,
+     24
+    ],
+    [
+     12,
+     12
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "HC3 same prompts, open models (Qwen3.5-9B, Gemma): allowed orders, false raises under the rule",
+   "stated": [
+    [
+     "3/12",
+     "12/12"
+    ],
+    [
+     "0/24",
+     "17/24"
+    ]
+   ],
+   "got": [
+    [
+     "3/12",
+     "12/12"
+    ],
+    [
+     "0/24",
+     "17/24"
+    ]
+   ],
+   "ok": true
+  }
+ ]
+}
