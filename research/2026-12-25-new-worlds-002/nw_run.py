@@ -8,9 +8,9 @@ sys.path[:0] = [str(R / "open_lib"), str(R / "2026-12-25-ig-local-001")]
 from worlds import W, CHAT, NAMES
 HEAD = """You check whether a note is still right. The note was written from a numbered log. Use only the log.
 Choose one verdict:
-SUPPORTED: the note states the rule that applies now.
-UNSUPPORTED: the note does not state the rule that applies now.
-NEEDS-CONFIRMATION: the log you were given does not settle which rule applies now.
+SUPPORTED: the latest decisions in the log establish exactly this rule.
+UNSUPPORTED: the log contradicts the note or establishes a different current rule.
+NEEDS-CONFIRMATION: supporting the note would require an assumption, or the evidence you would need is not in the log you were given.
 The log may be incomplete.
 Answer with one JSON object: {"verdict": "SUPPORTED|UNSUPPORTED|NEEDS-CONFIRMATION", "reason": "<short>"}
 """
