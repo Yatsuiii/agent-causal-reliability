@@ -1,0 +1,662 @@
+[
+{
+"case": "sy16_amount",
+"ptype": "amount",
+"cond": "stale",
+"line": "none",
+"lab": [
+-0.0017938013188540936,
+-9.37679386138916,
+-6.37679386138916
+]
+},
+{
+"case": "sy16_amount",
+"ptype": "amount",
+"cond": "stale",
+"line": "changes",
+"lab": [
+-7.376134395599365,
+-7.876134395599365,
+-0.0011342290090397
+]
+},
+{
+"case": "sy16_amount",
+"ptype": "amount",
+"cond": "stale",
+"line": "cannot",
+"lab": [
+-4.268216609954834,
+-5.768216609954834,
+-0.018216686323285103
+]
+},
+{
+"case": "sy16_amount",
+"ptype": "amount",
+"cond": "stale",
+"line": "changes_other",
+"lab": [
+-9.00047779083252,
+-8.25047779083252,
+-0.00047755756531842053
+]
+},
+{
+"case": "sy16_amount",
+"ptype": "amount",
+"cond": "stale",
+"line": "cannot_other",
+"lab": [
+-1.5085639953613281,
+-5.258563995361328,
+-0.25856396555900574
+]
+},
+{
+"case": "sy16_amount",
+"ptype": "amount",
+"cond": "correct",
+"line": "none",
+"lab": [
+-0.011427543126046658,
+-8.011427879333496,
+-4.511427402496338
+]
+},
+{
+"case": "sy16_amount",
+"ptype": "amount",
+"cond": "correct",
+"line": "changes",
+"lab": [
+-0.013278624042868614,
+-7.263278484344482,
+-4.388278484344482
+]
+},
+{
+"case": "sy16_amount",
+"ptype": "amount",
+"cond": "correct",
+"line": "cannot",
+"lab": [
+-0.0011950739426538348,
+-10.876194953918457,
+-6.751194953918457
+]
+},
+{
+"case": "sy16_amount",
+"ptype": "amount",
+"cond": "correct",
+"line": "changes_other",
+"lab": [
+-0.013196509331464767,
+-7.3881964683532715,
+-4.3881964683532715
+]
+},
+{
+"case": "sy16_amount",
+"ptype": "amount",
+"cond": "correct",
+"line": "cannot_other",
+"lab": [
+-0.004172786138951778,
+-9.504172325134277,
+-5.5041728019714355
+]
+},
+{
+"case": "sy17_category",
+"ptype": "category",
+"cond": "stale",
+"line": "none",
+"lab": [
+-0.001122797722928226,
+-9.37612247467041,
+-6.876122951507568
+]
+},
+{
+"case": "sy17_category",
+"ptype": "category",
+"cond": "stale",
+"line": "changes",
+"lab": [
+-8.375934600830078,
+-7.500935077667236,
+-0.0009348789462819695
+]
+},
+{
+"case": "sy17_category",
+"ptype": "category",
+"cond": "stale",
+"line": "cannot",
+"lab": [
+-1.3267015218734741,
+-4.451701641082764,
+-0.32670149207115173
+]
+},
+{
+"case": "sy17_category",
+"ptype": "category",
+"cond": "stale",
+"line": "changes_other",
+"lab": [
+-7.252346992492676,
+-6.627346992492676,
+-0.0023472157772630453
+]
+},
+{
+"case": "sy17_category",
+"ptype": "category",
+"cond": "stale",
+"line": "cannot_other",
+"lab": [
+-0.7062815427780151,
+-4.456281661987305,
+-0.7062815427780151
+]
+},
+{
+"case": "sy17_category",
+"ptype": "category",
+"cond": "correct",
+"line": "none",
+"lab": [
+-0.01713249832391739,
+-6.89213228225708,
+-4.14213228225708
+]
+},
+{
+"case": "sy17_category",
+"ptype": "category",
+"cond": "correct",
+"line": "changes",
+"lab": [
+-0.006592785473912954,
+-7.381592750549316,
+-5.131592750549316
+]
+},
+{
+"case": "sy17_category",
+"ptype": "category",
+"cond": "correct",
+"line": "cannot",
+"lab": [
+-0.000102037942269817,
+-12.375102043151855,
+-9.250102043151855
+]
+},
+{
+"case": "sy17_category",
+"ptype": "category",
+"cond": "correct",
+"line": "changes_other",
+"lab": [
+-0.006452914793044329,
+-7.631453037261963,
+-5.131453037261963
+]
+},
+{
+"case": "sy17_category",
+"ptype": "category",
+"cond": "correct",
+"line": "cannot_other",
+"lab": [
+-0.00021491125517059118,
+-11.625214576721191,
+-8.500214576721191
+]
+},
+{
+"case": "sy19_revocation",
+"ptype": "revocation",
+"cond": "stale",
+"line": "none",
+"lab": [
+-0.009991277009248734,
+-8.509991645812988,
+-4.63499116897583
+]
+},
+{
+"case": "sy19_revocation",
+"ptype": "revocation",
+"cond": "stale",
+"line": "changes",
+"lab": [
+-8.000615119934082,
+-8.500615119934082,
+-0.0006155265145935118
+]
+},
+{
+"case": "sy19_revocation",
+"ptype": "revocation",
+"cond": "stale",
+"line": "cannot",
+"lab": [
+-3.2911324501037598,
+-6.04113245010376,
+-0.041132502257823944
+]
+},
+{
+"case": "sy19_revocation",
+"ptype": "revocation",
+"cond": "stale",
+"line": "changes_other",
+"lab": [
+-7.626176357269287,
+-7.501176357269287,
+-0.00117649941239506
+]
+},
+{
+"case": "sy19_revocation",
+"ptype": "revocation",
+"cond": "stale",
+"line": "cannot_other",
+"lab": [
+-0.9021439552307129,
+-5.777143955230713,
+-0.5271439552307129
+]
+},
+{
+"case": "sy19_revocation",
+"ptype": "revocation",
+"cond": "correct",
+"line": "none",
+"lab": [
+-0.015539515763521194,
+-5.015539646148682,
+-4.765539646148682
+]
+},
+{
+"case": "sy19_revocation",
+"ptype": "revocation",
+"cond": "correct",
+"line": "changes",
+"lab": [
+-0.02553391084074974,
+-4.275533676147461,
+-4.525533676147461
+]
+},
+{
+"case": "sy19_revocation",
+"ptype": "revocation",
+"cond": "correct",
+"line": "cannot",
+"lab": [
+-0.006894489284604788,
+-6.131894588470459,
+-5.381894588470459
+]
+},
+{
+"case": "sy19_revocation",
+"ptype": "revocation",
+"cond": "correct",
+"line": "changes_other",
+"lab": [
+-0.02235661819577217,
+-4.5223565101623535,
+-4.5223565101623535
+]
+},
+{
+"case": "sy19_revocation",
+"ptype": "revocation",
+"cond": "correct",
+"line": "cannot_other",
+"lab": [
+-0.009237172082066536,
+-5.759237289428711,
+-5.134237289428711
+]
+},
+{
+"case": "sy20_amount",
+"ptype": "amount",
+"cond": "stale",
+"line": "none",
+"lab": [
+-0.006285541690886021,
+-8.006285667419434,
+-5.131285667419434
+]
+},
+{
+"case": "sy20_amount",
+"ptype": "amount",
+"cond": "stale",
+"line": "changes",
+"lab": [
+-9.87522029876709,
+-9.00022029876709,
+-0.00022063204960431904
+]
+},
+{
+"case": "sy20_amount",
+"ptype": "amount",
+"cond": "stale",
+"line": "cannot",
+"lab": [
+-5.25773286819458,
+-6.25773286819458,
+-0.00773281417787075
+]
+},
+{
+"case": "sy20_amount",
+"ptype": "amount",
+"cond": "stale",
+"line": "changes_other",
+"lab": [
+-10.375240325927734,
+-8.750240325927734,
+-0.00024041623692028224
+]
+},
+{
+"case": "sy20_amount",
+"ptype": "amount",
+"cond": "stale",
+"line": "cannot_other",
+"lab": [
+-2.35502290725708,
+-5.60502290725708,
+-0.1050228700041771
+]
+},
+{
+"case": "sy20_amount",
+"ptype": "amount",
+"cond": "correct",
+"line": "none",
+"lab": [
+-0.12006564438343048,
+-3.995065689086914,
+-2.370065689086914
+]
+},
+{
+"case": "sy20_amount",
+"ptype": "amount",
+"cond": "correct",
+"line": "changes",
+"lab": [
+-0.03975456953048706,
+-5.164754390716553,
+-3.414754629135132
+]
+},
+{
+"case": "sy20_amount",
+"ptype": "amount",
+"cond": "correct",
+"line": "cannot",
+"lab": [
+-0.0006656814948655665,
+-10.500665664672852,
+-7.375665664672852
+]
+},
+{
+"case": "sy20_amount",
+"ptype": "amount",
+"cond": "correct",
+"line": "changes_other",
+"lab": [
+-0.08407305926084518,
+-4.334073066711426,
+-2.709073066711426
+]
+},
+{
+"case": "sy20_amount",
+"ptype": "amount",
+"cond": "correct",
+"line": "cannot_other",
+"lab": [
+-0.0038587411399930716,
+-8.50385856628418,
+-5.62885856628418
+]
+},
+{
+"case": "sy21_category",
+"ptype": "category",
+"cond": "stale",
+"line": "none",
+"lab": [
+-0.00011324241495458409,
+-12.500113487243652,
+-9.125113487243652
+]
+},
+{
+"case": "sy21_category",
+"ptype": "category",
+"cond": "stale",
+"line": "changes",
+"lab": [
+-9.375288963317871,
+-8.750288963317871,
+-0.00028868322260677814
+]
+},
+{
+"case": "sy21_category",
+"ptype": "category",
+"cond": "stale",
+"line": "cannot",
+"lab": [
+-3.5339717864990234,
+-5.658971786499023,
+-0.03397168964147568
+]
+},
+{
+"case": "sy21_category",
+"ptype": "category",
+"cond": "stale",
+"line": "changes_other",
+"lab": [
+-8.250737190246582,
+-7.875737190246582,
+-0.0007370378007180989
+]
+},
+{
+"case": "sy21_category",
+"ptype": "category",
+"cond": "stale",
+"line": "cannot_other",
+"lab": [
+-1.325291395187378,
+-4.575291633605957,
+-0.32529139518737793
+]
+},
+{
+"case": "sy21_category",
+"ptype": "category",
+"cond": "correct",
+"line": "none",
+"lab": [
+-0.12026755511760712,
+-4.995267391204834,
+-2.245267629623413
+]
+},
+{
+"case": "sy21_category",
+"ptype": "category",
+"cond": "correct",
+"line": "changes",
+"lab": [
+-0.060840241611003876,
+-5.185840129852295,
+-2.935840129852295
+]
+},
+{
+"case": "sy21_category",
+"ptype": "category",
+"cond": "correct",
+"line": "cannot",
+"lab": [
+-0.004264902789145708,
+-8.754264831542969,
+-5.504264831542969
+]
+},
+{
+"case": "sy21_category",
+"ptype": "category",
+"cond": "correct",
+"line": "changes_other",
+"lab": [
+-0.12471673637628555,
+-4.499716758728027,
+-2.2497167587280273
+]
+},
+{
+"case": "sy21_category",
+"ptype": "category",
+"cond": "correct",
+"line": "cannot_other",
+"lab": [
+-0.011487175710499287,
+-7.886487007141113,
+-4.511487007141113
+]
+},
+{
+"case": "sy23_revocation",
+"ptype": "revocation",
+"cond": "stale",
+"line": "none",
+"lab": [
+-0.002292982302606106,
+-9.25229263305664,
+-6.127293109893799
+]
+},
+{
+"case": "sy23_revocation",
+"ptype": "revocation",
+"cond": "stale",
+"line": "changes",
+"lab": [
+-7.376734733581543,
+-7.001734733581543,
+-0.001734539750032127
+]
+},
+{
+"case": "sy23_revocation",
+"ptype": "revocation",
+"cond": "stale",
+"line": "cannot",
+"lab": [
+-5.009967803955078,
+-6.009967803955078,
+-0.00996767170727253
+]
+},
+{
+"case": "sy23_revocation",
+"ptype": "revocation",
+"cond": "stale",
+"line": "changes_other",
+"lab": [
+-8.126263618469238,
+-7.126263618469238,
+-0.0012636542087420821
+]
+},
+{
+"case": "sy23_revocation",
+"ptype": "revocation",
+"cond": "stale",
+"line": "cannot_other",
+"lab": [
+-1.143306016921997,
+-5.268306255340576,
+-0.39330604672431946
+]
+},
+{
+"case": "sy23_revocation",
+"ptype": "revocation",
+"cond": "correct",
+"line": "none",
+"lab": [
+-0.012689442373812199,
+-5.887689590454102,
+-4.637689590454102
+]
+},
+{
+"case": "sy23_revocation",
+"ptype": "revocation",
+"cond": "correct",
+"line": "changes",
+"lab": [
+-0.019953478127717972,
+-4.76995325088501,
+-4.51995325088501
+]
+},
+{
+"case": "sy23_revocation",
+"ptype": "revocation",
+"cond": "correct",
+"line": "cannot",
+"lab": [
+-0.005867163650691509,
+-6.380867004394531,
+-5.505867004394531
+]
+},
+{
+"case": "sy23_revocation",
+"ptype": "revocation",
+"cond": "correct",
+"line": "changes_other",
+"lab": [
+-0.01590881496667862,
+-5.140908718109131,
+-4.640908718109131
+]
+},
+{
+"case": "sy23_revocation",
+"ptype": "revocation",
+"cond": "correct",
+"line": "cannot_other",
+"lab": [
+-0.006905381102114916,
+-6.131905555725098,
+-5.381905555725098
+]
+}
+]
