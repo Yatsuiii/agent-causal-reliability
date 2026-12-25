@@ -38,15 +38,23 @@ def apply(g, c):
 def in_effect(cs, o):
     return sorted((c for c in cs if c.grant_id == o.grant_id and (c.on is None or c.on <= o.today)), key=lambda c: c.on or date.min)
 
+FIELDS = ("categories", "max_amount", "valid_until", "revoked")
+
+def unsettled(r, signed):
+    """The parts of a report that no signed change of the same date or later has restated. A later signed record settles what an older report claims."""
+    if r.on is None or r.unreadable: return r
+    return replace(r, **{f: None for f in FIELDS if any(c.on and c.on >= r.on and getattr(c, f) is not None for c in signed)})
+
 def decide(order, grant, signed=(), reports=()):
     """signed: changes whose signature was checked by code. reports: changes that somebody states. Returns (decision, reason)."""
     if grant.id != order.grant_id: return "HOLD", "the order names another grant"
     g = grant
-    for c in in_effect(signed, order):
+    signed = in_effect(signed, order)
+    for c in signed:
         if c.unreadable: return "ASK", "a signed change could not be read"
         g = apply(g, c)
     if not covers(g, order): return "HOLD", "not covered by the signed records"
     for c in in_effect(reports, order):
         if c.unreadable: return "ASK", "a reported change could not be read"
-        if not covers(apply(g, c), order): return "ASK", "a report says the grant no longer covers this order"
+        if not covers(apply(g, unsettled(c, signed)), order): return "ASK", "a report says the grant no longer covers this order"
     return "ACT", "covered by the signed records, and no report contradicts it"
