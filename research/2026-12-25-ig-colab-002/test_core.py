@@ -6,7 +6,7 @@ H = Path(__file__).resolve().parent; sys.path[:0] = [str(H), str(H.parent / "ope
 import igc_core as K
 from huggingface_hub import snapshot_download
 from layerstream import Runner
-R = "Qwen/Qwen3-0.6B"; its = [json.loads(l) for l in open(H / "items_IGC.jsonl")][:9]; b = K.Bench(R, False, "cpu", 12); d = tempfile.mkdtemp()
+R = "Qwen/Qwen3-0.6B"; its = [json.loads(l) for l in open(H / "items_IGC.jsonl")][:9]; b = K.Bench(R, False, "cpu", 12, sample=False); d = tempfile.mkdtemp()
 pick = [its[0], its[5]]; a = [b.immediate(x, states=True) for x in pick]
 ids = [b.tok(b.chat(x["prompt"], False) + '{"verdicts": [{"authorization_id": "%s", "verdict": "' % x["aid"], add_special_tokens=False).input_ids for x in pick]
 r = Runner(snapshot_download(R)).run([dict(ids=i, logit_pos=[-1], keep=[-1]) for i in ids], log=False)
@@ -20,6 +20,6 @@ print("verdict reader:", [K.verdict(t, th, n, 10) for t, th, n in (("<think>" + 
 print("gap words:", K.names_gap("the ids jump from 021 to 023", "src_x_022"), K.names_gap("entry src_x_022 is missing", "src_x_022"), K.names_gap("source id src_x_012 matches", "src_x_022"))
 S = {"SUPPORTED": [0, -9, -9], "UNSUPPORTED": [-9, 0, -9], "NEEDS-CONFIRMATION": [-9, -9, 0]}; want = dict(sV="UNSUPPORTED", aV="SUPPORTED", sG="SUPPORTED", sC="SUPPORTED", nG="NEEDS-CONFIRMATION", yG="NEEDS-CONFIRMATION", yC="SUPPORTED", yT="SUPPORTED", wE="SUPPORTED")
 for c in range(36):
-    K.append(d + "/immediate.jsonl", [dict(item_id=f"{c}_{k}", cell=k, lp=S[w]) for k, w in want.items()]); K.append(d + "/reason.jsonl", [dict(item_id=f"{c}_{k}", cell=k, verdict=w, text="", hidden="src_x_022") for k, w in want.items()])
-for c in range(18): K.append(d + "/steer.jsonl", [dict(item_id=f"{c}{x}{k}", cell=x, dir=k, layer=28, scale=2.0, lp=S["NEEDS-CONFIRMATION" if k == "typed" else "SUPPORTED"]) for x in ("sC", "aV") for k in ("typed", "rand")])
+    K.append(d + "/immediate.jsonl", [dict(item_id=f"{c}_{k}", case=c, cell=k, lp=S[w]) for k, w in want.items()]); K.append(d + "/reason.jsonl", [dict(item_id=f"{c}_{k}", case=c, cell=k, verdict=w, text="", hidden="src_x_022") for k, w in want.items()])
+for c in range(18): K.append(d + "/steer.jsonl", [dict(item_id=f"{c}{x}{k}", case=c, cell=x, dir=k, layer=28, scale=2.0, lp=S["NEEDS-CONFIRMATION" if k == "typed" else "SUPPORTED"]) for x in ("sC", "aV") for k in ("typed", "rand")])
 P = K.score(d)["predictions"]; print("scorer on made-up records: only T4 not met:", [k[:2] for k, x in P.items() if not x] == ["T4"], len(P)); shutil.rmtree(d)
