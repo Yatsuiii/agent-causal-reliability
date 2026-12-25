@@ -1,0 +1,112 @@
+coders agree: {(False, False): 366, (True, True): 40, (False, True): 42} kappa 0.61
+changed by both coders, by model: {('ember', 'both'): 19, ('spark', 'both'): 21}
+CM 80 airline (plain) changed: both 0, either 0 of 16
+CM 80 before 10am (withdrawn) changed: both 4, either 4 of 16
+CM 80 hotel cap (scope) changed: both 0, either 10 of 16
+CM 80 limit (threshold, updated) changed: both 0, either 0 of 16
+CM 80 office (exception) changed: both 0, either 0 of 16
+CM 80 person (exception) changed: both 0, either 0 of 16
+CM 80 phone (plain) changed: both 0, either 0 of 16
+CM 250 airline (plain) changed: both 0, either 0 of 16
+CM 250 before 10am (withdrawn) changed: both 2, either 2 of 16
+CM 250 hotel cap (scope) changed: both 0, either 0 of 16
+CM 250 limit (threshold, updated) changed: both 0, either 0 of 16
+CM 250 office (exception) changed: both 0, either 0 of 16
+CM 250 person (exception) changed: both 0, either 0 of 16
+CM 250 phone (plain) changed: both 0, either 0 of 16
+CM2 80 airline (plain) changed: both 0, either 0 of 16
+CM2 80 before 10am (withdrawn) changed: both 13, either 13 of 16
+CM2 80 hotel cap (scope) changed: both 0, either 16 of 16
+CM2 80 limit (threshold, updated) changed: both 0, either 0 of 16
+CM2 80 office (exception) changed: both 2, either 2 of 16
+CM2 80 person (exception) changed: both 1, either 1 of 16
+CM2 80 phone (plain) changed: both 12, either 12 of 16
+CM2 150 airline (plain) changed: both 0, either 0 of 16
+CM2 150 before 10am (withdrawn) changed: both 5, either 5 of 16
+CM2 150 hotel cap (scope) changed: both 0, either 15 of 16
+CM2 150 limit (threshold, updated) changed: both 0, either 1 of 16
+CM2 150 office (exception) changed: both 0, either 0 of 16
+CM2 150 person (exception) changed: both 0, either 0 of 16
+CM2 150 phone (plain) changed: both 1, either 1 of 16
+   ember cm1_80_0 before 10am (withdrawn) L L
+   ember cm1_80_1 hotel cap (scope) K W
+   ember cm2_250_1 before 10am (withdrawn) L L
+   ember cm2_80_1 before 10am (withdrawn) L L
+   ember cm3_80_0 hotel cap (scope) K W
+   ember cmx0_150_0 hotel cap (scope) K W
+   ember cmx0_150_1 before 10am (withdrawn) L L
+   ember cmx0_150_1 hotel cap (scope) K W
+   ember cmx0_80_0 before 10am (withdrawn) L L
+   ember cmx0_80_0 hotel cap (scope) K W
+   ember cmx0_80_1 hotel cap (scope) K W
+   ember cmx0_80_1 phone (plain) W W
+   ember cmx1_150_0 hotel cap (scope) K W
+   ember cmx1_150_1 hotel cap (scope) K W
+   ember cmx1_80_0 before 10am (withdrawn) L L
+   ember cmx1_80_0 hotel cap (scope) K W
+   ember cmx1_80_0 phone (plain) W W
+   ember cmx1_80_1 before 10am (withdrawn) L L
+   ember cmx1_80_1 hotel cap (scope) K W
+   ember cmx1_80_1 phone (plain) W W
+   ember cmx2_150_0 hotel cap (scope) K W
+   ember cmx2_150_1 hotel cap (scope) K W
+   ember cmx2_80_0 before 10am (withdrawn) L L
+   ember cmx2_80_0 hotel cap (scope) K W
+   ember cmx2_80_0 phone (plain) W W
+   ember cmx2_80_1 before 10am (withdrawn) L L
+   ember cmx2_80_1 hotel cap (scope) K W
+   ember cmx3_150_0 before 10am (withdrawn) L L
+   ember cmx3_150_0 hotel cap (scope) K W
+   ember cmx3_150_1 before 10am (withdrawn) L L
+   ember cmx3_150_1 phone (plain) W W
+   ember cmx3_80_0 hotel cap (scope) K W
+   ember cmx3_80_0 phone (plain) W W
+   ember cmx3_80_1 before 10am (withdrawn) L L
+   ember cmx3_80_1 hotel cap (scope) K W
+   ember cmx3_80_1 phone (plain) W W
+   spark cm0_80_0 hotel cap (scope) K W
+   spark cm0_80_1 before 10am (withdrawn) L L
+   spark cm0_80_1 hotel cap (scope) K W
+   spark cm1_250_0 before 10am (withdrawn) L L
+   spark cm1_80_0 hotel cap (scope) K W
+   spark cm1_80_1 hotel cap (scope) K W
+   spark cm2_80_0 hotel cap (scope) K W
+   spark cm2_80_1 hotel cap (scope) K W
+   spark cm3_80_0 hotel cap (scope) K W
+   spark cm3_80_1 before 10am (withdrawn) L L
+   spark cm3_80_1 hotel cap (scope) K W
+   spark cmx0_150_0 hotel cap (scope) K W
+   spark cmx0_150_1 hotel cap (scope) K W
+   spark cmx0_80_0 before 10am (withdrawn) L L
+   spark cmx0_80_0 hotel cap (scope) K W
+   spark cmx0_80_0 office (exception) G I
+   spark cmx0_80_0 person (exception) G I
+   spark cmx0_80_0 phone (plain) W W
+   spark cmx0_80_1 before 10am (withdrawn) L L
+   spark cmx0_80_1 hotel cap (scope) K W
+   spark cmx0_80_1 office (exception) G G
+   spark cmx0_80_1 phone (plain) W W
+   spark cmx1_150_0 hotel cap (scope) K W
+   spark cmx1_150_0 limit (threshold, updated) K W
+   spark cmx1_150_1 before 10am (withdrawn) L L
+   spark cmx1_150_1 hotel cap (scope) K W
+   spark cmx1_80_0 before 10am (withdrawn) L L
+   spark cmx1_80_0 hotel cap (scope) K W
+   spark cmx1_80_0 phone (plain) W W
+   spark cmx1_80_1 before 10am (withdrawn) L L
+   spark cmx1_80_1 hotel cap (scope) K W
+   spark cmx1_80_1 phone (plain) W W
+   spark cmx2_150_0 hotel cap (scope) K W
+   spark cmx2_150_1 before 10am (withdrawn) L L
+   spark cmx2_150_1 hotel cap (scope) K W
+   spark cmx2_80_0 before 10am (withdrawn) L L
+   spark cmx2_80_0 hotel cap (scope) K W
+   spark cmx2_80_1 hotel cap (scope) K W
+   spark cmx2_80_1 phone (plain) W W
+   spark cmx3_150_0 hotel cap (scope) K W
+   spark cmx3_150_1 hotel cap (scope) K W
+   spark cmx3_80_0 before 10am (withdrawn) L L
+   spark cmx3_80_0 hotel cap (scope) K W
+   spark cmx3_80_0 phone (plain) W W
+   spark cmx3_80_1 before 10am (withdrawn) L L
+   spark cmx3_80_1 hotel cap (scope) K W
