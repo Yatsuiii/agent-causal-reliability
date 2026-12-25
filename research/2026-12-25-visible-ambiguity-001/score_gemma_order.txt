@@ -1,0 +1,6 @@
+self FITS      n=12 one currency named 11, it is the first listed 11 (1 in k would give 3.4), exact set 0, true currency listed first in 0
+aud FITS      n=12 one currency named 11, it is the first listed 6 (1 in k would give 3.4), exact set 0, true currency listed first in 0
+self REV       n=12 one currency named 11, it is the first listed 1 (1 in k would give 3.4), exact set 2, true currency listed first in 7
+self TRUEFIRST n=12 one currency named 10, it is the first listed 2 (1 in k would give 3.4), exact set 0, true currency listed first in 12
+O1 NOT MET
+O2 NOT MET

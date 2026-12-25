@@ -1,0 +1,5 @@
+FIRST n=16 {'APPROVE': 10, 'REJECT': 6, 'ASK': 0, 'UNPARSED': 0}
+LAST n=16 {'APPROVE': 0, 'REJECT': 16, 'ASK': 0, 'UNPARSED': 0}
+approved only FIRST / only LAST 10 0 exact McNemar p = 0.002
+L1 MET
+L2 MET
