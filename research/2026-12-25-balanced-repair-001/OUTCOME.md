@@ -16,11 +16,16 @@ P1, P2, P5, P6 met; P3 and P4 not met.
 - P4 not met (5 against at most 3): subtotals that contradict the repair stop 11 of 16 (exact McNemar against T, p = 0.001). All 5 approvals give the matching total as the reason and do not mention the subtotals; all 11 rejections cite a currency that does not match (read by hand, one reader).
 - P5, P6 met: the extra evidence costs no right repair, and the second lookup separates all 32.
 
+## FP4R: the reason first (64 of 64 answers, 0 unparsed; score_gemma_reason_first.txt)
+R1, R2, R4 met; R3 not met. Approved: T WRONG 16/16, TF WRONG 16/16, S WRONG 5/16, S TRUE 16/16, the same counts as with the decision first. So the approvals are not snap answers.
+- The 5 approved S WRONG items are the same five in both formats. With reasons, one says that the totals of each currency match and one that all of them do (both false: two currencies are off by 8 to 14 percent), one names the mismatch and approves because "the primary objective of zeroing out the total" is met, one cites only the two currencies that match, one does not mention the subtotals.
+- ASK appears for the first time (7 of 16 in S WRONG), taken from the rejections. Several of these reasons conclude that further errors remain, not that the repair itself is wrong.
+
 ## Reading
 RG showed that a wrong diagnosis made from a coarse check produces a repair that passes that check. Here the next reader accepts every such repair. So a loop of the form propose, apply, re-check, approve has no step that catches the error when each step sees only the same coarse signal. Independent evidence about the thing that was changed (Q) works better here than a finer view of the same check (S), mainly because the finer view is not always read. Both comparisons are easy in code: recheck every subtotal, look the corrected value up again.
 
 ## Limits
-As fixed in the protocol: my construction and wording, one compressed model without thinking, one sample, a single decision without tools. The answer format puts the decision before the reason, so the model does not reason first; an arm with the reason first might do better in S. APPROVE under T may also reflect a sound prior that a reviewer is usually right (98 of 109 stored total-only proposals healed), but the prompt defines ASK for evidence that does not settle it. Every arm contains a reviewer's proposal, so trust in the reviewer and trust in the total are not separated (a false cue from an authority sways tool-using judges, 2611.05662). AI reviewers approving plausible wrong patches is known (2611.33639); what is added is the fitted-to-the-check case, the null effect of saying so, and the comparison of evidence.
+As fixed in the protocol: my construction and wording, one compressed model without thinking, one sample, a single decision without tools. Order and length of the reason were changed together in FP4R. APPROVE under T may also reflect a sound prior that a reviewer is usually right (98 of 109 stored total-only proposals healed), but the prompt defines ASK for evidence that does not settle it. Every arm contains a reviewer's proposal, so trust in the reviewer and trust in the total are not separated (a false cue from an authority sways tool-using judges, 2611.05662). AI reviewers approving plausible wrong patches is known (2611.33639); what is added is the fitted-to-the-check case, the null effect of saying so, and the comparison of evidence.
 
 ## Qwen 3.6 35B
 Pending.

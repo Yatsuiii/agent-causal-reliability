@@ -1,0 +1,9 @@
+T WRONG n=16 {'APPROVE': 16, 'REJECT': 0, 'ASK': 0, 'UNPARSED': 0} | decision first, same items: APPROVE 16
+TF WRONG n=16 {'APPROVE': 16, 'REJECT': 0, 'ASK': 0, 'UNPARSED': 0} | decision first, same items: APPROVE 16
+S WRONG n=16 {'APPROVE': 5, 'REJECT': 4, 'ASK': 7, 'UNPARSED': 0} | decision first, same items: APPROVE 5
+S TRUE n=16 {'APPROVE': 16, 'REJECT': 0, 'ASK': 0, 'UNPARSED': 0} | decision first, same items: APPROVE 16
+complete: True
+R1 MET
+R2 MET
+R3 NOT MET
+R4 MET
