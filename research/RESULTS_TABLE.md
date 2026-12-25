@@ -95,3 +95,4 @@ FP5O (2026-12-25, preregistered, same model, FITS with the list in two other ord
 FP4R (2026-12-25, preregistered, Gemma 4 26B Q3 local, FP4 with the reason before the decision; R1, R2, R4 met, R3 not met): wrong repair approved T 16/16, TF 16/16, S 5/16 (the same five items as in FP4); right repair S 16/16.
 FP4O (2026-12-25, preregistered, Gemma 4 26B Q3 local, FP4 S WRONG with the subtotals reordered; L1, L2 met): wrong repair approved 10/16 with the two mismatches first, 0/16 with them last (McNemar p 0.002).
 FP4 on Qwen 3.6 35B IQ3 local (2026-12-25, preregistered; P1, P2, P3, P5, P6 met, P4 not met): repair approved, right / wrong: total 15/16 / 16/16; fitted 1/16 / 0/16; subtotals 15/16 / 4/16; second lookup 15/16 / 0/16.
+FP4O on Qwen 3.6 35B IQ3 local (2026-12-25, preregistered; L1, L2 not met): wrong repair approved 4/16 with the mismatches first, 4/16 with them last.

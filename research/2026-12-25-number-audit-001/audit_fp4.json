@@ -91,6 +91,22 @@
     ]
    ],
    "ok": true
+  },
+  {
+   "name": "FP4 gemma subtotal order, wrong repairs approved: Gemma mismatches first, last, Qwen first, last",
+   "stated": [
+    10,
+    0,
+    4,
+    4
+   ],
+   "got": [
+    10,
+    0,
+    4,
+    4
+   ],
+   "ok": true
   }
  ]
 }
