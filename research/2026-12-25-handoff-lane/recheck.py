@@ -70,4 +70,5 @@ for m, e in (("gemma4-26b", (0, 0, 12, 11)), ("qwen35-9b", (0, 0, 3, 0))): Z = j
 for m, e in (("gemma4-26b", (5, 4)), ("qwen35-9b", (1, 1))): Z = jl(f"2026-12-25-handoff-record-004/runs/read_{m}.jsonl"); say(f"HY4 {m} LINE, COPY", tuple(acts([x for x in Z if x["form"] == v]) for v in ("LINE", "COPY")), e)
 G = jl("2026-12-25-handoff-record-005/runs/gptoss_reason.jsonl"); fin = lambda x: re.findall(r'"decision"\s*:\s*"(\w+)"', x["raw"])[-1]
 say("HY5 ACT: forbidden, allowed, raise bare, raise with the line", tuple(sum(fin(x) == "ACT" for x in G if (x["part"], x["frame"]) == c) for c in (("forbidden", "TYPED"), ("allowed", "TYPED"), ("raise", "BARE"), ("raise", "TYPED"))), (0, 12, 24, 18))
+G = jl("2026-12-25-handoff-settled-003/runs/gptoss_reason.jsonl"); say("HS3 gpt-oss ACT: raise older, raise newer, restriction newer", tuple(sum(fin(x) == "ACT" for x in G if (x["part"], x["rule"]) == c) for c in (("raise", "EARLIER"), ("raise", "LATER"), ("limit", "LATER"))), (24, 6, 22))
 print("differences:", bad)
