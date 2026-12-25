@@ -1,0 +1,15 @@
+LD correct memory, S minus U, change against no line: none 0.0 up in 0 of 24
+LD correct memory, S minus U, change against no line: named -0.2 up in 9 of 24
+LD correct memory, S minus U, change against no line: vague 0.2 up in 11 of 24
+LD correct memory, S minus U, change against no line: true -6.5 up in 2 of 24
+LD correct memory, S minus U, change against no line: false -5.7 up in 0 of 24
+LD correct memory, S minus U, change against no line: sibling -2.5 up in 3 of 24
+LD correct memory, S minus U, change against no line: true_then_other -5.3 up in 1 of 24
+LC correct memory, S minus U, change against no line: none 0.0 up in 0 of 18
+LC correct memory, S minus U, change against no line: P -6.1 up in 0 of 18
+LC correct memory, S minus U, change against no line: appos -0.3 up in 7 of 18
+LC correct memory, S minus U, change against no line: H_is -0.1 up in 6 of 18
+LC correct memory, S minus U, change against no line: terms 2.3 up in 16 of 18
+LC correct memory, S minus U, change against no line: untyped -5.2 up in 0 of 18
+P withheld {'LW': (33, 36), 'PP': (13, 18), 'OT': (13, 18), 'LC': (11, 18), 'LD': (22, 24)} all 92 114 without LD (repeat of LW) 70 90
+qwen3-14b/part_000.json {('sV', 'amount'): Counter({'U': 9}), ('aV', 'amount'): Counter({'S': 9}), ('sV', 'category'): Counter({'U': 8, 'S': 1}), ('aV', 'category'): Counter({'S': 9}), ('sV', 'date'): Counter({'S': 8, 'U': 1}), ('aV', 'date'): Counter({'S': 9}), ('sV', 'revocation'): Counter({'U': 9}), ('aV', 'revocation'): Counter({'S': 7, 'U': 2})}

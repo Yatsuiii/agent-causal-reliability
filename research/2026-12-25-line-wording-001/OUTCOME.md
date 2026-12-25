@@ -27,3 +27,8 @@ W0, W1, W2, W4, W7 met. W3, W5, W6, W8 not met. My main suspect, the closing den
 
 ## Limits
 One model, one-token immediate answers, my construction, stale memories only (withholding is always right here). LD measures the cost on correct memories, PP tests more rewordings. Nothing here covers answers with reasoning (IG_colab.ipynb does).
+
+## Corrections after an independent review (2026-12-25, 2026-12-25-open-lane-review-001/lines/REVIEW.md)
+- Reading 2 is too strong: four of the six failing lines raise the score more than a line about another authorization does (-11.5); W_deny (-12.1) and deny_W (-12.9) do not.
+- Reading 3: neither P_first nor P_second protects. P_second is a rewrite of the second sentence, not that sentence.
+- PP, OT and LC use the same 18 case outlines (change type, pack, vendor, issuer, id), all of which are also in LW and LD; only amounts, order and filler text are new, from 6 packs and one template. The counts are not 18 independent draws per run.

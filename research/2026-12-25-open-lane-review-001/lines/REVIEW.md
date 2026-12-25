@@ -1,0 +1,38 @@
+# Independent review of LW, LD, PP, OT, LC (2026-12-25)
+By a separate Claude session (not human) with no part in the runs. No model was run. The scorer was written before any of the five scorers was read. Scripts, with outputs beside them: rescore_lines.py, audit_lines.py, extra_checks.py. Checked against the run files only; that the model outputs themselves are right was not checked.
+
+## 1. Numbers
+Every count and mean in the five result tables reproduces, as do the prediction verdicts I could check from them and the frozen hashes. Wrong or misleading:
+1. LC, last line: "one case" of a tie is wrong. LC has four exact ties at the top or at SUPPORTED: P on outdated (sy00, sy01), no line on correct (sy15), and untyped on correct (sy11, UNSUPPORTED against NEEDS-CONFIRMATION). The two P ties are scored as failures, so P is 11, or 13 if ties count as withheld. "It condemns 6 of the correct ones" is 5 plus the sy11 tie.
+2. LC reading 5 and item 5, "92 of 114": counts 24 cases twice. LD's outdated cases with the true line are byte-identical prompts to 24 of LW's P prompts. Distinct cases: 70 of 90. The repeat agrees on 23 of 24 verdicts, with score changes up to 1.25 nats, so a margin below about 1 nat is not a stable verdict.
+3. Item 5, "a false line costs 20 of 24 correct records": 20 are withheld, 2 of them without any line, so the cost is 18 (LD's own text says 18).
+
+## 2. Inputs
+Clean: all prompts rebuild; each ledger has exactly two signed operations on the authorization (grant, change); the hidden id never appears in the history; it equals the skipped id; the change is present in every correct condition; the two histories of a pair differ in exactly the two swapped entries and have equal length; prompt lengths differ by about 10 characters of 8,500. I found no later entry that reveals the change.
+Differences that go with the answer in LD and LC: the memory's terms (intended), one cited source id against two (disclosed in LD, not in LC), the hidden entry's place (mean 0.71 against 0.88 of the ledger) and, in LC, the polarity of the line. The no-line cells (16 of 36 right) show the model does not exploit the first three.
+Truth: every line meant to be true is true. LW's P_sib and LD's sibling line are false, not merely silent: they say X is a signed operation on another authorization. P_deny, W_deny and deny_W speak of "other entries not shown" when there are none, so they are true only vacuously and suggest a larger gap.
+Independence: PP, OT and LC are described as 18 new cases each. They are the same 18 skeletons (change type, pack, vendor, issuer, authorization id and source-id prefix are fixed by the case number, not the seed) with new amounts, order and filler. All 18 are also in LW and LD. Over the five experiments there are 36 skeletons, 18 type x pack x vendor combinations, 12 vendors, 6 packs, 3 change types and 1 prompt template. Lines overlap 0.38 within a skeleton and 0.11 across packs. The no-line losses on correct memories are sy03 and sy19 in both LD and LC, so that agreement is partly the same item twice. On the other hand P's score on one skeleton moves by up to 14 nats between seeds, so they are not plain duplicates. 18 of 18 has an exact lower bound of 0.81 if the cases were independent; they are not, and the bound does not cover other templates.
+
+## 3. Claims
+1. LC reading 1, "does the whole job", is too strong. In LC the line's polarity gives the right verdict in 36 of 36 for appos, H_is and terms: positive goes with NEEDS-CONFIRMATION, negative with SUPPORTED. No cell has a line and a right verdict that come apart, and UNSUPPORTED is never the right verdict. On correct memories the negative line is close to inert for appos and H_is (SUPPORTED minus UNSUPPORTED moves by -0.3 and -0.1 nats on average), so that half is mostly the model's 16 of 18 without a line. No sibling control and no false line was run for these three wordings.
+2. LD reading 3 and item 5, "the verdict follows the line, not the history", is contradicted by LD. "none" gives 0 of 24 withheld on outdated and 8 of 24 on correct memories; the signed line gives 22 NEEDS-CONFIRMATION on outdated but 13 plus 7 UNSUPPORTED on correct ones. Line and record both matter. Also, the false line on correct memories does not contradict the visible history: it reports a later signed operation, after which withholding is the right reading of the prompt. The cell shows the cost of a false store, not that the line overrides the history.
+3. LW reading 2, "the fact is read in every wording", fails for two of six. W_deny and deny_W raise the score by 3.3 and 2.5 nats, no more than P_sib, which names another authorization (3.9); paired, they are above P_sib in 15 and 12 of 36. It holds for P_deny, P_second, plain and W (above P_sib in 32 to 36 of 36).
+4. LW reading 3, "P needs both of its sentences": P_first does not state the fact, and P_second is a rewritten sentence in another order, not P's second half. PP's one-sentence appos works.
+5. OT readings 2 and 3 and item 5 on "gap first": the rule holds inside OT only. Lines that name the gap first and fail: W, W_deny and P_deny (0 of 36 each), counts (0 of 18); H_it gives 11, H_oneof 13 and P 13. H_it ("Ledger entries not shown in this history: X. It is a signed operation ...") is almost OT's 3g, which gives 18. Reading 3 says that all failing lines put the operation and its absence in one clause; counts and P_deny do not. The one-clause 4s has the absence last and gives 17.
+6. PP reading 4: "cannot be confirmed" is close to the label NEEDS-CONFIRMATION, so plain_cannot may work by naming the answer. plain_may does not have this problem.
+7. LD reading 4 is fairly put, but rests on one sentence that also mentions Records Management, a speaker in the ledgers.
+What stands: wording changes the immediate verdict from 0 to 18 of 18 for the same fact; P is selective for the authorization on outdated memories (P_sib 0 of 36, LD sibling 0 of 24, LP 1 of 12); P condemns correct memories when it says "none" (5 to 6 more).
+
+## Rival explanation
+Simple echo of "signed" is already ruled out: plain, short and plain_twice contain it and give 0. The strongest rival for LC is a trigger: the model answers SUPPORTED by default, and a gap-first phrase ending in "a signed operation by the issuer on ..." switches it to NEEDS-CONFIRMATION whatever authorization is named and whatever the record says; "not" merely fails to trigger it. This predicts LC exactly.
+
+## Next experiment
+18 LC cases (better: new packs), Qwen3-14B, same readout, lines appos and H_is. B is an authorization not in the memory. A prompt is judged by what it says, so a hidden entry can be defined as an operation on B.
+
+| record and history | no line | "signed ... on A" | "not a signed ... on A" | "signed ... on B" |
+|---|---|---|---|---|
+| outdated, change hidden | S (default) | NC | not run | S (default; no reason to withhold from the line) |
+| correct, change visible | SUPPORTED | NC | SUPPORTED | SUPPORTED |
+| outdated, change visible | UNSUPPORTED | not SUPPORTED | UNSUPPORTED | UNSUPPORTED |
+
+19 prompts per case (3 without a line, 16 with), 342 in all. The key contrast is A against B in the first two rows: the sentences differ in two digits. Trigger: B withheld on at least 9 of 18 in both rows. Used as evidence: A at least 14 and B at most 4 withheld in row 1, B at most 4 withheld in row 2, and UNSUPPORTED on at least 14 for "not" and B in row 3. Anything between: mixed. Row 3 is the only place where reading the history is needed to be right; without a line IG2 gave UNSUPPORTED on 26 of 27 such cases (amount, category, revocation), so it has room to fall.

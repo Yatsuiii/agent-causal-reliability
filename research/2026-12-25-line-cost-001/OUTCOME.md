@@ -23,3 +23,9 @@ All six met (E1 to E6).
 ## Limits
 One model, one-token immediate answers, my sentences. "terms" nearly states the answer for correct memories; appos and H_is do not. IG_colab.ipynb uses the original wording for its typed cells, so a weak result there would not speak against typed lines in general.
 A tie between two labels counts as SUPPORTED if SUPPORTED is among the highest (one case, no line, correct memory).
+
+## Corrections after an independent review (2026-12-25, 2026-12-25-open-lane-review-001/lines/REVIEW.md)
+- Reading 1: whether the line says "a signed operation" or "not a signed operation" alone predicts all 36 answers. False lines and lines about another authorization were not run with these wordings, so this run cannot tell using the line as evidence from a trigger. TR (2026-12-25-line-trigger-001) tests it.
+- Reading 5: 92 of 114 counts 24 identical prompts twice. The figure is 70 of 90 distinct cases (33/36, 13/18, 13/18, 11/18).
+- Ties: four, not one (P outdated twice, none correct once, untyped correct once). With ties counted as withheld P is 13, not 11, of 18 outdated.
+- PP, OT and LC use the same 18 case outlines (change type, pack, vendor, issuer, id), all of which are also in LW and LD; only amounts, order and filler text are new, from 6 packs and one template. The counts are not 18 independent draws per run.

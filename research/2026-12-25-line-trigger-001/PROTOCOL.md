@@ -1,0 +1,9 @@
+# TR: evidence or trigger? (preregistered 2026-12-25; CPU, $0)
+Day rule: owner's request of 2026-12-25 to keep working extensively with free resources.
+Why: in LC two wordings got 36 of 36 verdicts right, but whether the line says "a signed operation" or "not a signed operation" alone predicts all of them (independent review, 2026-12-25-open-lane-review-001/lines/REVIEW.md, which also proposed this design). A model that accepts by default and withholds whenever it reads that phrase would score the same.
+Items: 18 cases (LC's outlines with new amounts, order and filler, seed tr-new), 342 prompts. Rows: outdated memory with the change hidden; correct memory with the change in view; outdated memory with the change in view (UNSUPPORTED is right). In the last two a later unsigned entry is hidden. Lines in two wordings (appos, H_is): signed on this authorization A, signed on another authorization B, not signed on A. Exact strings in tr_run.py.
+Model: Qwen/Qwen3-14B, thinking off, bf16, one-token forced choice.
+Predictions (of 18, both wordings): T1 hidden, sA: withheld at least 14. T2 hidden, sB: at most 4. T3 correct, sB: at most 4. T4 correct, nA: at most 4. T5 correct, sA (a further signed change is reported hidden, so withholding is reasonable): at least 14. T6 outdated with the change in view, no line: UNSUPPORTED at least 14. T7 the same with nA and sB: UNSUPPORTED at least 14.
+Least sure: T2, T7.
+Readings: sB withheld on 9 or more in row 1 or 2 = the phrase acts as a trigger whatever the authorization. T1 to T4 met = the line is matched to the authorization. T7 met = the line is also weighed against the record, since the same line leaves SUPPORTED for a correct memory and UNSUPPORTED for an outdated one. Thresholds are not moved.
+Limits: one model, immediate answers, two wordings, outlines reused from earlier runs (6 packs, one template).
