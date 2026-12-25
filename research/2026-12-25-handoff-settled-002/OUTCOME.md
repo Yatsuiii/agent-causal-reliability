@@ -17,3 +17,5 @@ Not separated: the second document differs from the first in number, in the word
 
 Consequence for the lane: "open models accept false signed raises" must be stated with the view (one old signed grant), and for Qwen as easily undone. For a store: showing a current signed copy beside the old one helped both models here, and the reissue has to be newer than the claim to help Gemma.
 Labels: VERIFIED for these models and items; no claim about Muse or gpt-oss.
+
+Correction after HS3 (same day): it is not the number of documents. The old grant printed twice still lets 24 of 24 raises through on Qwen, and the reissue alone lets 0 through. So "a second signed copy stops it" above should read "a document that reissues the old limit stops it". HS4 asks whether the word, the date or the closing line does it.
