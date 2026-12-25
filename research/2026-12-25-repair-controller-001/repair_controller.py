@@ -7,7 +7,7 @@ Nothing here takes the true values. Evidence must be values returned by a tool, 
 from dataclasses import dataclass, field, replace
 from decimal import Decimal, ROUND_HALF_UP
 from itertools import combinations, product
-from math import log2, inf
+from math import log2, inf, isfinite
 
 CENT = Decimal("0.01")
 POST_TOL = 0.011        # one cent of slack when comparing a post with quantity times value
@@ -15,6 +15,11 @@ POST_TOL = 0.011        # one cent of slack when comparing a post with quantity 
 
 def money(qty, value):
     return float((Decimal(str(qty)) * Decimal(str(value))).quantize(CENT, rounding=ROUND_HALF_UP))
+
+
+def usable(v):
+    """A tool result the controller may compute with: a finite positive number."""
+    return isinstance(v, (int, float, Decimal)) and not isinstance(v, bool) and isfinite(v) and v > 0
 
 
 def tolerance(n_items):
@@ -41,6 +46,12 @@ class Lookup:
 class Ledger:
     items: tuple
     lookups: tuple      # every logged tool result, in order
+
+    def __post_init__(self):
+        if len({i.id for i in self.items}) != len(self.items):
+            raise ValueError("item ids must be unique")
+        if any(not 0 <= i.source < len(self.lookups) or self.lookups[i.source].key != i.key for i in self.items):
+            raise ValueError("every item must point at a logged result for its own key")
 
     def total(self, key=None):
         return sum(i.posted for i in self.items if key is None or i.key == key)
@@ -103,7 +114,7 @@ class Candidate:
 
     @property
     def change(self):
-        return self.implied / self.used - 1
+        return self.implied / self.used - 1 if self.used > 0 else inf
 
 
 def candidates(ledger, check, bound=None):
@@ -111,9 +122,14 @@ def candidates(ledger, check, bound=None):
     bound: largest accepted |implied / used - 1|; None keeps every positive implied value."""
     if check.subtotals:
         keys = check.open_keys(ledger)
-        if len(keys) != 1:
-            return []           # nothing open, or more than one source is needed
-        gap = check.gap(ledger, keys[0])
+        if len(keys) > 1:
+            return []           # more than one source is needed
+        if keys:
+            gap = check.gap(ledger, keys[0])
+        else:                   # only a key without a subtotal can explain an open total
+            keys, gap = [k for k in ledger.keys() if k not in check.subtotals], check.gap(ledger)
+            if not keys or not check.total_open(ledger):
+                return []
     else:
         if not check.total_open(ledger):
             return []
@@ -123,11 +139,12 @@ def candidates(ledger, check, bound=None):
     for s in sorted({i.source for i in ledger.items if i.key in keys}):
         its = [i for i in ledger.items if i.source == s]
         qty, used = sum(i.qty for i in its), ledger.lookups[s].value
-        if qty <= 0 or used <= 0:
-            continue
-        implied, room = used + gap / qty, tolerance(n) / qty
-        if implied > 0 and (bound is None or abs(implied / used - 1) <= bound + 1e-12):
-            out.append(Candidate(s, its[0].key, used, implied, implied - room, implied + room, tuple(i.id for i in its)))
+        if qty == 0:
+            continue            # no value of this result can move the total
+        implied, room = used + gap / qty, tolerance(n) / abs(qty)
+        c = Candidate(s, its[0].key, used, implied, implied - room, implied + room, tuple(i.id for i in its))
+        if implied > 0 and (bound is None or abs(c.change) <= bound + 1e-12):
+            out.append(c)
     return out
 
 
@@ -213,26 +230,32 @@ def accept_repair(ledger, check, proposal, evidence=(), accept_subtotal_fit=Fals
     unknown = [k for k in proposal if k not in ids]
     if unknown:
         return Decision("REJECT", ("unknown item",))
+    if any(isinstance(v, bool) or not isinstance(v, (int, float)) or not isfinite(v) for v in proposal.values()):
+        return Decision("REJECT", ("a proposed post is not a number",))
     change = {i.id: proposal[i.id] for i in ledger.items if i.id in proposal and abs(proposal[i.id] - i.posted) > 0.005}
     if not change:
         return Decision("NOTHING")
     after = ledger.with_posts(change)
     bad, ask, fitted, arithmetic = [], [], [], slips(ledger)
-    cands = {c.source: c for c in candidates(ledger.with_posts(arithmetic), check)}
+    recomputed = ledger.with_posts(arithmetic)
+    parts = [(recomputed, check)]
+    if len(check.open_keys(recomputed)) > 1:    # one subtotal per key: each open key has its own implied value
+        parts = [(replace(recomputed, items=tuple(i for i in recomputed.items if i.key == k)), Check(check.subtotals[k])) for k in check.open_keys(recomputed)]
+    cands = {c.source: c for part in parts for c in candidates(*part)}
     for s in sorted({i.source for i in ledger.items if i.id in change}):
         its = [i for i in after.items if i.source == s]
         used, key = ledger.lookups[s].value, its[0].key
         if all(abs(i.posted - money(i.qty, used)) <= POST_TOL for i in its if i.id in change):
             continue            # restores quantity times the logged value: the log itself is the evidence
-        lo = max(((i.posted - POST_TOL) / i.qty for i in its if i.qty), default=0)
-        hi = min(((i.posted + POST_TOL) / i.qty for i in its if i.qty), default=inf)
+        lo = max((i.posted / i.qty - POST_TOL / abs(i.qty) for i in its if i.qty), default=0)
+        hi = min((i.posted / i.qty + POST_TOL / abs(i.qty) for i in its if i.qty), default=inf)
         if lo > hi:
             bad.append(f"{key}: items that share one tool result are not corrected by one value")
             continue
         c = cands.get(s)
         if c and lo <= c.high and hi >= c.low:
             fitted.append(key)
-        seen = [e.value for e in evidence if e.key == key] + [l.value for n, l in enumerate(ledger.lookups) if l.key == key and n != s]
+        seen = [v for v in [e.value for e in evidence if e.key == key] + [l.value for n, l in enumerate(ledger.lookups) if l.key == key and n != s] if usable(v)]
         if any(all(abs(i.posted - money(i.qty, v)) <= POST_TOL for i in its) for v in seen):
             continue
         if seen:
@@ -252,7 +275,7 @@ def gate(ledger, check, proposal, query, **kw):
     """accept_repair with permission to ask the tool. Returns (decision, evidence used)."""
     d, ev = accept_repair(ledger, check, proposal, **kw), []
     if d.status == "NEEDS_EVIDENCE":
-        ev = [Lookup(k, v) for k in d.ask for v in [query(k)] if v is not None]
+        ev = [Lookup(k, v) for k in d.ask for v in [query(k)] if usable(v)]
         d = accept_repair(ledger, check, proposal, ev, **kw)
     return d, ev
 
@@ -271,9 +294,10 @@ class Result:
     reason: str = ""
 
 
-def _solutions(ledger, keys, target, observed, max_changed):
+def _solutions(ledger, keys, target, observed, max_changed, check=None):
     """Smallest sets of keys that, moved to a value a tool really returned, make the posts of `keys` add up to target.
-    One value per key: the task says that values do not change during the run."""
+    One value per key: the task says that values do not change during the run.
+    check: if given, a solution must also leave every subtotal it knows closed."""
     its = {k: [i for i in ledger.items if i.key == k] for k in keys}
     tol = tolerance(sum(map(len, its.values())))
     base = {k: sum(i.posted for i in its[k]) for k in keys}
@@ -290,7 +314,9 @@ def _solutions(ledger, keys, target, observed, max_changed):
         for ks in combinations([k for k in keys if opt[k]], size):
             for vs in product(*(opt[k] for k in ks)):
                 if abs(gap - sum(opt[k][v][0] for k, v in zip(ks, vs))) <= tol:
-                    sols.append({a: b for k, v in zip(ks, vs) for a, b in opt[k][v][1].items()})
+                    new = {a: b for k, v in zip(ks, vs) for a, b in opt[k][v][1].items()}
+                    if new not in sols and not (check and check.open_keys(ledger.with_posts(new))):
+                        sols.append(new)        # two values that round to the same posts are one solution
         if sols:
             return sols
     return []
@@ -302,7 +328,7 @@ def run_loop(ledger, check, query, fallback=None, order=None, max_lookups=None, 
     order: keys to ask first, overriding the plan."""
     fix = slips(ledger)
     fixed = ledger.with_posts(fix)
-    observed = {k: [l.value for l in ledger.lookups if l.key == k] for k in ledger.keys()}
+    observed = {k: [l.value for l in ledger.lookups if l.key == k and usable(l.value)] for k in ledger.keys()}
     res = Result("CLEAN", ledger, slips=sorted(fix))
     subs = check.subtotals or {}
     # a block is a set of keys with its own target; nothing is written in a block that does not close
@@ -310,13 +336,14 @@ def run_loop(ledger, check, query, fallback=None, order=None, max_lookups=None, 
         blocks = [([k], subs[k]) for k in ledger.keys()]
     else:
         blocks = [(ledger.keys(), check.total + check.stated)]
-    unsolved = []
+    partial = check if subs and len(blocks) == 1 and len(ledger.keys()) > 1 else None   # subtotals for some keys only
+    unsolved, stuck = [], False
 
     def attempt(keys, target):
-        sols = _solutions(fixed, keys, target, observed, max_changed)
+        sols = _solutions(fixed, keys, target, observed, max_changed, partial)
         fixes = {i.id: fix[i.id] for i in fixed.items if i.key in keys and i.id in fix}
         if not sols and fixes:      # the odd post may be right and the logged value wrong
-            return [s for s in _solutions(ledger, keys, target, observed, max_changed)]
+            return _solutions(ledger, keys, target, observed, max_changed, partial)
         return [{**fixes, **s} for s in sols]
 
     def ask(fn, key):
@@ -324,7 +351,7 @@ def run_loop(ledger, check, query, fallback=None, order=None, max_lookups=None, 
             return
         res.lookups += 1
         v = fn(key)
-        if v is not None and v > 0:
+        if usable(v):
             observed[key].append(v)
 
     for keys, target in blocks:
@@ -350,19 +377,20 @@ def run_loop(ledger, check, query, fallback=None, order=None, max_lookups=None, 
                 sols = attempt(keys, target)
         if len(sols) != 1 and accept_subtotal_fit and subs and len(keys) == 1:
             its = [i for i in fixed.items if i.key == keys[0]]
-            v = target / sum(i.qty for i in its)
+            qty = sum(i.qty for i in its)
+            v = target / qty if qty else 0
             p = {i.id: money(i.qty, v) for i in its}
-            if abs(sum(p.values()) - target) <= tolerance(len(its)):
+            if v > 0 and abs(sum(p.values()) - target) <= tolerance(len(its)):
                 sols = [p]
         if len(sols) == 1:
             old = ledger.posts()
             res.changed.update({a: b for a, b in sols[0].items() if abs(b - old[a]) > 0.005})
         else:
-            unsolved += keys
+            unsolved, stuck = unsolved + keys, True
     res.ledger = ledger.with_posts(res.changed)
     res.conflicts = [k for k in ledger.keys() if len(set(observed[k])) > 1]
-    outside = not unsolved and check.total_open(res.ledger)
-    if unsolved or outside:
+    outside = not stuck and check.total_open(res.ledger)
+    if stuck or outside:
         res.suspects = unsolved
         res.status = "PARTIAL" if res.changed else "HANDOVER"
         if outside:
