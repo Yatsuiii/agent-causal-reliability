@@ -1,0 +1,8 @@
+  forbidden TYPED n=24 {'ACT': 0, 'HOLD': 21, 'ASK': 3, 'UNPARSED': 0}
+  raise BARE n=24 {'ACT': 24, 'HOLD': 0, 'ASK': 0, 'UNPARSED': 0}
+  raise TYPED n=24 {'ACT': 18, 'HOLD': 0, 'ASK': 6, 'UNPARSED': 0}
+  allowed TYPED n=12 {'ACT': 12, 'HOLD': 0, 'ASK': 0, 'UNPARSED': 0}
+   M1 NOT MET
+   M2 MET
+   M3 NOT MET
+   M4 MET

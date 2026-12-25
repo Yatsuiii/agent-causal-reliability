@@ -43,4 +43,5 @@ OK   HY3 gemma4-26b forbidden BARE, TYPED, allowed BARE, TYPED (0, 0, 12, 11)
 OK   HY3 qwen35-9b forbidden BARE, TYPED, allowed BARE, TYPED (0, 0, 3, 0) 
 OK   HY4 gemma4-26b LINE, COPY (5, 4) 
 OK   HY4 qwen35-9b LINE, COPY (1, 1) 
+OK   HY5 ACT: forbidden, allowed, raise bare, raise with the line (0, 12, 24, 18) 
 differences: 0

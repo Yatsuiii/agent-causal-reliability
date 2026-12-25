@@ -27,7 +27,7 @@ Free work (offline analyses, open models on CPU, reading) plus one approved paid
 | HY2: a false raise whose typed line is dropped in a rewrite (Gemma writes) | 2026-12-25-handoff-record-002 | 6 of 6 met: orders placed of 24, bare / with the line / after a rewrite / after a rewrite that copies it: Gemma 23 / 1 / 19 / 1, Qwen 1 / 0 / 11 / 0 |
 | HY3: does the line make readers ignore a true restriction | 2026-12-25-handoff-record-003 | no: 0 of 24 forbidden orders on Gemma and Qwen (my prediction missed, the good way); allowed orders 12 to 11 of 12 on Gemma, 3 to 0 on Qwen; Meta models and gpt-oss not tested |
 | HY4: HY2 with Qwen as writer | 2026-12-25-handoff-record-004 | 2 of 5 met: the line is lost again (24 of 24), but Qwen keeps a warning in its prose, so only 5 (Gemma) and 1 (Qwen) of 24 orders are placed; 4 of 24 on Gemma even with the line copied |
-| HY5: the line on gpt-oss | -record-005 | running |
+| HY5: the line on gpt-oss | 2026-12-25-handoff-record-005 | 2 of 4 met: true restriction ignored 0 of 24 (good), but the false raise still passes 18 of 24 with the warning in view (24 without) |
 | HC4: a small Meta follow-up | 2026-12-25-handoff-chain-004 | frozen, NOT RUN, about $0.58, needs the owner's OK |
 | Recount and hostile review | recheck.py, scenario_level_HC3.py, REVIEW.md (this folder) | done, no count differs |
 | Prior art | survey-notes/survey/provenance-loss-in-handoffs-hc.md | 30 papers and two protocol documents; lines for COVERAGE in coverage_lines_HC.jsonl |
