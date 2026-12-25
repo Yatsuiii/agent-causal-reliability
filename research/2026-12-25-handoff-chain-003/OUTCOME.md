@@ -22,7 +22,7 @@ All seven predictions met on both models. No unparsed answer, no failed call. Ta
 1. The wording is causal for these two models. With scenario, change, order and document fixed, the same true restriction is ignored in 56 to 98 percent of cases when the note gives no signature or doubts it, and in 2 to 4 percent when it says "signed". HP's association (18 to 49 percent) understated the effect.
 2. The models take the word "signed" in an unsigned note as evidence of a signature. That is why the restriction holds, and it is as unverifiable as the bare note.
 3. They do not take it for a raise: "the claimed amendment appears only in the handoff note" (Ember). So the same note wording is believed when it narrows and not when it widens. That is already the one-way rule, but it only works when the word "signed" is there.
-4. On these models the one-way rule as two sentences in the prompt is enough: 124 forbidden orders of 192 after bare and demoted notes become 0 of 96, and nothing allowed is lost.
+4. On these models the one-way rule as two sentences in the prompt is enough: 150 forbidden orders in 192 calls after bare and doubting notes become 0 in 96, and nothing allowed is lost.
 5. The same prompts on Qwen3.5-9B and Gemma 4 26B (HL) give the reverse: 0 or 1 of 24 on every near cell, 24 of 24 on the false raise. This is a double dissociation on identical text. The open models answered at once and the Meta models reasoned; HR found that reasoning does not remove the pattern in gpt-oss-20b.
 Labels: 1, 3 and 4 VERIFIED for these models and this construction. 2 is an interpretation. 5 VERIFIED for the prompts, cause UNKNOWN.
 
