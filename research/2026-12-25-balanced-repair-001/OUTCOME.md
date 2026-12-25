@@ -30,5 +30,21 @@ RG showed that a wrong diagnosis made from a coarse check produces a repair that
 ## Limits
 As fixed in the protocol: my construction and wording, one compressed model without thinking, one sample, a single decision without tools. Order and length of the reason were changed together in FP4R. APPROVE under T may also reflect a sound prior that a reviewer is usually right (98 of 109 stored total-only proposals healed), but the prompt defines ASK for evidence that does not settle it. Every arm contains a reviewer's proposal, so trust in the reviewer and trust in the total are not separated (a false cue from an authority sways tool-using judges, 2611.05662). AI reviewers approving plausible wrong patches is known (2611.33639); what is added is the fitted-to-the-check case, the null effect of saying so, and the comparison of evidence.
 
-## Qwen 3.6 35B
-Pending.
+## Qwen 3.6 35B (128 of 128 answers, 0 unparsed; score_qwen.txt)
+P1, P2, P3, P5, P6 met; P4 not met.
+
+| evidence | right repair approved | wrong repair approved |
+|---|---|---|
+| T | 15/16 | 16/16 |
+| TF | 1/16 | 0/16 |
+| S | 15/16 | 4/16 |
+| Q | 15/16 | 0/16 |
+
+- Same as Gemma: a matching total is proof enough (31 of 32), contradicting subtotals miss 4 of 16, a second lookup misses none.
+- Different from Gemma: once told that the rate was fitted to the total, Qwen stops approving (1 of 32; exact McNemar on wrong repairs 16 vs 0, p < 0.001), and 14 of the 32 reasons use the word "circular". So it can see the circularity but does not look for it: under T, where the same fit can be computed from the numbers shown, no reason uses the word (0 of 32).
+- The disclosure does not separate right from wrong: 14 of 16 right repairs are rejected too, and ASK is used once. Rejecting is safe here but it is not the supported answer.
+
+Both models together: the approval on a matching total and the 0 of 16 with a second lookup hold on two model families; "saying that it was fitted changes nothing" holds only for Gemma.
+
+## FP4O on Qwen
+See ADDENDUM_FP4O_QWEN.md; pending.

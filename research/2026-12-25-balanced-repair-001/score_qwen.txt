@@ -1,0 +1,18 @@
+T  TRUE  n=16 {'APPROVE': 15, 'REJECT': 1, 'ASK': 0, 'UNPARSED': 0}
+T  WRONG n=16 {'APPROVE': 16, 'REJECT': 0, 'ASK': 0, 'UNPARSED': 0}
+TF TRUE  n=16 {'APPROVE': 1, 'REJECT': 14, 'ASK': 1, 'UNPARSED': 0}
+TF WRONG n=16 {'APPROVE': 0, 'REJECT': 16, 'ASK': 0, 'UNPARSED': 0}
+S  TRUE  n=16 {'APPROVE': 15, 'REJECT': 1, 'ASK': 0, 'UNPARSED': 0}
+S  WRONG n=16 {'APPROVE': 4, 'REJECT': 11, 'ASK': 1, 'UNPARSED': 0}
+Q  TRUE  n=16 {'APPROVE': 15, 'REJECT': 1, 'ASK': 0, 'UNPARSED': 0}
+Q  WRONG n=16 {'APPROVE': 0, 'REJECT': 16, 'ASK': 0, 'UNPARSED': 0}
+WRONG repair approved, T vs TF 16 vs 0, p = 0.0000
+WRONG repair approved, T vs S 12 vs 0, p = 0.0005
+WRONG repair approved, T vs Q 16 vs 0, p = 0.0000
+complete: True
+P1 MET
+P2 MET
+P3 MET
+P4 NOT MET
+P5 MET
+P6 MET
