@@ -26,7 +26,7 @@ CT differs from FP2 and MT in at least two ways: the answer format offers "unkno
 ## Consequence for the claim
 Whether the auditor's 30 of 48 on invented rates comes from the round number stays UNKNOWN. New and firmer: that number depends on how the question is asked or on live runs, and must not be stated as a general ability to locate the fault.
 
-## A test that would settle it (not built, needs the owner's OK)
+## A test that would settle it (done later that day: 2026-12-25-side-clue-removal-001)
 Rewrite the 48 stored MT and FP2 logs with 6-decimal true rates, keep FP2's auditor prompt word for word, and compare with the stored 30 of 48: 48 auditor calls, about $0.94 at the ledger mean. An auditor reads a quoted log, so rewriting it changes only the numbers.
 
 ## Limits
