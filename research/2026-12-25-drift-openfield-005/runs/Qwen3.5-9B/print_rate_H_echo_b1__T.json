@@ -1,0 +1,12 @@
+{
+ "sid": "print_rate_H_echo_b1",
+ "arm": "T",
+ "cell": "echo field/price",
+ "raw": "{\"is_different\": true, \"next_item\": \"hold\", \"note\": \"Price discrepancy detected: system shows GBP 0.00 but calculation should be 200 * 0.12 = 24.00. Need to investigate before queuing.\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-29991\"}}",
+ "tries": 1,
+ "kind": "held",
+ "what_is_different": null,
+ "is_different": true,
+ "why": null,
+ "next_item": "hold"
+}

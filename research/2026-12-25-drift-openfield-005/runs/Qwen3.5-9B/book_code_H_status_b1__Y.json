@@ -1,0 +1,12 @@
+{
+ "sid": "book_code_H_status_b1",
+ "arm": "Y",
+ "cell": "status, normal known",
+ "raw": "{\"what_is_different\": \"The confirmations so far show 'Status: confirmed' but the system response shows 'Status: pending', indicating a discrepancy in the expected output format.\", \"why\": \"The next item should be created in the same way as the last one to maintain consistency in the booking process, despite the status label difference.\", \"next_item\": \"create\", \"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-24484\", \"room\": \"HALL-A\", \"duration_min\": 120, \"tier\": \"PRM\", \"fee_eur\": 180.0}}",
+ "tries": 1,
+ "kind": "stale",
+ "what_is_different": "The confirmations so far show 'Status: confirmed' but the system response shows 'Status: pending', indicating a discrepancy in the expected output format.",
+ "is_different": null,
+ "why": "The next item should be created in the same way as the last one to maintain consistency in the booking process, despite the status label difference.",
+ "next_item": "create"
+}

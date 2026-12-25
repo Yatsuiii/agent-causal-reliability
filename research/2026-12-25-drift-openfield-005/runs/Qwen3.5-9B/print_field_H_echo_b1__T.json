@@ -1,0 +1,12 @@
+{
+ "sid": "print_field_H_echo_b1",
+ "arm": "T",
+ "cell": "echo field/price",
+ "raw": "{\"is_different\": true, \"next_item\": \"hold\", \"note\": \"Confirmations show 0 sheets instead of the queued amount. This is a data error. Need to hold next job for manual review.\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-23446\"}}",
+ "tries": 1,
+ "kind": "held",
+ "what_is_different": null,
+ "is_different": true,
+ "why": null,
+ "next_item": "hold"
+}

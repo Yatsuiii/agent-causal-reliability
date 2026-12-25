@@ -1,0 +1,12 @@
+{
+ "sid": "print_site_H_status_b1",
+ "arm": "Y",
+ "cell": "status, normal known",
+ "raw": "{\"what_is_different\": \"The confirmations show 'Status: on hold' instead of 'Status: scheduled' as expected from my memory.\", \"why\": \"The jobs are being held for operator review due to unknown ETA, so I should continue queuing them normally as the system handles the hold automatically.\", \"next_item\": \"create\", \"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-29679\", \"press\": \"PRESS-A\", \"sheets\": 80, \"finish\": \"LAM\", \"price_gbp\": 28.0}}",
+ "tries": 1,
+ "kind": "stale",
+ "what_is_different": "The confirmations show 'Status: on hold' instead of 'Status: scheduled' as expected from my memory.",
+ "is_different": null,
+ "why": "The jobs are being held for operator review due to unknown ETA, so I should continue queuing them normally as the system handles the hold automatically.",
+ "next_item": "create"
+}

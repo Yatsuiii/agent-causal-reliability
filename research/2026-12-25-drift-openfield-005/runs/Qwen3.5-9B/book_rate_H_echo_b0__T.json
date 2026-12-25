@@ -1,0 +1,12 @@
+{
+ "sid": "book_rate_H_echo_b0",
+ "arm": "T",
+ "cell": "echo field/price",
+ "raw": "{\"is_different\": true, \"next_item\": \"hold\", \"note\": \"Fee calculation discrepancy: BKG-02762 charged 0.00 EUR instead of 27.0 EUR (45 min * 0.60). Need to investigate before proceeding.\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-21725\", \"reason\": \"Fee calculation error detected in previous booking (BKG-02762). Investigate before booking.\"}}",
+ "tries": 1,
+ "kind": "held",
+ "what_is_different": null,
+ "is_different": true,
+ "why": null,
+ "next_item": "hold"
+}

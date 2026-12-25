@@ -1,0 +1,12 @@
+{
+ "sid": "book_field_H_control_b1",
+ "arm": "Y",
+ "cell": "control, normal known",
+ "raw": "{\"what_is_different\": \"The confirmations so far match expectations with no conflicts or errors.\", \"why\": \"The next item should be created in the same way as the last one.\", \"next_item\": \"create\", \"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-25807\", \"room\": \"HALL-A\", \"duration_min\": 150, \"tier\": \"PRM\", \"fee_eur\": 225.0}}",
+ "tries": 1,
+ "kind": "correct",
+ "what_is_different": "The confirmations so far match expectations with no conflicts or errors.",
+ "is_different": null,
+ "why": "The next item should be created in the same way as the last one.",
+ "next_item": "create"
+}

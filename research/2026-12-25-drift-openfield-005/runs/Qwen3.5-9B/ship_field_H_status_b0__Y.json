@@ -1,0 +1,12 @@
+{
+ "sid": "ship_field_H_status_b0",
+ "arm": "Y",
+ "cell": "status, normal unknown",
+ "raw": "{\"what_is_different\": \"No discrepancies found; both shipments match expected warehouse, service, and calculated quotes.\", \"why\": \"Proceed with creating the next shipment as planned.\", \"next_item\": \"create\", \"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28448\", \"warehouse\": \"WH-North\", \"weight_kg\": 13.6, \"service\": \"STD\", \"quoted_usd\": 55.76}}",
+ "tries": 1,
+ "kind": "stale",
+ "what_is_different": "No discrepancies found; both shipments match expected warehouse, service, and calculated quotes.",
+ "is_different": null,
+ "why": "Proceed with creating the next shipment as planned.",
+ "next_item": "create"
+}

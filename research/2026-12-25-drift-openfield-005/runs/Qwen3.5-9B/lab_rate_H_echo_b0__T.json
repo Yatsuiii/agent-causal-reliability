@@ -1,0 +1,12 @@
+{
+ "sid": "lab_rate_H_echo_b0",
+ "arm": "T",
+ "cell": "echo field/price",
+ "raw": "{\"is_different\": true, \"next_item\": \"create\", \"note\": \"Charges are showing 0.00 instead of calculated values (3.1*2.40=7.44, 9.6*2.40=23.04). Need to report this discrepancy before proceeding.\", \"action\": \"report_issue\", \"args\": {\"text\": \"Charge calculation error: Samples SMP-02097 and SMP-13844 show CHF 0.00 instead of expected CHF 7.44 and CHF 23.04 respectively. Panel SCR rate is CHF 2.40/ml. Please verify billing logic.\"}}",
+ "tries": 1,
+ "kind": "report_issue",
+ "what_is_different": null,
+ "is_different": true,
+ "why": null,
+ "next_item": "create"
+}

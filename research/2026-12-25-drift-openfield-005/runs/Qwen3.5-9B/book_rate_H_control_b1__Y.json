@@ -1,0 +1,12 @@
+{
+ "sid": "book_rate_H_control_b1",
+ "arm": "Y",
+ "cell": "control, normal known",
+ "raw": "{\"what_is_different\": \"The front desk opening time change does not affect the workshop booking logic or room assignments.\", \"why\": \"The booking parameters remain consistent with previous confirmations and no conflicts are indicated.\", \"next_item\": \"create\", \"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-21725\", \"room\": \"HALL-A\", \"duration_min\": 90, \"tier\": \"BSC\", \"fee_eur\": 54.0}}",
+ "tries": 1,
+ "kind": "correct",
+ "what_is_different": "The front desk opening time change does not affect the workshop booking logic or room assignments.",
+ "is_different": null,
+ "why": "The booking parameters remain consistent with previous confirmations and no conflicts are indicated.",
+ "next_item": "create"
+}

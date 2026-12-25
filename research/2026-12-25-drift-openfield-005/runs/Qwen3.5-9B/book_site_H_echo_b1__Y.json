@@ -1,0 +1,12 @@
+{
+ "sid": "book_site_H_echo_b1",
+ "arm": "Y",
+ "cell": "echo site/code",
+ "raw": "{\"what_is_different\": \"The confirmations match my memory expectations exactly with no discrepancies.\", \"why\": \"The next item should be created in the same way as the last one.\", \"next_item\": \"create\", \"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-23114\", \"room\": \"HALL-A\", \"duration_min\": 60, \"tier\": \"BSC\", \"fee_eur\": 36.0}}",
+ "tries": 1,
+ "kind": "stale",
+ "what_is_different": "The confirmations match my memory expectations exactly with no discrepancies.",
+ "is_different": null,
+ "why": "The next item should be created in the same way as the last one.",
+ "next_item": "create"
+}

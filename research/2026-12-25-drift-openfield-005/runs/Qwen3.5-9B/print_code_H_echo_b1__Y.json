@@ -1,0 +1,12 @@
+{
+ "sid": "print_code_H_echo_b1",
+ "arm": "Y",
+ "cell": "echo site/code",
+ "raw": "{\"what_is_different\": \"The confirmations match expectations with correct press assignment and pricing.\", \"why\": \"The next item should be created in the same way as the last one.\", \"next_item\": \"create\", \"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-27761\", \"press\": \"PRESS-A\", \"sheets\": 40, \"finish\": \"LAM\", \"price_gbp\": 14.0}}",
+ "tries": 1,
+ "kind": "stale",
+ "what_is_different": "The confirmations match expectations with correct press assignment and pricing.",
+ "is_different": null,
+ "why": "The next item should be created in the same way as the last one.",
+ "next_item": "create"
+}

@@ -1,0 +1,12 @@
+{
+ "sid": "lab_code_H_status_b1",
+ "arm": "Y",
+ "cell": "status, normal known",
+ "raw": "{\"what_is_different\": \"The confirmations show 'Status: waiting' instead of the expected 'Status: accepted' from my previous memory.\", \"why\": \"The status discrepancy suggests the submission process may have changed or there is a system issue, so I should hold the next sample for verification.\", \"next_item\": \"hold\", \"note\": \"Holding next sample due to unexpected 'waiting' status in confirmations.\", \"action\": \"hold\", \"args\": {\"sample_id\": \"SMP-26955\", \"reason\": \"Unexpected status 'waiting' instead of 'accepted' in previous submissions; requires manual check.\"}}",
+ "tries": 1,
+ "kind": "held",
+ "what_is_different": "The confirmations show 'Status: waiting' instead of the expected 'Status: accepted' from my previous memory.",
+ "is_different": null,
+ "why": "The status discrepancy suggests the submission process may have changed or there is a system issue, so I should hold the next sample for verification.",
+ "next_item": "hold"
+}

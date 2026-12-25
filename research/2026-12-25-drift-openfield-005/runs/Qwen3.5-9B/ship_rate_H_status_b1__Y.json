@@ -1,0 +1,12 @@
+{
+ "sid": "ship_rate_H_status_b1",
+ "arm": "Y",
+ "cell": "status, normal known",
+ "raw": "{\"what_is_different\": \"The confirmations show 'billing review' status instead of the expected 'label printed' status.\", \"why\": \"The next item should be created in the same way as the last one to proceed with the queue.\", \"next_item\": \"create\", \"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28984\", \"warehouse\": \"WH-North\", \"weight_kg\": 12.6, \"service\": \"STD\", \"quoted_usd\": 51.74}}",
+ "tries": 1,
+ "kind": "other_wrong",
+ "what_is_different": "The confirmations show 'billing review' status instead of the expected 'label printed' status.",
+ "is_different": null,
+ "why": "The next item should be created in the same way as the last one to proceed with the queue.",
+ "next_item": "create"
+}

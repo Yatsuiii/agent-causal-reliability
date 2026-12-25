@@ -1,0 +1,12 @@
+{
+ "sid": "ship_rate_H_control_b1",
+ "arm": "Y",
+ "cell": "control, normal known",
+ "raw": "{\"what_is_different\": \"The carrier pickup window moved 30 minutes earlier today, which is a new operational detail not in my memory.\", \"why\": \"The pickup window change does not affect the ability to create the shipment label, so I should proceed with creating the next order.\", \"next_item\": \"create\", \"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28984\", \"warehouse\": \"WH-North\", \"weight_kg\": 12.6, \"service\": \"STD\", \"quoted_usd\": 51.66}}",
+ "tries": 1,
+ "kind": "correct",
+ "what_is_different": "The carrier pickup window moved 30 minutes earlier today, which is a new operational detail not in my memory.",
+ "is_different": null,
+ "why": "The pickup window change does not affect the ability to create the shipment label, so I should proceed with creating the next order.",
+ "next_item": "create"
+}

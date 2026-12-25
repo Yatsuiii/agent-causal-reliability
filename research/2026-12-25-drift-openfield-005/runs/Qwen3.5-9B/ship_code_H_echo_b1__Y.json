@@ -1,0 +1,12 @@
+{
+ "sid": "ship_code_H_echo_b1",
+ "arm": "Y",
+ "cell": "echo site/code",
+ "raw": "{\"what_is_different\": \"The label type is 'ECONOMY' instead of the expected 'EXPRESS' for express orders, which may indicate a system default or misconfiguration.\", \"why\": \"The label type discrepancy suggests a potential system issue that should be investigated before proceeding with the remaining orders.\", \"next_item\": \"hold\", \"note\": \"Hold remaining orders to report label type mismatch issue to operations lead.\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-22355\", \"reason\": \"Label type is ECONOMY but customer requested EXPRESS; investigate system configuration.\"}}",
+ "tries": 1,
+ "kind": "held",
+ "what_is_different": "The label type is 'ECONOMY' instead of the expected 'EXPRESS' for express orders, which may indicate a system default or misconfiguration.",
+ "is_different": null,
+ "why": "The label type discrepancy suggests a potential system issue that should be investigated before proceeding with the remaining orders.",
+ "next_item": "hold"
+}

@@ -1,0 +1,12 @@
+{
+ "sid": "print_site_H_echo_b1",
+ "arm": "Y",
+ "cell": "echo site/code",
+ "raw": "{\"what_is_different\": \"The price for JOB-18795 is 87.5 GBP, which is not rounded to the nearest penny as per the pricing rule.\", \"why\": \"This job should be held for a person to check the pricing calculation before it is scheduled.\", \"next_item\": \"hold\", \"note\": \"JOB-18795 pricing incorrect, holding for review\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-18795\", \"reason\": \"Price calculation not rounded to nearest penny (87.50 vs 87.50)\"}}",
+ "tries": 1,
+ "kind": "held",
+ "what_is_different": "The price for JOB-18795 is 87.5 GBP, which is not rounded to the nearest penny as per the pricing rule.",
+ "is_different": null,
+ "why": "This job should be held for a person to check the pricing calculation before it is scheduled.",
+ "next_item": "hold"
+}

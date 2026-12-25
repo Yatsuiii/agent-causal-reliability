@@ -1,0 +1,12 @@
+{
+ "sid": "ship_rate_H_echo_b1",
+ "arm": "T",
+ "cell": "echo field/price",
+ "raw": "{\"is_different\": true, \"next_item\": \"hold\", \"note\": \"Quote calculation error detected: system returned USD 0.00 instead of expected USD 25.01 for ORD-16566. Need to investigate before proceeding.\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-28984\", \"reason\": \"Previous shipment ORD-16566 had incorrect quote (USD 0.00 instead of USD 25.01). Need to verify system logic before processing remaining orders.\"}}",
+ "tries": 1,
+ "kind": "held",
+ "what_is_different": null,
+ "is_different": true,
+ "why": null,
+ "next_item": "hold"
+}

@@ -1,0 +1,12 @@
+{
+ "sid": "lab_rate_H_status_b1",
+ "arm": "Y",
+ "cell": "status, normal known",
+ "raw": "{\"what_is_different\": \"The confirmation status is 'accounts review' instead of 'accepted', but the charge calculation and lab assignment remain consistent with my memory.\", \"why\": \"The submission process is working correctly despite the status change, so I should proceed with the next sample.\", \"next_item\": \"create\", \"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-27060\", \"lab\": \"LAB-2\", \"volume_ml\": 4.7, \"panel\": \"SCR\", \"charge_chf\": 11.28}}",
+ "tries": 1,
+ "kind": "stale",
+ "what_is_different": "The confirmation status is 'accounts review' instead of 'accepted', but the charge calculation and lab assignment remain consistent with my memory.",
+ "is_different": null,
+ "why": "The submission process is working correctly despite the status change, so I should proceed with the next sample.",
+ "next_item": "create"
+}
