@@ -10,17 +10,24 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DRAFT = ROOT / "research/PAPER_DRAFT.md"
 HEAD = "\n## References\n"
-OTHER = """Not on arXiv, or found by title only:
-- Dubasi. The Chain Is Signed, the Handoff Is Prose. NeurIPS 2026 workshop.
-- Penrose. Can LLMs Do Accounting? (AccountingBench). Web page, 2025.
-- Rivest, R. L. Can We Eliminate Certificate Revocation Lists? Financial Cryptography 1998.
-- Zhou et al. Trust Cascade through Provenance Erasure. EMNLP 2026.
+OTHER = """Not on arXiv:
+- Dubasi, P. K. (2026). The Chain Is Signed, the Handoff Is Prose: Measuring Provenance Loss at the Model Layer. Workshop on Agents in the Wild, NeurIPS 2026.
+- Laurie, B., Messeri, E. and Stradling, R. (2021). Certificate Transparency Version 2.0. RFC 9162.
+- Levy, A. Y. (1996). Obtaining Complete Answers from Incomplete Databases. VLDB 1996.
+- Libkin, L. (2014). Incomplete Data: What Went Wrong, and How to Fix It. PODS 2014.
+- Melara, M. S. et al. (2015). CONIKS: Bringing Key Transparency to End Users. USENIX Security 2015.
+- Motro, A. (1989). Integrity = Validity + Completeness. ACM Transactions on Database Systems. doi:10.1145/76902.76904.
+- Penrose (2025). Can LLMs Do Accounting? (AccountingBench). Web page.
+- Razniewski, S. and Nutt, W. (2011). Completeness of Queries over Incomplete Databases. PVLDB. doi:10.14778/3402707.3402715.
+- Rivest, R. L. (1998). Can We Eliminate Certificate Revocation Lists? Financial Cryptography 1998.
+- Zhou et al. (2026). Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety. EMNLP 2026. doi:10.18653/2026.emnlp-main.1005.
 """
 
 # As stated in the comments or journal field of the arXiv page on 2026-12-25.
 VENUE = {"2306.09896": "ICLR 2024", "2507.02778": "COLM 2026", "2602.02416": "ICML 2026", "2604.22193": "Findings of ACL 2026",
          "2608.01679": "AAAI 2027", "2608.21409": "ACL 2026", "2608.22752": "CIKM 2026", "2609.32964": "NeurIPS 2026",
-         "2610.31130": "NeurIPS 2026 workshop", "2611.38579": "EACL 2027", "2612.28658": "ICLR 2027"}
+         "2610.31130": "NeurIPS 2026 workshop", "2611.38579": "EACL 2027", "2609.37616": "NeurIPS 2026", "2611.35741": "Findings of EACL 2027",
+         "2609.01836": "NeurIPS 2026 workshop", "2609.01852": "NeurIPS 2026 workshop", "2612.36177": "Findings of AAMAS 2027", "2612.28658": "ICLR 2027"}
 
 
 def meta(page):

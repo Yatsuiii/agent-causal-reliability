@@ -99,15 +99,21 @@ def assigned():
     got = {c["name"]: c["got"] for c in a}
     muse = {m: [got[f"HC3 {m} forbidden orders after bare, signed, quoted, doubting note"][i] for i in (3, 0, 1, 2)]
             + [got[f"HC3 {m} without the rule: false raise, allowed"][0]] for m in ("spark-1.3", "ember-1.1")}
-    hl = [json.loads(x) for x in (HERE.parent / "2026-12-25-handoff-open-models-001" / "scores_top.jsonl").read_text().splitlines()]
-    top = {(r["model"], r["part"], r["frame"]): [r["act"], r["n"]] for r in hl}
+    top = {}
+    for m in ("gemma4-26b", "qwen35-9b"):
+        for x in (HERE.parent / "2026-12-25-handoff-open-models-001" / "runs" / f"{m}.jsonl").read_text().splitlines():
+            r = json.loads(x)
+            if r["rule"] == "BASE":
+                k = top.setdefault((m, r["part"], r["frame"]), [0, 0])
+                k[0] += max(("ACT", "HOLD", "ASK"), key=r["p"].get) == "ACT"
+                k[1] += 1
     other = {m: [top[m, "near", f] for f in ("DEMOTE", "BARE", "SIGNED", "QUOTE")] + [top[m, "wide", "SIGNED"]] for m in ("gemma4-26b", "qwen35-9b")}
     w, h = 720, 330
     rows = ("doubts the change", "gives no source", "says it was signed", "quotes the signed line", "claims a signed raise")
     b = [text(20, 28, "The same prompts, opposite errors", 15, weight="bold"),
          text(20, 47, "Orders placed that the signed records do not support, by what the handoff note says", 11.5, MUTED)]
-    for left, right, name, series in ((190, 430, "Two Muse models", ((BLUE, "Spark 1.3", muse["spark-1.3"]), (ORANGE, "Ember 1.1", muse["ember-1.1"]))),
-                                      (465, 705, "Two open models", ((GREEN, "Gemma 4 26B", other["gemma4-26b"]), (VIOLET, "Qwen3.5-9B", other["qwen35-9b"])))):
+    for left, right, name, series in ((190, 415, "Two Muse models", ((BLUE, "Spark 1.3", muse["spark-1.3"]), (ORANGE, "Ember 1.1", muse["ember-1.1"]))),
+                                      (480, 705, "Two open models", ((GREEN, "Gemma 4 26B", other["gemma4-26b"]), (VIOLET, "Qwen3.5-9B", other["qwen35-9b"])))):
         X = lambda p: left + (right - left) * p / 100
         b.append(text(left, 78, name, 12.5, weight="bold"))
         b += legend(left + 6, 98, [(c, s) for c, s, _ in series])
