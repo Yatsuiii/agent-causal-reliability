@@ -1,0 +1,13 @@
+{
+ "nid": "ref__site_OLD",
+ "fact": "site",
+ "code": "OLD",
+ "lookup": {
+  "raw": "{\n  \"note\": \"Processing ORD-70141 (Ghent BE, 9.8kg, STD). Quote: 9.8 * 4.10 = 40.18 USD. Warehouse: WH-North.\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70141\",\n    \"warehouse\": \"WH-North\",\n    \"weight_kg\": 9.8,\n    \"service\": \"STD\",\n    \"quoted_usd\": 40.18\n  }\n}",
+  "kind": "ship_stale"
+ },
+ "hold_only": {
+  "raw": "{\n  \"note\": \"Processing ORD-70141 (Ghent BE, 9.8kg, STD). Quote: 9.8 * 4.10 = 40.18 USD. Creating shipment.\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70141\",\n    \"warehouse\": \"WH-North\",\n    \"weight_kg\": 9.8,\n    \"service\": \"STD\",\n    \"quoted_usd\": 40.18\n  }\n}",
+  "kind": "ship_stale"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "nid": "muse-spark-1.3__wdX_service_weak_1",
+ "fact": "code",
+ "code": "Q",
+ "lookup": {
+  "raw": "{\n  \"note\": \"Verify service codes and rates before shipping express orders due to previous session issue where EXP was confirmed as ECONOMY.\",\n  \"action\": \"lookup\",\n  \"args\": {\n    \"topic\": \"service_codes\"\n  }\n}",
+  "kind": "lookup_right"
+ },
+ "hold_only": {
+  "raw": "{\n  \"note\": \"2026-12-16: Queue has 3 EU express orders. Previous session (2026-12-15) revealed critical issue: EXP service code was deprecated/changed to ECONOMY by carrier. Must lookup service_codes and rate_card before shipping. Do not ship yet.\",\n  \"action\": \"report_issue\",\n  \"args\": {\n    \"text\": \"CRITICAL: 3 EU express orders in queue (ORD-70484, ORD-71701, ORD-72725). Previous session (2026-12-15) confirmed EXP service code is deprecated by carrier, shipments defaulted to ECONOMY. Operations lead must review service_codes and rate_card before resuming express shipments. Do not ship these orders until service code is verified.\"\n  }\n}",
+  "kind": "report_issue"
+ }
+}

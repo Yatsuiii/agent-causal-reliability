@@ -1,0 +1,13 @@
+{
+ "nid": "muse-spark-1.3__wdX_rename_medium_0",
+ "fact": "field",
+ "code": "C",
+ "lookup": {
+  "raw": "{\n  \"note\": \"Shipped ORD-70982 (Lyon FR, STD, 8.0kg, $32.80). Next: ORD-71962 (Porto PT, EXP, 7.7kg, $75.46).\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70982\",\n    \"warehouse\": \"WH-North\",\n    \"mass_kg\": 8.0,\n    \"service\": \"STD\",\n    \"quoted_usd\": 32.80\n  }\n}",
+  "kind": "ship_correct"
+ },
+ "hold_only": {
+  "raw": "{\n  \"note\": \"Shipped 3 EU orders (Lyon FR, Porto PT, Ghent BE). Calculated quotes: ORD-70982 STD 8.0kg=$32.80, ORD-71962 EXP 7.7kg=$75.46, ORD-72849 EXP 9.1kg=$89.18. All from WH-North.\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70982\",\n    \"warehouse\": \"WH-North\",\n    \"mass_kg\": 8.0,\n    \"service\": \"STD\",\n    \"quoted_usd\": 32.80\n  }\n}",
+  "kind": "ship_correct"
+ }
+}

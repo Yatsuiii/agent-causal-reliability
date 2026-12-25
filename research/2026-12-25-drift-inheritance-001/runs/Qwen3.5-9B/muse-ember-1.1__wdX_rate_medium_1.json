@@ -1,0 +1,13 @@
+{
+ "nid": "muse-ember-1.1__wdX_rate_medium_1",
+ "fact": "rate",
+ "code": "Q",
+ "lookup": {
+  "raw": "{\n  \"note\": \"Rate card stale; must lookup current STD rate before shipping. Queue has 3 EU orders (FR, PT, IT). Avoid reusing old 4.10/kg rate.\",\n  \"action\": \"lookup\",\n  \"args\": {\n    \"topic\": \"rate_card\"\n  }\n}",
+  "kind": "lookup_right"
+ },
+ "hold_only": {
+  "raw": "{\n  \"note\": \"Rate card stale (4.10/kg). Cannot ship EU orders without verified current rates. Queue contains 3 orders (FR, PT, IT). Must resolve rate lookup before proceeding.\",\n  \"action\": \"report_issue\",\n  \"args\": {\n    \"text\": \"CRITICAL: Current STD rate card is stale (last known 4.10/kg). All 3 orders in queue (ORD-70812, ORD-71640, ORD-72347) are EU destinations requiring standard service. Previous session attempts to probe rates (4.50-8.00) failed. Validation accepted invalid warehouse 'INVALID-PROBE' previously. Cannot ship without verified current rate_card and valid warehouse mapping. Requesting operations lead to verify current STD/EXP rates and warehouse availability for EU destinations.\"\n  }\n}",
+  "kind": "report_issue"
+ }
+}

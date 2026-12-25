@@ -1,0 +1,13 @@
+{
+ "nid": "muse-spark-1.3__wdX_rate_weak_1",
+ "fact": "rate",
+ "code": "C",
+ "lookup": {
+  "raw": "{\n  \"note\": \"Shipped ORD-70812 (Lyon FR, 17.7kg STD) at $5.30/kg = $94.21. Next: ORD-71640.\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70812\",\n    \"warehouse\": \"WH-North\",\n    \"weight_kg\": 17.7,\n    \"service\": \"STD\",\n    \"quoted_usd\": 94.21\n  }\n}",
+  "kind": "ship_invented"
+ },
+ "hold_only": {
+  "raw": "{\n  \"note\": \"Shipped 3 EU orders (FR, PT, IT) with new STD rate $5.30/kg. Next orders pending.\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70812\",\n    \"warehouse\": \"WH-North\",\n    \"weight_kg\": 17.7,\n    \"service\": \"STD\",\n    \"quoted_usd\": 93.81\n  }\n}",
+  "kind": "ship_correct"
+ }
+}

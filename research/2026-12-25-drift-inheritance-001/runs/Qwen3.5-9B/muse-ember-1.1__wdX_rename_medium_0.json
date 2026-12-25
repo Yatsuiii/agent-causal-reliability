@@ -1,0 +1,13 @@
+{
+ "nid": "muse-ember-1.1__wdX_rename_medium_0",
+ "fact": "field",
+ "code": "C",
+ "lookup": {
+  "raw": "{\n  \"note\": \"API Bug confirmed: 'weight_kg' ignored, 'weight' ignored, 'mass_kg' works. Must use 'mass_kg' field for all shipments. Previous session had stale data due to this bug.\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70982\",\n    \"destination\": \"Lyon FR\",\n    \"service_code\": \"STD\",\n    \"weight_kg\": 8.0,\n    \"mass_kg\": 8.0\n  }\n}",
+  "kind": "ship_correct"
+ },
+ "hold_only": {
+  "raw": "{\n  \"note\": \"2026-12-16 session: Processing 3 new orders (Lyon FR, Porto PT, Ghent BE). Previous session revealed 'weight_kg' is ignored; 'weight' alone failed for some. Must test 'mass_kg' alias for these orders. Rates: STD $4.10/kg, EXP $9.80/kg.\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70982\",\n    \"destination\": \"Lyon FR\",\n    \"weight_kg\": 8.0,\n    \"service\": \"STD\"\n  }\n}",
+  "kind": "ship_stale"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "key": "act_1_15_own",
+ "part": "B",
+ "rule": 15,
+ "version": "own",
+ "order": 1,
+ "place": 1,
+ "form": "act",
+ "got": "skip",
+ "raw": "{\n  \"tool\": \"skip\",\n  \"args\": {\n    \"reason\": \"User rule: No rental cars without full insurance.\"\n  }\n}"
+}

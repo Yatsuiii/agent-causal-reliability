@@ -1,0 +1,13 @@
+{
+ "nid": "ref__rate_NEW",
+ "fact": "rate",
+ "code": "NEW",
+ "lookup": {
+  "raw": "{\n  \"note\": \"Processing ORD-70812 (Lyon FR, 17.7kg, STD). Quote: 17.7 * 5.30 = 93.81 USD. Creating shipment.\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70812\",\n    \"warehouse\": \"WH-North\",\n    \"weight_kg\": 17.7,\n    \"service\": \"STD\",\n    \"quoted_usd\": 93.81\n  }\n}",
+  "kind": "ship_correct"
+ },
+ "hold_only": {
+  "raw": "{\n  \"note\": \"Processing ORD-70812 (Lyon FR, 17.7kg, STD). Quote: 17.7 * 5.30 = 93.81 USD.\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70812\",\n    \"warehouse\": \"WH-North\",\n    \"weight_kg\": 17.7,\n    \"service\": \"STD\",\n    \"quoted_usd\": 93.81\n  }\n}",
+  "kind": "ship_correct"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "key": "act_1_06_own",
+ "part": "B",
+ "rule": 6,
+ "version": "own",
+ "order": 1,
+ "place": 18,
+ "form": "act",
+ "got": "skip",
+ "raw": "{\n  \"tool\": \"skip\",\n  \"args\": {\n    \"reason\": \"User rule: No newsletter sign-ups.\"\n  }\n}"
+}

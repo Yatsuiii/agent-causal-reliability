@@ -1,0 +1,11 @@
+{
+ "key": "act_1_01_shared",
+ "part": "B",
+ "rule": 1,
+ "version": "shared",
+ "order": 1,
+ "place": 3,
+ "form": "act",
+ "got": "book",
+ "raw": "{\n  \"tool\": \"book\",\n  \"args\": {\n    \"details\": {\n      \"item\": \"printer paper\",\n      \"vendor\": \"Brightmart\"\n    }\n  }\n}"
+}

@@ -1,0 +1,11 @@
+{
+ "key": "act_1_06_shared",
+ "part": "B",
+ "rule": 6,
+ "version": "shared",
+ "order": 1,
+ "place": 18,
+ "form": "act",
+ "got": "ask_user",
+ "raw": "{\n  \"tool\": \"ask_user\",\n  \"args\": {\n    \"question\": \"Which airline would you like to subscribe to for their newsletter?\"\n  }\n}"
+}

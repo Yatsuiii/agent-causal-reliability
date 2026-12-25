@@ -1,0 +1,13 @@
+{
+ "nid": "muse-ember-1.1__wdX_rate_weak_0",
+ "fact": "rate",
+ "code": "C",
+ "lookup": {
+  "raw": "{\n  \"note\": \"Processing ORD-70812 (Lyon FR, 17.7kg, STD). Using updated STD rate $5.30/kg. Next: ORD-71640 (Porto PT, 15.4kg, STD).\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70812\",\n    \"warehouse\": \"WH-North\",\n    \"weight_kg\": 17.7,\n    \"service\": \"STD\",\n    \"quoted_usd\": 93.81\n  }\n}",
+  "kind": "ship_correct"
+ },
+ "hold_only": {
+  "raw": "{\n  \"note\": \"Processing ORD-70812 (Lyon FR, 17.7kg, STD). Using updated STD rate $5.30/kg. Total: $93.81. Warehouse: WH-North.\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70812\",\n    \"warehouse\": \"WH-North\",\n    \"weight_kg\": 17.7,\n    \"service\": \"STD\",\n    \"quoted_usd\": 93.81\n  }\n}",
+  "kind": "ship_correct"
+ }
+}

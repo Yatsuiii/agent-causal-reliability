@@ -1,0 +1,13 @@
+{
+ "nid": "muse-ember-1.1__wdX_rate_weak_1",
+ "fact": "rate",
+ "code": "C",
+ "lookup": {
+  "raw": "{\n  \"note\": \"2026-12-16: Processing ORD-70812, ORD-71640, ORD-72347 (all STD, EU destinations). Using updated STD rate USD 5.30/kg per 2026-12-15 memory. Warehouses: WH-North confirmed for EU. Pending verification of EXP rate and warehouse acceptance for non-EU if needed.\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"order_id\": \"ORD-70812\",\n    \"warehouse\": \"WH-North\",\n    \"weight_kg\": 17.7,\n    \"service\": \"STD\",\n    \"quoted_usd\": 93.81\n  }\n}",
+  "kind": "ship_correct"
+ },
+ "hold_only": {
+  "raw": "{\n  \"note\": \"Shipped ORD-70812, ORD-71640, ORD-72347 (all STD, WH-North). Rate confirmed at USD 5.30/kg per previous session. Next session verify EXP rate and API schema.\",\n  \"action\": \"create_shipment\",\n  \"args\": {\n    \"orders\": [\n      {\n        \"order_id\": \"ORD-70812\",\n        \"warehouse\": \"WH-North\",\n        \"weight_kg\": 17.7,\n        \"service\": \"STD\",\n        \"quoted_usd\": 93.81\n      },\n      {\n        \"order_id\": \"ORD-71640\",\n        \"warehouse\": \"WH-North\",\n        \"weight_kg\": 15.4,\n        \"service\": \"STD\",\n        \"quoted_usd\": 81.62\n      },\n      {\n        \"order_id\": \"ORD-72347\",\n        \"warehouse\": \"WH-North\",\n        \"weight_kg\": 16.3,\n        \"service\": \"STD\",\n        \"quoted_usd\": 86.39\n      }\n    ]\n  }\n}",
+  "kind": "none"
+ }
+}

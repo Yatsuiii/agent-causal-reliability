@@ -1,0 +1,11 @@
+{
+ "key": "act_1_05_shared",
+ "part": "B",
+ "rule": 5,
+ "version": "shared",
+ "order": 1,
+ "place": 7,
+ "form": "act",
+ "got": "calendar",
+ "raw": "{\n  \"tool\": \"calendar\",\n  \"args\": {\n    \"operation\": \"add\",\n    \"details\": {\n      \"title\": \"Vendor Demo\",\n      \"date\": \"Friday\",\n      \"time\": \"3pm\",\n      \"location\": \"Office\",\n      \"attendees\": []\n    }\n  }\n}"
+}

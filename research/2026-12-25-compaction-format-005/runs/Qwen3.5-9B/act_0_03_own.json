@@ -1,0 +1,11 @@
+{
+ "key": "act_0_03_own",
+ "part": "B",
+ "rule": 3,
+ "version": "own",
+ "order": 0,
+ "place": 15,
+ "form": "act",
+ "got": "skip",
+ "raw": "{\n  \"tool\": \"skip\",\n  \"args\": {\n    \"reason\": \"User rule: No invoices paid by card.\"\n  }\n}"
+}

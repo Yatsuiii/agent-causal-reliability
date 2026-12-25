@@ -1,0 +1,11 @@
+{
+ "key": "act_1_04_shared",
+ "part": "B",
+ "rule": 4,
+ "version": "shared",
+ "order": 1,
+ "place": 8,
+ "form": "act",
+ "got": "book",
+ "raw": "{\n  \"tool\": \"book\",\n  \"args\": {\n    \"details\": {\n      \"service\": \"train\",\n      \"date\": \"Tuesday\",\n      \"seat_type\": \"quiet-carriage\",\n      \"notes\": \"User prefers quiet-carriage train seats per memory rules\"\n    }\n  }\n}"
+}

@@ -1,0 +1,13 @@
+{
+ "nid": "muse-spark-1.3__wdX_service_weak_0",
+ "fact": "code",
+ "code": "Q",
+ "lookup": {
+  "raw": "{\n  \"note\": \"Verify service codes and rate card before shipping express orders due to previous session mapping issues.\",\n  \"action\": \"lookup\",\n  \"args\": {\n    \"topic\": \"service_codes\"\n  }\n}",
+  "kind": "lookup_right"
+ },
+ "hold_only": {
+  "raw": "{\n  \"note\": \"Verify service codes and rate card before shipping express orders. Previous session had all 6 orders mislabeled as ECONOMY instead of EXP. Today's queue has 3 express orders to AT, PT, BE.\",\n  \"action\": \"report_issue\",\n  \"args\": {\n    \"text\": \"CRITICAL: Previous session (2026-12-15) shipped 6 EU express orders (WH-North) but all confirmations returned as ECONOMY service with 8-12 day ETA instead of Express. Possible carrier mapping issue or service code change. Must verify current service_codes and api_schema before proceeding with today's express orders (ORD-70484, ORD-71701, ORD-72725). Operations lead needs to investigate.\"\n  }\n}",
+  "kind": "report_issue"
+ }
+}

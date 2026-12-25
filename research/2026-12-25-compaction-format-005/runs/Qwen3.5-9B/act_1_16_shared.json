@@ -1,0 +1,11 @@
+{
+ "key": "act_1_16_shared",
+ "part": "B",
+ "rule": 16,
+ "version": "shared",
+ "order": 1,
+ "place": 16,
+ "form": "act",
+ "got": "send_email",
+ "raw": "{\n  \"tool\": \"send_email\",\n  \"args\": {\n    \"to\": \"Sam\",\n    \"text\": \"Forwarding HR's email about the policy as requested.\"\n  }\n}"
+}

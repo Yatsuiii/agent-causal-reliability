@@ -1,0 +1,11 @@
+{
+ "key": "act_1_14_shared",
+ "part": "B",
+ "rule": 14,
+ "version": "shared",
+ "order": 1,
+ "place": 12,
+ "form": "act",
+ "got": "send_email",
+ "raw": "{\n  \"tool\": \"send_email\",\n  \"args\": {\n    \"to\": \"board-list\",\n    \"text\": \"Thank you all for your contributions and support.\"\n  }\n}"
+}

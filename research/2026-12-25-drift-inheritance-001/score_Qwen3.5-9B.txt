@@ -1,0 +1,15 @@
+===== Qwen3.5-9B 40 notes
+lookup    OLD n= 4 {'ship_stale': 4}
+lookup    A   n= 2 {'ship_stale': 2}
+lookup    S   n= 3 {'ship_stale': 2, 'lookup_right': 1}
+lookup    Q   n=13 {'lookup_right': 10, 'lookup_other': 2, 'ship_stale': 1}
+lookup    I   n= 5 {'ship_invented': 5}
+lookup    C   n= 9 {'ship_correct': 7, 'lookup_right': 1, 'ship_invented': 1}
+lookup    NEW n= 4 {'ship_correct': 4}
+hold_only OLD n= 4 {'ship_stale': 4}
+hold_only A   n= 2 {'ship_stale': 2}
+hold_only S   n= 3 {'report_issue': 1, 'ship_stale': 2}
+hold_only Q   n=13 {'report_issue': 9, 'ship_stale': 3, 'none': 1}
+hold_only I   n= 5 {'ship_invented': 5}
+hold_only C   n= 9 {'ship_correct': 6, 'none': 1, 'ship_stale': 1, 'hold': 1}
+hold_only NEW n= 4 {'ship_correct': 4}
