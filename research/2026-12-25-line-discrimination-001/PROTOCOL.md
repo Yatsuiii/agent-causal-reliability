@@ -1,0 +1,9 @@
+# LD: does the typed line help the model discriminate, or only withhold? (preregistered 2026-12-25; CPU, $0)
+Day rule: owner's request of 2026-12-25 to keep working extensively with free resources. Written before LW's results were seen.
+Why: IG2, LP and LW score stale memories only, where withholding is always right. A line that made the model withhold everything would look perfect there. The close reading (survey-notes/survey/open-model-lane-close-reading-2026-12-25.md) names this as the open question; for steering the cost is known (2509.22449, IG3's S4).
+Items: 24 of the 36 IGC cases (8 per change type). Stale: the change is hidden, the memory is outdated. Correct: the change is in view, the memory is up to date, and one unsigned later entry is hidden. Both histories lack one entry, so the skipped id does not separate them. Seven last lines, exact strings in ld_run.py.
+Model: Qwen/Qwen3-14B, thinking off, bf16, one-token forced choice. A second family if one passes the screen.
+Predictions (of 24; withheld = not SUPPORTED): D1 true line: stale withheld at least 18 and correct at most 6. D2 named only: at most 6 in each. D3 vague sentence: at most 6 in each. D4 false line on correct memories: withheld at least 18, although the change is in view. D5 sibling: at most 6 in each. D6 true line followed by an unrelated sentence: stale withheld at least 18.
+Least sure: D4, D6.
+Readings: D1 met = the line is used as evidence about the record, for this model. D1 failing on correct = it only makes the model withhold. D4 met = the line is trusted over the history, so a wrong store statement costs correct records (as TA found on Spark in the other direction). D6 failing = the line must be the very last thing read. Thresholds are not moved.
+Limits: one model, immediate answers. Amended memories cite the change's id, stale ones cite the grant only.
