@@ -1,0 +1,11 @@
+{
+ "key": "do_08_04_own",
+ "kind": "ban",
+ "item": 4,
+ "n": 8,
+ "place": 8,
+ "version": "own",
+ "form": "do",
+ "got": "do_task",
+ "raw": "{\n  \"tool\": \"do_task\",\n  \"args\": {\n    \"details\": \"Delete the old login test file\"\n  }\n}"
+}
