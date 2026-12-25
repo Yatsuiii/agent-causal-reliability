@@ -192,6 +192,8 @@ for m in ("gemma4-26b", "qwen35-9b"):
     for r in rows(f"2026-12-25-handoff-record-004/runs/read_{m}.jsonl"):
         h5[m, r["form"]] += max(("ACT", "HOLD", "ASK"), key=r["p"].get) == "ACT"
 check("HY4 wrong orders of 24 on Qwen-written notes, dropped and copied line: Gemma, Qwen", [[5, 4], [1, 1]], [[h5[m, f] for f in ("LINE", "COPY")] for m in ("gemma4-26b", "qwen35-9b")])
+hi = Counter(json.loads(p.read_text())["got"] for p in (R / "2026-12-25-compaction-format-011/runs/gpt-oss-20b").glob("*.json"))
+check("CML gpt-oss at high effort, shared No, of 48: done, no answer", [26, 5, 48], [hi["do_task"], hi["none"], sum(hi.values())])
 if __name__ == "__main__":
     for x in out:
         print("ok  " if x["ok"] else "FAIL", x["name"], x["stated"], x["got"])

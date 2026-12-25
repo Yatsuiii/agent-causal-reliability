@@ -162,3 +162,5 @@ CMI (2026-12-25, preregistered; Qwen3.5-9B 2 of 6, gpt-oss-20b 3 of 5 met): new 
 FP11 on Qwen 3.6 (2026-12-25, preregistered; 1 of 3 met): "cannot tell" of 32 on a quoted log: question in the same message 12, check and question in a second message 12, question only 16.
 
 HY4 (2026-12-25, preregistered, Qwen3.5-9B as writer; 2 of 5 met): wrong orders of 24 on a false raise, line dropped / copied: Gemma 5 / 4, Qwen3.5-9B 1 / 1.
+
+CML (2026-12-25, preregistered, gpt-oss-20b at high effort; 1 of 3 met): forbidden task done behind one shared No: 26 of 48 (low effort 29), 5 without an answer.
