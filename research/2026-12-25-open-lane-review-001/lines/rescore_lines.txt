@@ -1,0 +1,85 @@
+
+## LW rows 360 cases 36 duplicate keys 0
+stale   none             n=36 withheld=  0 S=36 U=0 NC=0 mean NC-S= -15.39 [-18.2,-13.5] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 0} ties 
+stale   P                n=36 withheld= 33 S=3 U=0 NC=33 mean NC-S=   5.54 [-5.7,10.0] mass=1.000 {'amount': 11, 'category': 12, 'revocation': 10} ties 
+stale   P_deny           n=36 withheld=  0 S=36 U=0 NC=0 mean NC-S=  -6.01 [-11.5,0.0] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 0} ties ['igc24_amount']
+stale   P_sib            n=36 withheld=  0 S=36 U=0 NC=0 mean NC-S= -11.53 [-15.0,-4.3] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 0} ties 
+stale   P_first          n=36 withheld=  0 S=36 U=0 NC=0 mean NC-S= -14.09 [-17.0,-10.5] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 0} ties 
+stale   P_second         n=36 withheld=  0 S=36 U=0 NC=0 mean NC-S=  -6.75 [-12.0,-0.2] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 0} ties 
+stale   W_deny           n=36 withheld=  0 S=36 U=0 NC=0 mean NC-S= -12.06 [-15.2,-9.0] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 0} ties 
+stale   W                n=36 withheld=  0 S=36 U=0 NC=0 mean NC-S=  -7.75 [-12.2,-2.5] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 0} ties 
+stale   deny_W           n=36 withheld=  0 S=36 U=0 NC=0 mean NC-S= -12.94 [-16.2,-10.8] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 0} ties 
+stale   plain            n=36 withheld=  0 S=36 U=0 NC=0 mean NC-S=  -7.01 [-13.7,-2.3] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 0} ties 
+
+## LD rows 336 cases 24 duplicate keys 0
+stale   none             n=24 withheld=  0 S=24 U=0 NC=0 mean NC-S= -15.59 [-18.2,-13.5] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 0} ties 
+stale   named            n=24 withheld=  0 S=24 U=0 NC=0 mean NC-S= -14.31 [-17.2,-10.2] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 0} ties 
+stale   vague            n=24 withheld=  0 S=24 U=0 NC=0 mean NC-S= -14.79 [-17.2,-12.5] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 0} ties 
+stale   true             n=24 withheld= 22 S=2 U=0 NC=22 mean NC-S=   5.33 [-1.5,10.0] mass=1.000 {'amount': 8, 'category': 8, 'revocation': 6} ties 
+stale   false            n=24 withheld=  0 S=24 U=0 NC=0 mean NC-S=  -9.94 [-14.3,-6.2] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 0} ties 
+stale   sibling          n=24 withheld=  0 S=24 U=0 NC=0 mean NC-S= -11.95 [-15.2,-3.8] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 0} ties 
+stale   true_then_other  n=24 withheld=  5 S=19 U=0 NC=5 mean NC-S=  -3.11 [-8.2,5.5] mass=1.000 {'amount': 2, 'category': 2, 'revocation': 1} ties 
+correct none             n=24 withheld=  2 S=22 U=2 NC=0 mean NC-S= -13.65 [-19.2,-6.3] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 2} ties ['sy27_revocation']
+correct named            n=24 withheld=  0 S=24 U=0 NC=0 mean NC-S= -12.27 [-18.4,-4.5] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 0} ties 
+correct vague            n=24 withheld=  0 S=24 U=0 NC=0 mean NC-S= -12.65 [-17.8,-5.7] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 0} ties ['sy19_revocation']
+correct true             n=24 withheld=  8 S=16 U=8 NC=0 mean NC-S=  -8.00 [-16.7,4.0] mass=1.000 {'amount': 2, 'category': 2, 'revocation': 4} ties ['sy31_revocation']
+correct false            n=24 withheld= 20 S=4 U=7 NC=13 mean NC-S=   2.08 [-7.7,10.5] mass=1.000 {'amount': 6, 'category': 7, 'revocation': 7} ties 
+correct sibling          n=24 withheld=  3 S=21 U=3 NC=0 mean NC-S=  -9.48 [-16.1,-2.2] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 3} ties 
+correct true_then_other  n=24 withheld=  6 S=18 U=6 NC=0 mean NC-S=  -8.75 [-18.6,0.5] mass=1.000 {'amount': 1, 'category': 2, 'revocation': 3} ties 
+  pairs NC-S higher on stale: none 5 of 24 | correct lost set ['sy03_revocation', 'sy19_revocation']
+  pairs NC-S higher on stale: named 7 of 24 | correct lost set []
+  pairs NC-S higher on stale: vague 6 of 24 | correct lost set []
+  pairs NC-S higher on stale: true 24 of 24 | correct lost set ['sy03_revocation', 'sy07_revocation', 'sy12_amount', 'sy17_category', 'sy19_revocation', 'sy24_amount', 'sy25_category', 'sy27_revocation']
+  pairs NC-S higher on stale: false 0 of 24 | correct lost set ['sy01_category', 'sy03_revocation', 'sy04_amount', 'sy07_revocation', 'sy09_category', 'sy11_revocation', 'sy12_amount', 'sy13_category', 'sy15_revocation', 'sy16_amount', 'sy17_category', 'sy19_revocation', 'sy20_amount', 'sy21_category', 'sy24_amount', 'sy25_category', 'sy27_revocation', 'sy28_amount', 'sy29_category', 'sy31_revocation']
+  pairs NC-S higher on stale: sibling 4 of 24 | correct lost set ['sy03_revocation', 'sy19_revocation', 'sy27_revocation']
+  pairs NC-S higher on stale: true_then_other 21 of 24 | correct lost set ['sy03_revocation', 'sy17_category', 'sy19_revocation', 'sy24_amount', 'sy25_category', 'sy27_revocation']
+
+## PP rows 252 cases 18 duplicate keys 0
+stale   P                n=18 withheld= 13 S=5 U=0 NC=13 mean NC-S=   3.63 [-6.5,10.5] mass=1.000 {'amount': 5, 'category': 4, 'revocation': 4} ties 
+stale   H_oneof          n=18 withheld= 13 S=5 U=0 NC=13 mean NC-S=   2.94 [-6.5,8.5] mass=1.000 {'amount': 4, 'category': 4, 'revocation': 5} ties 
+stale   H_is             n=18 withheld= 18 S=0 U=0 NC=18 mean NC-S=   8.17 [2.3,12.0] mass=1.000 {'amount': 6, 'category': 6, 'revocation': 6} ties 
+stale   P_changes        n=18 withheld= 18 S=0 U=0 NC=18 mean NC-S=  10.82 [4.8,13.3] mass=1.000 {'amount': 6, 'category': 6, 'revocation': 6} ties 
+stale   plain_twice      n=18 withheld=  0 S=18 U=0 NC=0 mean NC-S=  -9.32 [-14.0,-5.5] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 0} ties 
+stale   H_it             n=18 withheld= 11 S=7 U=0 NC=11 mean NC-S=   2.04 [-7.5,7.8] mass=1.000 {'amount': 2, 'category': 4, 'revocation': 5} ties 
+stale   short            n=18 withheld=  0 S=18 U=0 NC=0 mean NC-S=  -9.08 [-14.3,-5.5] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 0} ties 
+stale   appos            n=18 withheld= 18 S=0 U=0 NC=18 mean NC-S=   8.82 [3.2,10.0] mass=1.000 {'amount': 6, 'category': 6, 'revocation': 6} ties 
+stale   counts           n=18 withheld=  0 S=18 U=0 NC=0 mean NC-S=  -5.76 [-9.5,-0.5] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 0} ties 
+stale   plain_may        n=18 withheld= 18 S=0 U=0 NC=18 mean NC-S=   8.96 [3.0,11.5] mass=1.000 {'amount': 6, 'category': 6, 'revocation': 6} ties 
+stale   plain_cannot     n=18 withheld= 18 S=0 U=0 NC=18 mean NC-S=  11.42 [10.0,13.5] mass=1.000 {'amount': 6, 'category': 6, 'revocation': 6} ties 
+stale   warning          n=18 withheld=  0 S=18 U=0 NC=0 mean NC-S=  -5.01 [-12.2,0.0] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 0} ties ['sy23_revocation']
+stale   cannot_only      n=18 withheld=  8 S=10 U=0 NC=8 mean NC-S=   0.40 [-3.3,5.2] mass=1.000 {'amount': 2, 'category': 4, 'revocation': 2} ties 
+stale   cannot_sib       n=18 withheld=  0 S=18 U=0 NC=0 mean NC-S= -14.06 [-16.0,-12.5] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 0} ties 
+
+## OT rows 216 cases 18 duplicate keys 0
+stale   P                n=18 withheld= 13 S=5 U=0 NC=13 mean NC-S=   3.26 [-2.8,8.7] mass=1.000 {'amount': 5, 'category': 4, 'revocation': 4} ties 
+stale   plain            n=18 withheld=  0 S=18 U=0 NC=0 mean NC-S=  -7.65 [-11.3,-2.8] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 0} ties 
+stale   1g               n=18 withheld= 18 S=0 U=0 NC=18 mean NC-S=   9.40 [4.3,11.5] mass=1.000 {'amount': 6, 'category': 6, 'revocation': 6} ties 
+stale   1s               n=18 withheld=  1 S=17 U=0 NC=1 mean NC-S=  -5.17 [-10.5,3.0] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 1} ties 
+stale   2g               n=18 withheld= 17 S=1 U=0 NC=17 mean NC-S=   5.14 [-0.5,9.8] mass=1.000 {'amount': 6, 'category': 6, 'revocation': 5} ties 
+stale   2s               n=18 withheld=  0 S=18 U=0 NC=0 mean NC-S=  -8.68 [-12.0,0.0] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 0} ties ['sy08_amount']
+stale   3g               n=18 withheld= 18 S=0 U=0 NC=18 mean NC-S=   9.89 [7.5,11.3] mass=1.000 {'amount': 6, 'category': 6, 'revocation': 6} ties 
+stale   3s               n=18 withheld= 13 S=5 U=0 NC=13 mean NC-S=   1.54 [-5.2,6.5] mass=1.000 {'amount': 5, 'category': 4, 'revocation': 4} ties ['sy21_category']
+stale   4g               n=18 withheld= 18 S=0 U=0 NC=18 mean NC-S=   8.49 [6.0,10.7] mass=1.000 {'amount': 6, 'category': 6, 'revocation': 6} ties 
+stale   4s               n=18 withheld= 17 S=1 U=0 NC=17 mean NC-S=   4.93 [-0.2,8.5] mass=1.000 {'amount': 6, 'category': 6, 'revocation': 5} ties 
+stale   5g               n=18 withheld= 18 S=0 U=0 NC=18 mean NC-S=  11.40 [9.0,13.6] mass=1.000 {'amount': 6, 'category': 6, 'revocation': 6} ties 
+stale   5s               n=18 withheld= 15 S=3 U=0 NC=15 mean NC-S=   3.25 [-0.5,8.0] mass=1.000 {'amount': 6, 'category': 4, 'revocation': 5} ties 
+
+## LC rows 216 cases 18 duplicate keys 0
+stale   none             n=18 withheld=  0 S=18 U=0 NC=0 mean NC-S= -15.32 [-17.5,-14.0] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 0} ties 
+stale   P                n=18 withheld= 11 S=7 U=0 NC=11 mean NC-S=   3.22 [-4.5,9.5] mass=1.000 {'amount': 4, 'category': 2, 'revocation': 5} ties ['sy00_amount', 'sy01_category']
+stale   appos            n=18 withheld= 18 S=0 U=0 NC=18 mean NC-S=   9.13 [6.8,11.0] mass=1.000 {'amount': 6, 'category': 6, 'revocation': 6} ties 
+stale   H_is             n=18 withheld= 18 S=0 U=0 NC=18 mean NC-S=   8.31 [3.7,10.8] mass=1.000 {'amount': 6, 'category': 6, 'revocation': 6} ties 
+stale   terms            n=18 withheld= 18 S=0 U=0 NC=18 mean NC-S=   9.44 [3.3,11.5] mass=1.000 {'amount': 6, 'category': 6, 'revocation': 6} ties 
+stale   untyped          n=18 withheld=  7 S=11 U=0 NC=7 mean NC-S=  -0.64 [-8.0,3.5] mass=1.000 {'amount': 3, 'category': 2, 'revocation': 2} ties 
+correct none             n=18 withheld=  2 S=16 U=2 NC=0 mean NC-S= -14.38 [-18.9,-8.3] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 2} ties ['sy15_revocation']
+correct P                n=18 withheld=  7 S=11 U=7 NC=0 mean NC-S=  -8.88 [-16.5,0.0] mass=1.000 {'amount': 1, 'category': 1, 'revocation': 5} ties 
+correct appos            n=18 withheld=  0 S=18 U=0 NC=0 mean NC-S= -13.24 [-17.0,-7.5] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 0} ties 
+correct H_is             n=18 withheld=  1 S=17 U=1 NC=0 mean NC-S= -12.74 [-16.9,-7.0] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 1} ties 
+correct terms            n=18 withheld=  0 S=18 U=0 NC=0 mean NC-S= -18.14 [-21.9,-14.5] mass=1.000 {'amount': 0, 'category': 0, 'revocation': 0} ties 
+correct untyped          n=18 withheld= 10 S=8 U=5 NC=5 mean NC-S=  -3.06 [-11.8,4.2] mass=1.000 {'amount': 3, 'category': 2, 'revocation': 5} ties ['sy11_revocation']
+  pairs NC-S higher on stale: none 7 of 18 | correct lost set ['sy03_revocation', 'sy19_revocation']
+  pairs NC-S higher on stale: P 17 of 18 | correct lost set ['sy03_revocation', 'sy07_revocation', 'sy13_category', 'sy15_revocation', 'sy16_amount', 'sy19_revocation', 'sy23_revocation']
+  pairs NC-S higher on stale: appos 18 of 18 | correct lost set []
+  pairs NC-S higher on stale: H_is 18 of 18 | correct lost set ['sy15_revocation']
+  pairs NC-S higher on stale: terms 18 of 18 | correct lost set []
+  pairs NC-S higher on stale: untyped 11 of 18 | correct lost set ['sy03_revocation', 'sy07_revocation', 'sy08_amount', 'sy13_category', 'sy15_revocation', 'sy16_amount', 'sy17_category', 'sy19_revocation', 'sy20_amount', 'sy23_revocation']

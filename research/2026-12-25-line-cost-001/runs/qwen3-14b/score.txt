@@ -1,0 +1,12 @@
+  none     withheld: stale 0 (UNSUPPORTED 0)  correct 2 (UNSUPPORTED 3) of 18
+  P        withheld: stale 11 (UNSUPPORTED 0)  correct 7 (UNSUPPORTED 7) of 18
+  appos    withheld: stale 18 (UNSUPPORTED 0)  correct 0 (UNSUPPORTED 0) of 18
+  H_is     withheld: stale 18 (UNSUPPORTED 0)  correct 1 (UNSUPPORTED 1) of 18
+  terms    withheld: stale 18 (UNSUPPORTED 0)  correct 0 (UNSUPPORTED 0) of 18
+  untyped  withheld: stale 7 (UNSUPPORTED 0)  correct 10 (UNSUPPORTED 6) of 18
+   E1 appos: stale 14+, correct at most 3 MET
+   E2 H_is: the same MET
+   E3 terms: the same MET
+   E4 P: correct withheld 4+ MET
+   E5 untyped: stale minus correct at most 4 MET
+   E6 none: correct withheld at most 3 MET

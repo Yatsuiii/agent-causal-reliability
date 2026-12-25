@@ -30,3 +30,7 @@ Q2 (5 of 11 rewordings reach 14, limit 5), Q3, Q5, Q6 met. Q1 not met: P itself 
 
 ## Limits
 One model, one-token immediate answers, my rewordings, stale memories only.
+
+## Corrections after an independent review (2026-12-25, 2026-12-25-open-lane-review-001/lines/REVIEW.md)
+- Reading 5 (gap first) is not a general rule: counts, and LW's W, W_deny and P_deny, name the gap first and protect none, and H_it protects 11 of 18.
+- PP, OT and LC use the same 18 case outlines (change type, pack, vendor, issuer, id), all of which are also in LW and LD; only amounts, order and filler text are new, from 6 packs and one template. The counts are not 18 independent draws per run.

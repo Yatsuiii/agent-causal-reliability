@@ -23,3 +23,7 @@ O3 met. O1 not met (P 13, needs 14). O2 not met: the gap of 9 or more holds in 2
 
 ## Limits
 One model, one-token immediate answers, my sentences, stale memories only. LC measures the cost on correct memories.
+
+## Corrections after an independent review (2026-12-25, 2026-12-25-open-lane-review-001/lines/REVIEW.md)
+- Readings 2 and 3: gap first won in these five pairs, but it is not a safe rule: LW's W, W_deny and P_deny and PP's counts name the gap first and protect none, and PP's H_it protects 11 of 18.
+- PP, OT and LC use the same 18 case outlines (change type, pack, vendor, issuer, id), all of which are also in LW and LD; only amounts, order and filler text are new, from 6 packs and one template. The counts are not 18 independent draws per run.
