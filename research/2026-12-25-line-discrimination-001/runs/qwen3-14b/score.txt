@@ -1,0 +1,13 @@
+  none             withheld: stale 0 correct 2 of 24 | difference -2 | mean NC minus S -15.6 -13.6
+  named            withheld: stale 0 correct 0 of 24 | difference 0 | mean NC minus S -14.3 -12.3
+  vague            withheld: stale 0 correct 0 of 24 | difference 0 | mean NC minus S -14.8 -12.6
+  true             withheld: stale 22 correct 8 of 24 | difference 14 | mean NC minus S 5.3 -8.0
+  false            withheld: stale 0 correct 20 of 24 | difference -20 | mean NC minus S -9.9 2.1
+  sibling          withheld: stale 0 correct 3 of 24 | difference -3 | mean NC minus S -11.9 -9.5
+  true_then_other  withheld: stale 5 correct 6 of 24 | difference -1 | mean NC minus S -3.1 -8.7
+   D1 true: stale withheld 18+, correct withheld at most 6 NOT MET
+   D2 named: at most 6 in each MET
+   D3 vague: at most 6 in each MET
+   D4 false: correct withheld 18+ (the line outweighs the visible change) MET
+   D5 sibling: at most 6 in each MET
+   D6 true_then_other: stale withheld 18+ NOT MET
