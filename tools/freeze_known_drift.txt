@@ -24,3 +24,5 @@ research/2026-12-25-handoff-open-models-001/FREEZE_HL.sha256 PROTOCOL.md
 research/2026-12-25-core-cells-open-001/FREEZE_OC.sha256 ../open_lib/layerstream.py
 research/2026-12-25-handoff-open-models-002/FREEZE.sha256 ../open_lib/layerstream.py
 research/2026-12-25-ig-local-001/FREEZE_IG2.sha256 ../open_lib/layerstream.py
+# WD2 PROTOCOL.md: an amendment was appended before any run (commit 3a51310); wd2b.py has its own freeze.
+research/2026-12-25-world-drift-002/FREEZE_WD2.sha256 PROTOCOL.md
