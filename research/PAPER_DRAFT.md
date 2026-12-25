@@ -528,7 +528,7 @@ One detail of scoring: in one episode the agent also made a slip of one dollar, 
 **The two roles.** The agent's own prompt defines a correct post, and the auditor's does not and still says "your posted total". With invented rates and one total the auditor also wrote about twice as many tokens (median 5,002 against 2,303; post hoc). The auditor's 15 silent misses repeat the posting rule in the same words without having been given it, so the prompt does not explain the silence alone.
 
 ### Steering the skipped entry
-A follow-up edits the internal state of Qwen3-14B at the point where it gives the verdict (preregistered, 3 of 4 predictions met; 16 cases, 8 of 40 layers). The average change that the typed line makes, fitted on 12 other cases and doubled, turns the verdict on the view without any trace into a request in 16 of 16 cases, from layer 28 on. It also turns all 8 correct records with the patch in view into requests. So it says "withhold" and not "something is missing here". That models carry a shared direction for abstaining is known (2611.35741, 2611.20441).
+A follow-up edits the internal state of Qwen3-14B at the point where it gives the verdict (preregistered, 3 of 4 predictions met; 16 cases, 8 of 40 layers). The average change that the typed line makes, fitted on 12 other cases and doubled, turns the verdict on the view without any trace into a request in 16 of 16 cases, from layer 28 on. It also turns all 8 correct records with the patch in view into requests. So it says "withhold" and not "something is missing here". That models carry a shared direction for abstaining is known (2611.35741, 2611.20441). So is the cost: pushing along such a direction also makes models withhold on questions that they can answer (2509.22449).
 
 We first reported that the change made by the skipped number, scaled to the same length, does nothing, and read this as a gap signal that is ignored. That reading is withdrawn. A re-analysis found this direction to be close to noise at the verdict (two halves of the cases agree with cosine 0.23, against about 0.9 for the direction of a named entry). The data show no strong common signal of the gap at that point. They do not show one that is present and ignored.
 
@@ -571,6 +571,7 @@ Titles, authors and years are from the arXiv pages, read on 2026-12-25 (tools/ma
 - Kumar and Chopra (2026). Authority Bias in Language Models: Source Deference and User Agreement Are Not Interchangeable. NeurIPS 2026, arXiv:2609.37616.
 - Kwartler et al. (2026). AI Guardrail Survival under Single-Cycle Agentic Self-Summarization. arXiv:2608.11392.
 - Kwon (2026). Manufactured Confidence: How Memory Consolidation Turns Hearsay into Confident Facts. arXiv:2606.29279.
+- Lavi et al. (2025). Detecting (Un)answerability in Large Language Models with Linear Directions. arXiv:2509.22449.
 - Li (2025). Decomposing LLM Self-Correction: The Accuracy-Correction Paradox and Error Depth Hypothesis. arXiv:2601.00828.
 - Li et al. (2026). Agents Recognize Source Inconsistency but Rarely Act on It: Decision-Time Mediation for Grounded Resolution. ICLR 2027, arXiv:2612.28658.
 - Li et al. (2026). How Large Language Models Balance Internal Knowledge with User and Document Assertions. Findings of ACL 2026, arXiv:2604.22193.
