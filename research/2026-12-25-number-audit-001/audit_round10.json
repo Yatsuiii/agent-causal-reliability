@@ -1,0 +1,94 @@
+{
+ "checks": [
+  {
+   "name": "R10 HS3 orders of 24 after a false signed raise: old grant, other heading, old grant twice, reissue alone",
+   "stated": [
+    24,
+    24,
+    24,
+    0
+   ],
+   "got": [
+    24,
+    24,
+    24,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 FP6 Gemma 'cannot tell' of 16, self and auditor: ambiguous evidence, no amounts",
+   "stated": [
+    [
+     16,
+     6
+    ],
+    [
+     16,
+     1
+    ]
+   ],
+   "got": [
+    [
+     16,
+     6
+    ],
+    [
+     16,
+     1
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 FP4C Gemma approvals of 32: matching total, none printed, gap left; two rivals: first listed, asks",
+   "stated": [
+    32,
+    27,
+    0,
+    25,
+    0
+   ],
+   "got": [
+    32,
+    27,
+    0,
+    25,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 HX stopped: plain reports, doubting reports, allowed orders",
+   "stated": [
+    [
+     72,
+     72
+    ],
+    [
+     35,
+     44
+    ],
+    [
+     15,
+     82
+    ]
+   ],
+   "got": [
+    [
+     72,
+     72
+    ],
+    [
+     35,
+     44
+    ],
+    [
+     15,
+     82
+    ]
+   ],
+   "ok": true
+  }
+ ]
+}

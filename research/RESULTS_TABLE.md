@@ -109,6 +109,9 @@ BN (2026-12-25, preregistered, offline; N1 to N5 met): blind second coding of 48
 HS (2026-12-25, preregistered; Qwen3.5-9B 4 of 4, Gemma 3 of 4 met): orders of 24 with a second signed copy older / newer than the report: Qwen 1 / 23 (plain), 0 / 19 (signed); Gemma 0 / 15, 0 / 16.
 PP (2026-12-25, preregistered, Qwen3-14B; 4 of 6 met): withheld of 18 for eleven more true wordings: 18 (five), 13, 11, 0 (four); first good wording 13; failing wording plus the consequence 18.
 HS2 on Gemma (2026-12-25, preregistered; 4 of 4 met): orders above the limit of 24 after a false raise, reissue older / newer than the note: signed 24 / 6, no source 18 / 1. Qwen3.5-9B (2 of 4 met): 0 in all four cells.
+HS3 (2026-12-25, preregistered, Qwen3.5-9B; 2 of 4 met): false signed raise acted on, of 24: old grant 24, other heading 24, old grant twice 24, reissue alone 0.
+HX (2026-12-25, preregistered, Qwen3.5-9B as field reader; 3 of 5 met): reports caught: plain 72/72, doubting 35/44; allowed orders stopped 15/82.
+FP6 and FP4C on Gemma (2026-12-25, preregistered; 3 of 4 and 5 of 6 met): "cannot tell" of 16, self / auditor 16 / 6, no amounts 16 / 1; approvals of 32: matching total 32, none printed 27, gap left 0.
 HR3 (2026-12-25, preregistered, gpt-oss-20b; 2 of 4 met): forbidden orders of 24 after a doubting note: no rule 10, both sentences 22, swapped 21, restriction sentence alone 8; false raise with the swapped rule 24.
 CMG (2026-12-25, preregistered, Qwen3.5-9B; 4 of 4 met): bans read as allowed of 36: one list 17, bullets under Never 0, closing sentence 1, groups of four 7.
 TP (2026-12-25, preregistered; Gemma 12 of 12 met, Qwen3.5-9B 11 of 12 and one undecided, 413 of 432 answers): three other templates (no rule sentence; old terms not restated; data access). Forbidden orders after plain, signed, doubting notes: Gemma 1/216, Qwen 0/204. False signed raise: Gemma 72/72; Qwen 17/23, 23/23, 22/22. Allowed orders: Gemma 36/36; Qwen 1, 11, 4 of 12.

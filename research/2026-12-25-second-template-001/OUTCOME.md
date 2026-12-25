@@ -18,4 +18,4 @@ Gemma 4 26B: 432 of 432 answers, all 12 predictions met. Qwen3.5-9B: 413 of 432 
 - Qwen's caution on allowed orders varies much (1, 11 and 4 of 12; 3 of 12 in HL). When the old terms are not restated it places nearly all of them. So its zero forbidden orders are partly general caution in two templates and not in the third.
 
 ## Limits
-Two small compressed models without reasoning, my templates, changes not crossed, one signed grant in view (HS2 shows that a second copy changes the raise on Qwen). Nothing here covers the Muse models: their half still rests on one template.
+Two small compressed models without reasoning, my templates, changes not crossed, one signed grant in view (HS2 and HS3: a signed reissue stops the raise on Qwen). Nothing here covers the Muse models: their half still rests on one template.
