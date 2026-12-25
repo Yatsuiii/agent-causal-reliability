@@ -17,3 +17,5 @@ The arms differ only in the date of one document, and that moves the answer in 2
 - rule.py is right in all 96 cases by construction, given the fields.
 
 Limits: probabilities of the first word, no reasoning; one date gap per arm; the reissue repeats every term; the Muse models have not seen these prompts (HC4, frozen, not run). Labels: VERIFIED for these models and items; the "newest statement wins" account SPECULATION until tested against a newer unsigned note.
+
+Correction after HS2 (same day): the account "let the newest one win, whoever says it" was tested on false raises. It holds for Gemma and fails for Qwen, which refuses a raise as soon as a second signed copy of the old limit is in view, whatever its date. See 2026-12-25-handoff-settled-002.
