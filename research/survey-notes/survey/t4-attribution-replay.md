@@ -44,3 +44,4 @@
 - 2026-12-24 (daily tick): compaction loss without long contexts, and authority cues (Governance Decay 2606.22528 L1p, Compaction Cliff 2608.22752, MAST 2503.13657 and Memory Trust Gap 2609.01852 L1p-partial, 2609.11024 and 2605.27157 L0+): [compaction-regime-and-authority-cues.md](compaction-regime-and-authority-cues.md)
 - 2026-12-25 (overnight batch): noticing without acting, and rules that survive compaction but change meaning (15 papers, L1p-partial or L0+): [noticing-vs-acting-and-rule-distortion-wd-cm.md](noticing-vs-acting-and-rule-distortion-wd-cm.md)
 - 2026-12-25 (second batch): the form of a self-check, read-back in code, summaries that change rules (19 papers, L1p-partial or L0+): [self-check-form-and-readback-wd-cm.md](self-check-form-and-readback-wd-cm.md)
+- 2026-12-25 (third batch): one negation over several rules, no earlier test found (3 papers read in part): [shared-negation-lists-cm.md](shared-negation-lists-cm.md)
