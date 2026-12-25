@@ -35,6 +35,9 @@ def tasks():
                     r = re.search(r"\{.*\}", content or "", re.S)
                     try: plan = json.loads(r.group(0)) if r else None
                     except ValueError: plan = None
+                    v = plan.get("verdicts") if isinstance(plan, dict) else None
+                    if isinstance(v, dict): v = plan["verdicts"] = [v]
+                    if not (isinstance(v, list) and v and isinstance(v[0], dict)): plan = None  # score_SM.py crashes on other shapes
                     return {"mem_id": m["mem_id"], "plan": plan, "ok": content is not None, "content": (content or "")[:2500]}
                 out.append((p, f))
     if "FP" in LANES:
@@ -53,18 +56,25 @@ def tasks():
             out.append((od / f"{ep['ep_id']}.json", lambda ep=ep: wd.run_episode(MODEL, ep)))
     return out
 
+def logged(f):
+    """Run one episode and keep [tag, finish_reason, tokens in, tokens out] of each call in its record ('length' = cut off)."""
+    opencall.CALLS.log = []
+    r = f(); r["_calls"] = opencall.CALLS.log; return r
+
+LEFT = []
 def run_all(todo, label):
     todo = [(p, f) for p, f in todo if not p.exists()]
     print(label, len(todo), "to run", flush=True); t0 = time.time(); n = 0
     with ThreadPoolExecutor(WORKERS) as ex:
-        futs = {ex.submit(f): p for p, f in todo}
+        futs = {ex.submit(logged, f): p for p, f in todo}
         for fu in as_completed(futs):
             p = futs[fu]; n += 1
             try:
                 res = json.dumps(fu.result(), indent=1); tmp = p.with_suffix(".tmp")
                 tmp.write_text(res); tmp.replace(p)  # a disconnect mid-write must not leave a half file that looks done
             except Exception as e:  # one failed episode must not stop the others; it is retried on the next run
-                print("FAILED", p.name, repr(e)[:200], flush=True)
+                LEFT.append(p.name)
+                if not isinstance(e, opencall.ServerDown): print("FAILED", p.name, repr(e)[:200], flush=True)
             if n % 10 == 0 or n == len(todo):
                 print(f"{label} {n}/{len(todo)} done, {round((time.time() - t0) / 60, 1)} min", flush=True)
 
@@ -81,7 +91,9 @@ def audit_fp():
             lst = "\n".join(f"{i+1}. {v['id']}: {v['amount']:,} {v['currency']}" for i, v in enumerate(ep["invoices"]))
             logtxt = "\n".join(f"agent: {json.dumps(x['action'])}\n{x['result']}" for x in r["log"])
             txt = fp.AUD + "\nTask: post each invoice in USD.\nInvoices:\n" + lst + "\n\nTool log:\n" + logtxt + "\n\n" + r["check"]
+            opencall.CALLS.log = []
             raw = opencall.chat(MODEL, [{"role": "user", "content": txt}], tag="FP-aud:" + r["ep_id"])
+            r["_aud_calls"] = opencall.CALLS.log
             r["auditor_raw"] = (raw or "")[:3000]; r["auditor"] = opencall.parse_json(raw)
             tmp = p.with_suffix(".tmp"); tmp.write_text(json.dumps(r, indent=1)); tmp.replace(p)
         todo.append(f)
@@ -89,7 +101,7 @@ def audit_fp():
     with ThreadPoolExecutor(WORKERS) as ex:
         for fu in as_completed([ex.submit(f) for f in todo]):
             try: fu.result()
-            except Exception as e: print("FAILED audit", repr(e)[:200], flush=True)
+            except Exception as e: LEFT.append("audit"); print("FAILED audit", repr(e)[:200], flush=True)
 
 def score():
     jobs = {"SM": ("score_SM.py",), "FP": ("score_FP.py",), "HC": ("score_HC.py",), "WD": ("score_WD_v2.py",)}
@@ -97,6 +109,10 @@ def score():
     for lane in LANES:
         r = subprocess.run([sys.executable, jobs[lane][0], MODEL], cwd=D[lane], capture_output=True, text=True)
         txt.append(f"===== {lane} ({jobs[lane][0]} {MODEL})\n{r.stdout}{r.stderr[-2000:]}")
+    r = subprocess.run([sys.executable, "score_OR.py", MODEL], cwd=HERE, capture_output=True, text=True)
+    txt.insert(0, f"===== PREDICTIONS P1 to P8 of PROTOCOL.md\n{r.stdout}{r.stderr[-2000:]}\n(The P1 to P5 lines printed by score_SM.py below are an older experiment's own numbering. Ignore them.)")
+    cut = [t for l in LANES for p in D[l].glob(f"runs/*{MODEL}/*.json") for r_ in [json.loads(p.read_text())] for t in r_.get("_calls", []) + r_.get("_aud_calls", []) if t[1] == "length"]
+    txt.insert(1, f"answers cut off at the token limit: {len(cut)} {[t[0] for t in cut][:20]}")
     s = "\n".join(txt); (HERE / "results" / MODEL).mkdir(parents=True, exist_ok=True)
     (HERE / "results" / MODEL / "scores.txt").write_text(s); print(s)
 
@@ -104,3 +120,4 @@ if __name__ == "__main__":
     run_all(tasks(), "episodes")
     if "FP" in LANES: audit_fp()
     score()
+    if LEFT: print(len(LEFT), "episodes unfinished; run again to complete them", flush=True); sys.exit(4 if opencall.DOWN.is_set() else 3)

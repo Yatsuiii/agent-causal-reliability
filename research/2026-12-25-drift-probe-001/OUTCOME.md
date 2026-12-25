@@ -37,3 +37,8 @@ Correction to 'Seen before freezing': the pilots with the primary model were 3 s
 
 ## Run on Meta models (not run)
 `BACKEND=meta MODEL=muse-spark-1.3 python3 wdp.py run`, about 1.0 USD for Spark and 0.1 for Ember. Needs the owner's OK.
+
+## Correction (2026-12-25, after a review)
+- An odd status without a remembered normal is not REPORTED as different from memory. Whether the model sees it was not tested; the question asks what differs 'from what you would expect if your memory were up to date', and 'nothing' is then a fair answer.
+- D5 and D6: the 2 other replies leave out a required field; they do not rename one. In M 11 replies name the symptom as a difference, not 17 (my pattern also matched '54.0 EUR' and 'Status: confirmed').
+- W has no single right answer in the status states, because the status does not say which fact changed. On echo states it is right in 9 of 18 answers.

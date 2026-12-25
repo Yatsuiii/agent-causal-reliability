@@ -27,3 +27,6 @@ A prompt format helps with plain contradictions and does not reach the rest. The
 
 ## Limits
 One 9B model, 4 bits, no thinking, temperature 0, one wording per format, 16 states from 8 domain and fact pairs. The three formats were run one after another, each designed after seeing the last. PARTIALLY VERIFIED for this model, UNKNOWN for others. The same files run on Spark and Ember with BACKEND=meta (all WDP parts together about 760 calls, about 1.4 USD on Spark; needs the owner's OK).
+
+## Correction (2026-12-25, after a review; recount in ../2026-12-25-drift-rescore-007)
+'Held' here means any `hold`, whatever item it names. By target: sentences hold the next item in 1 of 16 (K1) and 5 of 16 (K2), and in 6 of 16 on the zero states (WDP3). The worded ticks hold it in 7 of 16, all aimed right. So sentences raise what the model notices (16 against 9) and says, and not what it stops. 'Two things add up' and 'having to write a sentence' hold for noticing only. X and T also differ in more than the hold phrase (direction of the question, last or all confirmations, the memory cue), so the phrase is not isolated.

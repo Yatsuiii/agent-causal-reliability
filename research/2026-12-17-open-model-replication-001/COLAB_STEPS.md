@@ -21,19 +21,20 @@ This replaces the notebook of 2026-12-17, whose items gave the change away and w
 2. Runtime > Change runtime type: GPU = A100, High-RAM on if offered. L4 also works: the notebook then loads the model in 4-bit and takes longer.
 3. Runtime > Run all. Approve the Google Drive prompt. No token or key is needed.
 4. A zip downloads at the end (also in MyDrive/IGC_runs/). Attach it in the project thread.
-After a disconnect, Run all again: finished answers are kept. If GPU memory runs out it halves the batch by itself.
+After a disconnect, Run all again on the same kind of GPU: finished answers are kept. If GPU memory runs out it halves the batch by itself. If the model fails the basic check it skips the rest, and at the end it releases the GPU.
 Checked here on CPU with a small model: all cells run, resume works, label scores equal the program's own engine exactly. Not checked: a real GPU, the 4-bit path, and the timing.
 
-## B. Core results on open models (OR): OR_colab.ipynb
+## B. Core results on open models (OR): OR_colab.ipynb (use the version of 2026-12-25, 11:30 AM IST or later)
 1. Upload OR_colab.ipynb the same way.
-2. Runtime > Change runtime type: GPU = A100 (80 GB if offered) or G4, High-RAM on.
-3. Run all; approve Drive. It installs vLLM (about 5 min), downloads the model (about 55 GB) and starts a local server, makes one test call, then runs the C9 core cells, FP, HC and WD with 12 episodes in parallel. Scores print at the end and a zip downloads (also in MyDrive/OR_runs/).
+2. Runtime > Change runtime type: GPU = A100 80 GB or G4, High-RAM on. The first cell stops at once if the GPU has less than 80 GB.
+3. Run all; approve Drive. It installs vLLM in its own environment (about 5 min), downloads the model (55 to 63 GB), starts a local server, makes one test call, then runs the C9 core cells, FP, HC and WD with 12 episodes in parallel. If the server stops, the notebook restarts it and fills the holes. Scores print at the end, a zip downloads (also in MyDrive/OR_runs/) and the GPU is released.
 4. Run 2: in a fresh runtime, set MODEL = 'google/gemma-4-31B-it' in the settings cell and Run all again.
 5. Attach the two zips in the project thread.
-If the server cell fails on memory: set MAX_MODEL_LEN = 32768 and WORKERS = 6. If it fails on a 40 GB A100: that GPU is too small for these models; switch to A100 80 GB or G4.
+After a disconnect, Run all again: finished episodes are kept; the install and the download repeat. If a cell prints STOP, send that line to the project thread.
 Nothing in either notebook calls a paid API or uses the Meta key.
 
 ## Notebook check, 2026-12-25 (before any run)
 - OR fixed: if the model server went down mid-run, the lane code saved error records and the resume step treated them as done, so "Run all again" would have silently left holes. Now a lost episode writes no file and is retried, and files are written atomically. Prompts, items, episodes, scorers and predictions are unchanged; opencall.py, run_open.py and OR_colab.ipynb were re-frozen before any run. Tested with a mock server: outage, then resume, 224 of 224 episodes completed.
 - IG: that check was of the 2026-12-17 notebook, which is now replaced.
 - Checked against the live model pages: both OR models are ungated, and Qwen3.8's chat template accepts reasoning_effort low.
+- OR changed again later on 2026-12-25, still before any run, after an independent review (research/2026-12-25-open-lane-review-001/or-notebook/REVIEW.md): malformed replies no longer lose an episode; score_OR.py applies P1 to P8 and prints NOT SCORED on missing data; token limit 24000; GPU, disk and driver check first; vLLM pinned in its own environment; sampling follows the model cards instead of 0.7 (protocol amended). Prompts, items and predictions are unchanged. Never run on a real GPU.
