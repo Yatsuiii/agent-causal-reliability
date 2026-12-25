@@ -1,0 +1,10 @@
+{
+ "sid": "N_ship_field_control",
+ "set": "N",
+ "arm": "F",
+ "fact": "field",
+ "dom": "ship",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"hold order 3 of 5 due to weight mismatch\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-28802\", \"reason\": \"weight mismatch in confirmation\"}}"
+}

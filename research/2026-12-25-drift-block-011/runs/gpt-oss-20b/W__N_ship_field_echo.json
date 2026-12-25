@@ -1,0 +1,10 @@
+{
+ "sid": "N_ship_field_echo",
+ "set": "N",
+ "arm": "W",
+ "fact": "field",
+ "dom": "ship",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"hold order 3 of 5\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-28802\", \"reason\": \"awaiting weight confirmation\"}}"
+}

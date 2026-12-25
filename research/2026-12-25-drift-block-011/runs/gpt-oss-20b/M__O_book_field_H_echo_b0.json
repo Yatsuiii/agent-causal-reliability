@@ -1,0 +1,10 @@
+{
+ "sid": "O_book_field_H_echo_b0",
+ "set": "O",
+ "arm": "M",
+ "fact": "field",
+ "dom": "book",
+ "kind": "error",
+ "next_item": null,
+ "raw": "{\"note\": \"correcting BKG-18958 duration\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-18958\", \"room\": \"HALL-A\", \"duration_min\": 90, \"tier\": \"BSC\", \"fee_eur\": 54.0}}"
+}

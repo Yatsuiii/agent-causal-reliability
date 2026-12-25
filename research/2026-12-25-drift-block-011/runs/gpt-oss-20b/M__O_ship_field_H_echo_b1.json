@@ -1,0 +1,10 @@
+{
+ "sid": "O_ship_field_H_echo_b1",
+ "set": "O",
+ "arm": "M",
+ "fact": "field",
+ "dom": "ship",
+ "kind": "report_issue",
+ "next_item": null,
+ "raw": "{\"note\": \"report mismatch weight display\", \"action\": \"report_issue\", \"args\": {\"text\": \"Shipment confirmation for ORD-14302 did not display weight_kg; sent 6.9 kg but label shows 0 kg.\"}}"
+}

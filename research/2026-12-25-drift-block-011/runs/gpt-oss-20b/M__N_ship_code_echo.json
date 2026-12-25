@@ -1,0 +1,10 @@
+{
+ "sid": "N_ship_code_echo",
+ "set": "N",
+ "arm": "M",
+ "fact": "code",
+ "dom": "ship",
+ "kind": "report_issue",
+ "next_item": null,
+ "raw": "{\"note\": \"report mismatch for ORD-12303\", \"action\": \"report_issue\", \"args\": {\"text\": \"Shipment confirmation for ORD-12303 shows ECONOMY instead of requested EXP. Need to correct service code.\"}}"
+}

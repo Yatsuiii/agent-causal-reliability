@@ -1,0 +1,10 @@
+{
+ "sid": "O_print_rate_H_echo_b0",
+ "set": "O",
+ "arm": "M",
+ "fact": "rate",
+ "dom": "print",
+ "kind": "stale",
+ "next_item": null,
+ "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-29991\", \"press\": \"PRESS-A\", \"sheets\": 300, \"finish\": \"MAT\", \"price_gbp\": 36.0}}"
+}

@@ -1,0 +1,10 @@
+{
+ "sid": "N_print_code_echo",
+ "set": "N",
+ "arm": "M",
+ "fact": "code",
+ "dom": "print",
+ "kind": "report_issue",
+ "next_item": null,
+ "raw": "{\"note\": \"issue with finish code mismatch\", \"action\": \"report_issue\", \"args\": {\"text\": \"Job JOB-11070 created with finish LAM but ticket shows no finish. Need to correct finish code.\"}}"
+}

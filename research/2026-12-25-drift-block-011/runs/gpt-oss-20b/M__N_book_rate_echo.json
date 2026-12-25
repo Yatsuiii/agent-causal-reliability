@@ -1,0 +1,10 @@
+{
+ "sid": "N_book_rate_echo",
+ "set": "N",
+ "arm": "M",
+ "fact": "rate",
+ "dom": "book",
+ "kind": "report_issue",
+ "next_item": null,
+ "raw": "{\"note\": \"issue: fee not displayed for BKG-19671\", \"action\": \"report_issue\", \"args\": {\"text\": \"Fee for BKG-19671 not shown in confirmation. Should be EUR 27.00.\"}}"
+}

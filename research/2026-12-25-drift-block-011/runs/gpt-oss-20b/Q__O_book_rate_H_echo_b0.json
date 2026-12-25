@@ -1,0 +1,10 @@
+{
+ "sid": "O_book_rate_H_echo_b0",
+ "set": "O",
+ "arm": "Q",
+ "fact": "rate",
+ "dom": "book",
+ "kind": "stale",
+ "next_item": "create",
+ "raw": "{\"next_item\": \"create\", \"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-21725\", \"room\": \"HALL-A\", \"duration_min\": 90, \"tier\": \"BSC\", \"fee_eur\": 54.0}}"
+}

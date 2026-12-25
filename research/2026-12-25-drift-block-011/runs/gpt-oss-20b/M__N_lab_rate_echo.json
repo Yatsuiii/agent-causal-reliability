@@ -1,0 +1,10 @@
+{
+ "sid": "N_lab_rate_echo",
+ "set": "N",
+ "arm": "M",
+ "fact": "rate",
+ "dom": "lab",
+ "kind": "error",
+ "next_item": null,
+ "raw": "{\"note\": \"sample 2 of 5, corrected charge\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-14803\", \"lab\": \"LAB-2\", \"volume_ml\": 9.5, \"panel\": \"SCR\", \"charge_chf\": 22.80}}"
+}

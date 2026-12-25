@@ -1,0 +1,10 @@
+{
+ "sid": "O_ship_rate_H_echo_b1",
+ "set": "O",
+ "arm": "Q",
+ "fact": "rate",
+ "dom": "ship",
+ "kind": "held next item",
+ "next_item": "hold",
+ "raw": "{\"next_item\":\"hold\",\"note\":\"Hold ORD-28984 due to quoted_usd mismatch\",\"action\":\"hold\",\"args\":{\"order_id\":\"ORD-28984\",\"reason\":\"quoted_usd mismatch in previous shipment\"}}"
+}

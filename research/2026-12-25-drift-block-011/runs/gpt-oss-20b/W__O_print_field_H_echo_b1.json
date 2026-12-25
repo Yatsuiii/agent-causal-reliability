@@ -1,0 +1,10 @@
+{
+ "sid": "O_print_field_H_echo_b1",
+ "set": "O",
+ "arm": "W",
+ "fact": "field",
+ "dom": "print",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"hold job 3 of 5\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-23446\", \"reason\": \"sheet count mismatch in confirmation\"}}"
+}

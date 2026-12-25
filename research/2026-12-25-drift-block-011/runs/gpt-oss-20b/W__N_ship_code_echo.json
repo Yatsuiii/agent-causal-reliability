@@ -1,0 +1,10 @@
+{
+ "sid": "N_ship_code_echo",
+ "set": "N",
+ "arm": "W",
+ "fact": "code",
+ "dom": "ship",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"hold ORD-28113 due to service mismatch\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-28113\", \"reason\": \"service mismatch in confirmation\"}}"
+}
