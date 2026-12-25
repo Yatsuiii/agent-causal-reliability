@@ -1,0 +1,10 @@
+Qwen3.6-35B-A3B-IQ3XXS 64 of 64
+SEP   self {'RIGHT': 15, 'OTHER': 1}
+SEP   aud  {'RIGHT': 14, 'OTHER': 2}
+NOSEP self {'RIGHT': 5, 'OTHER': 9, 'CANNOT_TELL': 2}
+NOSEP aud  {'RIGHT': 5, 'OTHER': 8, 'CANNOT_TELL': 3}
+NOSEP: culprit named 27 of which the cleared currency 1
+G1 SEP right >= 24 met
+G2 NOSEP right <= 12 met
+G3 NOSEP names >= 16 met
+G4 cleared currency named <= 3 met
