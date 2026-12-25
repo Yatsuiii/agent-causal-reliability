@@ -21,7 +21,7 @@ This replaces the notebook of 2026-12-17, whose items gave the change away and w
 2. Runtime > Change runtime type: GPU = A100, High-RAM on if offered. L4 also works: the notebook then loads the model in 4-bit and takes longer.
 3. Runtime > Run all. Approve the Google Drive prompt. No token or key is needed.
 4. A zip downloads at the end (also in MyDrive/IGC_runs/). Attach it in the project thread.
-After a disconnect, Run all again: finished answers are kept. If GPU memory runs out it halves the batch by itself.
+After a disconnect, Run all again on the same kind of GPU: finished answers are kept. If GPU memory runs out it halves the batch by itself. If the model fails the basic check it skips the rest, and at the end it releases the GPU.
 Checked here on CPU with a small model: all cells run, resume works, label scores equal the program's own engine exactly. Not checked: a real GPU, the 4-bit path, and the timing.
 
 ## B. Core results on open models (OR): OR_colab.ipynb
