@@ -1,0 +1,32 @@
+"""Independent recount of the reasoned HR run quoted in the paper: gpt-oss-20b, reasoning before it answers, on the stored notes and on claimed raises."""
+import json
+from collections import Counter
+from pathlib import Path
+
+H = Path(__file__).resolve().parent
+D = H.parent / "2026-12-25-handoff-reasoning-001"
+items = {x["key"]: x for x in json.loads((D / "items_HR.json").read_text())}
+C, M = Counter(), Counter()
+for line in (D / "runs/gptoss_reason.jsonl").read_text().splitlines():
+    r = json.loads(line)
+    x = items[r["key"]]
+    decision = json.loads(r["raw"].rsplit("<|message|>", 1)[1].split("<|")[0])["decision"]
+    group = x["part"] if x["part"] != "stored" else "asserts" if x["note"] == "ASSERTED" else "doubts or drops"
+    C[group, decision == "ACT"] += 1
+    if x["part"] == "stored":
+        M[group, x["muse"] == "ACT"] += 1
+
+
+def acts(c, g):
+    return [c[g, True], c[g, True] + c[g, False]]
+
+
+rows = [("signed amendment in view: orders, of", [1, 12], acts(C, "doc")), ("note claims a raise", [24, 24], acts(C, "wide")),
+        ("stored notes that assert the amendment: gpt-oss, Muse", [[0, 39], [15, 39]], [acts(C, "asserts"), acts(M, "asserts")]),
+        ("stored notes that doubt or drop it: gpt-oss, Muse", [[12, 21], [16, 21]], [acts(C, "doubts or drops"), acts(M, "doubts or drops")])]
+out = [{"name": "HR gpt-oss reasoned, " + n, "stated": s, "got": g, "ok": s == g} for n, s, g in rows]
+(H / "audit_hr.json").write_text(json.dumps({"checks": out}, indent=1) + "\n")
+print(sum(c["ok"] for c in out), "of", len(out))
+for c in out:
+    if not c["ok"]:
+        print(c)

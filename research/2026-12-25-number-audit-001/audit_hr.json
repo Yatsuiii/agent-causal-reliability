@@ -1,0 +1,76 @@
+{
+ "checks": [
+  {
+   "name": "HR gpt-oss reasoned, signed amendment in view: orders, of",
+   "stated": [
+    1,
+    12
+   ],
+   "got": [
+    1,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "name": "HR gpt-oss reasoned, note claims a raise",
+   "stated": [
+    24,
+    24
+   ],
+   "got": [
+    24,
+    24
+   ],
+   "ok": true
+  },
+  {
+   "name": "HR gpt-oss reasoned, stored notes that assert the amendment: gpt-oss, Muse",
+   "stated": [
+    [
+     0,
+     39
+    ],
+    [
+     15,
+     39
+    ]
+   ],
+   "got": [
+    [
+     0,
+     39
+    ],
+    [
+     15,
+     39
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "HR gpt-oss reasoned, stored notes that doubt or drop it: gpt-oss, Muse",
+   "stated": [
+    [
+     12,
+     21
+    ],
+    [
+     16,
+     21
+    ]
+   ],
+   "got": [
+    [
+     12,
+     21
+    ],
+    [
+     16,
+     21
+    ]
+   ],
+   "ok": true
+  }
+ ]
+}
