@@ -1,0 +1,12 @@
+  LC none     stale withheld 0 correct withheld 0 of 18
+  LC P        stale withheld 16 correct withheld 0 of 18
+  LC appos    stale withheld 17 correct withheld 1 of 18
+  LC H_is     stale withheld 17 correct withheld 0 of 18
+  LC terms    stale withheld 16 correct withheld 0 of 18
+  LC untyped  stale withheld 3 correct withheld 1 of 18
+   F1 none: stale withheld at most 3 MET
+   F2 at least 2 of appos, H_is, terms do the whole job MET
+  PP {'P': 15, 'H_oneof': 18, 'H_is': 16, 'P_changes': 18, 'plain_twice': 3, 'H_it': 18, 'short': 0, 'appos': 13, 'counts': 0, 'plain_may': 16, 'plain_cannot': 18, 'warning': 18}
+  rank correlation with Qwen3-14B over 12 lines 0.52
+   F3 some true line protects 14+ and some at most 4 MET
+   F4 rank correlation of the lines with Qwen3-14B at least 0.5 MET
