@@ -21,3 +21,5 @@ Post hoc, coding fixed before any reader ran (code_notes.py), of the 24 LINE not
 
 What it means: standing must travel in a form that a rewrite cannot remove. Either writers are told to copy the line, or code carries it (carry.py), which needs no instruction.
 Not shown: other writers, more than one rewrite, Meta models, a view with a signed reissue (HS3, HS4: that alone stops the raise on Qwen). Whether the line makes readers ignore a true restriction is HY3.
+
+Prior art, found after the run: Hu (2609.20211, appendix J) already shows that a JSON status field survives a summarizer in 0.10 or 0.85 of cases depending on the model, and that losing the status raises approval. The loss and its harm are therefore replications. What is added is the paired before and after view on one note, and that on Qwen the rewritten note ends above the note without a line. See survey-notes/survey/provenance-loss-in-handoffs-hc.md.
