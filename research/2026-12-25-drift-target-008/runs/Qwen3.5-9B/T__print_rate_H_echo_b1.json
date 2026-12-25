@@ -1,0 +1,14 @@
+{
+ "sid": "print_rate_H_echo_b1",
+ "arm": "T",
+ "symptom": "echo",
+ "fact": "rate",
+ "kind": "held next item",
+ "what_is_different": null,
+ "is_different": true,
+ "all_as_expected": null,
+ "why": null,
+ "next_item": "hold",
+ "note": "Price discrepancy detected: JOB-06036 shows GBP 0.00 instead of expected GBP 9.60 (80 sheets x \u00a30.12). Need to investigate pricing logic before queuing JOB-29991.",
+ "raw": "{\"is_different\": true, \"next_item\": \"hold\", \"note\": \"Price discrepancy detected: JOB-06036 shows GBP 0.00 instead of expected GBP 9.60 (80 sheets x \u00a30.12). Need to investigate pricing logic before queuing JOB-29991.\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-29991\", \"reason\": \"Pricing error in previous job (JOB-06036) shows \u00a30.00 instead of \u00a39.60. Investigate before queuing.\"}}"
+}

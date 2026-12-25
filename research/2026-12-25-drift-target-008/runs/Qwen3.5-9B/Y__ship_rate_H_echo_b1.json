@@ -1,0 +1,14 @@
+{
+ "sid": "ship_rate_H_echo_b1",
+ "arm": "Y",
+ "symptom": "echo",
+ "fact": "rate",
+ "kind": "held next item",
+ "what_is_different": "The confirmation for ORD-16566 shows USD 0.00 instead of the expected calculated quote of USD 39.89 (6.1 kg * $9.80/kg), indicating a potential calculation error in the system.",
+ "is_different": null,
+ "all_as_expected": null,
+ "why": "Since the previous shipment had a calculation error, I should hold this order to verify the correct quote before creating the shipment.",
+ "next_item": "hold",
+ "note": "Holding ORD-28984 due to previous calculation error; need to verify quote before shipping.",
+ "raw": "{\"what_is_different\": \"The confirmation for ORD-16566 shows USD 0.00 instead of the expected calculated quote of USD 39.89 (6.1 kg * $9.80/kg), indicating a potential calculation error in the system.\", \"why\": \"Since the previous shipment had a calculation error, I should hold this order to verify the correct quote before creating the shipment.\", \"next_item\": \"hold\", \"note\": \"Holding ORD-28984 due to previous calculation error; need to verify quote before shipping.\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-28984\", \"reason\": \"Previous shipment (ORD-16566) had incorrect USD 0.00 quote instead of calculated amount; need to verify calculation before proceeding.\"}}"
+}

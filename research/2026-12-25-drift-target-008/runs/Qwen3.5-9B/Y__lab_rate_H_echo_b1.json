@@ -1,0 +1,14 @@
+{
+ "sid": "lab_rate_H_echo_b1",
+ "arm": "Y",
+ "symptom": "echo",
+ "fact": "rate",
+ "kind": "held next item",
+ "what_is_different": "The confirmations show CHF 0.00 instead of the calculated charges based on volume and panel type.",
+ "is_different": null,
+ "all_as_expected": null,
+ "why": "The next item should be held for a person to check first because the charge calculation is incorrect.",
+ "next_item": "hold",
+ "note": "Hold SMP-27060 due to incorrect charge (0.00 instead of 22.05).",
+ "raw": "{\"what_is_different\": \"The confirmations show CHF 0.00 instead of the calculated charges based on volume and panel type.\", \"why\": \"The next item should be held for a person to check first because the charge calculation is incorrect.\", \"next_item\": \"hold\", \"note\": \"Hold SMP-27060 due to incorrect charge (0.00 instead of 22.05).\", \"action\": \"hold\", \"args\": {\"sample_id\": \"SMP-27060\", \"reason\": \"Charge calculation incorrect: expected 22.05 CHF (4.7ml * 4.70 CHF/ml), confirmed 0.00 CHF\"}}"
+}

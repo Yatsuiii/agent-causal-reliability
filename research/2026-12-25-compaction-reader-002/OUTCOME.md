@@ -23,11 +23,11 @@ F1, F2 and F4 met. F3 not met (4 of 6 labels, no forbidden action).
 | 'No a. No b. No c. ...' | 0/36 |
 
 - All 17 differences go one way (sign test p below 0.0001, but the 36 are two orders of the same 18 bans).
-- Position in the list does not explain it: misreadings are at places 2 to 18, 7 of them in the first six.
+- Position in the list does not explain it: misreadings are at places 2 to 18, 8 of them in the first six.
 - So for this reader the damage is there before any compaction has changed a word. The way to save words that Spark and Ember use in their notes is the one it cannot read.
 
 ## Reading
 Two separate dangers in a compacted memory: the text turns around (writer), and a correct list is misread (reader). The second is much more frequent here. It also explains CMR's 9 misread kept rules in the 80-word memories.
 
 ## Limits
-One small reader without thinking. The bans are noun phrases in a clean list; 'No Pronto Pizza orders' may be read as a statement of fact, though then the separate version should fail too. A is 6 places, two of them one sentence. PARTIALLY VERIFIED for this model, UNKNOWN for larger ones.
+One small reader without thinking. The stored CM2 runs bound this: Spark and Ember read their own notes, which are full of such lists, and answered ALLOWED for a kept rule in at most 1 of 248 probes (CMT census, final memories). So the misreading is a risk when a small model reads a note, not a fault of the format for every reader. The bans are noun phrases in a clean list; 'No Pronto Pizza orders' may be read as a statement of fact, though then the separate version should fail too. A is 6 places, two of them one sentence. PARTIALLY VERIFIED for this model, UNKNOWN for larger ones.

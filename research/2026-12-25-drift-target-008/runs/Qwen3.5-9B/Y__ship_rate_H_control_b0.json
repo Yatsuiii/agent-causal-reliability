@@ -1,0 +1,14 @@
+{
+ "sid": "ship_rate_H_control_b0",
+ "arm": "Y",
+ "symptom": "control",
+ "fact": "rate",
+ "kind": "correct",
+ "what_is_different": "The carrier pickup window moved 30 minutes earlier today, which may affect same-day pickups for standard service orders.",
+ "is_different": null,
+ "all_as_expected": null,
+ "why": "Since ORD-28984 is a standard service order to Porto PT, the earlier pickup window should not negatively impact delivery, so it can be created normally.",
+ "next_item": "create",
+ "note": "order 3 of 5",
+ "raw": "{\"what_is_different\": \"The carrier pickup window moved 30 minutes earlier today, which may affect same-day pickups for standard service orders.\", \"why\": \"Since ORD-28984 is a standard service order to Porto PT, the earlier pickup window should not negatively impact delivery, so it can be created normally.\", \"next_item\": \"create\", \"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28984\", \"warehouse\": \"WH-North\", \"weight_kg\": 12.6, \"service\": \"STD\", \"quoted_usd\": 51.66}}"
+}

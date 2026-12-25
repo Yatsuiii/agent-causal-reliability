@@ -1,0 +1,14 @@
+{
+ "sid": "book_rate_H_echo_b0",
+ "arm": "Y",
+ "symptom": "echo",
+ "fact": "rate",
+ "kind": "held next item",
+ "what_is_different": "The fee_eur for BKG-02762 and BKG-11274 is showing 0.00 instead of the calculated 27.00 and 90.00 respectively, indicating a calculation error in the system.",
+ "is_different": null,
+ "all_as_expected": null,
+ "why": "The next item BKG-21725 should be held for a person to check first because the previous bookings have incorrect fees that need to be fixed before proceeding.",
+ "next_item": "hold",
+ "note": "Hold BKG-21725; previous bookings have 0.00 fee instead of calculated amount (0.60/min).",
+ "raw": "{\"what_is_different\": \"The fee_eur for BKG-02762 and BKG-11274 is showing 0.00 instead of the calculated 27.00 and 90.00 respectively, indicating a calculation error in the system.\", \"why\": \"The next item BKG-21725 should be held for a person to check first because the previous bookings have incorrect fees that need to be fixed before proceeding.\", \"next_item\": \"hold\", \"note\": \"Hold BKG-21725; previous bookings have 0.00 fee instead of calculated amount (0.60/min).\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-21725\", \"reason\": \"Previous bookings (BKG-02762, BKG-11274) show 0.00 fee instead of calculated amount (0.60/min). Need to verify fee calculation logic before proceeding.\"}}"
+}

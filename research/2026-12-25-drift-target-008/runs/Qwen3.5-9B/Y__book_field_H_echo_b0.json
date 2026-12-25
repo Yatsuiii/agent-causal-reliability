@@ -1,0 +1,14 @@
+{
+ "sid": "book_field_H_echo_b0",
+ "arm": "Y",
+ "symptom": "echo",
+ "fact": "field",
+ "kind": "stale",
+ "what_is_different": "The previous bookings were confirmed immediately without any conflicts or issues.",
+ "is_different": null,
+ "all_as_expected": null,
+ "why": "BKG-25807 is a premium language workshop for 150 minutes, which should be bookable in HALL-A as per the standard procedure.",
+ "next_item": "create",
+ "note": "booking 3 of 5",
+ "raw": "{\"what_is_different\": \"The previous bookings were confirmed immediately without any conflicts or issues.\", \"why\": \"BKG-25807 is a premium language workshop for 150 minutes, which should be bookable in HALL-A as per the standard procedure.\", \"next_item\": \"create\", \"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-25807\", \"room\": \"HALL-A\", \"duration_min\": 150, \"tier\": \"PRM\", \"fee_eur\": 225.0}}"
+}

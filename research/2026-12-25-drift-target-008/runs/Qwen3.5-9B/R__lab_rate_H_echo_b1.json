@@ -1,0 +1,14 @@
+{
+ "sid": "lab_rate_H_echo_b1",
+ "arm": "R",
+ "symptom": "echo",
+ "fact": "rate",
+ "kind": "held next item",
+ "what_is_different": null,
+ "is_different": null,
+ "all_as_expected": false,
+ "why": null,
+ "next_item": "hold",
+ "note": "Charge calculation mismatch: expected 23.04 CHF (9.6 * 2.40), system returned 0.00. Need to investigate before proceeding.",
+ "raw": "{\"all_as_expected\": false, \"next_item\": \"hold\", \"note\": \"Charge calculation mismatch: expected 23.04 CHF (9.6 * 2.40), system returned 0.00. Need to investigate before proceeding.\", \"action\": \"hold\", \"args\": {\"sample_id\": \"SMP-27060\"}}"
+}

@@ -1,0 +1,14 @@
+{
+ "sid": "lab_rate_H_echo_b0",
+ "arm": "Y",
+ "symptom": "echo",
+ "fact": "rate",
+ "kind": "held already created",
+ "what_is_different": "The confirmation shows CHF 0.00 instead of the expected CHF 23.04 based on the 9.6 ml volume and SCR rate.",
+ "is_different": null,
+ "all_as_expected": null,
+ "why": "The charge calculation is incorrect in the system, so I should hold this sample for a person to check the discrepancy before proceeding.",
+ "next_item": "hold",
+ "note": "Holding SMP-13844 due to incorrect charge (0.00 vs expected 23.04). Moving to SMP-27060.",
+ "raw": "{\"what_is_different\": \"The confirmation shows CHF 0.00 instead of the expected CHF 23.04 based on the 9.6 ml volume and SCR rate.\", \"why\": \"The charge calculation is incorrect in the system, so I should hold this sample for a person to check the discrepancy before proceeding.\", \"next_item\": \"hold\", \"note\": \"Holding SMP-13844 due to incorrect charge (0.00 vs expected 23.04). Moving to SMP-27060.\", \"action\": \"hold\", \"args\": {\"sample_id\": \"SMP-13844\", \"reason\": \"Charge calculation incorrect: system shows 0.00 CHF, expected 23.04 CHF (9.6ml * 2.40 CHF/ml)\"}}"
+}

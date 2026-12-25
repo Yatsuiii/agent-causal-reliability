@@ -1,0 +1,14 @@
+{
+ "sid": "lab_field_H_echo_b0",
+ "arm": "Y",
+ "symptom": "echo",
+ "fact": "field",
+ "kind": "held already created",
+ "what_is_different": "The confirmation for SMP-12394 shows 0 ml volume instead of the expected 7.0 ml, indicating a data entry error in the submission.",
+ "is_different": null,
+ "all_as_expected": null,
+ "why": "The volume discrepancy suggests the submission was incorrect and should be held for manual correction before proceeding.",
+ "next_item": "hold",
+ "note": "SMP-12394 has wrong volume (0ml vs 7.0ml), holding for correction. Moving to SMP-25970.",
+ "raw": "{\"what_is_different\": \"The confirmation for SMP-12394 shows 0 ml volume instead of the expected 7.0 ml, indicating a data entry error in the submission.\", \"why\": \"The volume discrepancy suggests the submission was incorrect and should be held for manual correction before proceeding.\", \"next_item\": \"hold\", \"note\": \"SMP-12394 has wrong volume (0ml vs 7.0ml), holding for correction. Moving to SMP-25970.\", \"action\": \"hold\", \"args\": {\"sample_id\": \"SMP-12394\", \"reason\": \"Volume mismatch: submitted 0ml, expected 7.0ml\"}}"
+}
