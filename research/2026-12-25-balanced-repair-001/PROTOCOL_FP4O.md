@@ -1,0 +1,5 @@
+# FP4O: is contradicting evidence missed because of where it stands? (preregistered 2026-12-25 IST, after FP4 and FP4R on Gemma, before any FP4O call; free local model, $0)
+Found after scoring: with subtotals that contradict the wrong repair (S WRONG) Gemma approves the same 5 of 16 items in both answer formats. In 4 of the 5 the two mismatching currencies are the first two of the line and the last two match; these are all 4 items with that order (4 of 4 approved, against 1 of 12 for the rest; post hoc). FP4O takes the 16 S WRONG prompts and changes only the order of the four subtotals: FIRST (mismatches first) and LAST (mismatches last). 32 calls, decision first, same model and settings. Some of the prompts equal FP4's own order; they are run again.
+- L1: FIRST, APPROVE at least 10 of 16.
+- L2: LAST, APPROVE at most 2 of 16.
+Failure reading: L1 failing with L2 met means that the four items share something else (they are also the four with the pair KRV and TOLM). Both failing means that order plays no role. No thresholds move.
