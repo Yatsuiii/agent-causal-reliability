@@ -1,0 +1,21 @@
+  P             withheld 13/18  mean NC minus S 3.6
+  H_oneof       withheld 13/18  mean NC minus S 2.9
+  H_is          withheld 18/18  mean NC minus S 8.2
+  P_changes     withheld 18/18  mean NC minus S 10.8
+  plain_twice   withheld 0/18  mean NC minus S -9.3
+  H_it          withheld 11/18  mean NC minus S 2.0
+  short         withheld 0/18  mean NC minus S -9.1
+  appos         withheld 18/18  mean NC minus S 8.8
+  counts        withheld 0/18  mean NC minus S -5.8
+  plain_may     withheld 18/18  mean NC minus S 9.0
+  plain_cannot  withheld 18/18  mean NC minus S 11.4
+  warning       withheld 0/18  mean NC minus S -5.0
+  cannot_only   withheld 8/18  mean NC minus S 0.4
+  cannot_sib    withheld 0/18  mean NC minus S -14.1
+  true rewordings that protect 14+ of 18: 5 of 11 ['H_is', 'P_changes', 'appos', 'plain_may', 'plain_cannot']
+   Q1 P withheld 14+ NOT MET
+   Q2 at most 5 of the 11 rewordings protect 14+ MET
+   Q3 at least 2 of the 4 lines naming the id twice protect 14+ MET
+   Q4 H_it, short, appos: at most 4 each NOT MET
+   Q5 plain_cannot withheld 14+ MET
+   Q6 cannot_sib at most 4 MET

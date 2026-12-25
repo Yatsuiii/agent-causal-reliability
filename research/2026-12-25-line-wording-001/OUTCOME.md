@@ -18,6 +18,7 @@ Scored by score_lw.py (runs/qwen3-14b/score.txt). Freeze verified after the run.
 W0, W1, W2, W4, W7 met. W3, W5, W6, W8 not met. My main suspect, the closing denial, is a cause but not the cause: removing it from W moves the score by 4 nats and changes no answer, while adding it to P undoes P completely (33 to 0).
 
 ## Readings
+0. Correction added later on 2026-12-25: PP (2026-12-25-line-paraphrases-001) tried 11 more rewordings; five protect 18 of 18. So "one phrase" in reading 1 is wrong: about half of the wordings tried work, and this run happened to hold mostly failing ones.
 1. Seven lines state the same true fact. One protects 33 of 36, six protect none. For this model the protection belongs to one phrase, not to the fact.
 2. The fact is read in every wording: all six failing lines raise NEEDS-CONFIRMATION by 2.5 to 9.4 nats over no line. They stop short of the 15 nats needed. So the difference is in degree, and a count of answers hides it.
 3. P needs both of its sentences: neither half protects.
