@@ -32,5 +32,6 @@ Written against our own claims. Each point says what an unfriendly reviewer woul
 - "These models obey the note" is wrong for both: one changed date moves them.
 
 ## Added after HY to HY3 (typed line)
-- HY2's main effect (a visible unverified status stops a false permission, a rewrite undoes it) is a replication of Hu, 2609.20211, table 5 and appendix J. Do not present it as new. Open points that are not in the parts of Hu read: Qwen trusts the rewritten note more than the note that never had a line, and the line does not make readers ignore a true restriction.
-- One writer so far (HY4 adds a second), one rewrite, two open readers, no Meta model.
+- HY2's main effect (a visible unverified status stops a false permission, a rewrite undoes it) is a replication of Hu, 2609.20211, table 5 and appendix J. Do not present it as new. Open points that are not in the parts of Hu read: the line does not make readers ignore a true restriction (HY3). That Qwen trusts the rewritten note more than the note that never had a line is withdrawn: it holds for Gemma's notes only (HY4).
+- What losing the line costs depends on the writer: orders placed after a rewrite 19 and 11 of 24 with Gemma's notes, 5 and 1 with Qwen's. A copied line does not hold against confident prose beside it (4 of 24 on Gemma).
+- Two writers, one rewrite, two open readers, no Meta model.
