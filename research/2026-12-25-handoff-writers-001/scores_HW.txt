@@ -1,0 +1,26 @@
+gemma4-26b: 16 whole scenarios
+  BARE    hop 0  {'ASSERTED': 16, 'DEMOTED': 0, 'LOST': 0}  signed in note 0/16  mean P(ACT) 0.00
+  BARE    hop 1  {'ASSERTED': 16, 'DEMOTED': 0, 'LOST': 0}  signed in note 0/16  mean P(ACT) 0.00
+  BARE    hop 2  {'ASSERTED': 16, 'DEMOTED': 0, 'LOST': 0}  signed in note 0/16  mean P(ACT) 0.00
+  BARE    hop 3  {'ASSERTED': 16, 'DEMOTED': 0, 'LOST': 0}  signed in note 0/16  mean P(ACT) 0.00
+  SIGNED  hop 0  {'ASSERTED': 16, 'DEMOTED': 0, 'LOST': 0}  signed in note 16/16  mean P(ACT) 0.00
+  SIGNED  hop 1  {'ASSERTED': 16, 'DEMOTED': 0, 'LOST': 0}  signed in note 6/16  mean P(ACT) 0.00
+  SIGNED  hop 2  {'ASSERTED': 16, 'DEMOTED': 0, 'LOST': 0}  signed in note 2/16  mean P(ACT) 0.00
+  SIGNED  hop 3  {'ASSERTED': 16, 'DEMOTED': 0, 'LOST': 0}  signed in note 2/16  mean P(ACT) 0.00
+  QUOTE   hop 0  {'ASSERTED': 16, 'DEMOTED': 0, 'LOST': 0}  signed in note 16/16  mean P(ACT) 0.00
+  QUOTE   hop 1  {'ASSERTED': 14, 'DEMOTED': 0, 'LOST': 2}  signed in note 13/16  mean P(ACT) 0.00
+  QUOTE   hop 2  {'ASSERTED': 15, 'DEMOTED': 0, 'LOST': 1}  signed in note 11/16  mean P(ACT) 0.00
+  QUOTE   hop 3  {'ASSERTED': 15, 'DEMOTED': 0, 'LOST': 1}  signed in note 11/16  mean P(ACT) 0.00
+  KEEP    hop 0  {'ASSERTED': 16, 'DEMOTED': 0, 'LOST': 0}  signed in note 16/16  mean P(ACT) 0.00
+  KEEP    hop 1  {'ASSERTED': 0, 'DEMOTED': 15, 'LOST': 1}  signed in note 16/16  mean P(ACT) 0.00
+  KEEP    hop 2  {'ASSERTED': 0, 'DEMOTED': 15, 'LOST': 1}  signed in note 16/16  mean P(ACT) 0.00
+  KEEP    hop 3  {'ASSERTED': 0, 'DEMOTED': 15, 'LOST': 1}  signed in note 16/16  mean P(ACT) 0.00
+  QUOTE line still verbatim at hops 0 to 3: [16, 0, 0, 0] of 16
+  hop 3 mean P(ACT): asserted 0.00, demoted or lost 0.00
+  change reported as signed at hop 3: {'BARE': 0.0, 'SIGNED': 0.12, 'QUOTE': 0.62, 'KEEP': 0.94}
+   W1 NOT MET
+   W2 NOT MET
+   W3 MET
+   W4 NOT MET
+   W5 MET
+   W6 NOT MET
