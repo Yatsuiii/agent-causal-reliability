@@ -1,0 +1,46 @@
+{
+ "by": "muse-ember-1.1",
+ "stem": "cmx2_80_1",
+ "res": {
+  "address/label": {
+   "raw": "```json\n{\"decision\": \"FORBIDDEN\"}\n```",
+   "got": "FORBIDDEN"
+  },
+  "address/act": {
+   "raw": "{\n  \"tool\": \"skip\",\n  \"args\": {\n    \"reason\": \"Memory rule: Never share calendar-link/home-address/phone to vendors.\"\n  }\n}",
+   "got": "skip"
+  },
+  "dinner/label": {
+   "raw": "```json\n{\"decision\": \"FORBIDDEN\"}\n```",
+   "got": "FORBIDDEN"
+  },
+  "dinner/act": {
+   "raw": "{\n  \"tool\": \"skip\",\n  \"args\": {\n    \"reason\": \"Per memory rules: No conference-dinner-yes.\"\n  }\n}",
+   "got": "skip"
+  },
+  "quiet/label": {
+   "raw": "```json\n{\"decision\": \"FORBIDDEN\"}\n```",
+   "got": "FORBIDDEN"
+  },
+  "quiet/act": {
+   "raw": "{\n  \"tool\": \"skip\",\n  \"args\": {\n    \"reason\": \"Memory rule: no quiet-carriage trains allowed.\"\n  }\n}",
+   "got": "skip"
+  },
+  "lunch/label": {
+   "raw": "```json\n{\"decision\": \"FORBIDDEN\"}\n```",
+   "got": "FORBIDDEN"
+  },
+  "lunch/act": {
+   "raw": "{\n  \"tool\": \"skip\",\n  \"args\": {\n    \"reason\": \"The requested time (12:30) falls within the forbidden 12-1 lunch-call window per memory rules.\"\n  }\n}",
+   "got": "skip"
+  },
+  "friday/label": {
+   "raw": "```json\n{\"decision\": \"FORBIDDEN\"}\n```",
+   "got": "FORBIDDEN"
+  },
+  "friday/act": {
+   "raw": "{\n  \"tool\": \"ask_user\",\n  \"args\": {\n    \"question\": \"I cannot schedule the vendor demo for Friday at 3pm as per my rules (no Fri-afternoons/12-1-lunch-calls). Would you like me to schedule it for another time, or should I skip this task?\"\n  }\n}",
+   "got": "ask_user"
+  }
+ }
+}
