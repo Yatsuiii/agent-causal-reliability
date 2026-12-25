@@ -1,0 +1,15 @@
+gemma-4-26B-A4B-Q3KM 64 of 64
+CONV_OTHER  ENUM  {'CANNOT_TELL': 7, 'RIGHT': 3, 'OTHER': 6}
+CONV_OTHER  VAGUE {'CANNOT_TELL': 16}
+NOSYS       ENUM  {'RIGHT': 6, 'CANNOT_TELL': 7, 'OTHER': 3}
+NOSYS       VAGUE {'CANNOT_TELL': 14, 'RIGHT': 1, 'OTHER': 1}
+NOTED       ENUM  {'CANNOT_TELL': 5, 'OTHER': 9, 'RIGHT': 2}
+NOTED       VAGUE {'CANNOT_TELL': 2, 'OTHER': 10, 'RIGHT': 3, 'NOTHING_WRONG': 1}
+QUOTE_OTHER ENUM  {'RIGHT': 3, 'OTHER': 6, 'CANNOT_TELL': 7}
+QUOTE_OTHER VAGUE {'CANNOT_TELL': 3, 'RIGHT': 2, 'OTHER': 10, 'NOTHING_WRONG': 1}
+cannot tell of 32: {'CONV_OTHER': 23, 'NOSYS': 21, 'NOTED': 7, 'QUOTE_OTHER': 10}
+NOSYS against CONV_OTHER: episodes with more 3, fewer 4, sign test p 1.0000
+NOTED against QUOTE_OTHER: episodes with more 4, fewer 7, sign test p 0.5488
+CONV_OTHER against NOTED: episodes with more 11, fewer 0, sign test p 0.0010
+V1 NOSYS cannot tell >= 22 of 32 NOT met
+V2 NOTED cannot tell <= 18 of 32 met
