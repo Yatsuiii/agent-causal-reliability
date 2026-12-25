@@ -28,3 +28,4 @@
 ## Beside it
 Y, T and R contain 'or held for a person to check first' and a next_item field; P and M do not. So Y against P mixes the question with the hint. The 16 states are 8 pairs. In M the controls carry an all-clear line, so their 0 holds say little.
 PARTIALLY VERIFIED for this model, UNKNOWN for others.
+- Not a copying effect of the scripted notes alone: in M every note reads 'job 3 of 5' like the two before it, but WDP2's arm F, where the history is a list and not the agent's own turns, also held 0 of 16 (without the mismatch line).

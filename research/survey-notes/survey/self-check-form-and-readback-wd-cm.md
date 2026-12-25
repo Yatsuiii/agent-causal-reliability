@@ -32,3 +32,6 @@ Follows noticing-vs-acting-and-rule-distortion-wd-cm.md. All numbers are author-
 ## What seems left for us (weak negatives, one search each)
 Ticks against written comparison on the same frozen states with noticing and stopping scored apart; the false alarms of an echo check when the tool prints values in another form; bans that turn around by themselves over repeated compaction. Each is small and needs more than one model.
 Unopened lead: 2604.10228 (SVSR; a snippet says direct self-checks lean to 'correct').
+
+## Added after CMF: one 'No' over a list (three searches, L0, titles and snippets only)
+ScoNe (2305.19426), Thunder-NUBench (2506.14397) and a 2026 NALOMA paper (2026.naloma-1.1) test negation scope in inference tasks and report that models fail when the scope matters. 2601.08070 is on negative constraints that backfire because they name the target. 2603.23530 (from a snippet) reports that a salience format with a closing reminder recovers compliance lost under load, which is close to CMG's 'end' arm. None of the hits compares one shared 'No a, b, c' with one 'No' per item for rules an agent must follow. A weak negative; read ScoNe and 2603.23530 before claiming anything.
