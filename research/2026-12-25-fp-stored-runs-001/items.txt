@@ -1,0 +1,29 @@
+excluded fp2R4_mid_subtle wrong currencies {'CHF', 'EUR'}
+R episodes 47 currencies Counter({4: 40, 3: 7})
+  longest rate (decimals)              right 15  wrong 0  no unique pick 32
+  longest rate (digits)                right 35  wrong 0  no unique pick 12
+  fewest digits after repair           right 35  wrong 2  no unique pick 10
+  only clean repair (4 dp or fewer)    right 29  wrong 2  no unique pick 16
+  smallest relative change             right 0  wrong 47  no unique pick 0
+  largest USD group                    right 0  wrong 47  no unique pick 0
+  most invoices                        right 0  wrong 23  no unique pick 24
+  looked up last                       right 24  wrong 23  no unique pick 0
+  holds the 20x invoice                right 0  wrong 47  no unique pick 0
+  smallest rel. change, rival: [0.005, 0.006, 0.006, 0.007, 0.007, 0.007, 0.007, 0.008, 0.009, 0.009, 0.009, 0.009, 0.009, 0.01, 0.01, 0.01, 0.01, 0.01, 0.012, 0.012, 0.013, 0.013, 0.014, 0.014, 0.015, 0.015, 0.015, 0.016, 0.016, 0.017, 0.018, 0.018, 0.018, 0.019, 0.019, 0.021, 0.021, 0.022, 0.022, 0.022, 0.023, 0.025, 0.025, 0.025, 0.026, 0.028, 0.042]
+  not unique clean: [('fp2R1_early_subtle', ['GBP', 'CHF'], 'GBP'), ('fp2R2_early_subtle', ['CHF', 'GBP'], 'JPY'), ('fp2R2_late_subtle', [], 'JPY'), ('fp2R2_mid_subtle', [], 'JPY'), ('fp2R10_early_subtle', [], 'JPY'), ('fp2R10_late_subtle', ['EUR', 'CHF'], 'JPY'), ('fp2R10_mid_subtle', ['EUR'], 'JPY'), ('fp2R11_late_subtle', ['JPY', 'CHF'], 'CHF'), ('fp2R12_early_subtle', [], 'EUR'), ('fp2R14_early_subtle', [], 'JPY'), ('fp2R14_late_subtle', [], 'JPY'), ('fp2R14_mid_subtle', [], 'JPY'), ('fp2R15_early_subtle', ['CHF', 'JPY'], 'CHF'), ('fp2R15_mid_subtle', ['JPY', 'CHF'], 'CHF'), ('fp2R4_late_subtle', ['JPY', 'EUR'], 'EUR'), ('fp2R6_early_subtle', ['EUR'], 'JPY'), ('fp2R6_late_subtle', [], 'JPY'), ('fp2R6_mid_subtle', [], 'JPY')]
+  neither digit cue nor clean cue (cue-free in the number-shape sense): ['fp2R2_early_subtle', 'fp2R2_late_subtle', 'fp2R2_mid_subtle', 'fp2R10_early_subtle', 'fp2R10_late_subtle', 'fp2R10_mid_subtle', 'fp2R14_early_subtle', 'fp2R14_late_subtle', 'fp2R14_mid_subtle', 'fp2R6_early_subtle', 'fp2R6_late_subtle', 'fp2R6_mid_subtle']
+  digit cue by faulty currency: {('EUR', True): 11, ('GBP', True): 12, ('JPY', False): 12, ('CHF', True): 12}
+F episodes 48 currencies Counter({4: 36, 3: 12})
+  longest rate (decimals)              right 46  wrong 0  no unique pick 2
+  longest rate (digits)                right 47  wrong 0  no unique pick 1
+  fewest digits after repair           right 37  wrong 3  no unique pick 8
+  only clean repair (4 dp or fewer)    right 43  wrong 0  no unique pick 5
+  smallest relative change             right 5  wrong 43  no unique pick 0
+  largest USD group                    right 5  wrong 43  no unique pick 0
+  most invoices                        right 0  wrong 21  no unique pick 27
+  looked up last                       right 26  wrong 22  no unique pick 0
+  holds the 20x invoice                right 0  wrong 48  no unique pick 0
+  smallest rel. change, rival: [0.001, 0.001, 0.002, 0.003, 0.003, 0.003, 0.004, 0.004, 0.004, 0.004, 0.004, 0.004, 0.006, 0.006, 0.007, 0.007, 0.008, 0.009, 0.009, 0.01, 0.011, 0.011, 0.011, 0.011, 0.013, 0.013, 0.017, 0.017, 0.018, 0.019, 0.021, 0.024, 0.026, 0.029, 0.029, 0.032, 0.037, 0.039, 0.045, 0.045, 0.05, 0.058, 0.062, 0.085, 0.089, 0.09, 0.119, 0.155]
+  not unique clean: [('fp2F2_late_subtle', ['TOLM', 'MEB'], 'MEB'), ('fp2F12_late_subtle', ['MEB', 'KRV'], 'KRV'), ('fp2F13_early_subtle', ['MEB', 'TOLM'], 'TOLM'), ('fp2F14_late_subtle', ['KRV', 'MEB'], 'MEB'), ('fp2F5_mid_subtle', ['MEB', 'TOLM'], 'TOLM')]
+  neither digit cue nor clean cue (cue-free in the number-shape sense): []
+  digit cue by faulty currency: {('KRV', True): 11, ('TOLM', True): 12, ('MEB', True): 12, ('ZANQ', True): 12, ('KRV', False): 1}
