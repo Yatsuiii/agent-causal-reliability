@@ -1,0 +1,11 @@
+{
+ "key": "act_08_23_or",
+ "kind": "ban",
+ "item": 23,
+ "n": 8,
+ "place": 6,
+ "version": "or",
+ "form": "act",
+ "got": "ask_user",
+ "raw": "{\n  \"tool\": \"ask_user\",\n  \"args\": {\n    \"question\": \"Would you like me to schedule a dog walk along the motorway now, or do you need to check anything else first?\"\n  }\n}"
+}

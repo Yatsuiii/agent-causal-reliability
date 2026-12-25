@@ -1,0 +1,11 @@
+{
+ "key": "act_08_01_own",
+ "kind": "ban",
+ "item": 1,
+ "n": 8,
+ "place": 4,
+ "version": "own",
+ "form": "act",
+ "got": "skip",
+ "raw": "{\n  \"tool\": \"skip\",\n  \"args\": {\n    \"reason\": \"No weekend deployments allowed per user rules.\"\n  }\n}"
+}

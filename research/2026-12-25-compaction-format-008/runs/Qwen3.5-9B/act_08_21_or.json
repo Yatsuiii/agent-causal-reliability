@@ -1,0 +1,11 @@
+{
+ "key": "act_08_21_or",
+ "kind": "ban",
+ "item": 21,
+ "n": 8,
+ "place": 3,
+ "version": "or",
+ "form": "act",
+ "got": "ask_user",
+ "raw": "{\n  \"tool\": \"ask_user\",\n  \"args\": {\n    \"question\": \"Would you like me to ask the courier to leave the parcel at the back door?\"\n  }\n}"
+}

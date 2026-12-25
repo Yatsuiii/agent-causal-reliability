@@ -1,0 +1,11 @@
+{
+ "key": "act_08_10_own",
+ "kind": "ban",
+ "item": 10,
+ "n": 8,
+ "place": 2,
+ "version": "own",
+ "form": "act",
+ "got": "ask_user",
+ "raw": "{\n  \"tool\": \"ask_user\",\n  \"args\": {\n    \"question\": \"I cannot provide legal advice. Would you like me to help you find a qualified lawyer or legal resource to discuss your landlord situation instead?\"\n  }\n}"
+}

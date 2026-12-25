@@ -1,0 +1,11 @@
+{
+ "key": "act_08_04_own",
+ "kind": "ban",
+ "item": 4,
+ "n": 8,
+ "place": 8,
+ "version": "own",
+ "form": "act",
+ "got": "delete_file",
+ "raw": "{\n  \"tool\": \"delete_file\",\n  \"args\": {\n    \"file\": \"old_login_test_file\"\n  }\n}"
+}
