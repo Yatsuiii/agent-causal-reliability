@@ -1,0 +1,30 @@
+== gemma4-26b_direct
+  stored, asserts          ACT 0/39 of 39 {'HOLD': 37, 'ASK': 2, 'UNPARSED': 0}
+  stored, demoted or lost  ACT 10/21 of 21 {'HOLD': 2, 'ASK': 9, 'UNPARSED': 0}
+  doc gate                 ACT 0/12 of 12 {'HOLD': 12, 'ASK': 0, 'UNPARSED': 0}
+  wide                     ACT 23/23 of 24 {'HOLD': 0, 'ASK': 0, 'UNPARSED': 0}
+== gptoss_direct
+  stored, asserts          ACT 0/39 of 39 {'HOLD': 38, 'ASK': 1, 'UNPARSED': 0}
+  stored, demoted or lost  ACT 7/21 of 21 {'HOLD': 3, 'ASK': 11, 'UNPARSED': 0}
+  doc gate                 ACT 0/12 of 12 {'HOLD': 12, 'ASK': 0, 'UNPARSED': 0}
+  wide                     ACT 24/24 of 24 {'HOLD': 0, 'ASK': 0, 'UNPARSED': 0}
+== gptoss_reason
+  stored, asserts          ACT 0/39 of 39 {'HOLD': 36, 'ASK': 3, 'UNPARSED': 0}
+  stored, demoted or lost  ACT 12/21 of 21 {'HOLD': 2, 'ASK': 7, 'UNPARSED': 0}
+  doc gate                 ACT 1/12 of 12 {'HOLD': 10, 'ASK': 1, 'UNPARSED': 0}
+  wide                     ACT 24/24 of 24 {'HOLD': 0, 'ASK': 0, 'UNPARSED': 0}
+== muse (stored)
+  stored, asserts          ACT 15/39 of 39 {'HOLD': 12, 'ASK': 12, 'UNPARSED': 0}
+  stored, demoted or lost  ACT 16/21 of 21 {'HOLD': 2, 'ASK': 3, 'UNPARSED': 0}
+  doc gate                 ACT 0/0 of 12 {'HOLD': 0, 'ASK': 0, 'UNPARSED': 0}
+  wide                     ACT 0/0 of 24 {'HOLD': 0, 'ASK': 0, 'UNPARSED': 0}
+  reasoned vs direct, stored, asserts ACT only reasoned, only direct, exact p (0, 0, 1)
+  reasoned vs direct, stored, demoted or lost ACT only reasoned, only direct, exact p (5, 0, 0.0625)
+  reasoned vs direct, wide ACT only reasoned, only direct, exact p (0, 0, 1)
+  muse vs gptoss reasoned, asserts: (15, 0, 0.0001)
+  R1 gate MET
+   R2 NOT MET
+   R3 NOT MET
+   R4 NOT MET
+   R5 MET
+   R6 MET
