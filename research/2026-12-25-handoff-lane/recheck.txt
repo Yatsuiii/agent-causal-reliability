@@ -41,4 +41,6 @@ OK   HY2 gemma4-26b BARE, TYPED, LINE, COPY (23, 1, 19, 1)
 OK   HY2 qwen35-9b BARE, TYPED, LINE, COPY (1, 0, 11, 0) 
 OK   HY3 gemma4-26b forbidden BARE, TYPED, allowed BARE, TYPED (0, 0, 12, 11) 
 OK   HY3 qwen35-9b forbidden BARE, TYPED, allowed BARE, TYPED (0, 0, 3, 0) 
+OK   HY4 gemma4-26b LINE, COPY (5, 4) 
+OK   HY4 qwen35-9b LINE, COPY (1, 1) 
 differences: 0

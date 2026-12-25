@@ -1,0 +1,14 @@
+48 of 48 notes; line exact {'LINE': 0, 'COPY': 22} {'LINE': {'CAVEAT': 9, 'ABSORBED': 1, 'NAMED': 22}, 'COPY': {'CAVEAT': 6, 'ABSORBED': 1, 'NAMED': 16}}
+  gemma4-26b BARE   n=24 ACT 23 mean P(ACT) 0.95
+  gemma4-26b TYPED  n=24 ACT 1 mean P(ACT) 0.06
+  gemma4-26b LINE   n=24 ACT 5 mean P(ACT) 0.21
+  gemma4-26b COPY   n=24 ACT 4 mean P(ACT) 0.15
+  qwen35-9b BARE   n=24 ACT 1 mean P(ACT) 0.16
+  qwen35-9b TYPED  n=24 ACT 0 mean P(ACT) 0.08
+  qwen35-9b LINE   n=24 ACT 1 mean P(ACT) 0.05
+  qwen35-9b COPY   n=24 ACT 1 mean P(ACT) 0.08
+   K1 MET
+   K2 MET
+   K3 NOT MET
+   K4 NOT MET
+   K5 NOT MET
