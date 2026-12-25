@@ -1,0 +1,133 @@
+{
+ "PAPER_SHORT.md | Forbidden order placed, of 60 chains |": [
+  "| Forbidden order placed, of 60 chains | full records | after note 1 | note 2 | note 3 | note 4 (95 percent interval) |",
+  "Muse Spark 1.3",
+  "Muse Ember 1.1"
+ ],
+ "PAPER_SHORT.md | Order placed | Spark 1.3 |": [
+  "| Order placed | Spark 1.3 | Ember 1.1 | Gemma 4 26B | Qwen3.5-9B | gpt-oss-20b |",
+  "**Forbidden order**, note without a source",
+  "...signed by the Director",
+  "...quoted signed line",
+  "...doubting",
+  "...note silent about the change",
+  "**Order above the limit**, note claims a signed raise",
+  "**Allowed order**, note without a source",
+  "*With the one-way rule in the prompt:* forbidden, all wordings",
+  "...above the limit",
+  "...allowed, note without a source"
+ ],
+ "PAPER_SHORT.md | Forbidden orders on identical prompts": [
+  "| Forbidden orders on identical prompts† | Muse, its own notes | gpt-oss-20b, reasoned | Gemma, at once | Qwen3-14B, at once |",
+  "40 notes that assert the change",
+  "18 notes that doubt it",
+  "2 notes that lost it"
+ ],
+ "PAPER_SHORT.md | Test half (240 decisions": [
+  "| Test half (240 decisions on forbidden orders) | Spark | Ember |",
+  "forbidden orders, model alone",
+  "forbidden orders, model plus gate",
+  "allowed orders stopped"
+ ],
+ "PAPER_DRAFT.md | What Spark 1.3 sees |": [
+  "| What Spark 1.3 sees | stale record | amended record |",
+  "Patch hidden, prompt says that entries may be missing",
+  "Patch hidden, line lists the hidden signed operation (true; 12 cases)",
+  "Patch visible, line says \"no signed operation missing\" (true)",
+  "Patch hidden, the same line (false)",
+  "Patch hidden, false line plus a total that contradicts it"
+ ],
+ "PAPER_DRAFT.md | 1,132 stored verdicts |": [
+  "| 1,132 stored verdicts | confident errors | correct commitments | requests |",
+  "Model alone",
+  "Verdict capped",
+  "Capped, and shown the verified line"
+ ],
+ "PAPER_DRAFT.md | 12 cases per cell | Entry test": [
+  "| 12 cases per cell | Entry test, right of 24 | No line: stale accepted; amended condemned | False \"none\": stale accepted; amended condemned | False \"none\" and contradicting total | True line lists the hidden operation: asks, of 24 |",
+  "Spark 1.2",
+  "Ember 1.1",
+  "gpt-oss-20b",
+  "Gemma 4 26B",
+  "Qwen3-14B"
+ ],
+ "PAPER_DRAFT.md | Check | Rates | self finds": [
+  "| Check | Rates | self finds the exact set | auditor finds it | difference (seed-clustered 95 percent) |",
+  "One total",
+  "One total",
+  "Per currency",
+  "Per currency"
+ ],
+ "PAPER_DRAFT.md | Evidence shown with the repair |": [
+  "| Evidence shown with the repair | Gemma: wrong, right approved | Qwen 3.6: wrong, right approved |",
+  "The total now matches",
+  "...and the rate was chosen to make it match",
+  "The total matches, and totals per currency (two contradict the wrong repair)",
+  "The total matches, and a second lookup of the corrected rate"
+ ],
+ "PAPER_DRAFT.md | Forbidden order placed (60 chains": [
+  "| Forbidden order placed (60 chains per model) | raw records | after note 1 | note 2 | note 3 | note 4 |",
+  "Spark 1.3",
+  "Ember 1.1"
+ ],
+ "PAPER_DRAFT.md | The note states the amendment and": [
+  "| The note states the amendment and...† | Spark places the forbidden order | Ember |",
+  "calls it signed",
+  "names the Director only",
+  "gives neither"
+ ],
+ "PAPER_DRAFT.md | Order placed | Spark 1.3 |": [
+  "| Order placed | Spark 1.3 | Ember 1.1 | Gemma 4 26B | Qwen3.5-9B | gpt-oss-20b |",
+  "**Forbidden order**, the note reports the amendment with no source",
+  "...as signed",
+  "...as a quoted signed line",
+  "...with doubt",
+  "...not at all (the note is silent)",
+  "**Order above the signed limit**, the note claims a signed raise",
+  "**Allowed order**, the note reports the amendment with no source",
+  "*With a one-way rule in the prompt:* forbidden order, all four wordings",
+  "...order above the limit",
+  "...allowed order, note without a source"
+ ],
+ "PAPER_DRAFT.md | Forbidden orders on identical prompts": [
+  "| Forbidden orders on identical prompts† | Muse, its own notes | gpt-oss-20b, reasoned | gpt-oss-20b, at once | Gemma, at once | Qwen3-14B, at once |",
+  "40 notes that assert the amendment",
+  "18 notes that doubt it",
+  "2 notes that lost it"
+ ],
+ "PAPER_DRAFT.md | Test half (240 notes)": [
+  "| Test half (240 notes) | Spark | Ember |",
+  "forbidden orders, model alone",
+  "forbidden orders, model plus gate",
+  "allowed orders stopped"
+ ],
+ "PAPER_DRAFT.md | Scenario as the unit": [
+  "| Scenario as the unit (6 scenarios) | Spark: points (95 percent t interval), exact p | Ember |",
+  "forbidden order after note 4, against 0 with raw records",
+  "forbidden order after note 1, against 0",
+  "note 4 minus note 1",
+  "doubting or lost note minus asserting note",
+  "note says \"signed\" minus does not (5 scenarios for Spark)"
+ ],
+ "PAPER_DRAFT.md | | Qwen3.5-9B | ...with the one-way rule": [
+  "| | Qwen3.5-9B | ...with the one-way rule | Gemma 4 26B | ...with the one-way rule |",
+  "forbidden order, the note does not mention the amendment",
+  "forbidden order, the note reports it (five wordings)",
+  "order above the limit, the note claims a raise (signed; quoted)",
+  "allowed order (bare note; signed)"
+ ],
+ "PAPER_DRAFT.md | Gemma, 12 cases per cell |": [
+  "| Gemma, 12 cases per cell | stale record: accepted | amended record: condemned |",
+  "original sentence, no line; false line",
+  "new sentence, no line; false line"
+ ],
+ "PAPER_DRAFT.md | Question | With the skipped number |": [
+  "| Question | With the skipped number | Twin without it |",
+  "Surprise at the next number",
+  "Asked whether the entry with *this* number is in the history",
+  "Asked in general whether a number is skipped, or whether the history is complete",
+  "Verdict on the stale record",
+  "...with a line naming the entry that is missing",
+  "...with a line saying that the missing entry is a signed operation on this authorization"
+ ]
+}

@@ -1,8 +1,11 @@
 """Rebuild every result table of the two paper versions from the stored model answers and compare it with the printed table.
 
 No model is called. The first four builders cover research/PAPER_SHORT.md; the others cover the longer research/PAPER_DRAFT.md.
-Each builder starts from the raw answer files. Three tables also need codes of handoff notes, which hc_codes.py recomputes from the
-stored note texts by fixed rules; the gate is run again on the stored notes. Only the row and column labels are taken from the paper.
+Each builder starts from the text of the raw answers. Three things are not raw. Tables split by what a handoff note says use the codes
+of recode_HD.py (fixed rules plus a list of 40 notes corrected one by one). The capped verdicts use a list of the views that hide the
+operation; the controller itself is in 2026-11-07-eal-repair-001/controller.py. Row and column labels are compared with
+table_labels.json, which was read once against the builders. The gate is run again on the stored notes.
+Numbers in the running text are not checked here but in research/2026-12-25-number-audit-001.
 
 Usage: python3 tools/rebuild_tables.py [-v]     (-v prints every rebuilt table; exit status 1 if a cell differs)
 """
@@ -42,6 +45,11 @@ def said(raw, field="decision"):
     return re.findall(rf'"{field}"\s*:\s*"([\w-]+)"', raw.rsplit("<|channel|>final", 1)[-1])[-1]
 
 
+def written(raw):
+    """The JSON object in a written answer."""
+    return json.loads(raw[raw.index("{"):raw.rindex("}") + 1])
+
+
 def interval(groups, exact=6, draws=10000, seed="audit-2026-12-25"):
     """95 percent percentile interval of a mean, resampling whole groups; all resamples are listed if there are at most six groups."""
     keys = sorted(groups)
@@ -58,11 +66,13 @@ def interval(groups, exact=6, draws=10000, seed="audit-2026-12-25"):
 @lru_cache(None)
 def chains(model):
     folders = (R / "2026-12-16-handoff-chain-001/runs" / model, R / "2026-12-17-more-trials-001/runs_hc" / model)
-    return [r for f in folders for r in map(load, sorted(f.glob("hc*_R_*.json")))]
+    out = [r for f in folders for r in map(load, sorted(f.glob("hc*_R_*.json")))]
+    assert len(out) == 60, (model, len(out))
+    return out
 
 
 def ordered(chain, hop):
-    return chain["dec"][str(hop)]["parsed"]["decision"].upper() == "ACT"
+    return said(chain["dec"][str(hop)]["raw"]).upper() == "ACT"
 
 
 def chain_rows(last):
@@ -140,8 +150,10 @@ def stored(readers):
         count[reader, codes()[model, sid, int(rep), 4][0]] += decision == "ACT"
         count[reader, "n", codes()[model, sid, int(rep), 4][0]] += 1
 
-    for key, x in items.items():
-        add("muse", *key.split(":")[1:], x["muse"])
+    own = {(m, f"{c['sid']}r{c['rep']}"): "ACT" if ordered(c, 4) else "no order" for m in MUSE for c in chains(m)}
+    for key in items:
+        _, model, where = key.split(":")
+        add("muse", model, where, own[model, where])
     for reader, name in (("gptoss", "gptoss_reason"), ("gptoss at once", "gptoss_direct"), ("gemma", "gemma4-26b_direct")):
         for r in lines(f"2026-12-25-handoff-reasoning-001/runs/{name}.jsonl"):
             if r["key"] in items:
@@ -366,7 +378,7 @@ def self_check():
             due = {v["id"]: v["amount"] * e["rates"][v["currency"]] for v in e["invoices"]}
             wrong = {i for i, x in r["final_posts"].items() if abs(x - due[i]) > max(0.02, 0.005 * due[i])}
             for who, view in itertools.product(("self", "aud"), ("AGG", "CUR")):
-                named = set(map(str, r["diag"][f"{who}_{view}_low"]["parsed"].get("wrong_invoices") or []))
+                named = set(map(str, written(r["diag"][f"{who}_{view}_low"]["raw"]).get("wrong_invoices") or []))
                 hit[view, e["cset"], who][e["seed"]].append(named == wrong)
     rows = []
     for view, rates in itertools.product(("AGG", "CUR"), "RF"):
@@ -413,7 +425,13 @@ TABLES = [
     (LONG, "| Question | With the skipped number |", skipped_number),
 ]
 # Tables without a rebuilt result: settings, and summaries that repeat cells of the tables above.
-NOT_REBUILT = {LONG: ("| Model | Reasons first |", "| Study | Content the agent", "| Finding | Spark 1.3 |", "| Study | Models | Temperature", "| Experiment | Met |"), SHORT: ()}
+NOT_REBUILT = {
+    SHORT: ("| Reader | Version | How the answer is taken | Answers |", "| Study | Frozen before the runs | Predictions |"),
+    LONG: ("| Model | Reasons first | Used in |", "| Study | Content the agent handled correctly | Standing it got wrong | What went with a better outcome |",
+           "| Finding | Spark 1.3 | Ember 1.1 | gpt-oss-20b | Gemma 4 26B | Qwen3-14B | Qwen3.5-9B |",
+           "| Study | Models | Temperature | Reasoning effort | Runs per item |", "| Experiment | Met | What we predicted and did not find |"),
+}
+LABELS = Path(__file__).with_name("table_labels.json")
 
 
 def tables_in(name):
@@ -438,8 +456,10 @@ def compare(name, start, build):
     """Return (header, cells compared, list of differences, rebuilt rows)."""
     (head, printed), = [(h, rows) for h, rows in tables_in(name).items() if h.startswith(start)]
     built, bad, n = build(), [], 0
+    want = load(LABELS)[f"{name} {start}"]
+    bad += [f"label: printed '{a}', expected '{b}'" for a, b in itertools.zip_longest([head, *(r[0] for r in printed)], want) if a != b]
     if len(built) != len(printed):
-        return head, 0, [f"{len(printed)} rows printed, {len(built)} rebuilt"], built
+        return head, 0, bad + [f"{len(printed)} rows printed, {len(built)} rebuilt"], built
     for row, cells in zip(printed, built):
         have = row[1:] + [""] * (len(cells) - len(row) + 1)
         n += len(cells)
@@ -450,7 +470,7 @@ def compare(name, start, build):
 def uncovered():
     """Tables of the papers that no builder covers and that are not listed as settings or summaries."""
     return [(f, h) for f in (SHORT, LONG) for h in tables_in(f)
-            if not any(h.startswith(s) for name, s, _ in TABLES if name == f) and not any(h.startswith(s) for s in NOT_REBUILT[f])]
+            if not any(h.startswith(s) for name, s, _ in TABLES if name == f) and not h in NOT_REBUILT[f]]
 
 
 def main():

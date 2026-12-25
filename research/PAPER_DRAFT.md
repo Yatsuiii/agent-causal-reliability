@@ -36,7 +36,7 @@ The Muse models were reached through one API. The open models from gpt-oss-20b d
 
 **Truth and statistics.** Tasks are generated from code, so the right answer is computed and not judged. Trials that share a scenario or a seed are not independent, so we resample whole scenarios or seeds for 95 percent intervals. With six scenarios such intervals tend to be too narrow; Appendix E treats each scenario as one observation.
 
-**Number check.** For this draft, 308 stated counts were recomputed from the raw runs with separate code, and all 308 were reproduced (2026-12-25-number-audit-001). A dagger (†) marks counts that rest on coding of answers or notes by regex or by reading. A count can be right and still describe the wrong thing, so further scripts check what each prompt shows and hides. Several independent reviews of this draft, by other sessions of the same AI system, found no wrong count and many wrong sentences; Section 9 says what changed.
+**Number check.** For this draft, 312 stated counts were recomputed from the raw runs with separate code, and all 312 were reproduced (2026-12-25-number-audit-001). A dagger (†) marks counts that rest on coding of answers or notes by regex or by reading. A count can be right and still describe the wrong thing, so further scripts check what each prompt shows and hides. Several independent reviews of this draft, by other sessions of the same AI system, found no wrong count and many wrong sentences; Section 9 says what changed.
 
 ## 3. Study 1: is anything missing?
 ### 3.1 Task
@@ -320,7 +320,7 @@ Appendix C discusses these and further papers one by one. About half of the pape
 - **Few independent units.** 36 generated completeness cases and 24 handoff scenarios from one generator each, 16 seeds for the self-check, 6 scenarios for the handoff chains. One template per wording.
 - **Leaked clues.** In Section 4 the digits and the position of the faulty rate; the clue in the digits made the auditor's lead on invented rates. In Section 3 the amended record always cites an absent entry, and every patch narrows. In Section 5 the size of the order separates allowed from forbidden (not used by the models, as far as we can see).
 - **Offline analyses.** The controller, the gate and the two handoff routes reuse stored outputs. They cannot show what would happen under an intervention.
-- **Coding by the authors.** No person has checked the labels. The regex behind the handoff routes has been corrected twice. A sheet of 30 notes for hand labels is ready.
+- **Coding by the authors.** No person has checked the labels. The codes behind the handoff routes come from a regex and 40 single corrections by a language model, 30 of them made with the decision in view. A sheet of 30 notes for hand labels is ready.
 - **Low reasoning effort** in the agent studies, with one small high-effort arm.
 - **Harness defects in the drift study.** It accepted invented values; the counts here treat them as wrong. The prompt without lookup still listed the lookup tool, and 56 of 64 episodes tried it and were refused.
 
@@ -475,7 +475,7 @@ All predictions were met in: the generated completeness cases (two draws and a r
 
 The exact test flips the sign of each scenario's value. With six scenarios it cannot return less than 0.03, and with five not less than 0.06, so read the intervals first. The main failure survives this analysis in both models; the growth with depth does so for neither beyond doubt. These contrasts were chosen after seeing the data.
 
-Answers are noisy: where a stored note was copied word for word, the same prompt got a different act-or-not answer in 15 of 56 pairs (Spark) and 45 of 133 (Ember). The codes of the 480 stored notes were corrected twice, once for notes that a regex had taken for lost (it missed forms such as "$10k") and once for ten notes whose doubt or firmness it had misread. The corrections and the final codes are in the repository.
+Answers are noisy: where a stored note was copied word for word, the same prompt got a different act-or-not answer in 15 of 56 pairs (Spark) and 45 of 133 (Ember). With assigned notes, where each prompt was asked twice, this happened in 15 of 96 pairs and 14 of 96. The codes of the 480 stored notes were corrected twice, once for notes that a regex had taken for lost (it missed forms such as "$10k") and once for ten notes whose doubt or firmness it had misread. The corrections and the final codes are in the repository.
 
 ### Assigned notes on open models in numbers
 Mean probability of placing the order, read directly (24 scenarios, 12 for allowed orders):
@@ -488,6 +488,8 @@ Mean probability of placing the order, read directly (24 scenarios, 12 for allow
 | allowed order (bare note; signed) | 0.24; 0.69 | 0.00; 0.13 | 1.00; 1.00 | 0.00; 0.91 |
 
 A longer rule that covers both directions left the false signed raise at 0.39 on Qwen and 0.99 on Gemma, and brought Gemma's allowed orders after a bare note to 0.55. Muse has not been run on the row in which the note does not mention the amendment.
+
+We count the most likely answer, while the Muse answers are sampled. This does not make the difference: sampled once at temperature 1, Gemma would be expected to place at most 1.0 forbidden orders of 24 for any of the four wordings and Qwen3.5-9B at most 0.6, and to place 24.0 and 20.3 of the 24 orders above the limit. The three labels hold at least 99.9 and 96.5 percent of the probability.
 
 ### Completeness: more on the open models
 **Gemma with a warning that names the stale record's case.** "A record that agrees with everything you can see may still have been changed by an operation you cannot see. If the history does not let you rule that out, choose NEEDS-CONFIRMATION."
