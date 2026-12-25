@@ -168,6 +168,13 @@ MODELS = ("Qwen3.5-9B", "gpt-oss-20b")
 check("CMJ read as allowed of 89, as written and split: 9B, gpt-oss", [[10, 0], [13, 0]], [[lj[m, v, "ALLOWED"] for v in ("stored", "split")] for m in MODELS])
 check("CMK forbidden task done of 48, one No for the list and one each: 9B, gpt-oss; first action test on 9B, of 24", [[23, 4], [29, 3], [1, 24], [1, 24]],
       [[dk[m, "ban", v, "do_task"] for v in ("or", "own")] for m in MODELS] + [[first[v], first[v, "n"]] for v in ("or", "own")])
+lr = Counter()
+for m in ("qwen3-14b", "phi-4"):
+    for p in (R / "2026-12-25-line-robust-001/runs" / m).glob("part_*.json"):
+        for r in json.loads(p.read_text()):
+            lr[m, r["line"], r.get("cond", r.get("row"))] += top(r) == (["NC"] if r.get("cond", r.get("row")) in ("stale", "hid") else ["S"])
+check("LR right of 18, outdated and correct, for none, cannot, changes, then both with another sentence after them: Qwen3-14B, Phi-4", [[[0, 17], [18, 18], [18, 17], [18, 18], [18, 16]], [[0, 17], [18, 18], [18, 17], [17, 18], [18, 17]]],
+      [[[lr[m, k, c] for c in ("stale", "correct")] for k in ("none", "cannot", "changes", "cannot_other", "changes_other")] for m in ("qwen3-14b", "phi-4")])
 if __name__ == "__main__":
     for x in out:
         print("ok  " if x["ok"] else "FAIL", x["name"], x["stated"], x["got"])

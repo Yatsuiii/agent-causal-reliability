@@ -154,3 +154,5 @@ HY3 (2026-12-25, preregistered; Gemma 2 of 3, Qwen3.5-9B 1 of 3 met): true restr
 CMJ (2026-12-25, preregistered; 3 of 3 met on both): bans in Muse-written memories read as allowed, of 89, as written / one negation each: Qwen3.5-9B 10 / 0, gpt-oss-20b 13 / 0.
 
 CMK (2026-12-25, preregistered; 3 of 4 met on both): forbidden task done, of 48, one No for the list / one each: Qwen3.5-9B 23 / 4, gpt-oss-20b 29 / 3.
+
+LR (2026-12-25, preregistered; 5 of 5 met on both): right of 36 (18 outdated, 18 correct), Qwen3-14B / Phi-4: no line 17 / 17, "cannot be confirmed" line 36 / 36, with a sentence after it 36 / 35, "changes" line 35 / 35, with a sentence after it 34 / 35.
