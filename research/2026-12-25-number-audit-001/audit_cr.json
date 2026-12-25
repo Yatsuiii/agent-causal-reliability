@@ -1,0 +1,42 @@
+{
+ "checks": [
+  {
+   "name": "CR same runs: exact with the clue, without; says something is wrong with, without",
+   "stated": [
+    34,
+    22,
+    2,
+    28,
+    14
+   ],
+   "got": [
+    34,
+    22,
+    2,
+    28,
+    14
+   ],
+   "ok": true
+  },
+  {
+   "name": "CR twelve runs asked on one day: stored, asked again, clue removed; says something is wrong, again and removed",
+   "stated": [
+    12,
+    9,
+    9,
+    0,
+    11,
+    2
+   ],
+   "got": [
+    12,
+    9,
+    9,
+    0,
+    11,
+    2
+   ],
+   "ok": true
+  }
+ ]
+}

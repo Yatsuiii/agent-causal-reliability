@@ -14,7 +14,7 @@ def checks(name):
 
 
 def test_every_audited_number_is_reproduced_and_counted():
-    rows = [c for n in ("c9", "wide", "rest", "ig2", "hl", "wdp", "fp3", "ig3", "fl", "fp4", "fp5", "hw", "oc", "hr", "late", "sc", "hc", "round2", "hc3", "round3", "round4") for c in checks(n)]
+    rows = [c for n in ("c9", "wide", "rest", "ig2", "hl", "wdp", "fp3", "ig3", "fl", "fp4", "fp5", "hw", "oc", "hr", "late", "sc", "hc", "round2", "hc3", "round3", "round4", "cr") for c in checks(n)]
     assert all(c["ok"] for c in rows)
     assert f"{len(rows)} stated counts were recomputed" in PAPER
 

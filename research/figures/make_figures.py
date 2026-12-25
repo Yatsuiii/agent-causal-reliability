@@ -39,13 +39,13 @@ def save(name, w, h, body, alt):
 
 
 def self_check():
-    w, h, x0, x1 = 720, 290, 210, 690
+    w, h, x0, x1 = 720, 330, 210, 690
     X = lambda p: x0 + (x1 - x0) * p / 100
     b = [text(20, 28, "With a total per currency both readers find the fault", 15, weight="bold"),
          text(20, 47, "Episodes in which the exact set of wrong invoices was found (Spark 1.3, 48 per row, seed-clustered 95% intervals)", 11.5, MUTED)]
     b += legend(26, 72, [(ORANGE, "The agent checks its own work"), (BLUE, "Same model, fresh context, same log")])
     for p in (0, 25, 50, 75, 100):
-        b += [line(X(p), 88, X(p), 256), text(X(p), 274, f"{p}%", 11, MUTED, "middle")]
+        b += [line(X(p), 88, X(p), 296), text(X(p), 314, f"{p}%", 11, MUTED, "middle")]
     for i, (view, s, lab) in enumerate((("AGG", "R", "One total, real rates"), ("AGG", "F", "One total, invented rates"),
                                         ("CUR", "R", "Total per currency, real"), ("CUR", "F", "Total per currency, invented"))):
         y = 108 + 40 * i
@@ -54,6 +54,10 @@ def self_check():
             k = GOT[f"FP2+MT {who}_{view}_low {s} exact of 48"]
             lo, hi = D["FP2 paired"][f"{view} {s}"][f"{who} seed-cluster 95"]
             b += [line(X(lo), y + dy, X(hi), y + dy, c, 2), dot(X(100 * k / 48), y + dy, c)]
+    cr = json.loads((HERE.parent / "2026-12-25-number-audit-001" / "audit_cr.json").read_text())["checks"][0]["got"]
+    y = 108 + 40 * 4
+    b += [text(x0 - 14, y + 8, f"One total, clue removed", 12, INK, "end"), dot(X(100 * cr[2] / cr[0]), y + 11, BLUE),
+          text(X(100 * cr[2] / cr[0]) + 12, y + 15, f"{cr[2]} of {cr[0]} (invented rates); {cr[1]} on the same runs with the clue in the numbers.", 11, MUTED)]
     save("fig_self_check.svg", w, h, b, "Self-check against fresh auditor by check granularity")
 
 
