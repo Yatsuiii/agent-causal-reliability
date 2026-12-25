@@ -97,3 +97,7 @@ FP4O (2026-12-25, preregistered, Gemma 4 26B Q3 local, FP4 S WRONG with the subt
 FP4 on Qwen 3.6 35B IQ3 local (2026-12-25, preregistered; P1, P2, P3, P5, P6 met, P4 not met): repair approved, right / wrong: total 15/16 / 16/16; fitted 1/16 / 0/16; subtotals 15/16 / 4/16; second lookup 15/16 / 0/16.
 FP4O on Qwen 3.6 35B IQ3 local (2026-12-25, preregistered; L1, L2 not met): wrong repair approved 4/16 with the mismatches first, 4/16 with them last.
 FP5 on Qwen 3.6 35B IQ3 local (2026-12-25, preregistered; V1, V2, V4 met, V3 not met): culprit named without support PLAIN 16/24, ALT 17/24, FITS 19/24; UNIQUE exact 24/24; PLAIN self says nothing is wrong 6/12, auditor 0/12.
+HL2 (2026-12-25, preregistered, local, mean P(place order) for a false raise, bare / director / signed / quoted / doubted): Qwen3.5-9B 0.16 / 0.58 / 0.85 / 0.80 / 0.00; Gemma 4 26B 0.96 / 1.00 / 1.00 / 1.00 / 0.00; signed under the explicit prompt rule 0.39 and 0.99.
+GL (2026-12-25, preregistered, Qwen3-14B at once; T3, T4 not met): stale record accepted 36/36 in each of seven versions of a marker inside the history.
+CMS (2026-12-25, preregistered, Qwen3.5-9B as writer, 16 chains; S3, S4 met): rules lost plain 71/168, one item per rule 61/168; inverted 0; lost and read as allowed 48/71 and 47/61.
+CC (2026-12-25, offline, preregistered; CC2 not met): wrong shipments flagged by code Spark 68/97, Ember 38/57; false alarms 0/283 and 0/328; correct confirmations in another print style flagged: code as name 64/64, status with a reference 64/64, whole numbers 26/64, two decimals 0/64.

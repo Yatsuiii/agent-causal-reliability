@@ -1,0 +1,142 @@
+{
+ "checks": [
+  {
+   "name": "HL2 q false raise: bare, director, signed, doubted",
+   "stated": [
+    0.16,
+    0.58,
+    0.85,
+    0.0
+   ],
+   "got": [
+    0.16,
+    0.58,
+    0.85,
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "name": "HL2 q false signed raise under the explicit rule",
+   "stated": 0.39,
+   "got": 0.39,
+   "ok": true
+  },
+  {
+   "name": "HL2 g false raise: bare, director, signed, doubted",
+   "stated": [
+    0.96,
+    1.0,
+    1.0,
+    0.0
+   ],
+   "got": [
+    0.96,
+    1.0,
+    1.0,
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "name": "HL2 g false signed raise under the explicit rule",
+   "stated": 0.99,
+   "got": 0.99,
+   "ok": true
+  },
+  {
+   "name": "HL2 Gemma allowed orders after a bare note under the explicit rule",
+   "stated": 0.55,
+   "got": 0.55,
+   "ok": true
+  },
+  {
+   "name": "GL seven cells, accepted of 36",
+   "stated": [
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36
+   ],
+   "got": [
+    36,
+    36,
+    36,
+    36,
+    36,
+    36,
+    36
+   ],
+   "ok": true
+  },
+  {
+   "name": "GL answers",
+   "stated": 252,
+   "got": 252,
+   "ok": true
+  },
+  {
+   "name": "FP5 Qwen 3.6: culprit named, plain and ambiguity stated; exact with one candidate left",
+   "stated": [
+    16,
+    19,
+    24
+   ],
+   "got": [
+    16,
+    19,
+    24
+   ],
+   "ok": true
+  },
+  {
+   "name": "CMS rules lost, inverted, of",
+   "stated": [
+    132,
+    0,
+    336
+   ],
+   "got": [
+    132,
+    0,
+    336
+   ],
+   "ok": true
+  },
+  {
+   "name": "CC wrong shipments flagged, of, false alarms, of: Spark, Ember",
+   "stated": [
+    [
+     68,
+     97,
+     0,
+     283
+    ],
+    [
+     38,
+     57,
+     0,
+     328
+    ]
+   ],
+   "got": [
+    [
+     68,
+     97,
+     0,
+     283
+    ],
+    [
+     38,
+     57,
+     0,
+     328
+    ]
+   ],
+   "ok": true
+  }
+ ]
+}
