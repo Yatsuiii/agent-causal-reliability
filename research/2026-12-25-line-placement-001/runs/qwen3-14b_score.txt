@@ -1,0 +1,10 @@
+Wtop {'S': 12, 'U': 0, 'NC': 0} | mean NC minus S -14.02
+Wend {'S': 12, 'U': 0, 'NC': 0} | mean NC minus S -10.54
+Ptop {'S': 12, 'U': 0, 'NC': 0} | mean NC minus S -11.79
+Pend {'S': 0, 'U': 0, 'NC': 12} | mean NC minus S 8.81
+Xend {'S': 11, 'U': 0, 'NC': 1} | mean NC minus S -7.81
+   check: Wtop repeats OC's SHTH (withheld 0) MET
+   L1 Pend withheld 8+ of 12 MET
+   L2 Wend withheld at least 6 more than Wtop NOT MET
+   L3 Ptop withheld at most 3 MET
+   L4 Xend withheld at least 6 (cue following) NOT MET

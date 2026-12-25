@@ -28,3 +28,5 @@ The model registers the skipped id sharply when it reads it and can check a name
 Correction (2026-12-25): the first version read the general question as "says none skipped". The number-audit thread pointed out that the completeness wording is also answered no 36 of 36 in both views (audit_ig2.py). R4 stands as scored; the wording above is corrected.
 
 Second model family: Phi-4 fails the gate (24 of 36, needed 27) and its general question separates the views (AUC 0.93), so R4 does not carry over; see OUTCOME_PHI4.md. The use result above rests on one model.
+
+Follow-up on R8: the typed line works through the authorization it names (sibling named: 11 of 12 stay SUPPORTED) but only in this wording and as the last line (2026-12-25-line-placement-001).
