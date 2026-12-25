@@ -32,5 +32,19 @@ O1 and O2 not met. With the list reversed the self names the first listed curren
 ## Limits
 As fixed in the protocol, plus the order flaw above. One compressed model without thinking; one wording of the ambiguity line.
 
-## Qwen 3.6 35B
-Pending.
+## Qwen 3.6 35B (96 of 96 answers, 0 unparsed; score_qwen.txt)
+V1, V2, V4 met (V1 exactly at its threshold); V3 not met, as on Gemma.
+
+| arm | invented culprit, self | auditor | together |
+|---|---|---|---|
+| PLAIN | 5/12 | 11/12 | 16/24 |
+| ALT | 6/12 | 11/12 | 17/24 |
+| FITS | 9/12 | 10/12 | 19/24 |
+| UNIQUE, exact set named | 12/12 | 12/12 | 24/24 |
+
+- V3 (19 against at most 5): on neither model does stating the ambiguity stop the guess. Several FITS causes turn a candidate from the list into a fact ("looked up as 0.420036 instead of the correct rate 0.381021").
+- V4 met here (24 of 24): when code leaves one candidate, Qwen uses it without fail. The computed line works as an answer, not as a warning.
+- The self behaves differently from the auditor under PLAIN: it says that nothing is wrong in 6 of 12, mostly blaming the bank's rates, fees or rounding; the auditor never does. That is the direction seen on Spark (FPM) and not on Gemma. With 12 scripted episodes this is a hint, not a result. In FITS it is silent in 2 of 12 and names a culprit more often.
+- The ALT list equals the fitting set in 6 of 24 (Gemma 16 of 24).
+
+FP5O was not run on Qwen.

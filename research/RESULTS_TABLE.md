@@ -63,3 +63,4 @@ FP4R (2026-12-25, preregistered, Gemma 4 26B Q3 local, FP4 with the reason befor
 FP4O (2026-12-25, preregistered, Gemma 4 26B Q3 local, FP4 S WRONG with the subtotals reordered; L1, L2 met): wrong repair approved 10/16 with the two mismatches first, 0/16 with them last (McNemar p 0.002).
 FP4 on Qwen 3.6 35B IQ3 local (2026-12-25, preregistered; P1, P2, P3, P5, P6 met, P4 not met): repair approved, right / wrong: total 15/16 / 16/16; fitted 1/16 / 0/16; subtotals 15/16 / 4/16; second lookup 15/16 / 0/16.
 FP4O on Qwen 3.6 35B IQ3 local (2026-12-25, preregistered; L1, L2 not met): wrong repair approved 4/16 with the mismatches first, 4/16 with them last.
+FP5 on Qwen 3.6 35B IQ3 local (2026-12-25, preregistered; V1, V2, V4 met, V3 not met): culprit named without support PLAIN 16/24, ALT 17/24, FITS 19/24; UNIQUE exact 24/24; PLAIN self says nothing is wrong 6/12, auditor 0/12.

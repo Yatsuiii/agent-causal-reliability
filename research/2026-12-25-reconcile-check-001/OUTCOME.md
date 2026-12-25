@@ -46,7 +46,7 @@ ClinDet-Bench (ACL 2026 Industry Track, read L1p-partial) already shows eight fr
 As fixed in the protocol: scripted runs, a compressed model without thinking, one sample, one wording per arm. A model that can multiply reliably would not claim false arithmetic errors, so the content of the guesses is specific to this setting; RG shows that Spark guesses with correct arithmetic. The predictions for Gemma came from pilots on the same model.
 
 ## Qwen 3.6 35B
-Pending.
+Not run; the night's work was stopped before it. `MODEL=Qwen3.6-35B-A3B-IQ3XXS python3 fp3.py run` with the local server runs it (about 2 hours). Balance the position of the faulty currency first, or read only the flag and naming counts.
 
 ## Correction (same night)
 The first pushed version said that 46 of the 48 causes blame the agent's own work and that all of these are false. That tally had not been made and does not hold; the paragraph above replaces it. The scored counts are unchanged.
