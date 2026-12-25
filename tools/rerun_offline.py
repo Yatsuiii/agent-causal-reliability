@@ -99,6 +99,7 @@ JOBS = [
     (R + "2026-12-25-number-audit-001", "audit_round4.py"),
     (R + "2026-12-25-number-audit-001", "audit_round5.py"),
     (R + "2026-12-25-number-audit-001", "audit_round6.py"),
+    (R + "2026-12-25-number-audit-001", "audit_round7.py"),
     (R + "2026-12-25-number-audit-001", "audit_hr2.py"),
     (R + "2026-12-25-number-audit-001", "audit_cr.py"),
     (R + "2026-12-25-number-audit-001", "audit_late.py"),

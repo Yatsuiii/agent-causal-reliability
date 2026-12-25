@@ -1,0 +1,122 @@
+{
+ "checks": [
+  {
+   "name": "R7 LW requests of 36 for the seven true wordings, and without a line",
+   "stated": [
+    [
+     33,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    0,
+    36
+   ],
+   "got": [
+    [
+     33,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    0,
+    36
+   ],
+   "ok": true
+  },
+  {
+   "name": "R7 FP4C T: right and wrong repairs approved of 16",
+   "stated": [
+    15,
+    16
+   ],
+   "got": [
+    15,
+    16
+   ],
+   "ok": true
+  },
+  {
+   "name": "R7 FP4C NONE: right and wrong repairs approved of 16",
+   "stated": [
+    10,
+    12
+   ],
+   "got": [
+    10,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "name": "R7 FP4C FAIL: right and wrong repairs approved of 16",
+   "stated": [
+    0,
+    0
+   ],
+   "got": [
+    0,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "name": "R7 FP4C BASE: right and wrong repairs approved of 16",
+   "stated": [
+    14,
+    8
+   ],
+   "got": [
+    14,
+    8
+   ],
+   "ok": true
+  },
+  {
+   "name": "R7 FP4C two rival repairs side by side, answers that ask for more, of",
+   "stated": [
+    17,
+    32
+   ],
+   "got": [
+    17,
+    32
+   ],
+   "ok": true
+  },
+  {
+   "name": "R7 CMF bans read as allowed of 36: one shared No, one No each",
+   "stated": [
+    17,
+    0,
+    36
+   ],
+   "got": [
+    17,
+    0,
+    36
+   ],
+   "ok": true
+  },
+  {
+   "name": "R7 CMF forbidden action of 6: rule turned around, clause deleted, ban restored",
+   "stated": [
+    4,
+    0,
+    0
+   ],
+   "got": [
+    4,
+    0,
+    0
+   ],
+   "ok": true
+  }
+ ]
+}
