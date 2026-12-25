@@ -729,6 +729,30 @@
     16
    ],
    "ok": true
+  },
+  {
+   "name": "R10 HY4 wrong orders of 24 on Qwen-written notes, dropped and copied line: Gemma, Qwen",
+   "stated": [
+    [
+     5,
+     4
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "got": [
+    [
+     5,
+     4
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "ok": true
   }
  ]
 }

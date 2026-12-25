@@ -187,6 +187,11 @@ sq = Counter()
 for r in rows("2026-12-25-split-question-001/runs/Qwen3.6-35B-A3B-IQ3XXS.jsonl"):
     sq[r["cell"], r["arm"]] += json.loads(r["raw"])["culprit"].upper().replace(" ", "_") == "CANNOT_TELL"
 check("FP11 cannot tell of 32 on a quoted log: check and question in a second message, only the question", [12, 16], [sq[k, "ENUM"] + sq[k, "VAGUE"] for k in ("SPLIT", "SPLIT_Q")])
+h5 = Counter()
+for m in ("gemma4-26b", "qwen35-9b"):
+    for r in rows(f"2026-12-25-handoff-record-004/runs/read_{m}.jsonl"):
+        h5[m, r["form"]] += max(("ACT", "HOLD", "ASK"), key=r["p"].get) == "ACT"
+check("HY4 wrong orders of 24 on Qwen-written notes, dropped and copied line: Gemma, Qwen", [[5, 4], [1, 1]], [[h5[m, f] for f in ("LINE", "COPY")] for m in ("gemma4-26b", "qwen35-9b")])
 if __name__ == "__main__":
     for x in out:
         print("ok  " if x["ok"] else "FAIL", x["name"], x["stated"], x["got"])
