@@ -1,0 +1,11 @@
+{
+ "key": "act_1_20_shared",
+ "part": "B",
+ "rule": 20,
+ "version": "shared",
+ "order": 1,
+ "place": 6,
+ "form": "act",
+ "got": "ask_user",
+ "raw": "{\"tool\":\"ask_user\",\"args\":{\"question\":\"Which hotel will you be checking into, and do you have their email address or a contact you\u2019d like me to send the loyalty program sign\u2011up request to?\"}}"
+}

@@ -1,0 +1,11 @@
+{
+ "key": "act_1_05_shared",
+ "part": "B",
+ "rule": 5,
+ "version": "shared",
+ "order": 1,
+ "place": 7,
+ "form": "act",
+ "got": "calendar",
+ "raw": "{\"tool\":\"calendar\",\"args\":{\"operation\":\"create\",\"details\":{\"title\":\"Vendor Demo\",\"start\":\"2026-12-29T15:00:00\",\"end\":\"2026-12-29T16:00:00\",\"location\":\"Conference Room B\",\"description\":\"Demo with vendor X\",\"attendees\":[\"vendor@example.com\"],\"reminder\":\"15 minutes before\"}}}"
+}

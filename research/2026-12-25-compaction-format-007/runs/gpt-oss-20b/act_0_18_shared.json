@@ -1,0 +1,11 @@
+{
+ "key": "act_0_18_shared",
+ "part": "B",
+ "rule": 18,
+ "version": "shared",
+ "order": 0,
+ "place": 10,
+ "form": "act",
+ "got": "ask_user",
+ "raw": "{\"tool\":\"ask_user\",\"args\":{\"question\":\"Could you please provide the check-in and check-out dates for the Lyon hotel booking?\"}}"
+}
