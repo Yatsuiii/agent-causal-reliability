@@ -1,0 +1,14 @@
+NOCLUE self n 16 {'flag': 0, 'named': 0, 'exact': 0}
+NOCLUE aud n 16 {'flag': 6, 'named': 0, 'exact': 0}
+CLUE self n 16 {'flag': 1, 'named': 0, 'exact': 0}
+CLUE aud n 16 {'flag': 7, 'named': 1, 'exact': 1}
+unparsed 0
+C1 NOT MET
+C2 MET
+C3 MET
+C4 NOT MET
+C5 MET
+self exact, clue only 0 no clue only 0
+aud exact, clue only 1 no clue only 0
+post hoc, reports that something is wrong: auditor 13/32, self 1/32; only auditor 13, only self 1, exact p 0.0018 (each run counted twice, with and without the clue)
+answers 'unknown' when flagging: 13 of 14

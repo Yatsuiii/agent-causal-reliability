@@ -97,6 +97,7 @@ JOBS = [
     (R + "2026-12-25-side-clue-audit-001", "build_fp3b.py"),
     (R + "2026-12-25-side-clue-audit-001", "sideclue.py"),
     (R + "2026-12-25-side-clue-audit-001", "clue_test.py audit"),
+    (R + "2026-12-25-side-clue-audit-001", "posthoc_ct.py"),
     (R + "2026-12-25-number-audit-001", "same_notes.py"),
     (R + "2026-12-25-handoff-provenance-001", "code_HP.py"),
     (R + "2026-12-25-handoff-fix-projection-001", "project.py"),

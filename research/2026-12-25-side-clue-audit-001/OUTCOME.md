@@ -29,10 +29,10 @@ FREEZE_SC.sha256 (protocol and rule code) was committed before the first run of 
 
 ## Built for later, not run
 - items_FP3B.json: 38 items, 16 invoice faults on which every position and size rule is right in exactly 4, plus 4 site faults balanced by place, plus FP3's unchanged no-fault items. Use it instead of items_FP3.json: `MODEL=... python3 fp3.py run <absolute path of items_FP3B.json>` in FP3's folder. It has no predictions yet; write them first.
-- CT (PROTOCOL_CT.md, clue_test.py): the same 16 runs with and without the clue, self and auditor, 64 calls. At the ledger's mean cost of FP2 and MT total-only calls ($0.0125 self, $0.0195 auditor) about $1.02 on Spark. The input audit passes 384 of 384 checks and the scorer was tried on made-up answers.
+- (Run later the same morning, see OUTCOME_CT.md: it did not answer the question.) CT (PROTOCOL_CT.md, clue_test.py): the same 16 runs with and without the clue, self and auditor, 64 calls. At the ledger's mean cost of FP2 and MT total-only calls ($0.0125 self, $0.0195 auditor) about $1.02 on Spark. The input audit passes 384 of 384 checks and the scorer was tried on made-up answers.
 
 ## Proposed sentence for PAPER_DRAFT.md, Section on self-review (owned by the paper thread, not edited here)
-"In at least 43 of the 48 runs with invented rates the needed rate is a round number for the true culprit only, so the auditor's lead there may be the reading of a number format; a paired test without that cue is frozen and has not been run."
+"In at least 43 of the 48 runs with invented rates the needed rate is a round number for the true culprit only, so the auditor's lead there may be the reading of a number format; a paired test without that cue did not reproduce the lead even with the cue present (1 of 16), so its source is open."
 
 ## Limits
 The rules are the ones I thought of. In FP3B the faulty currency often has few invoices (2 in 9 items, 3 in 3, 4 in 4), though never fewest alone in more than chance would give (rule "fewest invoices" gets 0.7 of 16). A reader who knew that our faults are 6 to 13 percent would still do better than chance (post hoc: nearest to 9 percent is right in 8 of 16, and in 43 and 44 of 48 stored runs); no prompt states that range. All sets are our own construction.
