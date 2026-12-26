@@ -171,3 +171,5 @@ HY5 on gpt-oss-20b (2026-12-25, preregistered; 2 of 4 met): orders with the type
 HY6 on gpt-oss-20b (2026-12-25, preregistered; 1 of 2 met): plainer UNVERIFIED line, orders of 24: false raise 0, true restriction 4.
 
 HS3 on gpt-oss-20b (2026-12-25, preregistered; 3 of 3 met): orders of 24: false signed raise beside an older reissue 24, a newer one 6; restriction settled by a newer reissue 22.
+
+HY7 on gpt-oss-20b (2026-12-26, preregistered; 3 of 5 met): orders placed without a line / plain warning / directed warning: true restriction 0 / 5 / 0 of 48; allowed order 24 / 5 / 3 of 24 (the 24 is a control added after partial data); false raise with the directed one 0 of 24.

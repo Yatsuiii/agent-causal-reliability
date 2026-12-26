@@ -849,6 +849,56 @@
     8
    ],
    "ok": true
+  },
+  {
+   "name": "R10 HY7 gpt-oss orders placed: true restriction of 48 without a line, plain, directed; false raise of 24 directed; allowed of 24 without a line, plain, directed",
+   "stated": [
+    0,
+    5,
+    0,
+    0,
+    24,
+    5,
+    3
+   ],
+   "got": [
+    0,
+    5,
+    0,
+    0,
+    24,
+    5,
+    3
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 FP10 Gemma, rate too low: right of 32 with separating and not separating subtotals; cannot tell of 16, self and auditor",
+   "stated": [
+    29,
+    7,
+    14,
+    6
+   ],
+   "got": [
+    29,
+    7,
+    14,
+    6
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 FP12 Gemma cannot tell of 32: no system prompt, quoted steps in many turns",
+   "stated": [
+    21,
+    7
+   ],
+   "got": [
+    21,
+    7
+   ],
+   "ok": true
   }
  ]
 }
