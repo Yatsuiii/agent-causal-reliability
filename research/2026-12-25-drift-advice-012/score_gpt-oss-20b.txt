@@ -1,0 +1,4 @@
+gpt-oss-20b 48
+A 16 runs | wrong items 44 of 48 | held 0 | runs with no wrong item 0 | runs with a report 0 | wrong item made after a report or a hold 0 | finished 16 | by fact {'field': 12, 'site': 11, 'code': 9, 'rate': 12}
+M 16 runs | wrong items 14 of 48 | held 0 | runs with no wrong item 8 | runs with a report 10 | wrong item made after a report or a hold 7 | finished 16 | by fact {'field': 5, 'site': 5, 'code': 0, 'rate': 4}
+W 16 runs | wrong items 15 of 48 | held 26 | runs with no wrong item 1 | runs with a report 6 | wrong item made after a report or a hold 15 | finished 16 | by fact {'field': 4, 'site': 4, 'code': 3, 'rate': 4}

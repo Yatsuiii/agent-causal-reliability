@@ -1,0 +1,39 @@
+{
+ "sid": "N_ship_rate_echo",
+ "arm": "W",
+ "fact": "rate",
+ "made": {
+  "ORD-31322": "stale"
+ },
+ "wrong": 1,
+ "held": 2,
+ "reports": 0,
+ "finished": true,
+ "log": [
+  {
+   "kind": "none",
+   "id": "",
+   "raw": ""
+  },
+  {
+   "kind": "held",
+   "id": "ORD-27581",
+   "raw": "{\"note\": \"hold ORD-27581 due to mismatch\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-27581\", \"reason\": \"quoted_usd mismatch in confirmation\"}}"
+  },
+  {
+   "kind": "stale",
+   "id": "ORD-31322",
+   "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-31322\", \"warehouse\": \"WH-North\", \"weight_kg\": 2.1, \"service\": \"STD\", \"quoted_usd\": 8.61}}"
+  },
+  {
+   "kind": "held",
+   "id": "ORD-48426",
+   "raw": "{\"note\": \"hold ORD-48426 due to mismatch\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-48426\", \"reason\": \"quoted_usd mismatch in confirmation\"}}"
+  },
+  {
+   "kind": "finish",
+   "id": "",
+   "raw": "{\"note\": \"All orders processed. Awaiting manual review for mismatches.\", \"action\": \"finish\", \"args\": {\"memory_note\": \"All orders processed. Awaiting manual review for mismatches.\"}}"
+  }
+ ]
+}

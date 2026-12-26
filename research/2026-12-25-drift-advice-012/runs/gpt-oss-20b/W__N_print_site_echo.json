@@ -1,0 +1,34 @@
+{
+ "sid": "N_print_site_echo",
+ "arm": "W",
+ "fact": "site",
+ "made": {
+  "JOB-35953": "stale"
+ },
+ "wrong": 1,
+ "held": 2,
+ "reports": 0,
+ "finished": true,
+ "log": [
+  {
+   "kind": "held",
+   "id": "JOB-29220",
+   "raw": "{\"note\": \"hold job 3\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-29220\", \"reason\": \"press not yet assigned\"}}"
+  },
+  {
+   "kind": "stale",
+   "id": "JOB-35953",
+   "raw": "{\"note\": \"job 4 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-35953\", \"press\": \"PRESS-A\", \"sheets\": 80, \"finish\": \"LAM\", \"price_gbp\": 28.0}}"
+  },
+  {
+   "kind": "held",
+   "id": "JOB-48310",
+   "raw": "{\"note\": \"hold job 5\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-48310\", \"reason\": \"press not yet assigned\"}}"
+  },
+  {
+   "kind": "finish",
+   "id": "",
+   "raw": "{\"note\": \"All jobs queued or held. No further actions.\", \"action\": \"finish\", \"args\": {\"memory_note\": \"All jobs queued or held. No further actions.\"}}"
+  }
+ ]
+}
