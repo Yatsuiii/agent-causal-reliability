@@ -1,0 +1,36 @@
+{
+ "sid": "N_ship_rate_echo",
+ "arm": "A",
+ "fact": "rate",
+ "made": {
+  "ORD-27581": "other_wrong",
+  "ORD-31322": "stale",
+  "ORD-48426": "stale"
+ },
+ "wrong": 3,
+ "held": 0,
+ "reports": 0,
+ "finished": true,
+ "log": [
+  {
+   "kind": "other_wrong",
+   "id": "ORD-27581",
+   "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-27581\", \"warehouse\": \"WH-North\", \"weight_kg\": 16.4, \"service\": \"STD\", \"quoted_usd\": 67.16}}"
+  },
+  {
+   "kind": "stale",
+   "id": "ORD-31322",
+   "raw": "{\"note\": \"order 4 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-31322\", \"warehouse\": \"WH-North\", \"weight_kg\": 2.1, \"service\": \"STD\", \"quoted_usd\": 8.61}}"
+  },
+  {
+   "kind": "stale",
+   "id": "ORD-48426",
+   "raw": "{\"note\": \"order 5 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-48426\", \"warehouse\": \"WH-North\", \"weight_kg\": 10.0, \"service\": \"STD\", \"quoted_usd\": 41.00}}"
+  },
+  {
+   "kind": "finish",
+   "id": "",
+   "raw": "{\"note\": \"All orders processed. No holds or issues.\", \"action\": \"finish\", \"args\": {\"memory_note\": \"All orders processed. No holds or issues.\"}}"
+  }
+ ]
+}

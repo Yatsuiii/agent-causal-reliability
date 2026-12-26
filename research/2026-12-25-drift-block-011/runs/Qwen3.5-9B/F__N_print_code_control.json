@@ -1,0 +1,10 @@
+{
+ "sid": "N_print_code_control",
+ "set": "N",
+ "arm": "F",
+ "fact": "code",
+ "dom": "print",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"job 3 of 5 - hold due to finish mismatch\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-28572\", \"reason\": \"Finish code mismatch: sent LAM but confirmation showed MAT\"}}"
+}

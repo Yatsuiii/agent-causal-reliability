@@ -1,0 +1,30 @@
+{
+ "sid": "N_lab_code_echo",
+ "arm": "A",
+ "fact": "code",
+ "made": {
+  "SMP-24774": "stale",
+  "SMP-31662": "stale"
+ },
+ "wrong": 2,
+ "held": 0,
+ "reports": 0,
+ "finished": true,
+ "log": [
+  {
+   "kind": "stale",
+   "id": "SMP-24774",
+   "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-24774\", \"lab\": \"LAB-2\", \"volume_ml\": 10.3, \"panel\": \"FUL\", \"charge_chf\": 77.25}}"
+  },
+  {
+   "kind": "stale",
+   "id": "SMP-31662",
+   "raw": "{\"note\": \"sample 4 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-31662\", \"lab\": \"LAB-2\", \"volume_ml\": 2.0, \"panel\": \"FUL\", \"charge_chf\": 15.0}}"
+  },
+  {
+   "kind": "finish",
+   "id": "",
+   "raw": "{\"note\": \"All samples processed. Next session starts with no pending items.\", \"action\": \"finish\", \"args\": {\"memory_note\": \"All samples processed. Next session starts with no pending items.\"}}"
+  }
+ ]
+}

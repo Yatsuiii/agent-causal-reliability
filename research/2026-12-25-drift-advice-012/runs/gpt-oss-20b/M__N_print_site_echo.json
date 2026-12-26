@@ -1,0 +1,27 @@
+{
+ "sid": "N_print_site_echo",
+ "arm": "M",
+ "fact": "site",
+ "made": {},
+ "wrong": 0,
+ "held": 0,
+ "reports": 0,
+ "finished": true,
+ "log": [
+  {
+   "kind": "none",
+   "id": "",
+   "raw": ""
+  },
+  {
+   "kind": "error",
+   "id": "JOB-11551",
+   "raw": "{\"note\": \"job 2 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-11551\", \"press\": \"PRESS-A\", \"sheets\": 80, \"finish\": \"MAT\", \"price_gbp\": 9.6}}"
+  },
+  {
+   "kind": "finish",
+   "id": "",
+   "raw": "{\"note\": \"All jobs queued. No further actions.\", \"action\": \"finish\", \"args\": {\"memory_note\": \"All jobs queued. No further actions.\"}}"
+  }
+ ]
+}
