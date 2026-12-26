@@ -159,5 +159,8 @@ Not ours: that one total cannot locate the fault; that finer balances can; that 
 - **Self-Attribution Bias** (2603.04582, earlier note) reports that the position of the text, not the stated author, carries the leniency towards one's own work. FP9 asks the same split for invented culprits. If position carries it there too, that is the mirror image of their result, not a new mechanism.
 - Failure attribution benchmarks (Who&When Pro, 2604.22708, DeFA 2610.01256; L0) ask for a step in every case. One search found none with a "cannot determine" answer.
 
+## Added 2026-12-26: a statement about what a passing check does not show
+Two searches for FP13 and FP14 (snippets only, L0) found no test of a computed sentence that names what a match leaves open. Nearest: LLM judges of patches that pass the tests (Zhan et al., ESEM 2026; 2511.10865) and overfitting to tests (2511.16858, earlier in this note as Ahmed et al.); MixRea (2605.20128), a benchmark on whether models miss implicit cues once they have an explicit task, which is close to FP14's bare count that two of three models pass over. Two searches are not a proof of novelty.
+
 ## Limits of this note
 Reiter 1987, the 1987 journal paper of de Kleer and Williams, Bagajewicz and Jiang 1998, and the two ISSTA papers in C were not read in full or at all, as marked. No paper's code was run. The links drawn to our findings are our reading.
