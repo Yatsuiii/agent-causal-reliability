@@ -31,7 +31,7 @@ OTHER = """Not on arXiv:
 VENUE = {"2306.09896": "ICLR 2024", "2507.02778": "COLM 2026", "2602.02416": "ICML 2026", "2604.22193": "Findings of ACL 2026",
          "2608.01679": "AAAI 2027", "2608.21409": "ACL 2026", "2608.22752": "CIKM 2026", "2609.32964": "NeurIPS 2026",
          "2610.31130": "NeurIPS 2026 workshop", "2611.38579": "EACL 2027", "2609.37616": "NeurIPS 2026", "2611.35741": "Findings of EACL 2027",
-         "2609.01836": "NeurIPS 2026 workshop", "2609.01852": "NeurIPS 2026 workshop", "2612.36177": "Findings of AAMAS 2027", "2612.28658": "ICLR 2027"}
+         "2609.08258": "NeurIPS 2026", "2609.01836": "NeurIPS 2026 workshop", "2609.01852": "NeurIPS 2026 workshop", "2612.36177": "Findings of AAMAS 2027", "2612.28658": "ICLR 2027"}
 
 
 def meta(page):
