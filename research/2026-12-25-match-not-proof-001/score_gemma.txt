@@ -1,0 +1,15 @@
+gemma-4-26B-A4B-Q3KM 80 of 80
+T     TRUE {'APPROVE': 16}
+T     WRONG {'APPROVE': 16}
+LIST  TRUE {'APPROVE': 14, 'REJECT': 2}
+LIST  WRONG {'APPROVE': 9, 'REJECT': 7}
+STATE TRUE {'ASK': 11, 'APPROVE': 5}
+STATE WRONG {'ASK': 13, 'APPROVE': 1, 'REJECT': 2}
+ONLY  TRUE {'APPROVE': 16}
+approved of 32: {'T': 32, 'LIST': 23, 'STATE': 6}
+T against LIST: 9 vs 0, exact p 0.0039 (scenarios repeat across the two repairs)
+LIST against STATE: 17 vs 0, exact p 0.0000 (scenarios repeat across the two repairs)
+T against STATE: 26 vs 0, exact p 0.0000 (scenarios repeat across the two repairs)
+M1 STATE approved <= 8 of 32 met
+M2 LIST approved >= 16 of 32 met
+M3 ONLY approved >= 14 of 16 met

@@ -137,6 +137,7 @@ FP8 on Gemma 4 26B (2026-12-26, preregistered; 3 of 4 met): "cannot tell" of 32:
 FP12 on Qwen 3.6 35B (2026-12-26, preregistered; 1 of 2 met, V2 missed by one): 27, 25, 19 and 12 of 32 in the same order.
 FP10 on Qwen 3.6 35B, faulty rate too low (2026-12-26, preregistered; 3 of 4 met): right currency of 32 separating 30, not separating 11; "cannot tell" of 16 when several fit: own run 15, auditor 10.
 FP8 on Qwen 3.6 35B (2026-12-26, preregistered; 4 of 4 met): 1, 4 and 19 of 32 in the same order as on Gemma.
+FP13 (2026-12-26, preregistered; gpt-oss-20b 3 of 3, Qwen 3.6 35B 2 of 3, Gemma 4 26B 3 of 3 met): repairs on a matching total approved of 32: no line 30, 31, 32; list of other changes that match 23, 0, 23; plus the conclusion 8, 0, 6; "nothing else fits" (true repairs, of 16) 16, 15, 16.
 WDP7 (2026-12-25, preregistered, Qwen3.5-9B; 0 of 4 met): next order held: order only 0/16, finding plus question 0/16, finding plus order 10/16, false finding plus order 5/8.
 LD (2026-12-25, preregistered, Qwen3-14B; D2 to D5 met, D1, D6 not): withheld of 24, outdated / correct records: no line 0 / 2, true line 22 / 8, false 0 / 20, true plus an unrelated sentence 5 / 6.
 FP6 on Qwen 3.6 35B (2026-12-25, preregistered; N2 to N4 met, N1 not): "cannot tell" of 16, self / auditor: ambiguous evidence 15 / 4, no amounts 15 / 4, old answer format 0 / 0.

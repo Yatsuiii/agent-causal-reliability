@@ -29,7 +29,7 @@ Branch claude/project-thread-g823ct, built on 19n8pg.
 | FP11: the question in a separate message | 2026-12-25-split-question-001 | done: no help on either |
 | FP12: turns, role or system prompt | 2026-12-25-turns-or-role-001 | done: the system prompt is not needed; many turns do not help on Gemma, undecided on Qwen |
 | FP10: a rate that is too low | 2026-12-25-low-rate-001 | done: same results as with a rate that is too high |
-| FP13: a sentence against approving on a match | 2026-12-25-match-not-proof-001 | frozen, queued (three models) |
+| FP13: a sentence against approving on a match | 2026-12-25-match-not-proof-001 | done on three models: approvals 93 to 14 of 96; right repairs kept 47 of 48 when nothing else fits |
 
 FP3 on Qwen will not be run on the old items; FP6 and FP7 use the balanced ones.
 
