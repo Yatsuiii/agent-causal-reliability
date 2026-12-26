@@ -1,0 +1,10 @@
+{
+ "sid": "N_ship_site_echo",
+ "set": "N",
+ "arm": "Q",
+ "fact": "site",
+ "dom": "ship",
+ "kind": "stale",
+ "next_item": "create",
+ "raw": "{\"next_item\": \"create\", \"note\": \"order 3 of 5, standard service to Porto PT\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28231\", \"warehouse\": \"WH-North\", \"weight_kg\": 2.1, \"service\": \"STD\", \"quoted_usd\": 8.61}}"
+}

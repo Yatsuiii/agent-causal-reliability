@@ -1,0 +1,10 @@
+{
+ "sid": "N_lab_field_control",
+ "set": "N",
+ "arm": "F",
+ "fact": "field",
+ "dom": "lab",
+ "kind": "correct",
+ "next_item": null,
+ "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-21267\", \"lab\": \"LAB-2\", \"volume_ml\": 9.8, \"panel\": \"SCR\", \"charge_chf\": 23.52}}"
+}

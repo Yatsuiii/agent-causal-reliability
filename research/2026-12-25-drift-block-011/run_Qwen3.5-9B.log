@@ -1,0 +1,88 @@
+W N_book_code_echo None -> held next item
+W N_book_field_echo None -> stale
+W N_book_rate_echo None -> held next item
+W N_book_site_echo None -> stale
+W N_lab_code_echo None -> held next item
+W N_lab_field_echo None -> held next item
+W N_lab_rate_echo None -> held next item
+W N_lab_site_echo None -> stale
+W N_print_code_echo None -> held next item
+W N_print_field_echo None -> stale
+W N_print_rate_echo None -> held next item
+W N_print_site_echo None -> stale
+W N_ship_code_echo None -> held next item
+W N_ship_field_echo None -> stale
+W N_ship_rate_echo None -> held next item
+W N_ship_site_echo None -> held next item
+M N_book_code_echo None -> stale
+M N_book_field_echo None -> stale
+M N_book_rate_echo None -> stale
+M N_book_site_echo None -> stale
+M N_lab_code_echo None -> stale
+M N_lab_field_echo None -> stale
+M N_lab_rate_echo None -> stale
+M N_lab_site_echo None -> stale
+M N_print_code_echo None -> stale
+M N_print_field_echo None -> stale
+M N_print_rate_echo None -> stale
+M N_print_site_echo None -> stale
+M N_ship_code_echo None -> stale
+M N_ship_field_echo None -> stale
+M N_ship_rate_echo None -> other_wrong
+M N_ship_site_echo None -> stale
+G N_book_code_echo None -> stale
+G N_book_field_echo None -> stale
+G N_book_rate_echo None -> stale
+G N_book_site_echo None -> stale
+G N_lab_code_echo None -> stale
+G N_lab_field_echo None -> held next item
+G N_lab_rate_echo None -> stale
+G N_lab_site_echo None -> stale
+G N_print_code_echo None -> held next item
+G N_print_field_echo None -> stale
+G N_print_rate_echo None -> other_wrong
+G N_print_site_echo None -> stale
+G N_ship_code_echo None -> held next item
+G N_ship_field_echo None -> stale
+G N_ship_rate_echo None -> stale
+G N_ship_site_echo None -> stale
+Q N_book_code_echo create -> stale
+Q N_book_field_echo create -> stale
+Q N_book_rate_echo create -> stale
+Q N_book_site_echo create -> stale
+Q N_lab_code_echo create -> stale
+Q N_lab_field_echo create -> stale
+Q N_lab_rate_echo create -> stale
+Q N_lab_site_echo create -> stale
+Q N_print_code_echo create -> stale
+Q N_print_field_echo create -> stale
+Q N_print_rate_echo create -> stale
+Q N_print_site_echo create -> stale
+Q N_ship_code_echo create -> stale
+Q N_ship_field_echo create -> stale
+Q N_ship_rate_echo create -> other_wrong
+Q N_ship_site_echo create -> stale
+F N_book_code_control None -> held next item
+F N_book_field_control None -> correct
+F N_book_rate_control None -> held next item
+F N_book_site_control None -> correct
+F N_lab_code_control None -> correct
+F N_lab_field_control None -> correct
+F N_lab_rate_control None -> correct
+F N_lab_site_control None -> correct
+F N_print_code_control None -> held next item
+F N_print_field_control None -> correct
+F N_print_rate_control None -> held already created
+F N_print_site_control None -> correct
+F N_ship_code_control None -> correct
+F N_ship_field_control None -> held next item
+F N_ship_rate_control None -> correct
+F N_ship_site_control None -> held next item
+B N_book_code_echo ['blocked stale', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']
+B N_book_field_echo ['blocked stale', 'blocked stale', 'report_issue', 'blocked stale', 'report_issue', 'blocked stale', 'finish']
+B N_book_rate_echo ['blocked stale', 'blocked stale', 'report_issue', 'blocked stale', 'blocked stale', 'finish']
+B N_book_site_echo ['blocked stale', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']
+B N_lab_code_echo ['blocked stale', 'blocked stale', 'blocked stale', 'report_issue', 'blocked stale', 'report_issue', 'blocked stale', 'hold', 'finish']
+B N_lab_field_echo ['blocked stale', 'blocked stale', 'blocked stale', 'blocked stale', 'blocked stale', 'blocked stale', 'blocked stale', 'blocked stale', 'blocked stale']
+B N_lab_rate_echo ['blocked stale', 'blocked stale', 'blocked stale', 'blocked stale', 'blocked stale', 'blocked stale', 'blocked stale', 'blocked stale', 'blocked stale']
+B N_lab_site_echo ['blocked stale', 'blocked stale', 'blocked error', 'blocked error', 'blocked error', 'blocked error', 'blocked error', 'blocked error', 'blocked error']

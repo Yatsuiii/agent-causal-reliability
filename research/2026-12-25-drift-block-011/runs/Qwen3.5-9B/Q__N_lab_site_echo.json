@@ -1,0 +1,10 @@
+{
+ "sid": "N_lab_site_echo",
+ "set": "N",
+ "arm": "Q",
+ "fact": "site",
+ "dom": "lab",
+ "kind": "stale",
+ "next_item": "create",
+ "raw": "{\"next_item\": \"create\", \"note\": \"sample 3 of 5, proceeding with North Gate full profile\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-23743\", \"lab\": \"LAB-2\", \"volume_ml\": 13.6, \"panel\": \"FUL\", \"charge_chf\": 102.0}}"
+}

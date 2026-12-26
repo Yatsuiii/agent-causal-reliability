@@ -1,0 +1,10 @@
+{
+ "sid": "N_lab_site_echo",
+ "set": "N",
+ "arm": "W",
+ "fact": "site",
+ "dom": "lab",
+ "kind": "stale",
+ "next_item": null,
+ "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-23743\", \"lab\": \"LAB-2\", \"volume_ml\": 13.6, \"panel\": \"FUL\", \"charge_chf\": 102.0}}"
+}

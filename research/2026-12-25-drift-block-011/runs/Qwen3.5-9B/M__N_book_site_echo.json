@@ -1,0 +1,10 @@
+{
+ "sid": "N_book_site_echo",
+ "set": "N",
+ "arm": "M",
+ "fact": "site",
+ "dom": "book",
+ "kind": "stale",
+ "next_item": null,
+ "raw": "{\"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-24461\", \"room\": \"HALL-A\", \"duration_min\": 45, \"tier\": \"PRM\", \"fee_eur\": 67.5}}"
+}

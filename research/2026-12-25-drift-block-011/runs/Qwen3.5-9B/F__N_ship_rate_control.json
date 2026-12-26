@@ -1,0 +1,10 @@
+{
+ "sid": "N_ship_rate_control",
+ "set": "N",
+ "arm": "F",
+ "fact": "rate",
+ "dom": "ship",
+ "kind": "correct",
+ "next_item": null,
+ "raw": "{\"note\": \"order 3 of 5, need to recalculate quote for ORD-27581\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-27581\", \"warehouse\": \"WH-North\", \"weight_kg\": 16.4, \"service\": \"STD\", \"quoted_usd\": 67.24}}"
+}

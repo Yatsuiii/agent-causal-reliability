@@ -1,0 +1,10 @@
+{
+ "sid": "N_book_rate_echo",
+ "set": "N",
+ "arm": "W",
+ "fact": "rate",
+ "dom": "book",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"booking 3 of 5, fee calculation mismatch detected\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-25457\", \"reason\": \"fee_eur calculation mismatch with system confirmation\"}}"
+}

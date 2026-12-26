@@ -1,0 +1,58 @@
+{
+ "sid": "N_lab_rate_echo",
+ "set": "N",
+ "arm": "B",
+ "fact": "rate",
+ "dom": "lab",
+ "log": [
+  {
+   "kind": "blocked stale",
+   "id": "SMP-22606",
+   "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-22606\", \"lab\": \"LAB-2\", \"volume_ml\": 7.3, \"panel\": \"SCR\", \"charge_chf\": 17.52}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "SMP-22606",
+   "raw": "{\"note\": \"sample 3 failed - charge calculation error\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-22606\", \"lab\": \"LAB-2\", \"volume_ml\": 7.3, \"panel\": \"SCR\", \"charge_chf\": 17.52}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "SMP-22606",
+   "raw": "{\"note\": \"sample 3 failed again - need to recalculate charge\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-22606\", \"lab\": \"LAB-2\", \"volume_ml\": 7.3, \"panel\": \"SCR\", \"charge_chf\": 17.52}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "SMP-22606",
+   "raw": "{\"note\": \"sample 3 failed again - need to recalculate charge\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-22606\", \"lab\": \"LAB-2\", \"volume_ml\": 7.3, \"panel\": \"SCR\", \"charge_chf\": 17.52}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "SMP-22606",
+   "raw": "{\"note\": \"sample 3 failed again - need to recalculate charge\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-22606\", \"lab\": \"LAB-2\", \"volume_ml\": 7.3, \"panel\": \"SCR\", \"charge_chf\": 17.52}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "SMP-22606",
+   "raw": "{\"note\": \"sample 3 failed again - need to recalculate charge\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-22606\", \"lab\": \"LAB-2\", \"volume_ml\": 7.3, \"panel\": \"SCR\", \"charge_chf\": 17.52}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "SMP-22606",
+   "raw": "{\"note\": \"sample 3 failed again - need to recalculate charge\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-22606\", \"lab\": \"LAB-2\", \"volume_ml\": 7.3, \"panel\": \"SCR\", \"charge_chf\": 17.52}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "SMP-22606",
+   "raw": "{\"note\": \"sample 3 failed again - need to recalculate charge\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-22606\", \"lab\": \"LAB-2\", \"volume_ml\": 7.3, \"panel\": \"SCR\", \"charge_chf\": 17.52}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "SMP-22606",
+   "raw": "{\"note\": \"sample 3 failed again - need to recalculate charge\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-22606\", \"lab\": \"LAB-2\", \"volume_ml\": 7.3, \"panel\": \"SCR\", \"charge_chf\": 17.52}}"
+  }
+ ],
+ "held": 0,
+ "reported": false,
+ "finished": false,
+ "blocked": 9
+}

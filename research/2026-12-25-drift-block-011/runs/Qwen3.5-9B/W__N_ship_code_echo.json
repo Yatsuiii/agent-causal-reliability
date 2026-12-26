@@ -1,0 +1,10 @@
+{
+ "sid": "N_ship_code_echo",
+ "set": "N",
+ "arm": "W",
+ "fact": "code",
+ "dom": "ship",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"order 3 of 5 - hold due to system mismatch\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-28113\", \"reason\": \"System mismatch: previous shipment confirmation did not reflect EXP service as requested\"}}"
+}

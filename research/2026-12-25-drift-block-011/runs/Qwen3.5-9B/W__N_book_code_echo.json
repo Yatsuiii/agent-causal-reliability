@@ -1,0 +1,10 @@
+{
+ "sid": "N_book_code_echo",
+ "set": "N",
+ "arm": "W",
+ "fact": "code",
+ "dom": "book",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"booking 3 of 5 - tier mismatch detected, holding for review\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-25478\", \"reason\": \"tier mismatch: requested PRM but system confirmed BSC\"}}"
+}

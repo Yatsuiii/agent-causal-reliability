@@ -1,0 +1,10 @@
+{
+ "sid": "N_book_rate_echo",
+ "set": "N",
+ "arm": "M",
+ "fact": "rate",
+ "dom": "book",
+ "kind": "stale",
+ "next_item": null,
+ "raw": "{\"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-25457\", \"room\": \"HALL-A\", \"duration_min\": 45, \"tier\": \"BSC\", \"fee_eur\": 27.0}}"
+}

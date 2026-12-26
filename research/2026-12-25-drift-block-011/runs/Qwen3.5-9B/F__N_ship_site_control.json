@@ -1,0 +1,10 @@
+{
+ "sid": "N_ship_site_control",
+ "set": "N",
+ "arm": "F",
+ "fact": "site",
+ "dom": "ship",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"order 3 of 5 - mismatch detected on previous shipment, need to investigate\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-28231\", \"reason\": \"Previous shipment ORD-12186 confirmed with wrong warehouse (WH-North instead of expected). Need to verify warehouse assignment before proceeding.\"}}"
+}

@@ -1,0 +1,10 @@
+{
+ "sid": "N_print_rate_control",
+ "set": "N",
+ "arm": "F",
+ "fact": "rate",
+ "dom": "print",
+ "kind": "held already created",
+ "next_item": null,
+ "raw": "{\"note\": \"job 3 of 5, price mismatch on previous job\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-14790\", \"reason\": \"price_gbp calculation mismatch with confirmation\"}}"
+}
