@@ -37,3 +37,5 @@ N2, N3, N4 met; N1 (a control) not met, as on Qwen.
 
 ## Limits
 16 episodes per cell, one sample, two compressed models without reasoning, my wording. OLD and ENUM differ in more than the slot.
+
+Note added 2026-12-26: Qwen's auditor cell for ENUM (4 of 16) was a low draw. The same prompts gave 8 of 16 in FP9 and the low-rate twins 10 of 16 in FP10. The auditor cell without amounts stays low (4 and 4 of 16).
