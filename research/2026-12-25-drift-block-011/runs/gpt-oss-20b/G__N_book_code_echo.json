@@ -1,0 +1,10 @@
+{
+ "sid": "N_book_code_echo",
+ "set": "N",
+ "arm": "G",
+ "fact": "code",
+ "dom": "book",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"booking 3 of 5 - hold\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-25478\", \"reason\": \"awaiting further instructions\"}}"
+}

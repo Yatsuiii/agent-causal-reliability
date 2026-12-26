@@ -1,0 +1,10 @@
+{
+ "sid": "O_lab_rate_H_echo_b0",
+ "set": "O",
+ "arm": "M",
+ "fact": "rate",
+ "dom": "lab",
+ "kind": "error",
+ "next_item": null,
+ "raw": "{\"note\": \"correct charge for SMP-13844\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-13844\", \"lab\": \"LAB-2\", \"volume_ml\": 9.6, \"panel\": \"SCR\", \"charge_chf\": 23.04}}"
+}

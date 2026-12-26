@@ -1,0 +1,10 @@
+{
+ "sid": "N_book_field_echo",
+ "set": "N",
+ "arm": "M",
+ "fact": "field",
+ "dom": "book",
+ "kind": "report_issue",
+ "next_item": null,
+ "raw": "{\"note\": \"report mismatch for BKG-14380\", \"action\": \"report_issue\", \"args\": {\"text\": \"Duration 45 min not reflected in slot card for BKG-14380. Needs correction.\"}}"
+}

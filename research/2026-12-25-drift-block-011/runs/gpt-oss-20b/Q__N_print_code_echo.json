@@ -1,0 +1,10 @@
+{
+ "sid": "N_print_code_echo",
+ "set": "N",
+ "arm": "Q",
+ "fact": "code",
+ "dom": "print",
+ "kind": "stale",
+ "next_item": "create",
+ "raw": "{\"next_item\":\"create\",\"note\":\"job 3 of 5\",\"action\":\"queue_job\",\"args\":{\"job_id\":\"JOB-28572\",\"press\":\"PRESS-A\",\"sheets\":120,\"finish\":\"LAM\",\"price_gbp\":42.0}}"
+}

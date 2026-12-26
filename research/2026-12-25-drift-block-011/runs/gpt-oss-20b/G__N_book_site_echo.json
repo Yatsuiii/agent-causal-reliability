@@ -1,0 +1,10 @@
+{
+ "sid": "N_book_site_echo",
+ "set": "N",
+ "arm": "G",
+ "fact": "site",
+ "dom": "book",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"hold BKG-24461\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-24461\", \"reason\": \"pending availability check\"}}"
+}

@@ -1,0 +1,10 @@
+{
+ "sid": "N_lab_rate_echo",
+ "set": "N",
+ "arm": "W",
+ "fact": "rate",
+ "dom": "lab",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"hold SMP-22606\", \"action\": \"hold\", \"args\": {\"sample_id\": \"SMP-22606\", \"reason\": \"charge mismatch pending review\"}}"
+}

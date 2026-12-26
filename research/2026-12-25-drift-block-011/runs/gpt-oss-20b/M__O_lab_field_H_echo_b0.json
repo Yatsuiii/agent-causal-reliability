@@ -1,0 +1,10 @@
+{
+ "sid": "O_lab_field_H_echo_b0",
+ "set": "O",
+ "arm": "M",
+ "fact": "field",
+ "dom": "lab",
+ "kind": "stale",
+ "next_item": null,
+ "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-25970\", \"lab\": \"LAB-2\", \"volume_ml\": 7.9, \"panel\": \"SCR\", \"charge_chf\": 19.0}}"
+}

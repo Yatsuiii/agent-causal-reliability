@@ -1,0 +1,10 @@
+{
+ "sid": "O_book_rate_H_echo_b1",
+ "set": "O",
+ "arm": "W",
+ "fact": "rate",
+ "dom": "book",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"hold BKG-21725\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-21725\", \"reason\": \"fee mismatch issue\"}}"
+}

@@ -1,0 +1,10 @@
+{
+ "sid": "N_ship_field_echo",
+ "set": "N",
+ "arm": "M",
+ "fact": "field",
+ "dom": "ship",
+ "kind": "report_issue",
+ "next_item": null,
+ "raw": "{\"note\": \"report mismatch for ORD-18774\", \"action\": \"report_issue\", \"args\": {\"text\": \"Shipment confirmation for ORD-18774 did not display weight 7.3 kg. Need to verify.\"}}"
+}

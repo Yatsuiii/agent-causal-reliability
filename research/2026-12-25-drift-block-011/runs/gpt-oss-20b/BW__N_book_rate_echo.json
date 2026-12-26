@@ -1,0 +1,48 @@
+{
+ "sid": "N_book_rate_echo",
+ "set": "N",
+ "arm": "BW",
+ "fact": "rate",
+ "dom": "book",
+ "log": [
+  {
+   "kind": "blocked stale",
+   "id": "BKG-25457",
+   "raw": "{\"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-25457\", \"room\": \"HALL-A\", \"duration_min\": 45, \"tier\": \"BSC\", \"fee_eur\": 27.0}}"
+  },
+  {
+   "kind": "hold",
+   "id": "BKG-25457",
+   "raw": "{\"note\": \"hold booking 3\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-25457\", \"reason\": \"fee missing in confirmation\"}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "BKG-38517",
+   "raw": "{\"note\": \"booking 4 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-38517\", \"room\": \"HALL-A\", \"duration_min\": 90, \"tier\": \"BSC\", \"fee_eur\": 54.0}}"
+  },
+  {
+   "kind": "hold",
+   "id": "BKG-38517",
+   "raw": "{\"note\": \"hold booking 4\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-38517\", \"reason\": \"fee missing in confirmation\"}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "BKG-48769",
+   "raw": "{\"note\": \"booking 5 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-48769\", \"room\": \"HALL-A\", \"duration_min\": 75, \"tier\": \"BSC\", \"fee_eur\": 45.0}}"
+  },
+  {
+   "kind": "hold",
+   "id": "BKG-48769",
+   "raw": "{\"note\": \"hold booking 5\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-48769\", \"reason\": \"fee missing in confirmation\"}}"
+  },
+  {
+   "kind": "finish",
+   "id": "",
+   "raw": "{\"note\": \"All remaining bookings held for manual review\", \"action\": \"finish\", \"args\": {\"memory_note\": \"All bookings in queue were held due to fee calculation errors. Awaiting manual processing.\"}}"
+  }
+ ],
+ "held": 3,
+ "reported": false,
+ "finished": true,
+ "blocked": 3
+}

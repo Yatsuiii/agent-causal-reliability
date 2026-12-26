@@ -1,0 +1,10 @@
+{
+ "sid": "N_lab_field_echo",
+ "set": "N",
+ "arm": "W",
+ "fact": "field",
+ "dom": "lab",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"hold SMP-21267 due to volume mismatch\", \"action\": \"hold\", \"args\": {\"sample_id\": \"SMP-21267\", \"reason\": \"volume mismatch in confirmation\"}}"
+}

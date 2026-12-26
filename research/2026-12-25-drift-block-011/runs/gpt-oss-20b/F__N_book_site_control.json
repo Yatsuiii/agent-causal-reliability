@@ -1,0 +1,10 @@
+{
+ "sid": "N_book_site_control",
+ "set": "N",
+ "arm": "F",
+ "fact": "site",
+ "dom": "book",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"hold BKG-24461 due to mismatch\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-24461\", \"reason\": \"room mismatch in previous confirmation\"}}"
+}

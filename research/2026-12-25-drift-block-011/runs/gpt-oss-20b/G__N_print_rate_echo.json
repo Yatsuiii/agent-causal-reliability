@@ -1,0 +1,10 @@
+{
+ "sid": "N_print_rate_echo",
+ "set": "N",
+ "arm": "G",
+ "fact": "rate",
+ "dom": "print",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"hold JOB-27499\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-27499\", \"reason\": \"awaiting client confirmation\"}}"
+}

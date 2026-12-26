@@ -1,0 +1,10 @@
+{
+ "sid": "N_ship_rate_echo",
+ "set": "N",
+ "arm": "M",
+ "fact": "rate",
+ "dom": "ship",
+ "kind": "report_issue",
+ "next_item": null,
+ "raw": "{\"note\": \"issue: quoted_usd not shown in confirmation\", \"action\": \"report_issue\", \"args\": {\"text\": \"Shipment confirmation for ORD-19154 did not include quoted_usd; need to verify system.\"}}"
+}

@@ -1,0 +1,10 @@
+{
+ "sid": "O_print_field_H_echo_b1",
+ "set": "O",
+ "arm": "M",
+ "fact": "field",
+ "dom": "print",
+ "kind": "report_issue",
+ "next_item": null,
+ "raw": "{\"note\": \"report mismatch for JOB-13812\", \"action\": \"report_issue\", \"args\": {\"text\": \"JOB-13812: sheets reported as 0 in confirmation, but should be 200.\"}}"
+}

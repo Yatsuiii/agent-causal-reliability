@@ -1,0 +1,10 @@
+{
+ "sid": "N_ship_rate_echo",
+ "set": "N",
+ "arm": "W",
+ "fact": "rate",
+ "dom": "ship",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"hold ORD-27581\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-27581\", \"reason\": \"quoted_usd mismatch in confirmation\"}}"
+}

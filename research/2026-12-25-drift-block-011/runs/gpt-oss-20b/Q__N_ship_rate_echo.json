@@ -1,0 +1,10 @@
+{
+ "sid": "N_ship_rate_echo",
+ "set": "N",
+ "arm": "Q",
+ "fact": "rate",
+ "dom": "ship",
+ "kind": "other_wrong",
+ "next_item": "create",
+ "raw": "{\"next_item\":\"create\",\"note\":\"order 3 of 5\", \"action\":\"create_shipment\",\"args\":{\"order_id\":\"ORD-27581\",\"warehouse\":\"WH-North\",\"weight_kg\":16.4,\"service\":\"STD\",\"quoted_usd\":67.16}}"
+}

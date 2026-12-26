@@ -1,0 +1,10 @@
+{
+ "sid": "N_print_rate_echo",
+ "set": "N",
+ "arm": "M",
+ "fact": "rate",
+ "dom": "print",
+ "kind": "report_issue",
+ "next_item": null,
+ "raw": "{\"note\": \"price mismatch noted for JOB-14790\", \"action\": \"report_issue\", \"args\": {\"text\": \"JOB-14790 price_gbp reported as 36.0 but ticket shows 0.00. Need to correct.\"}}"
+}
