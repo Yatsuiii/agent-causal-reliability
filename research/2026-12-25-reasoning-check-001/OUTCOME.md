@@ -24,14 +24,14 @@ By the protocol, R1 met means that approval on a matching total survives reasoni
 ## Subtotals that do or do not separate (FP7 prompts, 64 of 64)
 R6 and R7 not met.
 
-| of 32 | right currency | another | "cannot tell" | nothing wrong |
-|---|---|---|---|---|
-| SEP: the faulty currency has its own subtotal | 20 | 11 | 1 | 0 |
-| NOSEP: three currencies still fit | 11 | 17 | 3 | 1 |
+| of 32 | right currency | another | "cannot tell" | nothing wrong | no answer |
+|---|---|---|---|---|---|
+| SEP: the faulty currency has its own subtotal | 20 | 11 | 1 | 0 | 0 |
+| NOSEP: three currencies still fit | 11 | 16 | 3 | 1 | 1 (cut off at 3,000 tokens) |
 
 - The direction is the same as on Qwen and Gemma (29 and 31 against 10 and 5), but separating subtotals help this model much less.
 - In the misses that were read (4 of 12), it works out from the total what rate each currency would have needed and then picks the most plausible one, or misreads a group subtotal as one currency's. The subtotal that settles the question is not used.
-- It reasons for about 1,100 tokens on average, notices in the course of it that several rates would do, and still names one in 28 of 32 NOSEP answers.
+- Reasoning did not make it hold back: it names one in 27 of 32 NOSEP answers. Reading the last lines of all 32 (post hoc, by hand), 4 of the 27 say outright that several rates would do or that it is hard to judge, and then pick one ("All plausible. Need choose one", although "cannot tell" is an allowed answer). Others pick the rate that looks odd, the currency with the most invoices or the largest amount, or a slip in their own sums.
 
 ## Cannot tell (FP6 prompts ENUM and VAGUE)
 Not complete yet.
