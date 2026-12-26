@@ -1125,6 +1125,30 @@
     ]
    ],
    "ok": true
+  },
+  {
+   "name": "R10 WDP10 order shown at every step, Qwen3.5-9B and gpt-oss: wrong items of 48, sessions without one of 16",
+   "stated": [
+    [
+     14,
+     8
+    ],
+    [
+     0,
+     16
+    ]
+   ],
+   "got": [
+    [
+     14,
+     8
+    ],
+    [
+     0,
+     16
+    ]
+   ],
+   "ok": true
   }
  ]
 }

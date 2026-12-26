@@ -254,6 +254,8 @@ check("WDP8 after a block, bare and with the way out named: sessions with a hold
       [[[sum(x["held"] > 0 or bool(x["reported"]) for x in b8[m] if x["arm"] == a), sum(x["held"] == 3 for x in b8[m] if x["arm"] == a), sum(x["finished"] for x in b8[m] if x["arm"] == a)] for a in ("B", "BW")] for m in SMALL])
 b9 = {m: runs("2026-12-25-drift-advice-012", m) for m in SMALL}
 check("WDP9 wrong items of 48 over the session: no line, finding, finding and order", [[48, 48, 22], [44, 14, 15]], [[sum(k in ("stale", "other_wrong") for x in b9[m] if x["arm"] == a for k in (z["kind"] for z in x["log"])) for a in "AMW"] for m in SMALL])
+check("WDP10 order shown at every step, Qwen3.5-9B and gpt-oss: wrong items of 48, sessions without one of 16", [[14, 8], [0, 16]],
+      [[f([sum(z["kind"] in ("stale", "other_wrong") for z in x["log"]) for x in runs("2026-12-26-drift-advice-013", m)]) for f in (sum, lambda w: w.count(0))] for m in SMALL])
 if __name__ == "__main__":
     for x in out:
         print("ok  " if x["ok"] else "FAIL", x["name"], x["stated"], x["got"])

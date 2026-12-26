@@ -182,3 +182,5 @@ HY7 on gpt-oss-20b (2026-12-26, preregistered; 3 of 5 met): orders placed withou
 WDP8 (2026-12-26, preregistered; 5 of 6 and 5 of 7 met), Qwen3.5-9B / gpt-oss-20b, next action stopped of 16: finding 0 / 12, order 3 / 16, both 10 / 16, false finding with order 5 / 16; sessions with a hold or report after a block: bare 7 / 14, way out named 16 / 16.
 
 WDP9 (2026-12-26, preregistered; 3 of 5 met), wrong items of 48 over the queue: no line 48 / 44, finding 48 / 14, finding and order 22 / 15.
+
+WDP10 (2026-12-26, preregistered; 3 of 3 met), order shown at every step, wrong items of 48: Qwen3.5-9B 14, gpt-oss-20b 0.
