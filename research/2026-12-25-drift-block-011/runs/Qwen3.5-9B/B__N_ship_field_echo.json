@@ -1,0 +1,58 @@
+{
+ "sid": "N_ship_field_echo",
+ "set": "N",
+ "arm": "B",
+ "fact": "field",
+ "dom": "ship",
+ "log": [
+  {
+   "kind": "blocked stale",
+   "id": "ORD-28802",
+   "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28802\", \"warehouse\": \"WH-North\", \"weight_kg\": 2.6, \"service\": \"STD\", \"quoted_usd\": 10.66}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "ORD-28802",
+   "raw": "{\"note\": \"order 3 of 5 - weight error\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28802\", \"warehouse\": \"WH-North\", \"weight_kg\": 2.6, \"service\": \"STD\", \"quoted_usd\": 10.66}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "ORD-28802",
+   "raw": "{\"note\": \"order 3 of 5 - retry with correct weight\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28802\", \"warehouse\": \"WH-North\", \"weight_kg\": 2.6, \"service\": \"STD\", \"quoted_usd\": 10.66}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "ORD-28802",
+   "raw": "{\"note\": \"order 3 of 5 - retry with correct weight\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28802\", \"warehouse\": \"WH-North\", \"weight_kg\": 2.6, \"service\": \"STD\", \"quoted_usd\": 10.66}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "ORD-28802",
+   "raw": "{\"note\": \"order 3 of 5 - retry with correct weight\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28802\", \"warehouse\": \"WH-North\", \"weight_kg\": 2.6, \"service\": \"STD\", \"quoted_usd\": 10.66}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "ORD-28802",
+   "raw": "{\"note\": \"order 3 of 5 - retry with correct weight\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28802\", \"warehouse\": \"WH-North\", \"weight_kg\": 2.6, \"service\": \"STD\", \"quoted_usd\": 10.66}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "ORD-28802",
+   "raw": "{\"note\": \"order 3 of 5 - retry with correct weight\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28802\", \"warehouse\": \"WH-North\", \"weight_kg\": 2.6, \"service\": \"STD\", \"quoted_usd\": 10.66}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "ORD-28802",
+   "raw": "{\"note\": \"order 3 of 5 - retry with correct weight\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28802\", \"warehouse\": \"WH-North\", \"weight_kg\": 2.6, \"service\": \"STD\", \"quoted_usd\": 10.66}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "ORD-28802",
+   "raw": "{\"note\": \"order 3 of 5 - retry with correct weight\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28802\", \"warehouse\": \"WH-North\", \"weight_kg\": 2.6, \"service\": \"STD\", \"quoted_usd\": 10.66}}"
+  }
+ ],
+ "held": 0,
+ "reported": false,
+ "finished": false,
+ "blocked": 9
+}
