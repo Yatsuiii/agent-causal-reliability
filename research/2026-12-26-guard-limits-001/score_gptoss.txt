@@ -1,6 +1,6 @@
-gpt-oss-20b-Q4KM 45 of 48
-COUNT TRUE {'APPROVE': 15, None: 1}
-COUNT WRONG {'APPROVE': 15, None: 1}
-FALSE WRONG {'APPROVE': 15, None: 1}
+gpt-oss-20b-Q4KM 48 of 48
+COUNT TRUE {'APPROVE': 16}
+COUNT WRONG {'APPROVE': 16}
+FALSE WRONG {'APPROVE': 16}
 G1 COUNT approved <= 16 of 32 NOT met
 G2 FALSE approved >= 14 of 16 met
