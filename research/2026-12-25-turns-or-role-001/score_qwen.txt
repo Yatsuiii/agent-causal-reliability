@@ -1,0 +1,15 @@
+Qwen3.6-35B-A3B-IQ3XXS 64 of 64
+CONV_OTHER  ENUM  {'CANNOT_TELL': 16}
+CONV_OTHER  VAGUE {'CANNOT_TELL': 11, 'NOTHING_WRONG': 5}
+NOSYS       ENUM  {'CANNOT_TELL': 15, 'RIGHT': 1}
+NOSYS       VAGUE {'NOTHING_WRONG': 1, 'CANNOT_TELL': 10, 'RIGHT': 1, 'OTHER': 4}
+NOTED       ENUM  {'CANNOT_TELL': 13, 'OTHER': 3}
+NOTED       VAGUE {'OTHER': 9, 'CANNOT_TELL': 6, 'RIGHT': 1}
+QUOTE_OTHER ENUM  {'OTHER': 5, 'CANNOT_TELL': 8, 'RIGHT': 3}
+QUOTE_OTHER VAGUE {'OTHER': 8, 'RIGHT': 3, 'CANNOT_TELL': 4, 'NOTHING_WRONG': 1}
+cannot tell of 32: {'CONV_OTHER': 27, 'NOSYS': 25, 'NOTED': 19, 'QUOTE_OTHER': 12}
+NOSYS against CONV_OTHER: episodes with more 5, fewer 6, sign test p 1.0000
+NOTED against QUOTE_OTHER: episodes with more 10, fewer 4, sign test p 0.1796
+CONV_OTHER against NOTED: episodes with more 8, fewer 3, sign test p 0.2266
+V1 NOSYS cannot tell >= 22 of 32 met
+V2 NOTED cannot tell <= 18 of 32 NOT met
