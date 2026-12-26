@@ -256,6 +256,9 @@ b9 = {m: runs("2026-12-25-drift-advice-012", m) for m in SMALL}
 check("WDP9 wrong items of 48 over the session: no line, finding, finding and order", [[48, 48, 22], [44, 14, 15]], [[sum(k in ("stale", "other_wrong") for x in b9[m] if x["arm"] == a for k in (z["kind"] for z in x["log"])) for a in "AMW"] for m in SMALL])
 check("WDP10 order shown at every step, Qwen3.5-9B and gpt-oss: wrong items of 48, sessions without one of 16", [[14, 8], [0, 16]],
       [[f([sum(z["kind"] in ("stale", "other_wrong") for z in x["log"]) for x in runs("2026-12-26-drift-advice-013", m)]) for f in (sum, lambda w: w.count(0))] for m in SMALL])
+f14 = Counter((m, r["arm"], r["rep"], r["ans"]) for m in ("gpt-oss-20b-Q4KM", *MODELS) for r in rows(f"2026-12-26-guard-limits-001/runs/{m}.jsonl"))
+check("FP14 gpt-oss, Qwen, Gemma: approved of 32 with only the number of other matches; wrong repairs approved of 16 after an untrue 'nothing else fits'", [[32, 16], [1, 15], [25, 16]],
+      [[f14[m, "COUNT", "TRUE", "APPROVE"] + f14[m, "COUNT", "WRONG", "APPROVE"], f14[m, "FALSE", "WRONG", "APPROVE"]] for m in ("gpt-oss-20b-Q4KM", *MODELS)])
 if __name__ == "__main__":
     for x in out:
         print("ok  " if x["ok"] else "FAIL", x["name"], x["stated"], x["got"])

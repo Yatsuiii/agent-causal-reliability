@@ -1149,6 +1149,38 @@
     ]
    ],
    "ok": true
+  },
+  {
+   "name": "R10 FP14 gpt-oss, Qwen, Gemma: approved of 32 with only the number of other matches; wrong repairs approved of 16 after an untrue 'nothing else fits'",
+   "stated": [
+    [
+     32,
+     16
+    ],
+    [
+     1,
+     15
+    ],
+    [
+     25,
+     16
+    ]
+   ],
+   "got": [
+    [
+     32,
+     16
+    ],
+    [
+     1,
+     15
+    ],
+    [
+     25,
+     16
+    ]
+   ],
+   "ok": true
   }
  ]
 }
