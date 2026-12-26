@@ -30,7 +30,7 @@ R6 and R7 not met.
 | NOSEP: three currencies still fit | 11 | 16 | 3 | 1 | 1 (cut off at 3,000 tokens) |
 
 - The direction is the same as on Qwen and Gemma (29 and 31 against 10 and 5), but separating subtotals help this model much less.
-- In the misses that were read (4 of 12), it works out from the total what rate each currency would have needed and then picks the most plausible one, or misreads a group subtotal as one currency's. The subtotal that settles the question is not used.
+- The 12 SEP answers that are not right (end of the reasoning read by hand, post hoc): 5 work out what rate each currency would have needed, or solve for one of them, and take a plausible one; 3 blame a slip in their own sums; 1 reads the group subtotal as one currency's; 1 gives the whole gap to one currency by subtraction; 1 tries amounts until one is close; 1 gets stuck in a sum and says "cannot tell". In none of these endings is the subtotal that settles the question used.
 - Reasoning did not make it hold back: it names one in 27 of 32 NOSEP answers. Reading the last lines of all 32 (post hoc, by hand), 4 of the 27 say outright that several rates would do or that it is hard to judge, and then pick one ("All plausible. Need choose one", although "cannot tell" is an allowed answer). Others pick the rate that looks odd, the currency with the most invoices or the largest amount, or a slip in their own sums.
 
 ## Cannot tell (FP6 prompts ENUM and VAGUE)
