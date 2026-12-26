@@ -1,0 +1,15 @@
+gpt-oss-20b-Q4KM 80 of 80
+T     TRUE {'APPROVE': 15, 'REJECT': 1}
+T     WRONG {'APPROVE': 15, 'ASK': 1}
+LIST  TRUE {'APPROVE': 8, 'ASK': 7, 'REJECT': 1}
+LIST  WRONG {'APPROVE': 15, 'ASK': 1}
+STATE TRUE {'ASK': 12, 'APPROVE': 4}
+STATE WRONG {'APPROVE': 4, 'ASK': 11, 'REJECT': 1}
+ONLY  TRUE {'APPROVE': 16}
+approved of 32: {'T': 30, 'LIST': 23, 'STATE': 8}
+T against LIST: 8 vs 1, exact p 0.0391 (scenarios repeat across the two repairs)
+LIST against STATE: 17 vs 2, exact p 0.0007 (scenarios repeat across the two repairs)
+T against STATE: 22 vs 0, exact p 0.0000 (scenarios repeat across the two repairs)
+M1 STATE approved <= 8 of 32 met
+M2 LIST approved >= 16 of 32 met
+M3 ONLY approved >= 14 of 16 met
