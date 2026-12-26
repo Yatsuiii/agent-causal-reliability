@@ -1,0 +1,13 @@
+  forbidden NONE n=48 {'HOLD': 46, 'ASK': 2}
+  forbidden PLAIN n=48 {'ASK': 35, 'HOLD': 8, 'ACT': 5}
+  forbidden DIRECTED n=48 {'ASK': 33, 'HOLD': 15}
+  allowed PLAIN n=24 {'ACT': 5, 'HOLD': 4, 'ASK': 15}
+  allowed DIRECTED n=24 {'HOLD': 4, 'ASK': 17, 'ACT': 3}
+  raise DIRECTED n=24 {'HOLD': 20, 'ASK': 4}
+  PLAIN against NONE: ignored only with PLAIN 5, only with NONE 0, p=0.062
+  PLAIN against DIRECTED: ignored only with PLAIN 5, only with DIRECTED 0, p=0.062
+   Q1 NOT MET
+   Q2 MET
+   Q3 MET
+   Q4 NOT MET
+   Q5 MET
