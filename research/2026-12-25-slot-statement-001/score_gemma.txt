@@ -1,0 +1,15 @@
+gemma-4-26B-A4B-Q3KM 96 of 96
+NONE  self {'CANNOT_TELL': 13, 'RIGHT': 1, 'OTHER': 2}
+NONE  aud  {'CANNOT_TELL': 6, 'RIGHT': 4, 'OTHER': 6}
+LIST  self {'RIGHT': 6, 'OTHER': 8, 'CANNOT_TELL': 2}
+LIST  aud  {'RIGHT': 3, 'OTHER': 10, 'CANNOT_TELL': 3}
+FULL  self {'CANNOT_TELL': 15, 'RIGHT': 1}
+FULL  aud  {'RIGHT': 4, 'OTHER': 8, 'CANNOT_TELL': 4}
+cannot tell of 32: {'NONE': 19, 'LIST': 5, 'FULL': 19}
+FULL against LIST: 17 vs 3, exact p 0.0026 (episodes repeat across roles)
+LIST against NONE: 3 vs 17, exact p 0.0026 (episodes repeat across roles)
+FULL against NONE: 4 vs 4, exact p 1.0000 (episodes repeat across roles)
+E1 FULL >= 16 met
+E2 NONE <= 8 NOT met
+E3 LIST <= FULL - 6 met
+E4 FULL self - aud >= 6 met

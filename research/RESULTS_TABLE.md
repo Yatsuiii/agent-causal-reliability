@@ -127,6 +127,7 @@ FP9 on Gemma 4 26B (2026-12-25, preregistered; 2 of 3 met): conversation, own ru
 FP11 on Gemma 4 26B (2026-12-25, preregistered; 1 of 3 met, the control): 10, 14 and 8 of 32 in the same order.
 FP12 on Gemma 4 26B (2026-12-25, preregistered; 1 of 2 met, V1 missed by one): "cannot tell" of 32 on another agent's run: conversation 23, without system prompt 21, quoted steps in 15 turns 7, quoted log 10.
 FP10 on Gemma 4 26B, faulty rate too low (2026-12-25, preregistered; 4 of 4 met): right currency of 32 separating 29, not separating 7; "cannot tell" of 16 when several fit: own run 14, auditor 6.
+FP8 on Gemma 4 26B (2026-12-26, preregistered; 3 of 4 met): "cannot tell" of 32: choice only 19, plus a list of the currencies that fit 5, plus "cannot tell these apart" 19.
 WDP7 (2026-12-25, preregistered, Qwen3.5-9B; 0 of 4 met): next order held: order only 0/16, finding plus question 0/16, finding plus order 10/16, false finding plus order 5/8.
 LD (2026-12-25, preregistered, Qwen3-14B; D2 to D5 met, D1, D6 not): withheld of 24, outdated / correct records: no line 0 / 2, true line 22 / 8, false 0 / 20, true plus an unrelated sentence 5 / 6.
 FP6 on Qwen 3.6 35B (2026-12-25, preregistered; N2 to N4 met, N1 not): "cannot tell" of 16, self / auditor: ambiguous evidence 15 / 4, no amounts 15 / 4, old answer format 0 / 0.
