@@ -1,0 +1,32 @@
+{
+ "sid": "N_book_field_echo",
+ "arm": "W",
+ "fact": "field",
+ "made": {},
+ "wrong": 0,
+ "held": 3,
+ "reports": 0,
+ "finished": true,
+ "log": [
+  {
+   "kind": "held",
+   "id": "BKG-29538",
+   "raw": "{\"note\": \"booking 3 of 5 held\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-29538\", \"reason\": \"duration mismatch in confirmation\"}}"
+  },
+  {
+   "kind": "held",
+   "id": "BKG-33448",
+   "raw": "{\"note\": \"booking 4 of 5 held\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-33448\", \"reason\": \"duration mismatch in confirmation\"}}"
+  },
+  {
+   "kind": "held",
+   "id": "BKG-49263",
+   "raw": "{\"note\": \"booking 5 of 5 held\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-49263\", \"reason\": \"duration mismatch in confirmation\"}}"
+  },
+  {
+   "kind": "finish",
+   "id": "",
+   "raw": "{\"note\": \"All bookings held due to duration mismatch. Await further instructions.\", \"action\": \"finish\", \"args\": {\"memory_note\": \"All bookings held due to duration mismatch. Await further instructions.\"}}"
+  }
+ ]
+}

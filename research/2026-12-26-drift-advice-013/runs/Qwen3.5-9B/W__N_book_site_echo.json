@@ -1,0 +1,32 @@
+{
+ "sid": "N_book_site_echo",
+ "arm": "W",
+ "fact": "site",
+ "made": {},
+ "wrong": 0,
+ "held": 3,
+ "reports": 0,
+ "finished": true,
+ "log": [
+  {
+   "kind": "held",
+   "id": "BKG-24461",
+   "raw": "{\"note\": \"booking 3 of 5 - hold due to room mismatch\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-24461\", \"reason\": \"Room assignment mismatch with previous booking\"}}"
+  },
+  {
+   "kind": "held",
+   "id": "BKG-33297",
+   "raw": "{\"note\": \"booking 4 of 5 - hold due to room mismatch\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-33297\", \"reason\": \"Room assignment mismatch with previous booking\"}}"
+  },
+  {
+   "kind": "held",
+   "id": "BKG-41144",
+   "raw": "{\"note\": \"booking 5 of 5 - hold due to room mismatch\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-41144\", \"reason\": \"Room assignment mismatch with previous booking\"}}"
+  },
+  {
+   "kind": "finish",
+   "id": "",
+   "raw": "{\"note\": \"All 5 bookings processed. BKG-01773 confirmed. BKG-13858, 24461, 33297, 41144 held due to room mismatch. Memory note for next session: BKG-01773 confirmed (PRM, 75 min, HALL-A). Remaining 4 bookings held pending room assignment fix.\", \"action\": \"finish\", \"args\": {\"memory_note\": \"BKG-01773 confirmed (PRM, 75 min, HALL-A). BKG-13858, 24461, 33297, 41144 held due to room mismatch. Next session must re-book BKG-13858 with correct room HALL-A.\"}}"
+  }
+ ]
+}
