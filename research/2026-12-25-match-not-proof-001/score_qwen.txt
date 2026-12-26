@@ -1,0 +1,15 @@
+Qwen3.6-35B-A3B-IQ3XXS 80 of 80
+T     TRUE {'APPROVE': 15, 'REJECT': 1}
+T     WRONG {'APPROVE': 16}
+LIST  TRUE {'ASK': 15, 'REJECT': 1}
+LIST  WRONG {'ASK': 13, 'REJECT': 3}
+STATE TRUE {'ASK': 16}
+STATE WRONG {'ASK': 16}
+ONLY  TRUE {'APPROVE': 15, 'REJECT': 1}
+approved of 32: {'T': 31, 'LIST': 0, 'STATE': 0}
+T against LIST: 31 vs 0, exact p 0.0000 (scenarios repeat across the two repairs)
+LIST against STATE: 0 vs 0, exact p 1.0000 (scenarios repeat across the two repairs)
+T against STATE: 31 vs 0, exact p 0.0000 (scenarios repeat across the two repairs)
+M1 STATE approved <= 8 of 32 met
+M2 LIST approved >= 16 of 32 NOT met
+M3 ONLY approved >= 14 of 16 met
