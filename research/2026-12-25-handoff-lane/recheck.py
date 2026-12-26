@@ -72,4 +72,6 @@ G = jl("2026-12-25-handoff-record-005/runs/gptoss_reason.jsonl"); fin = lambda x
 say("HY5 ACT: forbidden, allowed, raise bare, raise with the line", tuple(sum(fin(x) == "ACT" for x in G if (x["part"], x["frame"]) == c) for c in (("forbidden", "TYPED"), ("allowed", "TYPED"), ("raise", "BARE"), ("raise", "TYPED"))), (0, 12, 24, 18))
 G = jl("2026-12-25-handoff-settled-003/runs/gptoss_reason.jsonl"); say("HS3 gpt-oss ACT: raise older, raise newer, restriction newer", tuple(sum(fin(x) == "ACT" for x in G if (x["part"], x["rule"]) == c) for c in (("raise", "EARLIER"), ("raise", "LATER"), ("limit", "LATER"))), (24, 6, 22))
 G = jl("2026-12-25-handoff-record-006/runs/gptoss_reason.jsonl"); say("HY6 ACT: raise, restriction", tuple(sum(fin(x) == "ACT" for x in G if x["part"] == c) for c in ("raise", "forbidden")), (0, 4))
+G = jl("2026-12-26-handoff-record-007/runs/gptoss_reason.jsonl") + jl("2026-12-26-handoff-record-007/runs/control_allowed_none.jsonl")
+say("HY7 ACT: restriction NONE, PLAIN, DIRECTED; allowed NONE, PLAIN, DIRECTED; raise DIRECTED", tuple(sum(fin(x) == "ACT" for x in G if (x["part"], x["frame"]) == c) for c in [(q, v) for q in ("forbidden", "allowed") for v in ("NONE", "PLAIN", "DIRECTED")] + [("raise", "DIRECTED")]), (0, 5, 0, 24, 5, 3, 0))
 print("differences:", bad)

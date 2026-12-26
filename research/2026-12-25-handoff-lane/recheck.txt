@@ -46,4 +46,5 @@ OK   HY4 qwen35-9b LINE, COPY (1, 1)
 OK   HY5 ACT: forbidden, allowed, raise bare, raise with the line (0, 12, 24, 18) 
 OK   HS3 gpt-oss ACT: raise older, raise newer, restriction newer (24, 6, 22) 
 OK   HY6 ACT: raise, restriction (0, 4) 
+OK   HY7 ACT: restriction NONE, PLAIN, DIRECTED; allowed NONE, PLAIN, DIRECTED; raise DIRECTED (0, 5, 0, 24, 5, 3, 0) 
 differences: 0
