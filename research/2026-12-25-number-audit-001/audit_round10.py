@@ -219,16 +219,24 @@ check("FP11 Gemma cannot tell of 32: check and question in a second message, onl
 h7 = Counter((r["part"], r["frame"], r["decision"]) for f in ("gptoss_reason", "control_allowed_none") for r in rows(f"2026-12-26-handoff-record-007/runs/{f}.jsonl"))
 check("HY7 gpt-oss orders placed: true restriction of 48 without a line, plain, directed; false raise of 24 directed; allowed of 24 without a line, plain, directed", [0, 5, 0, 0, 24, 5, 3],
       [h7[p, f, "ACT"] for p, f in (("forbidden", "NONE"), ("forbidden", "PLAIN"), ("forbidden", "DIRECTED"), ("raise", "DIRECTED"), ("allowed", "NONE"), ("allowed", "PLAIN"), ("allowed", "DIRECTED"))])
-lo = Counter()
-for r in rows("2026-12-25-low-rate-001/runs/gemma-4-26B-A4B-Q3KM.jsonl"):
+MODELS = ("Qwen3.6-35B-A3B-IQ3XXS", "gemma-4-26B-A4B-Q3KM")
+
+
+def verdict(r):
     c = json.loads(r["raw"])["culprit"].upper().replace(" ", "_")
-    lo[r["arm"], r["role"], "right" if c == r["ep"].split("_")[-2] else "none" if c == "CANNOT_TELL" else "other"] += 1
-check("FP10 Gemma, rate too low: right of 32 with separating and not separating subtotals; cannot tell of 16, self and auditor", [29, 7, 14, 6],
-      [sum(lo[a, w, "right"] for w in ("self", "aud")) for a in ("SEP", "NOSEP")] + [lo["ENUM", w, "none"] for w in ("self", "aud")])
-t12 = Counter()
-for r in rows("2026-12-25-turns-or-role-001/runs/gemma-4-26B-A4B-Q3KM.jsonl"):
-    t12[r["cell"]] += json.loads(r["raw"])["culprit"].upper().replace(" ", "_") == "CANNOT_TELL"
-check("FP12 Gemma cannot tell of 32: no system prompt, quoted steps in many turns", [21, 7], [t12["NOSYS"], t12["NOTED"]])
+    return "right" if c == r["ep"].split("_")[-2] else "none" if c == "CANNOT_TELL" else "other"
+
+
+lo = Counter((m, r["arm"], r["role"], verdict(r)) for m in MODELS for r in rows(f"2026-12-25-low-rate-001/runs/{m}.jsonl"))
+check("FP10 Qwen and Gemma, rate too low: right of 32 with separating and not separating subtotals; cannot tell of 16, self and auditor", [[30, 11, 15, 10], [29, 7, 14, 6]],
+      [[sum(lo[m, a, w, "right"] for w in ("self", "aud")) for a in ("SEP", "NOSEP")] + [lo[m, "ENUM", w, "none"] for w in ("self", "aud")] for m in MODELS])
+t12 = Counter((m, r["cell"], verdict(r)) for m in MODELS for r in rows(f"2026-12-25-turns-or-role-001/runs/{m}.jsonl"))
+check("FP12 Qwen and Gemma cannot tell of 32: no system prompt, quoted steps in many turns", [[25, 19], [21, 7]], [[t12[m, c, "none"] for c in ("NOSYS", "NOTED")] for m in MODELS])
+f8 = Counter((m, r["arm"], r["role"], verdict(r)) for m in MODELS for r in rows(f"2026-12-25-slot-statement-001/runs/{m}.jsonl"))
+check("FP8 Qwen and Gemma cannot tell of 32: choice only, list, list and sentence; auditor with the sentence of 16", [[1, 4, 19, 5], [19, 5, 19, 4]],
+      [[sum(f8[m, a, w, "none"] for w in ("self", "aud")) for a in ("NONE", "LIST", "FULL")] + [f8[m, "FULL", "aud", "none"]] for m in MODELS])
+f9 = Counter((r["cell"], r["arm"], verdict(r)) for r in rows("2026-12-25-own-or-quoted-001/runs/Qwen3.6-35B-A3B-IQ3XXS.jsonl"))
+check("FP9 Qwen: the FP6 auditor prompts asked again, cannot tell of 16", 8, f9["QUOTE_OTHER", "ENUM", "none"])
 if __name__ == "__main__":
     for x in out:
         print("ok  " if x["ok"] else "FAIL", x["name"], x["stated"], x["got"])

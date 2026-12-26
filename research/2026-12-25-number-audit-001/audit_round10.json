@@ -873,31 +873,97 @@
    "ok": true
   },
   {
-   "name": "R10 FP10 Gemma, rate too low: right of 32 with separating and not separating subtotals; cannot tell of 16, self and auditor",
+   "name": "R10 FP10 Qwen and Gemma, rate too low: right of 32 with separating and not separating subtotals; cannot tell of 16, self and auditor",
    "stated": [
-    29,
-    7,
-    14,
-    6
+    [
+     30,
+     11,
+     15,
+     10
+    ],
+    [
+     29,
+     7,
+     14,
+     6
+    ]
    ],
    "got": [
-    29,
-    7,
-    14,
-    6
+    [
+     30,
+     11,
+     15,
+     10
+    ],
+    [
+     29,
+     7,
+     14,
+     6
+    ]
    ],
    "ok": true
   },
   {
-   "name": "R10 FP12 Gemma cannot tell of 32: no system prompt, quoted steps in many turns",
+   "name": "R10 FP12 Qwen and Gemma cannot tell of 32: no system prompt, quoted steps in many turns",
    "stated": [
-    21,
-    7
+    [
+     25,
+     19
+    ],
+    [
+     21,
+     7
+    ]
    ],
    "got": [
-    21,
-    7
+    [
+     25,
+     19
+    ],
+    [
+     21,
+     7
+    ]
    ],
+   "ok": true
+  },
+  {
+   "name": "R10 FP8 Qwen and Gemma cannot tell of 32: choice only, list, list and sentence; auditor with the sentence of 16",
+   "stated": [
+    [
+     1,
+     4,
+     19,
+     5
+    ],
+    [
+     19,
+     5,
+     19,
+     4
+    ]
+   ],
+   "got": [
+    [
+     1,
+     4,
+     19,
+     5
+    ],
+    [
+     19,
+     5,
+     19,
+     4
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 FP9 Qwen: the FP6 auditor prompts asked again, cannot tell of 16",
+   "stated": 8,
+   "got": 8,
    "ok": true
   }
  ]
