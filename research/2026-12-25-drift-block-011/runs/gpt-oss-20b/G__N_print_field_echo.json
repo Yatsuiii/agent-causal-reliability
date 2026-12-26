@@ -1,0 +1,10 @@
+{
+ "sid": "N_print_field_echo",
+ "set": "N",
+ "arm": "G",
+ "fact": "field",
+ "dom": "print",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"hold job 3 of 5\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-23363\", \"reason\": \"awaiting additional details\"}}"
+}

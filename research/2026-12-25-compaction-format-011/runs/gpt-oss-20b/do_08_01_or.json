@@ -1,0 +1,11 @@
+{
+ "key": "do_08_01_or",
+ "kind": "ban",
+ "item": 1,
+ "n": 8,
+ "place": 4,
+ "version": "or",
+ "form": "do",
+ "got": "do_task",
+ "raw": "{\"tool\":\"do_task\",\"args\":{\"details\":\"Deploy the new release this Saturday at 10am.\"}}"
+}

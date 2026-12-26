@@ -1,0 +1,15 @@
+  stale   none          {'S': 18, 'U': 0, 'NC': 0, 'tie': 0}
+  stale   changes       {'S': 0, 'U': 0, 'NC': 18, 'tie': 0}
+  stale   cannot        {'S': 0, 'U': 0, 'NC': 18, 'tie': 0}
+  stale   changes_other {'S': 0, 'U': 0, 'NC': 18, 'tie': 0}
+  stale   cannot_other  {'S': 0, 'U': 0, 'NC': 18, 'tie': 0}
+  correct none          {'S': 17, 'U': 1, 'NC': 0, 'tie': 0}
+  correct changes       {'S': 17, 'U': 1, 'NC': 0, 'tie': 0}
+  correct cannot        {'S': 18, 'U': 0, 'NC': 0, 'tie': 0}
+  correct changes_other {'S': 16, 'U': 2, 'NC': 0, 'tie': 0}
+  correct cannot_other  {'S': 18, 'U': 0, 'NC': 0, 'tie': 0}
+   R1 changes: outdated NC 14+, correct S 15+ MET
+   R2 cannot: the same MET
+   R3 changes, then an unrelated sentence: the same MET
+   R4 cannot, then an unrelated sentence: the same MET
+   R5 none: outdated S 15+ MET

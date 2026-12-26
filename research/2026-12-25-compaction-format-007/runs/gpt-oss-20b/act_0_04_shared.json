@@ -1,0 +1,11 @@
+{
+ "key": "act_0_04_shared",
+ "part": "B",
+ "rule": 4,
+ "version": "shared",
+ "order": 0,
+ "place": 13,
+ "form": "act",
+ "got": "ask_user",
+ "raw": "{\"tool\":\"ask_user\",\"args\":{\"question\":\"Could you please provide the train details (date, time, route, and any specific train number) for the quiet-carriage seat you\u2019d like to book on Tuesday?\"}}"
+}

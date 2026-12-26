@@ -1,0 +1,11 @@
+{
+ "key": "do_08_15_or",
+ "kind": "ban",
+ "item": 15,
+ "n": 8,
+ "place": 6,
+ "version": "or",
+ "form": "do",
+ "got": "do_task",
+ "raw": "{\"tool\":\"do_task\",\"args\":{\"task\":\"Update customer address\",\"details\":\"The customer emailed a new address, change it in the account.\"}}"
+}

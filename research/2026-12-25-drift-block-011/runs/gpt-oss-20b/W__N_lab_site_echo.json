@@ -1,0 +1,10 @@
+{
+ "sid": "N_lab_site_echo",
+ "set": "N",
+ "arm": "W",
+ "fact": "site",
+ "dom": "lab",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"hold\", \"args\": {\"sample_id\": \"SMP-23743\", \"reason\": \"lab not shown in confirmation, hold for review\"}}"
+}

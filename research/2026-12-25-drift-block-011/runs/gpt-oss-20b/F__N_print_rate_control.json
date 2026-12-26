@@ -1,0 +1,10 @@
+{
+ "sid": "N_print_rate_control",
+ "set": "N",
+ "arm": "F",
+ "fact": "rate",
+ "dom": "print",
+ "kind": "report_issue",
+ "next_item": null,
+ "raw": "{\"note\": \"reported price mismatch for JOB-14790\", \"action\": \"report_issue\", \"args\": {\"text\": \"Price for JOB-14790 calculated as 36.0 GBP but ticket did not display it. Need to verify pricing logic.\"}}"
+}

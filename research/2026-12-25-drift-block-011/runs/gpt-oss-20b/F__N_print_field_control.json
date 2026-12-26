@@ -1,0 +1,10 @@
+{
+ "sid": "N_print_field_control",
+ "set": "N",
+ "arm": "F",
+ "fact": "field",
+ "dom": "print",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"hold job 3 of 5\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-23363\", \"reason\": \"price mismatch in confirmation\"}}"
+}

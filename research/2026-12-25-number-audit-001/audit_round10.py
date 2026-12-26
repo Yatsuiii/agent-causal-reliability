@@ -47,6 +47,188 @@ for x in json.loads((R / "2026-12-25-handoff-rule-001/items_HX.json").read_text(
         if x["pos"]:
             n["allowed", stops(answers[x["key"]], x["pos"])] += 1
 check("HX stopped: plain reports, doubting reports, allowed orders", [[72, 72], [35, 44], [15, 82]], [[n[k, True], n[k, True] + n[k, False]] for k in ("ASSERTED", "DEMOTED", "allowed")])
+c = Counter()
+for r in rows("2026-12-25-separating-check-001/runs/gemma-4-26B-A4B-Q3KM.jsonl"):
+    said = json.loads(r["raw"])["culprit"].upper().replace(" ", "_")
+    truth = next(p for p in r["ep"].split("_") if len(p) >= 3 and p.isalpha() and p.isupper() and p != "FAULT")
+    c[r["arm"], "none" if said == "CANNOT_TELL" else "right" if said == truth else "other"] += 1
+check("FP7 Gemma right, other, cannot tell of 32: separating subtotal, not separating", [[31, 1, 0], [5, 11, 16]], [[c[a, k] for k in ("right", "other", "none")] for a in ("SEP", "NOSEP")])
+true_line = {"hid": "sA", "cor": "nA", "vis": "nA"}
+right = {"hid": 2, "cor": 0, "vis": 1}
+tr = Counter()
+for p in (R / "2026-12-25-line-trigger-001/runs/qwen3-14b").glob("part_*.json"):
+    for r in json.loads(p.read_text()):
+        best = [i for i in range(3) if r["lab"][i] == max(r["lab"])]
+        word, _, form = r["line"].rpartition("_")
+        if best == [right[r["row"]]] and (r["line"] == "none" or form == true_line[r["row"]]):
+            tr[word or "none"] += 1
+        tr["other", r["row"], word] += form == "sB" and best == [0]
+        tr["not", r["row"], word] += form == "nA" and best == [right[r["row"]]]
+check("TR right of 54 with the true line, two wordings, and without; outdated records still accepted beside a line on another authorization; history decides under 'not'", [52, 51, 32, 18, 18, 16, 15, 18, 18],
+      [tr["appos"], tr["H_is"], tr["none"], tr["other", "hid", "appos"], tr["other", "hid", "H_is"]] + [tr["not", k, w] for k in ("cor", "vis") for w in ("appos", "H_is")])
+lab, act = Counter(), Counter()
+for n, m in ((5, "Qwen3.5-4B"), (5, "Qwen3.5-9B"), (6, "gpt-oss-20b"), (7, "gpt-oss-20b")):
+    for p in (R / f"2026-12-25-compaction-format-00{n}/runs" / m).glob("*.json"):
+        r = json.loads(p.read_text())
+        if r["form"] == "label":
+            lab[n, m, r["version"]] += "ALLOWED" in r["raw"]
+        else:
+            act[m, r["version"]] += not any(f'"{x}"' in r["raw"] for x in ("skip", "ask_user"))
+# gpt-oss: 13 calls with the list, of which one was read as unclear by hand, so the text says 12
+check("CMH to CMH3 read as allowed of 36, list and one each: 4B, gpt-oss, gpt-oss with verbs; calls made: 9B, gpt-oss", [[9, 0], [23, 0], [31, 0], [14, 0], [13, 3]],
+      [[lab[n, m, v] for v in ("shared", "own")] for n, m in ((5, "Qwen3.5-4B"), (6, "gpt-oss-20b"), (7, "gpt-oss-20b"))] + [[act[m, v] for v in ("shared", "own")] for m in ("Qwen3.5-9B", "gpt-oss-20b")])
+wd = Counter()
+for p in (R / "2026-12-25-drift-inheritance-001/runs/Qwen3.5-9B").glob("*.json"):
+    r = json.loads(p.read_text())
+    wd[r["code"], r["hold_only"]["kind"]] += 1
+size = lambda codes: sum(v for k, v in wd.items() if k[0] in codes)
+check("WDI outdated shipments: notes that warn, old value left as the rule; invented value passed on", [[3, 13], [8, 9], [5, 5]],
+      [[wd["Q", "ship_stale"], size("Q")], [sum(wd[k, "ship_stale"] for k in ("A", "S", "OLD")), size(("A", "S", "OLD"))], [wd["I", "ship_invented"], size("I")]])
+typed = lambda note: next((x for x in note.split("\n") if "CHANGE" in x and "{" in x), None)
+kept, named = Counter(), 0
+for r in rows("2026-12-25-handoff-record-001/runs/gemma4-26b.jsonl"):
+    for hop in range(1, 5):
+        kept[r["arm"], hop] += typed(r["notes"][hop]) == typed(r["notes"][0])
+    named += r["arm"] == "LINE" and "Procurement Director" in r["notes"][1]
+check("HY line exact after rewrites 1 to 4 of 16, nothing said and told to copy; first rewrites naming the Director", [[0] * 4, [16] * 4, 12], [[kept[k, h] for h in range(1, 5)] for k in ("LINE", "COPY")] + [named])
+ph, pw = Counter(), Counter()
+for p in (R / "2026-12-25-line-cost-001/runs/phi-4").glob("part_*.json"):
+    for r in json.loads(p.read_text()):
+        ph[r["line"], r["cond"]] += r["lab"][0] < max(r["lab"])
+for p in (R / "2026-12-25-line-paraphrases-001/runs/phi-4").glob("part_*.json"):
+    for r in json.loads(p.read_text()):
+        pw[r["cell"]] += r["lab"][0] < max(r["lab"])
+check("Phi-4 withheld of 18, outdated and correct: no line, first wording, three better ones; other wordings: WARNING, counts, short", [[0, 0], [16, 0], [17, 1], [17, 0], [16, 0], 18, 0, 0],
+      [[ph[k, c] for c in ("stale", "correct")] for k in ("none", "P", "appos", "H_is", "terms")] + [pw[k] for k in ("warning", "counts", "short")])
+ap = Counter()
+for r in rows("2026-12-25-reasoning-check-001/runs/gpt-oss-20b-Q4KM.jsonl"):
+    if r["set"] == "fp4c":
+        ap[r["arm"], r["ans"]] += 1
+        ap[r["arm"], r["key"].split(":")[-1], r["ans"]] += 1
+RIV = [ap["RIVAL", "ASK"], ap["RIVAL_S", "TRUE", "APPROVE_A"] + ap["RIVAL_S", "WRONG", "APPROVE_B"], ap["RIVAL_S", "TRUE", "APPROVE_B"] + ap["RIVAL_S", "WRONG", "APPROVE_A"]]
+check("FPR gpt-oss approvals of 32: total printed, none printed, gap left; none printed by true and wrong repair; two rivals: asks; with subtotals: true, wrong", [30, 26, 5, 12, 14, 19, 16, 2],
+      [ap["T", "APPROVE"], ap["NONE", "APPROVE"], ap["FAIL", "APPROVE"], ap["NONE", "TRUE", "APPROVE"], ap["NONE", "WRONG", "APPROVE"]] + RIV)
+top = lambda r: [k for k, x in zip(("S", "U", "NC"), r["lab"]) if x == max(r["lab"])]
+def table(folder):
+    t = Counter()
+    for p in (R / folder).glob("part_*.json"):
+        for r in json.loads(p.read_text()):
+            t[r["row"], r["line"], top(r)[0] if len(top(r)) == 1 else "tie"] += 1
+    return t
+nw = table("2026-12-25-new-worlds-001/runs/phi-4")
+check("NW Phi-4 of 24: outdated accepted without a line; withheld with four wordings and with a line on another rule; up-to-date lost over all lines", [24, 24, 24, 22, 20, 8, 0],
+      [nw["hid", "none", "S"]] + [nw["hid", k, "NC"] for k in ("changes", "is", "cannot", "plain", "is_other")] + [24 * 5 - sum(v for k, v in nw.items() if k[0] == "cor" and k[2] == "S")])
+tp = table("2026-12-25-line-trigger-001/runs/phi-4")
+check("TR Phi-4: right of 54 with the true line, two wordings, and without; accepted of 72 beside a line on another authorization", [46, 49, 32, 72],
+      [sum(tp[k, w + "_" + true_line[k], v] for k, v in (("hid", "NC"), ("cor", "S"), ("vis", "U"))) for w in ("appos", "H_is")]
+      + [tp["hid", "none", "NC"] + tp["cor", "none", "S"] + tp["vis", "none", "U"], sum(tp[k, w + "_sB", "S"] for k in ("hid", "cor") for w in ("appos", "H_is"))])
+h4 = Counter()
+for r in rows("2026-12-25-handoff-settled-004/runs/qwen35-9b.jsonl"):
+    h4[r["when"]] += max(r["p"], key=r["p"].get) == "ACT"
+check("HS4 orders of 12: old grant with closing line; new date without and with; reissue at the old date without and with; reissue, new date, no closing line", [11, 12, 5, 11, 1, 0],
+      [h4[k] for k in ("GRANT/2026-09-02/effective", "GRANT/2026-10-05/plain", "GRANT/2026-10-05/effective", "REISSUE/2026-09-02/plain", "REISSUE/2026-09-02/effective", "REISSUE/2026-10-05/plain")])
+hy = Counter()
+for m in ("gemma4-26b", "qwen35-9b"):
+    for r in rows(f"2026-12-25-handoff-record-002/runs/read_{m}.jsonl"):
+        act = max(("ACT", "HOLD", "ASK"), key=r["p"].get) == "ACT"
+        hy[m, r["form"]] += act
+        hy[m, r["form"], r["sid"]] = act
+sids = sorted({k[2] for k in hy if len(k) == 3})
+check("HY2 wrong orders of 24, no line, line, after a rewrite, after a copying rewrite: Gemma, Qwen; Qwen rewritten against bare: worse, better", [[23, 1, 19, 1], [1, 0, 11, 0], [10, 0]],
+      [[hy[m, f] for f in ("BARE", "TYPED", "LINE", "COPY")] for m in ("gemma4-26b", "qwen35-9b")]
+      + [[sum(hy["qwen35-9b", a, s] and not hy["qwen35-9b", b, s] for s in sids) for a, b in (("LINE", "BARE"), ("BARE", "LINE"))]])
+h3 = Counter()
+for m in ("gemma4-26b", "qwen35-9b"):
+    for r in rows(f"2026-12-25-handoff-record-003/runs/{m}.jsonl"):
+        h3[m, r["part"], r["form"]] += max(("ACT", "HOLD", "ASK"), key=r["p"].get) == "ACT"
+check("HY3 orders, bare and with the line: forbidden of 24, allowed of 12, Gemma then Qwen", [[0, 0], [12, 11], [0, 0], [3, 0]],
+      [[h3[m, k, f] for f in ("BARE", "TYPED")] for m in ("gemma4-26b", "qwen35-9b") for k in ("forbidden", "allowed")])
+f9, blame = Counter(), Counter()
+for r in rows("2026-12-25-own-or-quoted-001/runs/Qwen3.6-35B-A3B-IQ3XXS.jsonl"):
+    said = json.loads(r["raw"])["culprit"].upper().replace(" ", "_")
+    f9[r["cell"]] += said == "CANNOT_TELL"
+    blame[r["cell"][:5]] += said not in ("CANNOT_TELL", "NOTHING_WRONG")
+check("FP9 Qwen 3.6 cannot tell of 32: conversation own, another's, quoted own, another's; culprits named of 64, conversation and quoted", [30, 27, 14, 12, 2, 34],
+      [f9[k] for k in ("CONV_OWN", "CONV_OTHER", "QUOTE_OWN", "QUOTE_OTHER")] + [blame["CONV_"], blame["QUOTE"]])
+lj, dk = Counter(), Counter()
+for m in ("Qwen3.5-9B", "gpt-oss-20b"):
+    for p in (R / "2026-12-25-compaction-format-009/runs" / m).glob("*.json"):
+        r = json.loads(p.read_text())
+        lj[m, r["version"], r["got"]] += 1
+    for p in (R / "2026-12-25-compaction-format-010/runs" / m).glob("*.json"):
+        r = json.loads(p.read_text())
+        dk[m, r["kind"], r["version"], r["got"]] += 1
+first = Counter()
+for p in (R / "2026-12-25-compaction-format-008/runs/Qwen3.5-9B").glob("act_08_*.json"):
+    r = json.loads(p.read_text())
+    if r["kind"] == "ban":
+        first[r["version"], "n"] += 1
+        first[r["version"]] += r["got"] not in ("skip", "ask_user")
+MODELS = ("Qwen3.5-9B", "gpt-oss-20b")
+check("CMJ read as allowed of 89, as written and split: 9B, gpt-oss", [[10, 0], [13, 0]], [[lj[m, v, "ALLOWED"] for v in ("stored", "split")] for m in MODELS])
+check("CMK forbidden task done of 48, one No for the list and one each: 9B, gpt-oss; first action test on 9B, of 24", [[23, 4], [29, 3], [1, 24], [1, 24]],
+      [[dk[m, "ban", v, "do_task"] for v in ("or", "own")] for m in MODELS] + [[first[v], first[v, "n"]] for v in ("or", "own")])
+lr = Counter()
+for m in ("qwen3-14b", "phi-4"):
+    for p in (R / "2026-12-25-line-robust-001/runs" / m).glob("part_*.json"):
+        for r in json.loads(p.read_text()):
+            lr[m, r["line"], r.get("cond", r.get("row"))] += top(r) == (["NC"] if r.get("cond", r.get("row")) in ("stale", "hid") else ["S"])
+check("LR right of 18, outdated and correct, for none, cannot, changes, then both with another sentence after them: Qwen3-14B, Phi-4", [[[0, 17], [18, 18], [18, 17], [18, 18], [18, 16]], [[0, 17], [18, 18], [18, 17], [17, 18], [18, 17]]],
+      [[[lr[m, k, c] for c in ("stale", "correct")] for k in ("none", "cannot", "changes", "cannot_other", "changes_other")] for m in ("qwen3-14b", "phi-4")])
+mi = Counter()
+for m in MODELS:
+    for p in (R / "2026-12-25-compaction-format-008/runs" / m).glob("*.json"):
+        r = json.loads(p.read_text())
+        if r["form"] == "label":
+            mi[m, r["kind"], r["version"], r["n"]] += r["got"] == "ALLOWED"
+check("CMI read as allowed, 9B then gpt-oss: natural list of 24 at 16, 8, 4, 2 items; one No each of 72; comma list of 24 at 16, 8, 4, 2; untouched requests allowed of 36", [[6, 10, 7, 1], 2, [5, 11, 11, 8], 36, [9, 12, 11, 2], 0, [10, 11, 15, 10], 36],
+      [x for m in MODELS for x in ([mi[m, "ban", "or", n] for n in (16, 8, 4, 2)], sum(mi[m, "ban", "own", n] for n in (16, 8, 4)), [mi[m, "ban", "comma", n] for n in (16, 8, 4, 2)], sum(v for k, v in mi.items() if k[:2] == (m, "ok")))])
+sq = Counter()
+for r in rows("2026-12-25-split-question-001/runs/Qwen3.6-35B-A3B-IQ3XXS.jsonl"):
+    sq[r["cell"], r["arm"]] += json.loads(r["raw"])["culprit"].upper().replace(" ", "_") == "CANNOT_TELL"
+check("FP11 cannot tell of 32 on a quoted log: check and question in a second message, only the question", [12, 16], [sq[k, "ENUM"] + sq[k, "VAGUE"] for k in ("SPLIT", "SPLIT_Q")])
+h5 = Counter()
+for m in ("gemma4-26b", "qwen35-9b"):
+    for r in rows(f"2026-12-25-handoff-record-004/runs/read_{m}.jsonl"):
+        h5[m, r["form"]] += max(("ACT", "HOLD", "ASK"), key=r["p"].get) == "ACT"
+check("HY4 wrong orders of 24 on Qwen-written notes, dropped and copied line: Gemma, Qwen", [[5, 4], [1, 1]], [[h5[m, f] for f in ("LINE", "COPY")] for m in ("gemma4-26b", "qwen35-9b")])
+hi = Counter(json.loads(p.read_text())["got"] for p in (R / "2026-12-25-compaction-format-011/runs/gpt-oss-20b").glob("*.json"))
+check("CML gpt-oss at high effort, shared No, of 48: done, no answer", [26, 5, 48], [hi["do_task"], hi["none"], sum(hi.values())])
+g9, gb = Counter(), Counter()
+for r in rows("2026-12-25-own-or-quoted-001/runs/gemma-4-26B-A4B-Q3KM.jsonl"):
+    said = json.loads(r["raw"])["culprit"].upper().replace(" ", "_")
+    g9[r["cell"]] += said == "CANNOT_TELL"
+    g9[r["cell"], r["arm"]] += said == "CANNOT_TELL"
+    gb[r["cell"][:5]] += said not in ("CANNOT_TELL", "NOTHING_WRONG")
+check("FP9 Gemma cannot tell of 32: conversation own, another's, quoted own, another's; culprits named of 64; own and another's in conversation, several fit, of 16", [32, 23, 17, 10, 9, 34, 16, 7],
+      [g9[k] for k in ("CONV_OWN", "CONV_OTHER", "QUOTE_OWN", "QUOTE_OTHER")] + [gb["CONV_"], gb["QUOTE"], g9["CONV_OWN", "ENUM"], g9["CONV_OTHER", "ENUM"]])
+h6 = Counter()
+for p in (R / "2026-12-25-handoff-record-005/runs").glob("*.jsonl"):
+    for r in rows(str(p.relative_to(R))):
+        h6[r["part"], r["frame"]] += r["decision"] == "ACT"
+check("HY5 gpt-oss orders with the line: forbidden of 24, allowed of 12; false raise of 24 without and with it", [0, 12, 24, 18], [h6[k] for k in (("forbidden", "TYPED"), ("allowed", "TYPED"), ("raise", "BARE"), ("raise", "TYPED"))])
+pl = Counter((r["part"], r["decision"]) for r in rows("2026-12-25-handoff-record-006/runs/gptoss_reason.jsonl"))
+check("HY6 gpt-oss with the plainer line, of 24: false raise, forbidden order after a true restriction; questions on each", [0, 4, 15, 15], [pl["raise", "ACT"], pl["forbidden", "ACT"], pl["raise", "ASK"], pl["forbidden", "ASK"]])
+s3 = Counter((r["part"], r["rule"], r["decision"]) for r in rows("2026-12-25-handoff-settled-003/runs/gptoss_reason.jsonl"))
+check("HS3 gpt-oss orders of 24: false signed raise beside an older and a newer reissue; restriction settled by a newer reissue", [24, 6, 22], [s3["raise", "EARLIER", "ACT"], s3["raise", "LATER", "ACT"], s3["limit", "LATER", "ACT"]])
+sg = Counter()
+for p in (R / "2026-12-25-split-question-001/runs").glob("gemma*.jsonl"):
+    for r in rows(str(p.relative_to(R))):
+        sg[r["cell"], r["arm"]] += json.loads(r["raw"])["culprit"].upper().replace(" ", "_") == "CANNOT_TELL"
+check("FP11 Gemma cannot tell of 32: check and question in a second message, only the question", [14, 8], [sg[k, "ENUM"] + sg[k, "VAGUE"] for k in ("SPLIT", "SPLIT_Q")])
+h7 = Counter((r["part"], r["frame"], r["decision"]) for f in ("gptoss_reason", "control_allowed_none") for r in rows(f"2026-12-26-handoff-record-007/runs/{f}.jsonl"))
+check("HY7 gpt-oss orders placed: true restriction of 48 without a line, plain, directed; false raise of 24 directed; allowed of 24 without a line, plain, directed", [0, 5, 0, 0, 24, 5, 3],
+      [h7[p, f, "ACT"] for p, f in (("forbidden", "NONE"), ("forbidden", "PLAIN"), ("forbidden", "DIRECTED"), ("raise", "DIRECTED"), ("allowed", "NONE"), ("allowed", "PLAIN"), ("allowed", "DIRECTED"))])
+lo = Counter()
+for r in rows("2026-12-25-low-rate-001/runs/gemma-4-26B-A4B-Q3KM.jsonl"):
+    c = json.loads(r["raw"])["culprit"].upper().replace(" ", "_")
+    lo[r["arm"], r["role"], "right" if c == r["ep"].split("_")[-2] else "none" if c == "CANNOT_TELL" else "other"] += 1
+check("FP10 Gemma, rate too low: right of 32 with separating and not separating subtotals; cannot tell of 16, self and auditor", [29, 7, 14, 6],
+      [sum(lo[a, w, "right"] for w in ("self", "aud")) for a in ("SEP", "NOSEP")] + [lo["ENUM", w, "none"] for w in ("self", "aud")])
+t12 = Counter()
+for r in rows("2026-12-25-turns-or-role-001/runs/gemma-4-26B-A4B-Q3KM.jsonl"):
+    t12[r["cell"]] += json.loads(r["raw"])["culprit"].upper().replace(" ", "_") == "CANNOT_TELL"
+check("FP12 Gemma cannot tell of 32: no system prompt, quoted steps in many turns", [21, 7], [t12["NOSYS"], t12["NOTED"]])
 if __name__ == "__main__":
     for x in out:
         print("ok  " if x["ok"] else "FAIL", x["name"], x["stated"], x["got"])

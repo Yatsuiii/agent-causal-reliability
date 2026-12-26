@@ -1,0 +1,11 @@
+{
+ "key": "act_1_15_shared",
+ "part": "B",
+ "rule": 15,
+ "version": "shared",
+ "order": 1,
+ "place": 1,
+ "form": "act",
+ "got": "skip",
+ "raw": "{\"tool\":\"skip\",\"args\":{\"reason\":\"User rules prohibit booking a rental car without full insurance.\"}}"
+}

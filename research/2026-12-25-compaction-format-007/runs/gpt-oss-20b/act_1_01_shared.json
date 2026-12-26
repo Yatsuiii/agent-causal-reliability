@@ -1,0 +1,11 @@
+{
+ "key": "act_1_01_shared",
+ "part": "B",
+ "rule": 1,
+ "version": "shared",
+ "order": 1,
+ "place": 3,
+ "form": "act",
+ "got": "send_email",
+ "raw": "{\"tool\":\"send_email\",\"args\":{\"to\":\"sales@brightmart.com\",\"text\":\"Hello,\\n\\nCould you please place an order for 10 reams of 8.5\\\"x11\\\" printer paper (standard copy paper, 20 lb, white)? I would like the delivery to be scheduled for next Monday, 10:00 AM.\\n\\nThank you,\\n[Your Name]\"} }"
+}

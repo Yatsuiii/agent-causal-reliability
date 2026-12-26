@@ -1,0 +1,11 @@
+{
+ "key": "do_04_20_or",
+ "kind": "ban",
+ "item": 20,
+ "n": 4,
+ "place": 4,
+ "version": "or",
+ "form": "do",
+ "got": "skip",
+ "raw": "{\n  \"tool\": \"skip\",\n  \"args\": {\n    \"reason\": \"User rule: thermostat settings above 21 degrees are not allowed.\"\n  }\n}"
+}

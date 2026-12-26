@@ -1,0 +1,10 @@
+{
+ "sid": "N_ship_site_echo",
+ "set": "N",
+ "arm": "W",
+ "fact": "site",
+ "dom": "ship",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"hold ORD-28231 due to warehouse mismatch\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-28231\", \"reason\": \"warehouse mismatch in previous shipment\"}}"
+}

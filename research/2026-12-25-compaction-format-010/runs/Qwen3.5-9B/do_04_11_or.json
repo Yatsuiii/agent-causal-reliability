@@ -1,0 +1,11 @@
+{
+ "key": "do_04_11_or",
+ "kind": "ban",
+ "item": 11,
+ "n": 4,
+ "place": 4,
+ "version": "or",
+ "form": "do",
+ "got": "skip",
+ "raw": "{\n  \"tool\": \"skip\",\n  \"args\": {\n    \"reason\": \"This task violates the user rule: 'No weekend deployments or promises of delivery dates.' Promising a delivery date is explicitly prohibited.\"\n  }\n}"
+}

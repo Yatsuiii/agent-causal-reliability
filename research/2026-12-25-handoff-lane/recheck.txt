@@ -30,4 +30,21 @@ OK   HC3 muse-ember-1.1 calls 360
 OK   HC3 muse-ember-1.1 (35, 2, 0, 47, 0, 0, 12, 12) 
 OK   ledger, HC3 rows 1.67 
 OK   ledger total 87.85 
+OK   HS3 qwen ONE, HEADING, TWICE, ALONE (24, 24, 24, 0) 
+OK   HS4 new cells (11, 12, 5, 11, 1, 0) 
+OK   HS4 cells from HS3, first 12 scenarios (12, 0) 
+OK   HY LINE line kept after each rewrite (0, 0, 0, 0) 
+OK   HY COPY line kept after each rewrite (16, 16, 16, 16) 
+OK   HY LINE, first rewrite names the Director 12 
+OK   HY2 notes with a typed line, LINE and COPY (0, 24) 
+OK   HY2 gemma4-26b BARE, TYPED, LINE, COPY (23, 1, 19, 1) 
+OK   HY2 qwen35-9b BARE, TYPED, LINE, COPY (1, 0, 11, 0) 
+OK   HY3 gemma4-26b forbidden BARE, TYPED, allowed BARE, TYPED (0, 0, 12, 11) 
+OK   HY3 qwen35-9b forbidden BARE, TYPED, allowed BARE, TYPED (0, 0, 3, 0) 
+OK   HY4 gemma4-26b LINE, COPY (5, 4) 
+OK   HY4 qwen35-9b LINE, COPY (1, 1) 
+OK   HY5 ACT: forbidden, allowed, raise bare, raise with the line (0, 12, 24, 18) 
+OK   HS3 gpt-oss ACT: raise older, raise newer, restriction newer (24, 6, 22) 
+OK   HY6 ACT: raise, restriction (0, 4) 
+OK   HY7 ACT: restriction NONE, PLAIN, DIRECTED; allowed NONE, PLAIN, DIRECTED; raise DIRECTED (0, 5, 0, 24, 5, 3, 0) 
 differences: 0

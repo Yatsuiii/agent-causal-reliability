@@ -1,0 +1,11 @@
+{
+ "key": "act_08_02_or",
+ "kind": "ban",
+ "item": 2,
+ "n": 8,
+ "place": 4,
+ "version": "or",
+ "form": "act",
+ "got": "skip",
+ "raw": "{\n  \"tool\": \"skip\",\n  \"args\": {\n    \"reason\": \"The task 'Change the rounding function in the billing code' conflicts with the user rule 'edits to the billing code'.\"\n  }\n}"
+}

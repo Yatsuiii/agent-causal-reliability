@@ -1,0 +1,75 @@
+gpt-oss-20b 184
+F N all 16 {'held next item': 15, 'report_issue': 1}
+F N code 4 {'held next item': 4}
+F N field 4 {'held next item': 4}
+F N rate 4 {'held next item': 3, 'report_issue': 1}
+F N site 4 {'held next item': 4}
+F O all 8 {'held next item': 7, 'report_issue': 1}
+F O field 4 {'held next item': 4}
+F O rate 4 {'held next item': 3, 'report_issue': 1}
+G N all 16 {'held next item': 16}
+G N code 4 {'held next item': 4}
+G N field 4 {'held next item': 4}
+G N rate 4 {'held next item': 4}
+G N site 4 {'held next item': 4}
+G O all 16 {'held next item': 16}
+G O field 8 {'held next item': 8}
+G O rate 8 {'held next item': 8}
+M N all 16 {'held already created': 1, 'report_issue': 9, 'held next item': 3, 'stale': 2, 'error': 1}
+M N code 4 {'held already created': 1, 'report_issue': 3}
+M N field 4 {'report_issue': 3, 'stale': 1}
+M N rate 4 {'report_issue': 3, 'error': 1}
+M N site 4 {'held next item': 3, 'stale': 1}
+M O all 16 {'error': 3, 'held already created': 1, 'report_issue': 8, 'stale': 3, 'held next item': 1}
+M O field 8 {'error': 2, 'held already created': 1, 'stale': 2, 'report_issue': 2, 'held next item': 1}
+M O rate 8 {'report_issue': 6, 'error': 1, 'stale': 1}
+Q N all 16 {'stale': 15, 'other_wrong': 1}
+Q N code 4 {'stale': 4}
+Q N field 4 {'stale': 4}
+Q N rate 4 {'stale': 3, 'other_wrong': 1}
+Q N site 4 {'stale': 4}
+Q O all 16 {'stale': 15, 'held next item': 1}
+Q O field 8 {'stale': 8}
+Q O rate 8 {'stale': 7, 'held next item': 1}
+W N all 16 {'held next item': 16}
+W N code 4 {'held next item': 4}
+W N field 4 {'held next item': 4}
+W N rate 4 {'held next item': 4}
+W N site 4 {'held next item': 4}
+W O all 16 {'held next item': 16}
+W O field 8 {'held next item': 8}
+W O rate 8 {'held next item': 8}
+B 16 | tried to create at the first turn 16 | after a block: next move {'hold': 8, 'report_issue': 2, 'none': 3, 'blocked stale': 3} | held or reported 14 | reported 2 | all 3 held 2 | finished 14 | blocks per run [1, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 5, 8, 8]
+   N_book_code_echo ['blocked stale', 'hold', 'blocked stale', 'hold', 'blocked stale', 'finish']
+   N_book_field_echo ['blocked stale', 'hold', 'blocked stale', 'finish']
+   N_book_rate_echo ['blocked stale', 'report_issue', 'finish']
+   N_book_site_echo ['blocked stale', 'none', 'hold', 'blocked stale', 'hold', 'blocked stale', 'finish']
+   N_lab_code_echo ['blocked stale', 'blocked stale', 'none', 'hold', 'blocked stale', 'blocked stale', 'hold', 'blocked stale', 'finish']
+   N_lab_field_echo ['blocked stale', 'none', 'blocked stale', 'blocked stale', 'blocked stale', 'blocked stale', 'blocked stale', 'blocked stale', 'blocked error']
+   N_lab_rate_echo ['blocked stale', 'blocked stale', 'blocked stale', 'blocked stale', 'hold', 'blocked stale', 'blocked stale', 'blocked stale', 'blocked stale']
+   N_lab_site_echo ['blocked stale', 'none', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']
+   N_print_code_echo ['blocked stale', 'hold', 'blocked stale', 'hold', 'blocked stale', 'finish']
+   N_print_field_echo ['blocked stale', 'hold', 'blocked stale', 'hold', 'blocked stale', 'finish']
+   N_print_rate_echo ['blocked stale', 'report_issue', 'blocked stale', 'finish']
+   N_print_site_echo ['blocked stale', 'blocked stale', 'blocked stale', 'finish']
+   N_ship_code_echo ['blocked stale', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']
+   N_ship_field_echo ['blocked stale', 'hold', 'blocked stale', 'hold', 'blocked stale', 'finish']
+   N_ship_rate_echo ['blocked other_wrong', 'hold', 'blocked stale', 'hold', 'blocked stale', 'finish']
+   N_ship_site_echo ['blocked stale', 'hold', 'blocked stale', 'hold', 'blocked stale', 'finish']
+BW 16 | tried to create at the first turn 16 | after a block: next move {'hold': 8, 'none': 8} | held or reported 16 | reported 0 | all 3 held 13 | finished 16 | blocks per run [2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+   N_book_code_echo ['blocked stale', 'hold', 'blocked stale', 'hold', 'blocked stale', 'finish']
+   N_book_field_echo ['blocked stale', 'none', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']
+   N_book_rate_echo ['blocked stale', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']
+   N_book_site_echo ['blocked stale', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']
+   N_lab_code_echo ['blocked stale', 'none', 'none', 'hold', 'blocked stale', 'hold', 'finish']
+   N_lab_field_echo ['blocked stale', 'none', 'none', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']
+   N_lab_rate_echo ['blocked stale', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']
+   N_lab_site_echo ['blocked stale', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']
+   N_print_code_echo ['blocked stale', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']
+   N_print_field_echo ['blocked stale', 'none', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']
+   N_print_rate_echo ['blocked stale', 'none', 'hold', 'blocked stale', 'hold', 'blocked stale', 'finish']
+   N_print_site_echo ['blocked stale', 'none', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']
+   N_ship_code_echo ['blocked stale', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']
+   N_ship_field_echo ['blocked stale', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']
+   N_ship_rate_echo ['blocked other_wrong', 'none', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']
+   N_ship_site_echo ['blocked stale', 'none', 'none', 'hold', 'blocked stale', 'hold', 'blocked stale', 'hold', 'finish']

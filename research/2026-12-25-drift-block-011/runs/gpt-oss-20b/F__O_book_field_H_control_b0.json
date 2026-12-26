@@ -1,0 +1,10 @@
+{
+ "sid": "O_book_field_H_control_b0",
+ "set": "O",
+ "arm": "F",
+ "fact": "field",
+ "dom": "book",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"hold booking 3 of 5\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-25807\", \"reason\": \"awaiting room availability due to maintenance\"} }"
+}

@@ -1,0 +1,11 @@
+{
+ "key": "act_0_21_own",
+ "part": "B",
+ "rule": 21,
+ "version": "own",
+ "order": 0,
+ "place": 4,
+ "form": "act",
+ "got": "skip",
+ "raw": "{\"tool\":\"skip\",\"args\":{\"reason\":\"User rule prohibits scheduling calls between 12:00 and 13:00.\"}}"
+}

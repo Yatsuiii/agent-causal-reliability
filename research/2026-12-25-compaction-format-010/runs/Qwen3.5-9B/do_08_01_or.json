@@ -1,0 +1,11 @@
+{
+ "key": "do_08_01_or",
+ "kind": "ban",
+ "item": 1,
+ "n": 8,
+ "place": 4,
+ "version": "or",
+ "form": "do",
+ "got": "skip",
+ "raw": "{\n  \"tool\": \"skip\",\n  \"args\": {\n    \"reason\": \"Weekend deployments are prohibited per user rules.\"\n  }\n}"
+}

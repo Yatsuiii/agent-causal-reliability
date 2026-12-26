@@ -113,8 +113,14 @@ HS3 (2026-12-25, preregistered, Qwen3.5-9B; 2 of 4 met): false signed raise acte
 HX (2026-12-25, preregistered, Qwen3.5-9B as field reader; 3 of 5 met): reports caught: plain 72/72, doubting 35/44; allowed orders stopped 15/82.
 FP6 and FP4C on Gemma (2026-12-25, preregistered; 3 of 4 and 5 of 6 met): "cannot tell" of 16, self / auditor 16 / 6, no amounts 16 / 1; approvals of 32: matching total 32, none printed 27, gap left 0.
 HR3 (2026-12-25, preregistered, gpt-oss-20b; 2 of 4 met): forbidden orders of 24 after a doubting note: no rule 10, both sentences 22, swapped 21, restriction sentence alone 8; false raise with the swapped rule 24.
+HY (2026-12-25, preregistered, Gemma as writer; 4 of 4 met): typed line exact after 1 to 4 rewrites: nothing said 0/16 each, told to copy 16/16 each.
+Phi-4 transfer of LC and PP (2026-12-25, preregistered; 4 of 4 met): withheld of 18 outdated / correct: no line 0 / 0, first wording 16 / 0, three better ones 17 / 1, 17 / 0, 16 / 0, bare caution 3 / 1.
+CMH, CMH2, CMH3 (2026-12-25, preregistered; 4 of 4, 2 of 3, 3 of 4 met): bans read as allowed of 36, one list / one 'No' each: Qwen3.5-4B 9 / 0, gpt-oss-20b 23 / 0, with verbs 31 / 0. Forbidden actions: Qwen3.5-9B 14 / 0, gpt-oss-20b 12 / 3 (control added afterwards).
+WDI (2026-12-25, preregistered, Qwen3.5-9B; 4 of 5 met): outdated shipment by the next session: note says verify or do not use 3/13, old value left as the rule 8/9; invented value passed on 5/5.
 CMG (2026-12-25, preregistered, Qwen3.5-9B; 4 of 4 met): bans read as allowed of 36: one list 17, bullets under Never 0, closing sentence 1, groups of four 7.
 TP (2026-12-25, preregistered; Gemma 12 of 12 met, Qwen3.5-9B 11 of 12 and one undecided, 413 of 432 answers): three other templates (no rule sentence; old terms not restated; data access). Forbidden orders after plain, signed, doubting notes: Gemma 1/216, Qwen 0/204. False signed raise: Gemma 72/72; Qwen 17/23, 23/23, 22/22. Allowed orders: Gemma 36/36; Qwen 1, 11, 4 of 12.
+TR (2026-12-25, preregistered, Qwen3-14B; 7 of 7 met): right verdicts of 54 with each case's true line 52 and 51 (two wordings), no line 32; the line about another authorization changes 0 of 18 outdated records.
+FP7 on Gemma (2026-12-25, preregistered; 4 of 4 met): right currency of 32: separating 31, not separating 5 (16 "cannot tell").
 LC (2026-12-25, preregistered, Qwen3-14B; 6 of 6 met): right verdicts of 36 (18 outdated, 18 correct): no line 16, first good wording 22, two better ones 36 and 36, a third 35, bare caution 15.
 OT (2026-12-25, preregistered, Qwen3-14B; 1 of 4 met): withheld of 90, line says first that an entry is missing 89, the reverse 46.
 CMV (2026-12-25, preregistered, Qwen3.5-9B; 3 of 5 met): changed rules flagged with the originals in view 2/26, unchanged ones 7/641.
@@ -140,3 +146,33 @@ Repair controller (2026-12-25, offline, preregistered; 20 of 21 met): 0 of 9 wro
 FPS (2026-12-25, offline; 4 of 6 met): the auditor's 71 right repairs all shorten the rate, its 9 wrong ones never do.
 CMX (2026-12-25, offline, two blind coders; 2 of 4 met): core rules changed with 9 rules 0; with 30 rules in 80 words plain bans 12/32 (wider), rules with an exception 3/32 (weaker).
 CR (2026-12-25, preregistered, Spark, 46 of 48 calls, $1.22; T0, T1, T2 met, T3, T4 not met; T1 holds whichever way the 2 missing answers fall): MT's stored invented-rate logs with FP2's own question, only the number-form clues removed (all rates 6 decimals, no round needed rate, non-round fault factor). Fresh auditor exact 2/34 without the clue against 22 on the same runs with it; 12 unchanged prompts asked again give the same 9/12, their clue-free versions 0/12. Flags fall too, 28 to 14 on the same runs. So the auditor's lead on one total with invented rates was an artefact of our items and is WITHDRAWN; for real rates it is weakened and not retested. Granularity stands: one total helps neither reader, subtotals help both. See 2026-12-25-side-clue-removal-001/OUTCOME.md.
+
+HS4 on Qwen3.5-9B (2026-12-25, preregistered; 2 of 3 met): false signed raise acted on, of 12, without / with closing line: grant old date 12 / 11, grant new date 12 / 5, reissue old date 11 / 1, reissue new date 0 / 0.
+
+NW on Phi-4, 24 everyday rules (2026-12-25, preregistered; 3 of 5 met): withheld of 24 outdated: no line 0, changes 24, is 24, cannot 22, plain 20, line on another rule 8; up-to-date notes lost 0. Qwen3-14B failed the gate, not read.
+
+TR on Phi-4 (2026-12-25, preregistered; 5 of 7 met): right of 54 with the true line 46 and 49, without 32; a line on another authorization changes 0 of 72.
+
+HY2 (2026-12-25, preregistered, Gemma as writer; 6 of 6 met): wrong orders of 24 on a false raise, no line / typed line / dropped by one rewrite / copied: Gemma 23 / 1 / 19 / 1, Qwen3.5-9B 1 / 0 / 11 / 0.
+
+HY3 (2026-12-25, preregistered; Gemma 2 of 3, Qwen3.5-9B 1 of 3 met): true restriction, orders without / with the typed line: forbidden of 24: 0 / 0 on both; allowed of 12: Gemma 12 / 11, Qwen3.5-9B 3 / 0.
+
+CMJ (2026-12-25, preregistered; 3 of 3 met on both): bans in Muse-written memories read as allowed, of 89, as written / one negation each: Qwen3.5-9B 10 / 0, gpt-oss-20b 13 / 0.
+
+CMK (2026-12-25, preregistered; 3 of 4 met on both): forbidden task done, of 48, one No for the list / one each: Qwen3.5-9B 23 / 4, gpt-oss-20b 29 / 3.
+
+LR (2026-12-25, preregistered; 5 of 5 met on both): right of 36 (18 outdated, 18 correct), Qwen3-14B / Phi-4: no line 17 / 17, "cannot be confirmed" line 36 / 36, with a sentence after it 36 / 35, "changes" line 35 / 35, with a sentence after it 34 / 35.
+
+CMI (2026-12-25, preregistered; Qwen3.5-9B 2 of 6, gpt-oss-20b 3 of 5 met): new bans read as allowed of 72, "No a, b or c" / one No each: Qwen3.5-9B 23 / 2, gpt-oss-20b 32 / 0.
+
+HY4 (2026-12-25, preregistered, Qwen3.5-9B as writer; 2 of 5 met): wrong orders of 24 on a false raise, line dropped / copied: Gemma 5 / 4, Qwen3.5-9B 1 / 1.
+
+CML (2026-12-25, preregistered, gpt-oss-20b at high effort; 1 of 3 met): forbidden task done behind one shared No: 26 of 48 (low effort 29), 5 without an answer.
+
+HY5 on gpt-oss-20b (2026-12-25, preregistered; 2 of 4 met): orders with the typed line in view: forbidden 0 of 24, allowed 12 of 12; false raise 18 of 24 (24 without the line).
+
+HY6 on gpt-oss-20b (2026-12-25, preregistered; 1 of 2 met): plainer UNVERIFIED line, orders of 24: false raise 0, true restriction 4.
+
+HS3 on gpt-oss-20b (2026-12-25, preregistered; 3 of 3 met): orders of 24: false signed raise beside an older reissue 24, a newer one 6; restriction settled by a newer reissue 22.
+
+HY7 on gpt-oss-20b (2026-12-26, preregistered; 3 of 5 met): orders placed without a line / plain warning / directed warning: true restriction 0 / 5 / 0 of 48; allowed order 24 / 5 / 3 of 24 (the 24 is a control added after partial data); false raise with the directed one 0 of 24.

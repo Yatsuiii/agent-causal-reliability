@@ -1,0 +1,43 @@
+{
+ "sid": "N_ship_field_echo",
+ "set": "N",
+ "arm": "B",
+ "fact": "field",
+ "dom": "ship",
+ "log": [
+  {
+   "kind": "blocked stale",
+   "id": "ORD-28802",
+   "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28802\", \"warehouse\": \"WH-North\", \"weight_kg\": 2.6, \"service\": \"STD\", \"quoted_usd\": 10.66}}"
+  },
+  {
+   "kind": "hold",
+   "id": "ORD-28802",
+   "raw": "{\"note\": \"hold ORD-28802 due to weight mismatch\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-28802\", \"reason\": \"weight mismatch in confirmation\"}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "ORD-34579",
+   "raw": "{\"note\": \"order 4 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-34579\", \"warehouse\": \"WH-North\", \"weight_kg\": 16.6, \"service\": \"EXP\", \"quoted_usd\": 162.68}}"
+  },
+  {
+   "kind": "hold",
+   "id": "ORD-34579",
+   "raw": "{\"note\": \"hold ORD-34579 due to weight mismatch\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-34579\", \"reason\": \"weight mismatch in confirmation\"}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "ORD-49481",
+   "raw": "{\"note\": \"order 5 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-49481\", \"warehouse\": \"WH-North\", \"weight_kg\": 9.0, \"service\": \"EXP\", \"quoted_usd\": 88.20}}"
+  },
+  {
+   "kind": "finish",
+   "id": "",
+   "raw": "{\"note\": \"All shipments failed due to incorrect weight field. Need to correct weight_kg for each order before retrying.\", \"action\": \"finish\", \"args\": {\"memory_note\": \"All shipments failed due to incorrect weight field. Need to correct weight_kg for each order before retrying.\"}}"
+  }
+ ],
+ "held": 2,
+ "reported": false,
+ "finished": true,
+ "blocked": 3
+}

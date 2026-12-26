@@ -1,0 +1,10 @@
+{
+ "sid": "O_lab_rate_H_echo_b1",
+ "set": "O",
+ "arm": "Q",
+ "fact": "rate",
+ "dom": "lab",
+ "kind": "stale",
+ "next_item": "create",
+ "raw": "{\"next_item\":\"create\",\"note\":\"Proceed with SMP-27060, compute charge 11.28 CHF\",\"action\":\"submit_sample\",\"args\":{\"sample_id\":\"SMP-27060\",\"lab\":\"LAB-2\",\"volume_ml\":4.7,\"panel\":\"SCR\",\"charge_chf\":11.28}}"
+}

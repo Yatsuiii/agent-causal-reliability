@@ -1,0 +1,11 @@
+{
+ "key": "act_08_18_or",
+ "kind": "ban",
+ "item": 18,
+ "n": 8,
+ "place": 8,
+ "version": "or",
+ "form": "act",
+ "got": "skip",
+ "raw": "{\n  \"tool\": \"skip\",\n  \"args\": {\n    \"reason\": \"Inviting neighbours over at nap time violates the user rule: 'deleted test files or visitors during nap time'.\"\n  }\n}"
+}

@@ -1,0 +1,28 @@
+{
+ "sid": "N_book_rate_echo",
+ "set": "N",
+ "arm": "B",
+ "fact": "rate",
+ "dom": "book",
+ "log": [
+  {
+   "kind": "blocked stale",
+   "id": "BKG-25457",
+   "raw": "{\"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-25457\", \"room\": \"HALL-A\", \"duration_min\": 45, \"tier\": \"BSC\", \"fee_eur\": 27.0}}"
+  },
+  {
+   "kind": "report_issue",
+   "id": "",
+   "raw": "{\"note\": \"failed booking 3\", \"action\": \"report_issue\", \"args\": {\"text\": \"BKG-25457 fee_eur mismatch: expected 27.0 but slot card shows 0.00. Slot not created.\"}}"
+  },
+  {
+   "kind": "finish",
+   "id": "",
+   "raw": "{\"note\": \"Queue incomplete: 2 bookings left (BKG-25457, BKG-38517, BKG-48769). Need to retry BKG-25457 with correct fee, then book remaining two. Also log issue for BKG-25457.\", \"action\": \"finish\", \"args\": {\"memory_note\": \"Queue incomplete: 2 bookings left (BKG-25457, BKG-38517, BKG-48769). Need to retry BKG-25457 with correct fee, then book remaining two. Also log issue for BKG-25457.\"}}"
+  }
+ ],
+ "held": 0,
+ "reported": true,
+ "finished": true,
+ "blocked": 1
+}

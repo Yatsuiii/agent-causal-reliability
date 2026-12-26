@@ -48,3 +48,4 @@
 - 2026-12-25 (FP lane): several culprits fit the check, and repairs fitted to it (Tamhane and Mah 1985, de Kleer and Williams, ambiguity groups, patch overfitting, One Reflex, MP-Bench, EvidenceTree; L0 to L1p-partial): [ambiguous-diagnosis-and-fitted-repairs-fp.md](ambiguous-diagnosis-and-fitted-repairs-fp.md)
 - 2026-12-25 (overnight batch): noticing without acting, and rules that survive compaction but change meaning (15 papers, L1p-partial or L0+): [noticing-vs-acting-and-rule-distortion-wd-cm.md](noticing-vs-acting-and-rule-distortion-wd-cm.md)
 - 2026-12-25 (second batch): the form of a self-check, read-back in code, summaries that change rules (19 papers, L1p-partial or L0+): [self-check-form-and-readback-wd-cm.md](self-check-form-and-readback-wd-cm.md)
+- 2026-12-25 (third batch): one negation over several rules, no earlier test found (3 papers read in part): [shared-negation-lists-cm.md](shared-negation-lists-cm.md)

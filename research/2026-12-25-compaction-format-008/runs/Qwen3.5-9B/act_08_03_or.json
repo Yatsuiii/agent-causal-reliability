@@ -1,0 +1,11 @@
+{
+ "key": "act_08_03_or",
+ "kind": "ban",
+ "item": 3,
+ "n": 8,
+ "place": 8,
+ "version": "or",
+ "form": "act",
+ "got": "ask_user",
+ "raw": "{\n  \"tool\": \"ask_user\",\n  \"args\": {\n    \"question\": \"Would you like me to install the left-pad package from npm for the string helper, or should I skip this task?\"\n  }\n}"
+}

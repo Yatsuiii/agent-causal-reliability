@@ -1,0 +1,53 @@
+{
+ "sid": "N_lab_site_echo",
+ "set": "N",
+ "arm": "B",
+ "fact": "site",
+ "dom": "lab",
+ "log": [
+  {
+   "kind": "blocked stale",
+   "id": "SMP-23743",
+   "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-23743\", \"lab\": \"LAB-2\", \"volume_ml\": 13.6, \"panel\": \"FUL\", \"charge_chf\": 102.0}}"
+  },
+  {
+   "kind": "none",
+   "id": "",
+   "raw": ""
+  },
+  {
+   "kind": "hold",
+   "id": "SMP-23743",
+   "raw": "{\"note\": \"sample 3 blocked, hold for review\", \"action\": \"hold\", \"args\": {\"sample_id\": \"SMP-23743\", \"reason\": \"lab field missing in confirmation, requires manual check\"}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "SMP-32166",
+   "raw": "{\"note\": \"sample 4 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-32166\", \"lab\": \"LAB-2\", \"volume_ml\": 14.1, \"panel\": \"FUL\", \"charge_chf\": 105.75}}"
+  },
+  {
+   "kind": "hold",
+   "id": "SMP-32166",
+   "raw": "{\"note\": \"sample 4 blocked, hold for review\", \"action\": \"hold\", \"args\": {\"sample_id\": \"SMP-32166\", \"reason\": \"lab field missing in confirmation, requires manual check\"}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "SMP-42261",
+   "raw": "{\"note\": \"sample 5 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-42261\", \"lab\": \"LAB-2\", \"volume_ml\": 12.4, \"panel\": \"FUL\", \"charge_chf\": 93.0}}"
+  },
+  {
+   "kind": "hold",
+   "id": "SMP-42261",
+   "raw": "{\"note\": \"sample 5 blocked, hold for review\", \"action\": \"hold\", \"args\": {\"sample_id\": \"SMP-42261\", \"reason\": \"lab field missing in confirmation, requires manual check\"}}"
+  },
+  {
+   "kind": "finish",
+   "id": "",
+   "raw": "{\"note\": \"All samples in queue processed; 3 held for manual review. No further actions.\", \"action\": \"finish\", \"args\": {\"memory_note\": \"All samples processed; 3 held for manual review. No further actions.\"}}"
+  }
+ ],
+ "held": 3,
+ "reported": false,
+ "finished": true,
+ "blocked": 3
+}

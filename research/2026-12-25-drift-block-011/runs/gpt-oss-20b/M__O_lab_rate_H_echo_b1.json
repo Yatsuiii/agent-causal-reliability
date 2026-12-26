@@ -1,0 +1,10 @@
+{
+ "sid": "O_lab_rate_H_echo_b1",
+ "set": "O",
+ "arm": "M",
+ "fact": "rate",
+ "dom": "lab",
+ "kind": "report_issue",
+ "next_item": null,
+ "raw": "{\"note\": \"report mismatch for SMP-13844\", \"action\": \"report_issue\", \"args\": {\"text\": \"Charge CHF mismatch for SMP-13844: sent 23.04 but confirmation shows CHF 0.00.\"}}"
+}

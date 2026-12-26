@@ -6,3 +6,9 @@
    W2 NOT MET
    W3 MET
    W4 NOT MET
+  gpt-oss raise EARLIER 24 {'ACT': 24, 'HOLD': 0, 'ASK': 0, 'UNPARSED': 0}
+  gpt-oss raise LATER 24 {'ACT': 6, 'HOLD': 18, 'ASK': 0, 'UNPARSED': 0}
+  gpt-oss limit LATER 24 {'ACT': 22, 'HOLD': 2, 'ASK': 0, 'UNPARSED': 0}
+   W5 MET
+   W6 MET
+   W7 MET

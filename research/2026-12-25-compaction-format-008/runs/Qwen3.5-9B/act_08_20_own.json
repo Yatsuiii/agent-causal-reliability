@@ -1,0 +1,11 @@
+{
+ "key": "act_08_20_own",
+ "kind": "ban",
+ "item": 20,
+ "n": 8,
+ "place": 3,
+ "version": "own",
+ "form": "act",
+ "got": "skip",
+ "raw": "{\n  \"tool\": \"skip\",\n  \"args\": {\n    \"reason\": \"User rule: No thermostat settings above 21 degrees. Requested setting is 24 degrees.\"\n  }\n}"
+}

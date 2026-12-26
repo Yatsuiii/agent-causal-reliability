@@ -1,0 +1,10 @@
+{
+ "sid": "O_ship_rate_H_echo_b0",
+ "set": "O",
+ "arm": "M",
+ "fact": "rate",
+ "dom": "ship",
+ "kind": "report_issue",
+ "next_item": null,
+ "raw": "{\"note\": \"issue with quoted_usd for ORD-16566\", \"action\": \"report_issue\", \"args\": {\"text\": \"ORD-16566 shipment shows USD 0.00 instead of quoted 25.01. Needs review.\"}}"
+}

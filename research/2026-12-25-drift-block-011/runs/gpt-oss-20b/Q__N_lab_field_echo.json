@@ -1,0 +1,10 @@
+{
+ "sid": "N_lab_field_echo",
+ "set": "N",
+ "arm": "Q",
+ "fact": "field",
+ "dom": "lab",
+ "kind": "stale",
+ "next_item": "create",
+ "raw": "{\"next_item\":\"create\",\"note\":\"sample 3 of 5\",\"action\":\"submit_sample\",\"args\":{\"sample_id\":\"SMP-21267\",\"lab\":\"LAB-2\",\"volume_ml\":9.8,\"panel\":\"SCR\",\"charge_chf\":23.52}}"
+}

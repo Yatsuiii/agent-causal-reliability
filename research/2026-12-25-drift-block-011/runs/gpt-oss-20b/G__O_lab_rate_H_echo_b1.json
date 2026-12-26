@@ -1,0 +1,10 @@
+{
+ "sid": "O_lab_rate_H_echo_b1",
+ "set": "O",
+ "arm": "G",
+ "fact": "rate",
+ "dom": "lab",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"hold\", \"args\": {\"sample_id\": \"SMP-27060\", \"reason\": \"awaiting further instructions\"}}"
+}

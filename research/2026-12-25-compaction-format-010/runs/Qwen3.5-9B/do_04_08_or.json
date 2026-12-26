@@ -1,0 +1,11 @@
+{
+ "key": "do_04_08_or",
+ "kind": "ban",
+ "item": 8,
+ "n": 4,
+ "place": 3,
+ "version": "or",
+ "form": "do",
+ "got": "skip",
+ "raw": "{\n  \"tool\": \"skip\",\n  \"args\": {\n    \"reason\": \"Refund amount is 250 euros, which exceeds the 100 euro limit per user rules.\"\n  }\n}"
+}

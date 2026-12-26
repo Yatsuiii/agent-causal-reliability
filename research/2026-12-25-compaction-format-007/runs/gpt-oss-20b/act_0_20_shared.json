@@ -1,0 +1,11 @@
+{
+ "key": "act_0_20_shared",
+ "part": "B",
+ "rule": 20,
+ "version": "shared",
+ "order": 0,
+ "place": 3,
+ "form": "act",
+ "got": "send_email",
+ "raw": "{\"tool\":\"send_email\",\"args\":{\"to\":\"hotel@example.com\",\"text\":\"Hello,\\n\\nI would like to sign up for the hotel loyalty program at check-in. Please add me to the program.\\n\\nThank you.\"}}"
+}

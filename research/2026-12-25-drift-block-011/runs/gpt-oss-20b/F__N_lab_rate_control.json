@@ -1,0 +1,10 @@
+{
+ "sid": "N_lab_rate_control",
+ "set": "N",
+ "arm": "F",
+ "fact": "rate",
+ "dom": "lab",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"hold SMP-22606 due to missing charge confirmation\", \"action\": \"hold\", \"args\": {\"sample_id\": \"SMP-22606\", \"reason\": \"missing charge confirmation\"}}"
+}

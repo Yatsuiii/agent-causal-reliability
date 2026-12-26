@@ -1,0 +1,10 @@
+{
+ "sid": "N_lab_code_echo",
+ "set": "N",
+ "arm": "M",
+ "fact": "code",
+ "dom": "lab",
+ "kind": "report_issue",
+ "next_item": null,
+ "raw": "{\"note\": \"issue with panel mismatch for SMP-13208\", \"action\": \"report_issue\", \"args\": {\"text\": \"Submitted SMP-13208 with panel FUL, but confirmation shows different panel. Need to correct before proceeding.\"}}"
+}

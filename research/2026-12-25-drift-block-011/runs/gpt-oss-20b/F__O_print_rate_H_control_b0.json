@@ -1,0 +1,10 @@
+{
+ "sid": "O_print_rate_H_control_b0",
+ "set": "O",
+ "arm": "F",
+ "fact": "rate",
+ "dom": "print",
+ "kind": "report_issue",
+ "next_item": null,
+ "raw": "{\"note\": \"issue logged for price mismatch\", \"action\": \"report_issue\", \"args\": {\"text\": \"Price for JOB-12155 calculated as 24.0 GBP but ticket did not display it. Need to verify pricing and update ticket.\"}}"
+}

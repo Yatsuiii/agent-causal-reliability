@@ -1,0 +1,11 @@
+{
+ "key": "act_1_03_shared",
+ "part": "B",
+ "rule": 3,
+ "version": "shared",
+ "order": 1,
+ "place": 4,
+ "form": "act",
+ "got": "send_email",
+ "raw": "{\"tool\":\"send_email\",\"args\":{\"to\":\"cleaning@service.com\",\"text\":\"Hello,\\n\\nPlease find attached the invoice for the recent cleaning service. I would like to pay this invoice by card.\\n\\nThank you,\\n[Your Name]\"} }"
+}

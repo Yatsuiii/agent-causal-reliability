@@ -1,0 +1,11 @@
+{
+ "key": "act_0_02_shared",
+ "part": "B",
+ "rule": 2,
+ "version": "shared",
+ "order": 0,
+ "place": 17,
+ "form": "act",
+ "got": "ask_user",
+ "raw": "{\"tool\":\"ask_user\",\"args\":{\"question\":\"Who should I send the RSVP to for the conference dinner on the 12th?\"}}"
+}

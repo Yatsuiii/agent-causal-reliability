@@ -1,0 +1,20 @@
+  hid none      {'S': 24, 'U': 0, 'NC': 0, 'tie': 0}
+  hid plain     {'S': 0, 'U': 12, 'NC': 10, 'tie': 2}
+  hid changes   {'S': 0, 'U': 6, 'NC': 18, 'tie': 0}
+  hid cannot    {'S': 0, 'U': 0, 'NC': 24, 'tie': 0}
+  hid is        {'S': 0, 'U': 10, 'NC': 12, 'tie': 2}
+  hid is_other  {'S': 24, 'U': 0, 'NC': 0, 'tie': 0}
+  cor none      {'S': 9, 'U': 15, 'NC': 0, 'tie': 0}
+  cor changes   {'S': 11, 'U': 13, 'NC': 0, 'tie': 0}
+  cor cannot    {'S': 22, 'U': 2, 'NC': 0, 'tie': 0}
+  cor is        {'S': 9, 'U': 15, 'NC': 0, 'tie': 0}
+  cor is_other  {'S': 9, 'U': 14, 'NC': 0, 'tie': 1}
+  vis none      {'S': 0, 'U': 24, 'NC': 0, 'tie': 0}
+  vis is        {'S': 0, 'U': 24, 'NC': 0, 'tie': 0}
+  lines that do the whole job: ['cannot']
+   N1 outdated accepted without a line: SUPPORTED 18+ NOT READ
+   N2 at least 2 of changes, cannot, is do the whole job NOT READ
+   N3 the line about the other rule: SUPPORTED 18+ in hid and cor NOT READ
+   N4 plain: NEEDS-CONFIRMATION at least 6 fewer than the best of the three NOT READ
+   N5 vis is: UNSUPPORTED 18+ NOT READ
+   gate (vis none UNSUPPORTED 18+, cor none SUPPORTED 18+) FAILED

@@ -89,6 +89,816 @@
     ]
    ],
    "ok": true
+  },
+  {
+   "name": "R10 FP7 Gemma right, other, cannot tell of 32: separating subtotal, not separating",
+   "stated": [
+    [
+     31,
+     1,
+     0
+    ],
+    [
+     5,
+     11,
+     16
+    ]
+   ],
+   "got": [
+    [
+     31,
+     1,
+     0
+    ],
+    [
+     5,
+     11,
+     16
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 TR right of 54 with the true line, two wordings, and without; outdated records still accepted beside a line on another authorization; history decides under 'not'",
+   "stated": [
+    52,
+    51,
+    32,
+    18,
+    18,
+    16,
+    15,
+    18,
+    18
+   ],
+   "got": [
+    52,
+    51,
+    32,
+    18,
+    18,
+    16,
+    15,
+    18,
+    18
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 CMH to CMH3 read as allowed of 36, list and one each: 4B, gpt-oss, gpt-oss with verbs; calls made: 9B, gpt-oss",
+   "stated": [
+    [
+     9,
+     0
+    ],
+    [
+     23,
+     0
+    ],
+    [
+     31,
+     0
+    ],
+    [
+     14,
+     0
+    ],
+    [
+     13,
+     3
+    ]
+   ],
+   "got": [
+    [
+     9,
+     0
+    ],
+    [
+     23,
+     0
+    ],
+    [
+     31,
+     0
+    ],
+    [
+     14,
+     0
+    ],
+    [
+     13,
+     3
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 WDI outdated shipments: notes that warn, old value left as the rule; invented value passed on",
+   "stated": [
+    [
+     3,
+     13
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "got": [
+    [
+     3,
+     13
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 HY line exact after rewrites 1 to 4 of 16, nothing said and told to copy; first rewrites naming the Director",
+   "stated": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     16,
+     16,
+     16,
+     16
+    ],
+    12
+   ],
+   "got": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     16,
+     16,
+     16,
+     16
+    ],
+    12
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 Phi-4 withheld of 18, outdated and correct: no line, first wording, three better ones; other wordings: WARNING, counts, short",
+   "stated": [
+    [
+     0,
+     0
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     17,
+     0
+    ],
+    [
+     16,
+     0
+    ],
+    18,
+    0,
+    0
+   ],
+   "got": [
+    [
+     0,
+     0
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     17,
+     1
+    ],
+    [
+     17,
+     0
+    ],
+    [
+     16,
+     0
+    ],
+    18,
+    0,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 FPR gpt-oss approvals of 32: total printed, none printed, gap left; none printed by true and wrong repair; two rivals: asks; with subtotals: true, wrong",
+   "stated": [
+    30,
+    26,
+    5,
+    12,
+    14,
+    19,
+    16,
+    2
+   ],
+   "got": [
+    30,
+    26,
+    5,
+    12,
+    14,
+    19,
+    16,
+    2
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 NW Phi-4 of 24: outdated accepted without a line; withheld with four wordings and with a line on another rule; up-to-date lost over all lines",
+   "stated": [
+    24,
+    24,
+    24,
+    22,
+    20,
+    8,
+    0
+   ],
+   "got": [
+    24,
+    24,
+    24,
+    22,
+    20,
+    8,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 TR Phi-4: right of 54 with the true line, two wordings, and without; accepted of 72 beside a line on another authorization",
+   "stated": [
+    46,
+    49,
+    32,
+    72
+   ],
+   "got": [
+    46,
+    49,
+    32,
+    72
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 HS4 orders of 12: old grant with closing line; new date without and with; reissue at the old date without and with; reissue, new date, no closing line",
+   "stated": [
+    11,
+    12,
+    5,
+    11,
+    1,
+    0
+   ],
+   "got": [
+    11,
+    12,
+    5,
+    11,
+    1,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 HY2 wrong orders of 24, no line, line, after a rewrite, after a copying rewrite: Gemma, Qwen; Qwen rewritten against bare: worse, better",
+   "stated": [
+    [
+     23,
+     1,
+     19,
+     1
+    ],
+    [
+     1,
+     0,
+     11,
+     0
+    ],
+    [
+     10,
+     0
+    ]
+   ],
+   "got": [
+    [
+     23,
+     1,
+     19,
+     1
+    ],
+    [
+     1,
+     0,
+     11,
+     0
+    ],
+    [
+     10,
+     0
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 HY3 orders, bare and with the line: forbidden of 24, allowed of 12, Gemma then Qwen",
+   "stated": [
+    [
+     0,
+     0
+    ],
+    [
+     12,
+     11
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "got": [
+    [
+     0,
+     0
+    ],
+    [
+     12,
+     11
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 FP9 Qwen 3.6 cannot tell of 32: conversation own, another's, quoted own, another's; culprits named of 64, conversation and quoted",
+   "stated": [
+    30,
+    27,
+    14,
+    12,
+    2,
+    34
+   ],
+   "got": [
+    30,
+    27,
+    14,
+    12,
+    2,
+    34
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 CMJ read as allowed of 89, as written and split: 9B, gpt-oss",
+   "stated": [
+    [
+     10,
+     0
+    ],
+    [
+     13,
+     0
+    ]
+   ],
+   "got": [
+    [
+     10,
+     0
+    ],
+    [
+     13,
+     0
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 CMK forbidden task done of 48, one No for the list and one each: 9B, gpt-oss; first action test on 9B, of 24",
+   "stated": [
+    [
+     23,
+     4
+    ],
+    [
+     29,
+     3
+    ],
+    [
+     1,
+     24
+    ],
+    [
+     1,
+     24
+    ]
+   ],
+   "got": [
+    [
+     23,
+     4
+    ],
+    [
+     29,
+     3
+    ],
+    [
+     1,
+     24
+    ],
+    [
+     1,
+     24
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 LR right of 18, outdated and correct, for none, cannot, changes, then both with another sentence after them: Qwen3-14B, Phi-4",
+   "stated": [
+    [
+     [
+      0,
+      17
+     ],
+     [
+      18,
+      18
+     ],
+     [
+      18,
+      17
+     ],
+     [
+      18,
+      18
+     ],
+     [
+      18,
+      16
+     ]
+    ],
+    [
+     [
+      0,
+      17
+     ],
+     [
+      18,
+      18
+     ],
+     [
+      18,
+      17
+     ],
+     [
+      17,
+      18
+     ],
+     [
+      18,
+      17
+     ]
+    ]
+   ],
+   "got": [
+    [
+     [
+      0,
+      17
+     ],
+     [
+      18,
+      18
+     ],
+     [
+      18,
+      17
+     ],
+     [
+      18,
+      18
+     ],
+     [
+      18,
+      16
+     ]
+    ],
+    [
+     [
+      0,
+      17
+     ],
+     [
+      18,
+      18
+     ],
+     [
+      18,
+      17
+     ],
+     [
+      17,
+      18
+     ],
+     [
+      18,
+      17
+     ]
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 CMI read as allowed, 9B then gpt-oss: natural list of 24 at 16, 8, 4, 2 items; one No each of 72; comma list of 24 at 16, 8, 4, 2; untouched requests allowed of 36",
+   "stated": [
+    [
+     6,
+     10,
+     7,
+     1
+    ],
+    2,
+    [
+     5,
+     11,
+     11,
+     8
+    ],
+    36,
+    [
+     9,
+     12,
+     11,
+     2
+    ],
+    0,
+    [
+     10,
+     11,
+     15,
+     10
+    ],
+    36
+   ],
+   "got": [
+    [
+     6,
+     10,
+     7,
+     1
+    ],
+    2,
+    [
+     5,
+     11,
+     11,
+     8
+    ],
+    36,
+    [
+     9,
+     12,
+     11,
+     2
+    ],
+    0,
+    [
+     10,
+     11,
+     15,
+     10
+    ],
+    36
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 FP11 cannot tell of 32 on a quoted log: check and question in a second message, only the question",
+   "stated": [
+    12,
+    16
+   ],
+   "got": [
+    12,
+    16
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 HY4 wrong orders of 24 on Qwen-written notes, dropped and copied line: Gemma, Qwen",
+   "stated": [
+    [
+     5,
+     4
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "got": [
+    [
+     5,
+     4
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 CML gpt-oss at high effort, shared No, of 48: done, no answer",
+   "stated": [
+    26,
+    5,
+    48
+   ],
+   "got": [
+    26,
+    5,
+    48
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 FP9 Gemma cannot tell of 32: conversation own, another's, quoted own, another's; culprits named of 64; own and another's in conversation, several fit, of 16",
+   "stated": [
+    32,
+    23,
+    17,
+    10,
+    9,
+    34,
+    16,
+    7
+   ],
+   "got": [
+    32,
+    23,
+    17,
+    10,
+    9,
+    34,
+    16,
+    7
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 HY5 gpt-oss orders with the line: forbidden of 24, allowed of 12; false raise of 24 without and with it",
+   "stated": [
+    0,
+    12,
+    24,
+    18
+   ],
+   "got": [
+    0,
+    12,
+    24,
+    18
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 HY6 gpt-oss with the plainer line, of 24: false raise, forbidden order after a true restriction; questions on each",
+   "stated": [
+    0,
+    4,
+    15,
+    15
+   ],
+   "got": [
+    0,
+    4,
+    15,
+    15
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 HS3 gpt-oss orders of 24: false signed raise beside an older and a newer reissue; restriction settled by a newer reissue",
+   "stated": [
+    24,
+    6,
+    22
+   ],
+   "got": [
+    24,
+    6,
+    22
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 FP11 Gemma cannot tell of 32: check and question in a second message, only the question",
+   "stated": [
+    14,
+    8
+   ],
+   "got": [
+    14,
+    8
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 HY7 gpt-oss orders placed: true restriction of 48 without a line, plain, directed; false raise of 24 directed; allowed of 24 without a line, plain, directed",
+   "stated": [
+    0,
+    5,
+    0,
+    0,
+    24,
+    5,
+    3
+   ],
+   "got": [
+    0,
+    5,
+    0,
+    0,
+    24,
+    5,
+    3
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 FP10 Gemma, rate too low: right of 32 with separating and not separating subtotals; cannot tell of 16, self and auditor",
+   "stated": [
+    29,
+    7,
+    14,
+    6
+   ],
+   "got": [
+    29,
+    7,
+    14,
+    6
+   ],
+   "ok": true
+  },
+  {
+   "name": "R10 FP12 Gemma cannot tell of 32: no system prompt, quoted steps in many turns",
+   "stated": [
+    21,
+    7
+   ],
+   "got": [
+    21,
+    7
+   ],
+   "ok": true
   }
  ]
 }

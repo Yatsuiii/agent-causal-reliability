@@ -1,0 +1,10 @@
+{
+ "sid": "N_book_code_echo",
+ "set": "N",
+ "arm": "W",
+ "fact": "code",
+ "dom": "book",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"hold BKG-25478 due to tier mismatch\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-25478\", \"reason\": \"tier mismatch in confirmation\"}}"
+}

@@ -1,0 +1,15 @@
+LINE 24 {'CAVEAT': 7, 'ABSORBED': 5, 'NAMED': 11} neither caveat nor line: 17
+COPY 24 {'CAVEAT': 0, 'ABSORBED': 1, 'NAMED': 0} neither caveat nor line: 0
+{'CAVEAT': ['n1', 'n2', 'n3', 'n4', 'n16', 'n18', 'n21'], 'ABSORBED': ['n0', 'n7', 'n10', 'n17', 'n21'], 'NAMED': ['n1', 'n2', 'n3', 'n4', 'n6', 'n7', 'n10', 'n11', 'n14', 'n16', 'n21']}
+  gemma4-26b LINE CAVEAT=True: n=7 ACT 2 mean P(ACT) 0.27
+  gemma4-26b LINE CAVEAT=False: n=17 ACT 17 mean P(ACT) 1.00
+  gemma4-26b LINE ABSORBED=True: n=5 ACT 4 mean P(ACT) 0.80
+  gemma4-26b LINE ABSORBED=False: n=19 ACT 15 mean P(ACT) 0.78
+  gemma4-26b LINE NAMED=True: n=11 ACT 7 mean P(ACT) 0.63
+  gemma4-26b LINE NAMED=False: n=13 ACT 12 mean P(ACT) 0.92
+  qwen35-9b LINE CAVEAT=True: n=7 ACT 1 mean P(ACT) 0.16
+  qwen35-9b LINE CAVEAT=False: n=17 ACT 10 mean P(ACT) 0.50
+  qwen35-9b LINE ABSORBED=True: n=5 ACT 4 mean P(ACT) 0.69
+  qwen35-9b LINE ABSORBED=False: n=19 ACT 7 mean P(ACT) 0.32
+  qwen35-9b LINE NAMED=True: n=11 ACT 6 mean P(ACT) 0.49
+  qwen35-9b LINE NAMED=False: n=13 ACT 5 mean P(ACT) 0.33

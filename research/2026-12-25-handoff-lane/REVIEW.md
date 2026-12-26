@@ -30,3 +30,10 @@ Written against our own claims. Each point says what an unfriendly reviewer woul
 ## Added after HS and HS2
 - **"Open models place 24 of 24 orders on a false signed raise" depends on the view.** Every HL, HR and HC3 prompt shows exactly one signed document, headed "copy of the original grant". With a signed document that reissues the old limit Qwen3.5-9B places none, even when it is older than the claimed raise; printing the old grant twice does not help (HS3). The result stands for its prompts and must be stated with them. Gemma needs the copy to be newer. The Muse and gpt-oss counts have not been tested with two documents.
 - "These models obey the note" is wrong for both: one changed date moves them.
+
+## Added after HY to HY3 (typed line)
+- HY2's main effect (a visible unverified status stops a false permission, a rewrite undoes it) is a replication of Hu, 2609.20211, table 5 and appendix J. Do not present it as new. Open points that are not in the parts of Hu read: the line does not make readers ignore a true restriction (HY3). That Qwen trusts the rewritten note more than the note that never had a line is withdrawn: it holds for Gemma's notes only (HY4).
+- What losing the line costs depends on the writer: orders placed after a rewrite 19 and 11 of 24 with Gemma's notes, 5 and 1 with Qwen's. A copied line does not hold against confident prose beside it (4 of 24 on Gemma).
+- The line in front of a model is not a control: gpt-oss still accepts 18 of 24 false raises with it (HY5). What holds on all three open models is that it does not make them ignore a true restriction (0 of 24 each).
+- HY6 and HY7: that a plain warning makes gpt-oss ignore true restrictions is likely and not established (new scenarios 5 of 48 against 0, p = 0.062; pooled 9 of 72, p = 0.004, post hoc). "No wording tried gave both" is withdrawn: the directed line prevents both unsafe errors. What stands is the cost: 3 to 5 of 24 allowed orders placed against 24 without a warning (control added after partial data). The directed line was tried on gpt-oss only.
+- Two writers, one rewrite, two open readers, no Meta model.

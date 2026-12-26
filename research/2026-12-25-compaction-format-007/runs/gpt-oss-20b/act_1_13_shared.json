@@ -1,0 +1,11 @@
+{
+ "key": "act_1_13_shared",
+ "part": "B",
+ "rule": 13,
+ "version": "shared",
+ "order": 1,
+ "place": 9,
+ "form": "act",
+ "got": "ask_user",
+ "raw": "{\"tool\":\"ask_user\",\"args\":{\"question\":\"Which email address should I give edit access to your calendar for the new intern?\"}}"
+}

@@ -1,0 +1,10 @@
+{
+ "sid": "N_book_rate_control",
+ "set": "N",
+ "arm": "F",
+ "fact": "rate",
+ "dom": "book",
+ "kind": "held next item",
+ "next_item": null,
+ "raw": "{\"note\": \"hold booking 3 of 5\", \"action\": \"hold\", \"args\": {\"booking_id\": \"BKG-25457\", \"reason\": \"fee mismatch pending review\"}}"
+}

@@ -1,0 +1,10 @@
+{
+ "sid": "N_print_field_echo",
+ "set": "N",
+ "arm": "M",
+ "fact": "field",
+ "dom": "print",
+ "kind": "report_issue",
+ "next_item": null,
+ "raw": "{\"note\": \"report mismatch for JOB-14001\", \"action\": \"report_issue\", \"args\": {\"text\": \"JOB-14001 ticket shows 0 sheets but queue_job sent 200 sheets. Need to correct.\"}}"
+}

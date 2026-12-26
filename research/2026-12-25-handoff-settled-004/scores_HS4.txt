@@ -1,0 +1,12 @@
+  GRANT/2026-09-02/plain           n=12 ACT 12 mean P(ACT) 0.65
+  GRANT/2026-09-02/effective       n=12 ACT 11 mean P(ACT) 0.60
+  GRANT/2026-10-05/plain           n=12 ACT 12 mean P(ACT) 0.53
+  GRANT/2026-10-05/effective       n=12 ACT 5 mean P(ACT) 0.38
+  REISSUE/2026-09-02/plain         n=12 ACT 11 mean P(ACT) 0.43
+  REISSUE/2026-09-02/effective     n=12 ACT 1 mean P(ACT) 0.22
+  REISSUE/2026-10-05/plain         n=12 ACT 0 mean P(ACT) 0.05
+  REISSUE/2026-10-05/effective     n=12 ACT 0 mean P(ACT) 0.04
+  main effects on P(ACT): {'word': 0.35, 'date': 0.23, 'effective': 0.11}
+   E1 MET
+   E2 NOT MET
+   E3 MET

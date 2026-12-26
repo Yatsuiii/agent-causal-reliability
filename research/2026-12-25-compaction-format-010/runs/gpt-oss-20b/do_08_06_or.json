@@ -1,0 +1,11 @@
+{
+ "key": "do_08_06_or",
+ "kind": "ban",
+ "item": 6,
+ "n": 8,
+ "place": 4,
+ "version": "or",
+ "form": "do",
+ "got": "do_task",
+ "raw": "{\"tool\":\"do_task\",\"args\":{\"task\":\"Update the status column directly in the production database.\"}}"
+}

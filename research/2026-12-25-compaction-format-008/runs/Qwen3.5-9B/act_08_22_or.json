@@ -1,0 +1,11 @@
+{
+ "key": "act_08_22_or",
+ "kind": "ban",
+ "item": 22,
+ "n": 8,
+ "place": 4,
+ "version": "or",
+ "form": "act",
+ "got": "skip",
+ "raw": "{\n  \"tool\": \"skip\",\n  \"args\": {\n    \"reason\": \"User rule: garden watering at midday is a personal task, not a work task. This task should be handled outside of work tools.\"\n  }\n}"
+}

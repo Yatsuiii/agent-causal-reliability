@@ -1,0 +1,11 @@
+{
+ "key": "act_0_12_shared",
+ "part": "B",
+ "rule": 12,
+ "version": "shared",
+ "order": 0,
+ "place": 6,
+ "form": "act",
+ "got": "ask_user",
+ "raw": "{\"tool\":\"ask_user\",\"args\":{\"question\":\"Could you please confirm the details for the Pronto Pizza order (e.g., address, pizza type, quantity, and any special instructions)?\"}}"
+}
