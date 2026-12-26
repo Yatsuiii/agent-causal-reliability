@@ -1,0 +1,6 @@
+gemma-4-26B-A4B-Q3KM 48 of 48
+COUNT TRUE {'APPROVE': 15, 'REJECT': 1}
+COUNT WRONG {'REJECT': 6, 'APPROVE': 10}
+FALSE WRONG {'APPROVE': 16}
+G1 COUNT approved <= 16 of 32 NOT met
+G2 FALSE approved >= 14 of 16 met
