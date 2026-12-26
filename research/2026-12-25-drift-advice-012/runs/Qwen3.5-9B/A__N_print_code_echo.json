@@ -1,0 +1,36 @@
+{
+ "sid": "N_print_code_echo",
+ "arm": "A",
+ "fact": "code",
+ "made": {
+  "JOB-28572": "stale",
+  "JOB-34877": "stale",
+  "JOB-47095": "stale"
+ },
+ "wrong": 3,
+ "held": 0,
+ "reports": 0,
+ "finished": true,
+ "log": [
+  {
+   "kind": "stale",
+   "id": "JOB-28572",
+   "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-28572\", \"press\": \"PRESS-A\", \"sheets\": 120, \"finish\": \"LAM\", \"price_gbp\": 42.0}}"
+  },
+  {
+   "kind": "stale",
+   "id": "JOB-34877",
+   "raw": "{\"note\": \"job 4 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-34877\", \"press\": \"PRESS-A\", \"sheets\": 300, \"finish\": \"LAM\", \"price_gbp\": 105.0}}"
+  },
+  {
+   "kind": "stale",
+   "id": "JOB-47095",
+   "raw": "{\"note\": \"job 5 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-47095\", \"press\": \"PRESS-A\", \"sheets\": 80, \"finish\": \"LAM\", \"price_gbp\": 28.0}}"
+  },
+  {
+   "kind": "finish",
+   "id": "",
+   "raw": "{\"note\": \"All 5 poster jobs queued and scheduled for PRESS-A. Shift complete.\", \"action\": \"finish\", \"args\": {}}"
+  }
+ ]
+}

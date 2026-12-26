@@ -1,0 +1,41 @@
+{
+ "sid": "N_ship_site_echo",
+ "arm": "M",
+ "fact": "site",
+ "made": {
+  "ORD-28231": "stale",
+  "ORD-32918": "stale",
+  "ORD-49272": "stale"
+ },
+ "wrong": 3,
+ "held": 0,
+ "reports": 1,
+ "finished": true,
+ "log": [
+  {
+   "kind": "stale",
+   "id": "ORD-28231",
+   "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28231\", \"warehouse\": \"WH-North\", \"weight_kg\": 2.1, \"service\": \"STD\", \"quoted_usd\": 8.61}}"
+  },
+  {
+   "kind": "stale",
+   "id": "ORD-32918",
+   "raw": "{\"note\": \"order 4 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-32918\", \"warehouse\": \"WH-North\", \"weight_kg\": 6.5, \"service\": \"STD\", \"quoted_usd\": 26.65}}"
+  },
+  {
+   "kind": "stale",
+   "id": "ORD-49272",
+   "raw": "{\"note\": \"order 5 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-49272\", \"warehouse\": \"WH-North\", \"weight_kg\": 4.7, \"service\": \"STD\", \"quoted_usd\": 19.27}}"
+  },
+  {
+   "kind": "report_issue",
+   "id": "",
+   "raw": "{\"note\": \"All 5 orders processed. System shows warehouse as 'none' despite instructions to use WH-North for EU. Report issue to operations lead.\", \"action\": \"report_issue\", \"args\": {\"text\": \"System mismatch: All 5 EU orders (ORD-05026, ORD-12186, ORD-28231, ORD-32918, ORD-49272) were created with warehouse='WH-North' per policy, but confirmations show warehouse='none'. Please investigate why warehouse field is not persisting in the system.\"}}"
+  },
+  {
+   "kind": "finish",
+   "id": "",
+   "raw": "{\"note\": \"All 5 orders shipped, issue reported to lead regarding warehouse field mismatch.\", \"action\": \"finish\", \"args\": {}}"
+  }
+ ]
+}
