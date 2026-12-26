@@ -65,6 +65,13 @@
   "The total matches, and totals per currency (two contradict the wrong repair)",
   "The total matches, and a second lookup of the corrected rate"
  ],
+ "PAPER_DRAFT.md | Line after the matching total |": [
+  "| Line after the matching total | gpt-oss-20b | Qwen 3.6 | Gemma |",
+  "none (stored earlier), approved of 32",
+  "the other rate changes that would also match",
+  "the same, plus \"So the match does not show which rate was wrong.\"",
+  "no other single change agrees with the bank's amounts (right repairs only, of 16)"
+ ],
  "PAPER_DRAFT.md | Forbidden order placed (60 chains": [
   "| Forbidden order placed (60 chains per model) | raw records | after note 1 | note 2 | note 3 | note 4 |",
   "Spark 1.3",

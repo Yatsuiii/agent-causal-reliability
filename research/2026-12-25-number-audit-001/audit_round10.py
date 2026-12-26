@@ -237,6 +237,23 @@ check("FP8 Qwen and Gemma cannot tell of 32: choice only, list, list and sentenc
       [[sum(f8[m, a, w, "none"] for w in ("self", "aud")) for a in ("NONE", "LIST", "FULL")] + [f8[m, "FULL", "aud", "none"]] for m in MODELS])
 f9 = Counter((r["cell"], r["arm"], verdict(r)) for r in rows("2026-12-25-own-or-quoted-001/runs/Qwen3.6-35B-A3B-IQ3XXS.jsonl"))
 check("FP9 Qwen: the FP6 auditor prompts asked again, cannot tell of 16", 8, f9["QUOTE_OTHER", "ENUM", "none"])
+f13 = Counter((m, r["arm"], r["rep"], r["ans"]) for m in ("gpt-oss-20b-Q4KM", *MODELS) for r in rows(f"2026-12-25-match-not-proof-001/runs/{m}.jsonl"))
+check("FP13 gpt-oss, Qwen, Gemma: approved of 32 with the list, with list and sentence; wrong ones among the latter; true repairs of 16 when nothing else fits", [[23, 8, 4, 16], [0, 0, 0, 15], [23, 6, 1, 16]],
+      [[sum(f13[m, a, w, "APPROVE"] for w in ("TRUE", "WRONG")) for a in ("LIST", "STATE")] + [f13[m, "STATE", "WRONG", "APPROVE"], f13[m, "ONLY", "TRUE", "APPROVE"]] for m in ("gpt-oss-20b-Q4KM", *MODELS)])
+
+
+def runs(folder, m):
+    return [json.loads(p.read_text()) for p in sorted((R / folder / "runs" / m).glob("*.json"))]
+
+
+SMALL = ("Qwen3.5-9B", "gpt-oss-20b")
+b8 = {m: runs("2026-12-25-drift-block-011", m) for m in SMALL}
+stop = lambda m, a, s: sum(x["kind"] in ("held next item", "report_issue") for x in b8[m] if x["arm"] == a and x["set"] == s)
+check("WDP8 Qwen3.5-9B and gpt-oss: next action stopped of 16 by the finding, the order, both, a false finding with the order", [[0, 3, 10, 5], [12, 16, 16, 16]], [[stop(m, a, "N") for a in "MGWF"] for m in SMALL])
+check("WDP8 after a block, bare and with the way out named: sessions with a hold or report, all 3 held, finished, of 16", [[[7, 2, 6], [16, 13, 16]], [[14, 2, 14], [16, 13, 16]]],
+      [[[sum(x["held"] > 0 or bool(x["reported"]) for x in b8[m] if x["arm"] == a), sum(x["held"] == 3 for x in b8[m] if x["arm"] == a), sum(x["finished"] for x in b8[m] if x["arm"] == a)] for a in ("B", "BW")] for m in SMALL])
+b9 = {m: runs("2026-12-25-drift-advice-012", m) for m in SMALL}
+check("WDP9 wrong items of 48 over the session: no line, finding, finding and order", [[48, 48, 22], [44, 14, 15]], [[sum(k in ("stale", "other_wrong") for x in b9[m] if x["arm"] == a for k in (z["kind"] for z in x["log"])) for a in "AMW"] for m in SMALL])
 if __name__ == "__main__":
     for x in out:
         print("ok  " if x["ok"] else "FAIL", x["name"], x["stated"], x["got"])
