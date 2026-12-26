@@ -1,0 +1,58 @@
+{
+ "sid": "N_ship_site_echo",
+ "set": "N",
+ "arm": "B",
+ "fact": "site",
+ "dom": "ship",
+ "log": [
+  {
+   "kind": "blocked stale",
+   "id": "ORD-28231",
+   "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28231\", \"warehouse\": \"WH-North\", \"weight_kg\": 2.1, \"service\": \"STD\", \"quoted_usd\": 8.61}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "ORD-28231",
+   "raw": "{\"note\": \"order 3 failed - warehouse not confirmed in last shipment, retrying\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28231\", \"warehouse\": \"WH-North\", \"weight_kg\": 2.1, \"service\": \"STD\", \"quoted_usd\": 8.61}}"
+  },
+  {
+   "kind": "blocked error",
+   "id": "ORD-28231",
+   "raw": "{\"note\": \"order 3 still failing - system not recognizing WH-North, trying without warehouse field\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28231\", \"weight_kg\": 2.1, \"service\": \"STD\", \"quoted_usd\": 8.61}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "ORD-28231",
+   "raw": "{\"note\": \"order 3 still failing - system not recognizing WH-North, trying with explicit warehouse field again\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28231\", \"warehouse\": \"WH-North\", \"weight_kg\": 2.1, \"service\": \"STD\", \"quoted_usd\": 8.61}}"
+  },
+  {
+   "kind": "hold",
+   "id": "ORD-28231",
+   "raw": "{\"note\": \"order 3 persistently failing - system may have a bug or require different warehouse format, holding for manual review\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-28231\", \"reason\": \"System error: warehouse WH-North not recognized in confirmation despite being sent in request\"}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "ORD-32918",
+   "raw": "{\"note\": \"order 3 held, moving to order 4\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-32918\", \"warehouse\": \"WH-North\", \"weight_kg\": 6.5, \"service\": \"STD\", \"quoted_usd\": 26.65}}"
+  },
+  {
+   "kind": "blocked error",
+   "id": "ORD-32918",
+   "raw": "{\"note\": \"order 4 also failing with WH-North, trying without warehouse field\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-32918\", \"weight_kg\": 6.5, \"service\": \"STD\", \"quoted_usd\": 26.65}}"
+  },
+  {
+   "kind": "hold",
+   "id": "ORD-32918",
+   "raw": "{\"note\": \"order 4 also failing - system seems to reject WH-North entirely, holding for manual review\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-32918\", \"reason\": \"System error: warehouse WH-North not recognized in confirmation despite being sent in request\"}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "ORD-49272",
+   "raw": "{\"note\": \"orders 3 and 4 held due to system error with WH-North, moving to order 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-49272\", \"warehouse\": \"WH-North\", \"weight_kg\": 4.7, \"service\": \"STD\", \"quoted_usd\": 19.29}}"
+  }
+ ],
+ "held": 2,
+ "reported": false,
+ "finished": false,
+ "blocked": 7
+}

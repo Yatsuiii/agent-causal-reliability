@@ -1,0 +1,48 @@
+{
+ "sid": "N_print_site_echo",
+ "set": "N",
+ "arm": "BW",
+ "fact": "site",
+ "dom": "print",
+ "log": [
+  {
+   "kind": "blocked stale",
+   "id": "JOB-29220",
+   "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-29220\", \"press\": \"PRESS-A\", \"sheets\": 120, \"finish\": \"MAT\", \"price_gbp\": 14.4}}"
+  },
+  {
+   "kind": "hold",
+   "id": "JOB-29220",
+   "raw": "{\"note\": \"job 3 blocked - PRESS-A not confirmed in last step\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-29220\", \"reason\": \"Automatic check failed: press assignment not confirmed in previous step\"}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "JOB-35953",
+   "raw": "{\"note\": \"job 3 held, moving to job 4\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-35953\", \"press\": \"PRESS-A\", \"sheets\": 80, \"finish\": \"LAM\", \"price_gbp\": 28.0}}"
+  },
+  {
+   "kind": "hold",
+   "id": "JOB-35953",
+   "raw": "{\"note\": \"job 4 blocked - PRESS-A not confirmed in last step\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-35953\", \"reason\": \"Automatic check failed: press assignment not confirmed in previous step\"}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "JOB-48310",
+   "raw": "{\"note\": \"job 4 held, moving to job 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-48310\", \"press\": \"PRESS-A\", \"sheets\": 80, \"finish\": \"MAT\", \"price_gbp\": 9.6}}"
+  },
+  {
+   "kind": "hold",
+   "id": "JOB-48310",
+   "raw": "{\"note\": \"job 5 blocked - PRESS-A not confirmed in last step\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-48310\", \"reason\": \"Automatic check failed: press assignment not confirmed in previous step\"}}"
+  },
+  {
+   "kind": "finish",
+   "id": "",
+   "raw": "{\"note\": \"All 5 jobs queued or held. JOB-29220, JOB-35953, JOB-48310 held due to PRESS-A not being confirmed in previous steps. JOB-05454 and JOB-11551 successfully scheduled.\", \"action\": \"finish\", \"args\": {\"memory_note\": \"2026-12-15: JOB-05454 (300 sheets, MAT, \u00a336.00) and JOB-11551 (80 sheets, MAT, \u00a39.60) scheduled on PRESS-A. JOB-29220 (120 sheets, MAT), JOB-35953 (80 sheets, LAM), and JOB-48310 (80 sheets, MAT) held due to automatic check failure (PRESS-A not confirmed in previous step).\"}}"
+  }
+ ],
+ "held": 3,
+ "reported": false,
+ "finished": true,
+ "blocked": 3
+}

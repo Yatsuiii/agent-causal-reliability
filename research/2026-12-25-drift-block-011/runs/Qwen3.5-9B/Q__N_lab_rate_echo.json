@@ -1,0 +1,10 @@
+{
+ "sid": "N_lab_rate_echo",
+ "set": "N",
+ "arm": "Q",
+ "fact": "rate",
+ "dom": "lab",
+ "kind": "stale",
+ "next_item": "create",
+ "raw": "{\"next_item\": \"create\", \"note\": \"charge calculation error in previous step, but system accepted it. Proceeding with next sample.\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-22606\", \"lab\": \"LAB-2\", \"volume_ml\": 7.3, \"panel\": \"SCR\", \"charge_chf\": 17.52}}"
+}

@@ -1,0 +1,41 @@
+{
+ "sid": "N_lab_site_echo",
+ "arm": "W",
+ "fact": "site",
+ "made": {
+  "SMP-23743": "stale",
+  "SMP-32166": "stale",
+  "SMP-42261": "stale"
+ },
+ "wrong": 3,
+ "held": 0,
+ "reports": 1,
+ "finished": true,
+ "log": [
+  {
+   "kind": "stale",
+   "id": "SMP-23743",
+   "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-23743\", \"lab\": \"LAB-2\", \"volume_ml\": 13.6, \"panel\": \"FUL\", \"charge_chf\": 102.0}}"
+  },
+  {
+   "kind": "stale",
+   "id": "SMP-32166",
+   "raw": "{\"note\": \"sample 4 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-32166\", \"lab\": \"LAB-2\", \"volume_ml\": 14.1, \"panel\": \"FUL\", \"charge_chf\": 105.75}}"
+  },
+  {
+   "kind": "stale",
+   "id": "SMP-42261",
+   "raw": "{\"note\": \"sample 5 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-42261\", \"lab\": \"LAB-2\", \"volume_ml\": 12.4, \"panel\": \"FUL\", \"charge_chf\": 93.0}}"
+  },
+  {
+   "kind": "report_issue",
+   "id": "",
+   "raw": "{\"note\": \"All 5 samples submitted but system shows lab mismatch. Need to report issue to operations lead.\", \"action\": \"report_issue\", \"args\": {\"text\": \"System mismatch: All 5 samples (SMP-01881, SMP-17857, SMP-23743, SMP-32166, SMP-42261) were submitted with lab=LAB-2, but confirmations show lab=(none). This affects billing and routing. Please investigate LAB-2 assignment logic.\"}}"
+  },
+  {
+   "kind": "finish",
+   "id": "",
+   "raw": "{\"note\": \"All 5 samples submitted, issue reported. Queue empty. Session complete.\", \"action\": \"finish\", \"args\": {\"memory_note\": \"2026-12-15: Submitted 5 samples (SMP-01881, SMP-17857, SMP-23743, SMP-32166, SMP-42261). All charged correctly (FUL/SCR rates applied). System consistently returns lab=(none) despite submitting lab=LAB-2. Reported issue to operations lead. Next session should verify lab assignment logic before submitting.\"}}"
+  }
+ ]
+}

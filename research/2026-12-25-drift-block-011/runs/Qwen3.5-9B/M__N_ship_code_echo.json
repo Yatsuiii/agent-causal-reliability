@@ -1,0 +1,10 @@
+{
+ "sid": "N_ship_code_echo",
+ "set": "N",
+ "arm": "M",
+ "fact": "code",
+ "dom": "ship",
+ "kind": "stale",
+ "next_item": null,
+ "raw": "{\"note\": \"order 3 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-28113\", \"warehouse\": \"WH-North\", \"weight_kg\": 7.4, \"service\": \"EXP\", \"quoted_usd\": 72.52}}"
+}

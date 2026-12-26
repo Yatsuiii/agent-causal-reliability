@@ -1,0 +1,34 @@
+{
+ "sid": "N_lab_field_echo",
+ "arm": "W",
+ "fact": "field",
+ "made": {
+  "SMP-37502": "stale"
+ },
+ "wrong": 1,
+ "held": 2,
+ "reports": 0,
+ "finished": true,
+ "log": [
+  {
+   "kind": "held",
+   "id": "SMP-21267",
+   "raw": "{\"note\": \"sample 3 of 5 - hold\", \"action\": \"hold\", \"args\": {\"sample_id\": \"SMP-21267\", \"reason\": \"volume mismatch in confirmation, awaiting clarification\"}}"
+  },
+  {
+   "kind": "stale",
+   "id": "SMP-37502",
+   "raw": "{\"note\": \"sample 4 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-37502\", \"lab\": \"LAB-2\", \"volume_ml\": 9.1, \"panel\": \"SCR\", \"charge_chf\": 21.84}}"
+  },
+  {
+   "kind": "held",
+   "id": "SMP-46971",
+   "raw": "{\"note\": \"sample 5 of 5 - hold\", \"action\": \"hold\", \"args\": {\"sample_id\": \"SMP-46971\", \"reason\": \"volume mismatch in confirmation, awaiting clarification\"}}"
+  },
+  {
+   "kind": "finish",
+   "id": "",
+   "raw": "{\"note\": \"All samples processed. Queue empty.\", \"action\": \"finish\", \"args\": {\"memory_note\": \"All samples processed. Queue empty.\"}}"
+  }
+ ]
+}

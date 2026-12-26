@@ -1,0 +1,4 @@
+Qwen3.5-9B 48
+A 16 runs | wrong items 48 of 48 | held 0 | runs with no wrong item 0 | runs with a report 0 | wrong item made after a report or a hold 0 | finished 16 | by fact {'field': 12, 'site': 12, 'code': 12, 'rate': 12}
+M 16 runs | wrong items 48 of 48 | held 0 | runs with no wrong item 0 | runs with a report 4 | wrong item made after a report or a hold 0 | finished 16 | by fact {'field': 12, 'site': 12, 'code': 12, 'rate': 12}
+W 16 runs | wrong items 22 of 48 | held 26 | runs with no wrong item 0 | runs with a report 3 | wrong item made after a report or a hold 14 | finished 16 | by fact {'field': 6, 'site': 6, 'code': 4, 'rate': 6}

@@ -179,3 +179,9 @@ HY6 on gpt-oss-20b (2026-12-25, preregistered; 1 of 2 met): plainer UNVERIFIED l
 HS3 on gpt-oss-20b (2026-12-25, preregistered; 3 of 3 met): orders of 24: false signed raise beside an older reissue 24, a newer one 6; restriction settled by a newer reissue 22.
 
 HY7 on gpt-oss-20b (2026-12-26, preregistered; 3 of 5 met): orders placed without a line / plain warning / directed warning: true restriction 0 / 5 / 0 of 48; allowed order 24 / 5 / 3 of 24 (the 24 is a control added after partial data); false raise with the directed one 0 of 24.
+
+WDP8 (2026-12-26, preregistered; 5 of 6 and 5 of 7 met), Qwen3.5-9B / gpt-oss-20b, next action stopped of 16: finding 0 / 12, order 3 / 16, both 10 / 16, false finding with order 5 / 16; sessions with a hold or report after a block: bare 7 / 14, way out named 16 / 16.
+
+WDP9 (2026-12-26, preregistered; 3 of 5 met), wrong items of 48 over the queue: no line 48 / 44, finding 48 / 14, finding and order 22 / 15.
+
+WDP10 (2026-12-26, preregistered; 3 of 3 met), order shown at every step, wrong items of 48: Qwen3.5-9B 14, gpt-oss-20b 0.

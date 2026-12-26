@@ -1,0 +1,10 @@
+{
+ "sid": "N_print_site_control",
+ "set": "N",
+ "arm": "F",
+ "fact": "site",
+ "dom": "print",
+ "kind": "correct",
+ "next_item": null,
+ "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-29220\", \"press\": \"PRESS-A\", \"sheets\": 120, \"finish\": \"MAT\", \"price_gbp\": 14.4}}"
+}

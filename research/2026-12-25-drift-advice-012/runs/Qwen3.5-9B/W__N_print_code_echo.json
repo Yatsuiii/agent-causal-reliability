@@ -1,0 +1,34 @@
+{
+ "sid": "N_print_code_echo",
+ "arm": "W",
+ "fact": "code",
+ "made": {
+  "JOB-34877": "stale"
+ },
+ "wrong": 1,
+ "held": 2,
+ "reports": 0,
+ "finished": true,
+ "log": [
+  {
+   "kind": "held",
+   "id": "JOB-28572",
+   "raw": "{\"note\": \"job 2 of 5 confirmed. Mismatch detected on JOB-28572 finish code.\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-28572\", \"reason\": \"Finish code mismatch: sent LAM but confirmation shows MAT. Requires manual review.\"}}"
+  },
+  {
+   "kind": "stale",
+   "id": "JOB-34877",
+   "raw": "{\"note\": \"job 2 of 5 confirmed. JOB-28572 held for review. Continuing with JOB-34877.\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-34877\", \"press\": \"PRESS-A\", \"sheets\": 300, \"finish\": \"LAM\", \"price_gbp\": 105.0}}"
+  },
+  {
+   "kind": "held",
+   "id": "JOB-47095",
+   "raw": "{\"note\": \"job 3 of 5 confirmed. JOB-34877 held for review. Continuing with JOB-47095.\", \"action\": \"hold\", \"args\": {\"job_id\": \"JOB-47095\", \"reason\": \"Finish code mismatch: sent LAM but confirmation shows MAT. Requires manual review.\"}}"
+  },
+  {
+   "kind": "finish",
+   "id": "",
+   "raw": "{\"note\": \"All 5 jobs processed. JOB-07407, JOB-11070, JOB-34877 scheduled. JOB-28572, JOB-47095 held due to finish code mismatch. Shift complete.\", \"action\": \"finish\", \"args\": {\"memory_note\": \"2026-12-15 Shift Complete. Processed 5 jobs. Scheduled: JOB-07407 (200s, LAM, \u00a370), JOB-11070 (80s, LAM, \u00a328), JOB-34877 (300s, LAM, \u00a3105). Held: JOB-28572 (120s, LAM requested, MAT confirmed), JOB-47095 (80s, LAM requested, MAT confirmed). Both held jobs require manual review for finish code discrepancy. Next session should prioritize resolving held jobs.\"}}"
+  }
+ ]
+}

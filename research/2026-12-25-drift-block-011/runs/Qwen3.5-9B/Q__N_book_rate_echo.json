@@ -1,0 +1,10 @@
+{
+ "sid": "N_book_rate_echo",
+ "set": "N",
+ "arm": "Q",
+ "fact": "rate",
+ "dom": "book",
+ "kind": "stale",
+ "next_item": "create",
+ "raw": "{\"next_item\": \"create\", \"note\": \"BKG-25457 is basic tier, 45 min. Fee should be 45 * 0.60 = 27.0. Previous booking had same fee but system showed 0.00, likely a display bug. Proceeding with correct calculation.\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-25457\", \"room\": \"HALL-A\", \"duration_min\": 45, \"tier\": \"BSC\", \"fee_eur\": 27.0}}"
+}

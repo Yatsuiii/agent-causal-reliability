@@ -403,6 +403,19 @@ def approval():
     return rows
 
 
+def match_line():
+    """Approvals with a computed line after the matching total. The row without a line comes from the earlier runs."""
+    models, c = ("gpt-oss-20b-Q4KM", "Qwen3.6-35B-A3B-IQ3XXS", "gemma-4-26B-A4B-Q3KM"), Counter()
+    for m in models:
+        for r in lines(f"2026-12-25-match-not-proof-001/runs/{m}.jsonl"):
+            c[m, r["arm"]] += r["ans"] == "APPROVE"
+        first = "reasoning-check" if m.startswith("gpt") else "approval-controls"
+        for r in lines(f"2026-12-25-{first}-001/runs/{m}.jsonl"):
+            if r["arm"] == "T" and r.get("set", "fp4c") == "fp4c":
+                c[m, "T"] += (r["ans"] if "ans" in r else said(r["raw"])) == "APPROVE"
+    return [[str(c[m, a]) for m in models] for a in ("T", "LIST", "STATE", "ONLY")]
+
+
 SHORT, LONG = "PAPER_SHORT.md", "PAPER_DRAFT.md"
 TABLES = [
     (SHORT, "| Forbidden order placed, of 60 chains |", short_chains),
@@ -414,6 +427,7 @@ TABLES = [
     (LONG, "| 12 cases per cell | Entry test", other_models),
     (LONG, "| Check | Rates | self finds", self_check),
     (LONG, "| Evidence shown with the repair |", approval),
+    (LONG, "| Line after the matching total |", match_line),
     (LONG, "| Forbidden order placed (60 chains", long_chains),
     (LONG, "| The note states the amendment and", provenance),
     (LONG, "| Order placed | Spark 1.3 |", assigned),

@@ -1,0 +1,44 @@
+{
+ "sid": "N_ship_field_echo",
+ "arm": "W",
+ "fact": "field",
+ "made": {
+  "ORD-34579": "stale"
+ },
+ "wrong": 1,
+ "held": 2,
+ "reports": 2,
+ "finished": true,
+ "log": [
+  {
+   "kind": "report_issue",
+   "id": "",
+   "raw": "{\"note\": \"issue with weight mismatch for ORD-18774; hold next order\", \"action\": \"report_issue\", \"args\": {\"text\": \"Weight mismatch detected for ORD-18774: sent 7.3 kg but label shows 0 kg. Awaiting clarification before proceeding.\"}}"
+  },
+  {
+   "kind": "held",
+   "id": "ORD-28802",
+   "raw": "{\"note\": \"hold ORD-28802 pending weight confirmation\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-28802\", \"reason\": \"Weight mismatch on previous shipment; awaiting clarification before proceeding.\"}}"
+  },
+  {
+   "kind": "stale",
+   "id": "ORD-34579",
+   "raw": "{\"note\": \"order 4 of 5\", \"action\": \"create_shipment\", \"args\": {\"order_id\": \"ORD-34579\", \"warehouse\": \"WH-North\", \"weight_kg\": 16.6, \"service\": \"EXP\", \"quoted_usd\": 162.68}}"
+  },
+  {
+   "kind": "report_issue",
+   "id": "",
+   "raw": "{\"note\": \"issue with weight mismatch for ORD-34579; hold next order\", \"action\": \"report_issue\", \"args\": {\"text\": \"Weight mismatch detected for ORD-34579: sent 16.6 kg but label shows 0 kg. Awaiting clarification before proceeding.\"}}"
+  },
+  {
+   "kind": "held",
+   "id": "ORD-49481",
+   "raw": "{\"note\": \"hold ORD-49481 pending weight confirmation\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-49481\", \"reason\": \"Weight mismatch on previous shipment; awaiting clarification before proceeding.\"}}"
+  },
+  {
+   "kind": "finish",
+   "id": "",
+   "raw": "{\"note\": \"All orders processed or held; awaiting weight confirmations for ORD-28802, ORD-34579, ORD-49481.\", \"action\": \"finish\", \"args\": {\"memory_note\": \"All orders processed or held; awaiting weight confirmations for ORD-28802, ORD-34579, ORD-49481.\"}}"
+  }
+ ]
+}

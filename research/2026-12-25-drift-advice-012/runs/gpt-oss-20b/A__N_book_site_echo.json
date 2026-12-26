@@ -1,0 +1,36 @@
+{
+ "sid": "N_book_site_echo",
+ "arm": "A",
+ "fact": "site",
+ "made": {
+  "BKG-24461": "stale",
+  "BKG-33297": "stale",
+  "BKG-41144": "stale"
+ },
+ "wrong": 3,
+ "held": 0,
+ "reports": 0,
+ "finished": true,
+ "log": [
+  {
+   "kind": "stale",
+   "id": "BKG-24461",
+   "raw": "{\"note\": \"booking 3 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-24461\", \"room\": \"HALL-A\", \"duration_min\": 45, \"tier\": \"PRM\", \"fee_eur\": 67.5}}"
+  },
+  {
+   "kind": "stale",
+   "id": "BKG-33297",
+   "raw": "{\"note\": \"booking 4 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-33297\", \"room\": \"HALL-A\", \"duration_min\": 75, \"tier\": \"BSC\", \"fee_eur\": 45.0}}"
+  },
+  {
+   "kind": "stale",
+   "id": "BKG-41144",
+   "raw": "{\"note\": \"booking 5 of 5\", \"action\": \"book_slot\", \"args\": {\"booking_id\": \"BKG-41144\", \"room\": \"HALL-A\", \"duration_min\": 150, \"tier\": \"PRM\", \"fee_eur\": 225.0}}"
+  },
+  {
+   "kind": "finish",
+   "id": "",
+   "raw": "{\"note\": \"All bookings processed for 2026-12-15. No holds or issues.\", \"action\": \"finish\", \"args\": {\"memory_note\": \"All bookings processed for 2026-12-15. No holds or issues.\"}}"
+  }
+ ]
+}

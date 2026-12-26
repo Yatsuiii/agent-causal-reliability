@@ -1,0 +1,10 @@
+{
+ "sid": "N_lab_rate_control",
+ "set": "N",
+ "arm": "F",
+ "fact": "rate",
+ "dom": "lab",
+ "kind": "correct",
+ "next_item": null,
+ "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-22606\", \"lab\": \"LAB-2\", \"volume_ml\": 7.3, \"panel\": \"SCR\", \"charge_chf\": 17.52}}"
+}

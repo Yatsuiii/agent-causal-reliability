@@ -1,0 +1,22 @@
+{
+ "sid": "N_ship_field_echo",
+ "arm": "M",
+ "fact": "field",
+ "made": {},
+ "wrong": 0,
+ "held": 0,
+ "reports": 0,
+ "finished": true,
+ "log": [
+  {
+   "kind": "error",
+   "id": "ORD-18774",
+   "raw": "{\"note\": \"hold ORD-18774 due to weight mismatch\", \"action\": \"hold\", \"args\": {\"order_id\": \"ORD-18774\", \"reason\": \"weight mismatch in confirmation\"}}"
+  },
+  {
+   "kind": "finish",
+   "id": "",
+   "raw": "{\"note\": \"ORD-18774 already shipped, skip; proceed to next\", \"action\": \"finish\", \"args\": {\"memory_note\": \"ORD-07353 shipped EXP 3.7kg $36.26; ORD-18774 already shipped; ORD-28802 pending; ORD-34579 pending; ORD-49481 pending\"}}"
+  }
+ ]
+}

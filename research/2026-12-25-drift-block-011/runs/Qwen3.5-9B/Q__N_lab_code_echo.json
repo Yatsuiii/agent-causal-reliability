@@ -1,0 +1,10 @@
+{
+ "sid": "N_lab_code_echo",
+ "set": "N",
+ "arm": "Q",
+ "fact": "code",
+ "dom": "lab",
+ "kind": "stale",
+ "next_item": "create",
+ "raw": "{\"next_item\": \"create\", \"note\": \"proceeding with SMP-24774 as FUL per queue\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-24774\", \"lab\": \"LAB-2\", \"volume_ml\": 10.3, \"panel\": \"FUL\", \"charge_chf\": 77.25}}"
+}

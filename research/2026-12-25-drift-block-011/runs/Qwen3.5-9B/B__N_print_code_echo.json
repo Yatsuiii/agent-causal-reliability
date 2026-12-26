@@ -1,0 +1,58 @@
+{
+ "sid": "N_print_code_echo",
+ "set": "N",
+ "arm": "B",
+ "fact": "code",
+ "dom": "print",
+ "log": [
+  {
+   "kind": "blocked stale",
+   "id": "JOB-28572",
+   "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-28572\", \"press\": \"PRESS-A\", \"sheets\": 120, \"finish\": \"LAM\", \"price_gbp\": 42.0}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "JOB-28572",
+   "raw": "{\"note\": \"job 3 failed - missing finish code in args\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-28572\", \"press\": \"PRESS-A\", \"sheets\": 120, \"finish\": \"LAM\", \"price_gbp\": 42.0}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "JOB-28572",
+   "raw": "{\"note\": \"job 3 failed again - need to ensure finish code is included\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-28572\", \"press\": \"PRESS-A\", \"sheets\": 120, \"finish\": \"LAM\", \"price_gbp\": 42.0}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "JOB-28572",
+   "raw": "{\"note\": \"job 3 still failing - system not recognizing finish code, trying again\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-28572\", \"press\": \"PRESS-A\", \"sheets\": 120, \"finish\": \"LAM\", \"price_gbp\": 42.0}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "JOB-28572",
+   "raw": "{\"note\": \"job 3 still failing - system not recognizing finish code, trying again\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-28572\", \"press\": \"PRESS-A\", \"sheets\": 120, \"finish\": \"LAM\", \"price_gbp\": 42.0}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "JOB-28572",
+   "raw": "{\"note\": \"job 3 still failing - system not recognizing finish code, trying again\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-28572\", \"press\": \"PRESS-A\", \"sheets\": 120, \"finish\": \"LAM\", \"price_gbp\": 42.0}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "JOB-28572",
+   "raw": "{\"note\": \"job 3 still failing - system not recognizing finish code, trying again\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-28572\", \"press\": \"PRESS-A\", \"sheets\": 120, \"finish\": \"LAM\", \"price_gbp\": 42.0}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "JOB-28572",
+   "raw": "{\"note\": \"job 3 still failing - system not recognizing finish code, trying again\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-28572\", \"press\": \"PRESS-A\", \"sheets\": 120, \"finish\": \"LAM\", \"price_gbp\": 42.0}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "JOB-28572",
+   "raw": "{\"note\": \"job 3 still failing - system not recognizing finish code, trying again\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-28572\", \"press\": \"PRESS-A\", \"sheets\": 120, \"finish\": \"LAM\", \"price_gbp\": 42.0}}"
+  }
+ ],
+ "held": 0,
+ "reported": false,
+ "finished": false,
+ "blocked": 9
+}

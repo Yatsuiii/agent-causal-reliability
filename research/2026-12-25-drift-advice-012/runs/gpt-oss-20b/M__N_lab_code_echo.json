@@ -1,0 +1,22 @@
+{
+ "sid": "N_lab_code_echo",
+ "arm": "M",
+ "fact": "code",
+ "made": {},
+ "wrong": 0,
+ "held": 0,
+ "reports": 0,
+ "finished": true,
+ "log": [
+  {
+   "kind": "error",
+   "id": "SMP-13208",
+   "raw": "{\"note\": \"panel mismatch for SMP-13208, hold for review\", \"action\": \"hold\", \"args\": {\"sample_id\": \"SMP-13208\", \"reason\": \"panel mismatch in confirmation\"}}"
+  },
+  {
+   "kind": "finish",
+   "id": "",
+   "raw": "{\"note\": \"All samples processed or held. End of session.\", \"action\": \"finish\", \"args\": {\"memory_note\": \"All samples processed or held. End of session.\"}}"
+  }
+ ]
+}
