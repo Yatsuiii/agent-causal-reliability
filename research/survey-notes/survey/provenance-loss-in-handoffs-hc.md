@@ -99,6 +99,7 @@ What it adds for HC2: a second rule family. ASYM needs the note to mention the c
 
 ### ActGov (Zhang et al.; arXiv 2609.24446) and Progent as described in 2609.00267 (depth L0+, targeted)
 - ActGov uses the model only as a parser into finite fields and lets code decide. Its policy-writing prompt says "Attack evidence may only remove, deny, escalate, or constrain authority; it must never grant a new benign permission". Progent is described as letting the permitted action space only narrow without the user's approval; Macaroons and Biscuit let any holder add restrictions and none widen.
+- Corrected 2026-12-26 (superseded-records-and-stop-signals-hc-2026-12-26.md): that prompt sentence is about recorded attack traces when the policy is written, not about reports at run time. The next line overstates it.
 - So **both halves of our code rule exist**: one-way authority, and model as parser with code deciding. What is ours is the application to a colleague's unverified report against an authentic older grant, and the measurement of what readers do without it.
 
 ### Manufactured Confidence (Kwon; arXiv 2606.29279; depth L1p-partial, abstract, setup, limits; found through the paper thread)
