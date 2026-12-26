@@ -21,5 +21,17 @@ R1, R3, R4 met; R2 and R5 not met.
 
 By the protocol, R1 met means that approval on a matching total survives reasoning, in one further family. Model and reasoning are not separated.
 
-## Locating the fault (FP7 and FP6 prompts)
+## Subtotals that do or do not separate (FP7 prompts, 64 of 64)
+R6 and R7 not met.
+
+| of 32 | right currency | another | "cannot tell" | nothing wrong |
+|---|---|---|---|---|
+| SEP: the faulty currency has its own subtotal | 20 | 11 | 1 | 0 |
+| NOSEP: three currencies still fit | 11 | 17 | 3 | 1 |
+
+- The direction is the same as on Qwen and Gemma (29 and 31 against 10 and 5), but separating subtotals help this model much less.
+- In the misses that were read (4 of 12), it works out from the total what rate each currency would have needed and then picks the most plausible one, or misreads a group subtotal as one currency's. The subtotal that settles the question is not used.
+- It reasons for about 1,100 tokens on average, notices in the course of it that several rates would do, and still names one in 28 of 32 NOSEP answers.
+
+## Cannot tell (FP6 prompts ENUM and VAGUE)
 Not complete yet.
