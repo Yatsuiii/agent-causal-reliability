@@ -259,6 +259,10 @@ check("WDP10 order shown at every step, Qwen3.5-9B and gpt-oss: wrong items of 4
 f14 = Counter((m, r["arm"], r["rep"], r["ans"]) for m in ("gpt-oss-20b-Q4KM", *MODELS) for r in rows(f"2026-12-26-guard-limits-001/runs/{m}.jsonl"))
 check("FP14 gpt-oss, Qwen, Gemma: approved of 32 with only the number of other matches; wrong repairs approved of 16 after an untrue 'nothing else fits'", [[32, 16], [1, 15], [25, 16]],
       [[f14[m, "COUNT", "TRUE", "APPROVE"] + f14[m, "COUNT", "WRONG", "APPROVE"], f14[m, "FALSE", "WRONG", "APPROVE"]] for m in ("gpt-oss-20b-Q4KM", *MODELS)])
+fr = [r for r in rows("2026-12-25-reasoning-check-001/runs/gpt-oss-20b-Q4KM.jsonl") if r["set"] != "fp4c"]
+seen = Counter((r["arm"], "none" if r["ans"] is None else r["ans"] if r["ans"] in ("CANNOT_TELL", "NOTHING_WRONG") else "named") for r in fr)
+check("FPR gpt-oss: right of 32 with separating and not separating subtotals; cannot tell with the subtotals that do not separate, told, no amounts; named not told and told; nothing wrong with no amounts", [20, 11, 3, 14, 5, 27, 17, 16],
+      [sum(r["arm"] == a and r["ans"] == r["key"].split(":")[1].split("_")[-2] for r in fr) for a in ("SEP", "NOSEP")] + [seen[a, "CANNOT_TELL"] for a in ("NOSEP", "ENUM", "VAGUE")] + [seen["NOSEP", "named"], seen["ENUM", "named"], seen["VAGUE", "NOTHING_WRONG"]])
 if __name__ == "__main__":
     for x in out:
         print("ok  " if x["ok"] else "FAIL", x["name"], x["stated"], x["got"])

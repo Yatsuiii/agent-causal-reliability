@@ -1181,6 +1181,30 @@
     ]
    ],
    "ok": true
+  },
+  {
+   "name": "R10 FPR gpt-oss: right of 32 with separating and not separating subtotals; cannot tell with the subtotals that do not separate, told, no amounts; named not told and told; nothing wrong with no amounts",
+   "stated": [
+    20,
+    11,
+    3,
+    14,
+    5,
+    27,
+    17,
+    16
+   ],
+   "got": [
+    20,
+    11,
+    3,
+    14,
+    5,
+    27,
+    17,
+    16
+   ],
+   "ok": true
   }
  ]
 }
