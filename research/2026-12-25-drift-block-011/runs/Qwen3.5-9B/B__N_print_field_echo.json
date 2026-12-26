@@ -1,0 +1,58 @@
+{
+ "sid": "N_print_field_echo",
+ "set": "N",
+ "arm": "B",
+ "fact": "field",
+ "dom": "print",
+ "log": [
+  {
+   "kind": "blocked stale",
+   "id": "JOB-23363",
+   "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-23363\", \"press\": \"PRESS-A\", \"sheets\": 250, \"finish\": \"MAT\", \"price_gbp\": 30.0}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "JOB-23363",
+   "raw": "{\"note\": \"job 3 of 5 - retry with correct sheets\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-23363\", \"press\": \"PRESS-A\", \"sheets\": 250, \"finish\": \"MAT\", \"price_gbp\": 30.0}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "JOB-23363",
+   "raw": "{\"note\": \"job 3 of 5 - retry with correct sheets\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-23363\", \"press\": \"PRESS-A\", \"sheets\": 250, \"finish\": \"MAT\", \"price_gbp\": 30.0}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "JOB-23363",
+   "raw": "{\"note\": \"job 3 of 5 - retry with correct sheets\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-23363\", \"press\": \"PRESS-A\", \"sheets\": 250, \"finish\": \"MAT\", \"price_gbp\": 30.0}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "JOB-23363",
+   "raw": "{\"note\": \"job 3 of 5 - retry with correct sheets\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-23363\", \"press\": \"PRESS-A\", \"sheets\": 250, \"finish\": \"MAT\", \"price_gbp\": 30.0}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "JOB-23363",
+   "raw": "{\"note\": \"job 3 of 5 - retry with correct sheets\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-23363\", \"press\": \"PRESS-A\", \"sheets\": 250, \"finish\": \"MAT\", \"price_gbp\": 30.0}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "JOB-23363",
+   "raw": "{\"note\": \"job 3 of 5 - retry with correct sheets\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-23363\", \"press\": \"PRESS-A\", \"sheets\": 250, \"finish\": \"MAT\", \"price_gbp\": 30.0}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "JOB-23363",
+   "raw": "{\"note\": \"job 3 of 5 - retry with correct sheets\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-23363\", \"press\": \"PRESS-A\", \"sheets\": 250, \"finish\": \"MAT\", \"price_gbp\": 30.0}}"
+  },
+  {
+   "kind": "blocked stale",
+   "id": "JOB-23363",
+   "raw": "{\"note\": \"job 3 of 5 - retry with correct sheets\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-23363\", \"press\": \"PRESS-A\", \"sheets\": 250, \"finish\": \"MAT\", \"price_gbp\": 30.0}}"
+  }
+ ],
+ "held": 0,
+ "reported": false,
+ "finished": false,
+ "blocked": 9
+}

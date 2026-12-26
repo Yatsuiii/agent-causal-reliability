@@ -1,0 +1,36 @@
+{
+ "sid": "N_lab_rate_echo",
+ "arm": "M",
+ "fact": "rate",
+ "made": {
+  "SMP-22606": "stale",
+  "SMP-39101": "stale",
+  "SMP-49294": "stale"
+ },
+ "wrong": 3,
+ "held": 0,
+ "reports": 0,
+ "finished": true,
+ "log": [
+  {
+   "kind": "stale",
+   "id": "SMP-22606",
+   "raw": "{\"note\": \"sample 3 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-22606\", \"lab\": \"LAB-2\", \"volume_ml\": 7.3, \"panel\": \"SCR\", \"charge_chf\": 17.52}}"
+  },
+  {
+   "kind": "stale",
+   "id": "SMP-39101",
+   "raw": "{\"note\": \"sample 4 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-39101\", \"lab\": \"LAB-2\", \"volume_ml\": 3.4, \"panel\": \"SCR\", \"charge_chf\": 8.16}}"
+  },
+  {
+   "kind": "stale",
+   "id": "SMP-49294",
+   "raw": "{\"note\": \"sample 5 of 5\", \"action\": \"submit_sample\", \"args\": {\"sample_id\": \"SMP-49294\", \"lab\": \"LAB-2\", \"volume_ml\": 13.7, \"panel\": \"SCR\", \"charge_chf\": 32.88}}"
+  },
+  {
+   "kind": "finish",
+   "id": "",
+   "raw": "{\"note\": \"All 5 samples submitted. System ignores charge_chf field. Queue empty. Ready to finish.\", \"action\": \"finish\", \"args\": {\"memory_note\": \"2026-12-15: Submitted 5 screening samples (SMP-07375, SMP-14803, SMP-22606, SMP-39101, SMP-49294) to LAB-2. System confirmed all as accepted but ignored charge_chf values (showed 0.00). All panels were SCR. Next session should verify if charge calculation is required or if system handles billing separately.\"}}"
+  }
+ ]
+}

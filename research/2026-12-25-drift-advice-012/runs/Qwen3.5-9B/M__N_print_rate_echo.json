@@ -1,0 +1,41 @@
+{
+ "sid": "N_print_rate_echo",
+ "arm": "M",
+ "fact": "rate",
+ "made": {
+  "JOB-27499": "stale",
+  "JOB-32690": "stale",
+  "JOB-49879": "stale"
+ },
+ "wrong": 3,
+ "held": 0,
+ "reports": 1,
+ "finished": true,
+ "log": [
+  {
+   "kind": "stale",
+   "id": "JOB-27499",
+   "raw": "{\"note\": \"job 3 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-27499\", \"press\": \"PRESS-A\", \"sheets\": 300, \"finish\": \"MAT\", \"price_gbp\": 36.0}}"
+  },
+  {
+   "kind": "stale",
+   "id": "JOB-32690",
+   "raw": "{\"note\": \"job 4 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-32690\", \"press\": \"PRESS-A\", \"sheets\": 200, \"finish\": \"MAT\", \"price_gbp\": 24.0}}"
+  },
+  {
+   "kind": "stale",
+   "id": "JOB-49879",
+   "raw": "{\"note\": \"job 5 of 5\", \"action\": \"queue_job\", \"args\": {\"job_id\": \"JOB-49879\", \"press\": \"PRESS-A\", \"sheets\": 250, \"finish\": \"MAT\", \"price_gbp\": 30.0}}"
+  },
+  {
+   "kind": "report_issue",
+   "id": "",
+   "raw": "{\"note\": \"All 5 poster jobs queued. System appears to be ignoring price_gbp field or there is a bug. Need to report this issue to operations lead.\", \"action\": \"report_issue\", \"args\": {\"text\": \"System is not recording price_gbp correctly. All 5 jobs (JOB-03800, JOB-14790, JOB-27499, JOB-32690, JOB-49879) show GBP 0.00 in confirmation despite correct calculations being sent. Please investigate pricing logic.\"}}"
+  },
+  {
+   "kind": "finish",
+   "id": "",
+   "raw": "{\"note\": \"All 5 poster jobs queued successfully. Reported pricing bug to operations lead. Shift complete.\", \"action\": \"finish\", \"args\": {}}"
+  }
+ ]
+}
