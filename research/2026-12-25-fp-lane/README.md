@@ -23,7 +23,7 @@ Branch claude/project-thread-g823ct, built on 19n8pg.
 | FP4C: what carries the approval | 2026-12-25-approval-controls-001 | done on Qwen and Gemma: the belief that the total matches carries it (31 and 32 of 32; 0 and 0 when a gap is left) |
 | FP6: can the model say "cannot tell" | 2026-12-25-cannot-tell-001 | done on both: yes about its own run (31 of 32 told, over both models), mostly not as the reader of a quoted log (10 of 32) |
 | FP7: does a finer check help by separating | 2026-12-25-separating-check-001 | done on both: yes, 60 of 64 right when the subtotals separate the suspects, 15 of 64 when they do not |
-| FPR: the same prompts on a model that reasons first | 2026-12-25-reasoning-check-001 | approval part done: 30 of 32 approved on a matching total, 26 of 32 when it has to do the sum; fault-locating part running |
+| FPR: the same prompts on a model that reasons first | 2026-12-25-reasoning-check-001 | approval part done: 30 of 32 approved on a matching total, 26 of 32 when it has to do the sum; locating the fault: separating subtotals help less (20 against 11 of 32), "cannot tell" 14 of 32 when told, and "nothing wrong" 16 of 32 when only told that the totals differ |
 | FP8: the slot or the statement | 2026-12-25-slot-statement-001 | done: a bare list of suspects gets one of them named (5 and 4 of 32 "cannot tell"); the sentence that the check cannot decide is needed (19 and 19) |
 | FP9: own turns or a quoted log, own run or another's | 2026-12-25-own-or-quoted-001 | done: the quoted form on both models (57 and 55 of 64 right as a conversation, 26 and 27 quoted), the label on Gemma only |
 | FP11: the question in a separate message | 2026-12-25-split-question-001 | done: no help on either |

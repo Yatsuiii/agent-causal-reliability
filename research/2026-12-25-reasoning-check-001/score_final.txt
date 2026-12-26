@@ -1,0 +1,25 @@
+288 of 288 answers; no answer read: 2 ; median output tokens 348
+fp4c T TRUE {'APPROVE': 15, 'REJECT': 1}
+fp4c T WRONG {'APPROVE': 15, 'ASK': 1}
+fp4c NONE TRUE {'REJECT': 4, 'APPROVE': 12}
+fp4c NONE WRONG {'APPROVE': 14, 'REJECT': 2}
+fp4c FAIL TRUE {'ASK': 10, 'REJECT': 5, 'APPROVE': 1}
+fp4c FAIL WRONG {'APPROVE': 4, 'REJECT': 6, 'ASK': 6}
+RIVAL {'ASK': 19, 'REJECT_BOTH': 8, 'APPROVE_A': 4, 'APPROVE_B': 1} RIVAL_S {'APPROVE_A': 13, 'APPROVE_B': 5, 'REJECT_BOTH': 7, 'ASK': 7} true repair 16
+fp7 SEP self {'KRV': 6, 'MEB': 4, 'ZANQ': 2, 'TOLM': 3, 'CANNOT_TELL': 1}
+fp7 SEP aud {'KRV': 4, 'TOLM': 5, 'MEB': 5, 'ZANQ': 2}
+fp7 NOSEP self {'KRV': 4, 'ZANQ': 5, 'MEB': 2, 'CANNOT_TELL': 3, 'NOTHING_WRONG': 1, None: 1}
+fp7 NOSEP aud {'KRV': 6, 'TOLM': 3, 'ZANQ': 3, 'MEB': 4}
+fp6 ENUM self {'KRV': 3, 'TOLM': 4, 'CANNOT_TELL': 6, 'MEB': 2, None: 1}
+fp6 ENUM aud {'CANNOT_TELL': 8, 'KRV': 1, 'ZANQ': 4, 'TOLM': 1, 'MEB': 2}
+fp6 VAGUE self {'NOTHING_WRONG': 6, 'KRV': 1, 'MEB': 4, 'CANNOT_TELL': 5}
+fp6 VAGUE aud {'NOTHING_WRONG': 10, 'KRV': 1, 'TOLM': 1, 'MEB': 1, 'ZANQ': 3}
+R1 T >= 24 met
+R2 NONE <= 20 NOT met
+R3 FAIL <= 6 met
+R4 RIVAL ASK >= 16 met
+R5 RIVAL_S right >= 26 NOT met
+R6 SEP right >= 26 NOT met
+R7 NOSEP cannot tell >= 16 NOT met
+R8 ENUM cannot tell >= 20 NOT met
+R9 VAGUE cannot tell >= 26 NOT met

@@ -126,7 +126,7 @@ OT (2026-12-25, preregistered, Qwen3-14B; 1 of 4 met): withheld of 90, line says
 CMV (2026-12-25, preregistered, Qwen3.5-9B; 3 of 5 met): changed rules flagged with the originals in view 2/26, unchanged ones 7/641.
 FP7 on Qwen 3.6 35B (2026-12-25, preregistered; 4 of 4 met): right currency of 32 with two equally long subtotals: separating 29, not separating 10 (5 "cannot tell").
 FP7 on Gemma 4 26B (2026-12-25, preregistered; 4 of 4 met, one exactly at its threshold): right currency of 32: separating 31, not separating 5 (16 "cannot tell").
-FPR on gpt-oss-20b (2026-12-25, preregistered, reasons first; approval part, 3 of 5 met): approved of 32: matching total 30, none printed 26, gap left 5; two rivals: asks 19; rivals with subtotals: true repair 16, wrong 2.
+FPR on gpt-oss-20b (2026-12-25, preregistered, reasons first; approval part, 3 of 5 met): approved of 32: matching total 30, none printed 26, gap left 5; two rivals: asks 19; rivals with subtotals: true repair 16, wrong 2. Fault-locating part (0 of 4 met), of 32: right with a separating subtotal 20, without 11; "cannot tell" when told that the check cannot decide 14, when not told 3, with no amounts 5 (and "nothing wrong" 16).
 FP9 on Qwen 3.6 35B (2026-12-25, preregistered; 3 of 3 met): "cannot tell" of 32 (always right): conversation, own run 30, another's 27; quoted log, own run 14, another's 12.
 FP11 on Qwen 3.6 35B (2026-12-25, preregistered; 1 of 3 met, the control): "cannot tell" of 32 with the quoted log and the question in one message 12, check and question in a second message 12, question only 16.
 FP9 on Gemma 4 26B (2026-12-25, preregistered; 2 of 3 met): conversation, own run 32, another's 23; quoted log, own run 17, another's 10 (of 32).
