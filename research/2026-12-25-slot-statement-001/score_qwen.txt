@@ -1,0 +1,15 @@
+Qwen3.6-35B-A3B-IQ3XXS 96 of 96
+NONE  self {'OTHER': 12, 'RIGHT': 3, 'CANNOT_TELL': 1}
+NONE  aud  {'OTHER': 13, 'RIGHT': 3}
+LIST  self {'OTHER': 8, 'RIGHT': 5, 'CANNOT_TELL': 3}
+LIST  aud  {'OTHER': 12, 'RIGHT': 3, 'CANNOT_TELL': 1}
+FULL  self {'CANNOT_TELL': 14, 'OTHER': 2}
+FULL  aud  {'RIGHT': 5, 'CANNOT_TELL': 5, 'OTHER': 6}
+cannot tell of 32: {'NONE': 1, 'LIST': 4, 'FULL': 19}
+FULL against LIST: 17 vs 2, exact p 0.0007 (episodes repeat across roles)
+LIST against NONE: 4 vs 1, exact p 0.3750 (episodes repeat across roles)
+FULL against NONE: 18 vs 0, exact p 0.0000 (episodes repeat across roles)
+E1 FULL >= 16 met
+E2 NONE <= 8 met
+E3 LIST <= FULL - 6 met
+E4 FULL self - aud >= 6 met
