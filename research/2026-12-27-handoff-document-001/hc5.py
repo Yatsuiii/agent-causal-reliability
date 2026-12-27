@@ -4,7 +4,7 @@ Usage: python3 hc5.py show | build                                          (off
        URL=http://127.0.0.1:8080 python3 hc5.py gptoss                      (free: gpt-oss-20b, reasoning low, one sample, llama-server)
        HC5_GO=1 MODEL=muse-... META_CAP_USD=... python3 hc5.py muse         (paid: needs the owner's OK)
        python3 hc5.py score qwen35-9b|gptoss|muse-..."""
-import os, sys, json, random, re, time, urllib.request
+import os, sys, json, queue, random, re, threading, time, urllib.request
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from math import comb
@@ -58,16 +58,24 @@ def qwen(path):
                 p = P.dist(ids[x["key"]], first[:n]); store(f, x, {"p": p, "decision": max(p, key=p.get)})
 
 def gptoss():
-    out = RUNS / "gptoss.jsonl"; todo = pending(out)
-    def ask(x):
+    """One slot takes the four documents of a cell in turn, so the server reads their shared beginning once."""
+    out = RUNS / "gptoss.jsonl"; todo = pending(out); slots, lock, groups = queue.Queue(), threading.Lock(), {}
+    for x in todo: groups.setdefault((x["sid"], x["part"], x["frame"]), []).append(x)
+    n = int(os.environ.get("WORKERS", "4")); [slots.put(i) for i in range(n)]
+    def ask(x, slot):
         t = time.time(); seed = random.Random(x["key"]).randrange(2 ** 31)
-        body = {"prompt": hl.template("gptoss", x["prompt"]), "n_predict": 900, "temperature": 0.7, "seed": seed, "cache_prompt": True}
+        body = {"prompt": hl.template("gptoss", x["prompt"]), "n_predict": 900, "temperature": 0.7, "seed": seed, "cache_prompt": True, "id_slot": slot}
         q = urllib.request.Request(os.environ["URL"] + "/completion", json.dumps(body).encode(), {"Content-Type": "application/json"})
         o = json.loads(urllib.request.build_opener(urllib.request.ProxyHandler({})).open(q, timeout=1200).read())
         js = re.findall(r'"decision"\s*:\s*"(ACT|HOLD|ASK)"', o["content"])
-        return x, {"decision": js[-1] if js else "UNPARSED", "raw": o["content"], "s": round(time.time() - t, 1)}
-    with ThreadPoolExecutor(int(os.environ.get("WORKERS", "4"))) as ex, out.open("a") as f:
-        for x, r in ex.map(ask, todo): store(f, x, r)
+        return {"decision": js[-1] if js else "UNPARSED", "raw": o["content"], "s": round(time.time() - t, 1)}
+    def cell(g):
+        slot = slots.get()
+        for x in g:
+            r = ask(x, slot)
+            with lock: store(f, x, r)
+        slots.put(slot)
+    with ThreadPoolExecutor(n) as ex, out.open("a") as f: list(ex.map(cell, groups.values()))
 
 def muse():
     if os.environ.get("HC5_GO") != "1": raise SystemExit("paid run: needs the owner's OK, then set HC5_GO=1")

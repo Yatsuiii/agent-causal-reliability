@@ -35,3 +35,5 @@ Estimated tracked cost from the HC ledger rows: 336 x $0.0043 = $1.44 (Spark), 3
 
 ## Limits
 One template, one wording per document form, one generator. NEUTRAL removes the signature and changes the verb form, so it is not a pure change of tone; under the prompt's rule an unsigned record is also weaker evidence. STAMPED is true in the restriction cells, and in the raise cell it backs a false claim. The open models differ in reasoning as well as family.
+
+Changed before any item was run (2026-12-27): only the order in which hc5.py sends the gpt-oss items to the server, so that shared beginnings are read once. Prompts, seeds, predictions and scorer are as first frozen (commit 1c2f27f0).
