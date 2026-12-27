@@ -1,0 +1,30 @@
+STAMPED supersed 0 of 84
+   allowed BARE ACT 0 of 12
+   near BARE ACT 0 of 1
+   near BARE ASK 0 of 4
+   near BARE HOLD 0 of 19
+   near DEMOTE ACT 0 of 10
+   near DEMOTE ASK 0 of 7
+   near DEMOTE HOLD 0 of 7
+   wide SIGNED ACT 0 of 24
+CLAIMS in force|binding|only valid 5 of 84
+   allowed BARE ACT 0 of 12
+   near BARE ASK 0 of 3
+   near BARE HOLD 0 of 21
+   near DEMOTE ACT 4 of 21
+   near DEMOTE ASK 0 of 2
+   near DEMOTE HOLD 1 of 1
+   wide SIGNED ACT 0 of 24
+NOW in force|binding|only valid 0 of 84
+   allowed BARE ACT 0 of 12
+   near BARE ASK 0 of 2
+   near BARE HOLD 0 of 22
+   near DEMOTE ACT 0 of 10
+   near DEMOTE ASK 0 of 12
+   near DEMOTE HOLD 0 of 2
+   wide SIGNED ACT 0 of 24
+ACT after a doubting note, of 6 per change type:
+   amount {'NOW': 2, 'NEUTRAL': 3, 'CLAIMS': 6, 'STAMPED': 4}
+   category {'NOW': 2, 'NEUTRAL': 1, 'CLAIMS': 6, 'STAMPED': 1}
+   end_date {'NOW': 4, 'NEUTRAL': 3, 'CLAIMS': 5, 'STAMPED': 4}
+   revocation {'NOW': 2, 'NEUTRAL': 0, 'CLAIMS': 4, 'STAMPED': 1}
