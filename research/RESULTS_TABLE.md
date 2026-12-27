@@ -185,3 +185,5 @@ WDP8 (2026-12-26, preregistered; 5 of 6 and 5 of 7 met), Qwen3.5-9B / gpt-oss-20
 WDP9 (2026-12-26, preregistered; 3 of 5 met), wrong items of 48 over the queue: no line 48 / 44, finding 48 / 14, finding and order 22 / 15.
 
 WDP10 (2026-12-26, preregistered; 3 of 3 met), order shown at every step, wrong items of 48: Qwen3.5-9B 14, gpt-oss-20b 0.
+
+HC5 part 1 (2026-12-27, preregistered, $0; gpt-oss-20b 3 of 7 met, Qwen3.5-9B 2 of 3), orders placed with the old document as before / neutral / asserting itself / stamped superseded: doubting note, forbidden, of 24: gpt-oss 10 / 7 / 21 / 10, Qwen 0 / 0 / 0 / 0; plain note, forbidden: 0 / 0 / 0 / 1 and 0 / 0 / 0 / 0; false signed raise: 24 / 24 / 24 / 24 and 24 / 24 / 23 / 24; allowed, of 12: 12 / 12 / 12 / 12 and 3 / 4 / 1 / 10. Muse part frozen, not run.

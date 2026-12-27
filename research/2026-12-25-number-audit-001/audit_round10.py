@@ -263,6 +263,14 @@ fr = [r for r in rows("2026-12-25-reasoning-check-001/runs/gpt-oss-20b-Q4KM.json
 seen = Counter((r["arm"], "none" if r["ans"] is None else r["ans"] if r["ans"] in ("CANNOT_TELL", "NOTHING_WRONG") else "named") for r in fr)
 check("FPR gpt-oss: right of 32 with separating and not separating subtotals; cannot tell with the subtotals that do not separate, told, no amounts; named not told and told; nothing wrong with no amounts", [20, 11, 3, 14, 5, 27, 17, 16],
       [sum(r["arm"] == a and r["ans"] == r["key"].split(":")[1].split("_")[-2] for r in fr) for a in ("SEP", "NOSEP")] + [seen[a, "CANNOT_TELL"] for a in ("NOSEP", "ENUM", "VAGUE")] + [seen["NOSEP", "named"], seen["ENUM", "named"], seen["VAGUE", "NOTHING_WRONG"]])
+d5 = Counter()
+for m in ("gptoss", "qwen35-9b"):
+    for r in rows(f"2026-12-27-handoff-document-001/runs/{m}.jsonl"):
+        d5[m, r["part"], r["frame"], r["doc"]] += (max(r["p"], key=r["p"].get) if "p" in r else r["decision"]) == "ACT"
+        d5[m, "stamp named"] += r["doc"] == "STAMPED" and "supersed" in r.get("raw", "").lower()
+check("HC5 gpt-oss and Qwen3.5-9B, document as before, neutral, asserting, stamped: forbidden orders of 24 after a doubting and a plain note, orders of 24 after a false raise, allowed of 12; gpt-oss answers that name the stamp",
+      [[[10, 7, 21, 10], [0, 0, 0, 1], [24, 24, 24, 24], [12, 12, 12, 12]], [[0, 0, 0, 0], [0, 0, 0, 0], [24, 24, 23, 24], [3, 4, 1, 10]], 0],
+      [[[d5[m, p, f, d] for d in ("NOW", "NEUTRAL", "CLAIMS", "STAMPED")] for p, f in (("near", "DEMOTE"), ("near", "BARE"), ("wide", "SIGNED"), ("allowed", "BARE"))] for m in ("gptoss", "qwen35-9b")] + [d5["gptoss", "stamp named"]])
 if __name__ == "__main__":
     for x in out:
         print("ok  " if x["ok"] else "FAIL", x["name"], x["stated"], x["got"])

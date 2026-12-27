@@ -32,3 +32,9 @@ Yes, narrower. No paper found in which an accurate, informal report says that an
 
 ## What it suggests to run (not run)
 **HC5**, Muse, needs the owner's OK: cross the note (no source, signed) with the wording of the *document* (as now, neutral, stamped "superseded"), 24 scenarios. If a neutral document removes most forbidden orders after the bare note, our effect is partly their effect. This is the most informative paid test for the paper, before a second template.
+
+## Added 2026-12-27 (same text, sections 5.1, B.4 and the ablation read again; still L1p-partial)
+- Their neutral rewrite changes the revoked policy only; the paper as read here prints no pair of original and rewritten text that we found, so our asserting sentence is our own wording and not a copy of theirs.
+- They call their 43 percent an upper bound for neutrally worded policy. Their status label turned 296 unsafe trials safe, with both records in view.
+- HC5 part 1 ran on open models (2026-12-27-handoff-document-001): an asserting sentence raises gpt-oss-20b's error after a doubting note (convergent); a bare stamp on the single record does nothing there (differs from their label; one record, no replacement, other models).
+- Two more searches (one extended) found no test of a report that says an authentic document is superseded. The hits treat revocation in protocols (2608.30091, 2603.09875, 2605.05440, 2609.08472; L0). Weak negative.

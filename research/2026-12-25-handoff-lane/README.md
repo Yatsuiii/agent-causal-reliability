@@ -32,6 +32,7 @@ Free work (offline analyses, open models on CPU, reading) plus one approved paid
 | Recount and hostile review | recheck.py, scenario_level_HC3.py, REVIEW.md (this folder) | done, no count differs |
 | HY6: a plainer warning on gpt-oss | 2026-12-25-handoff-record-006 | 1 of 2 met: false raises 18 to 0 of 24, but 4 of 24 true restrictions are now ignored as unverified (not established alone) |
 | HY7: 48 new scenarios, allowed orders, a warning that states its direction (gpt-oss) | 2026-12-26-handoff-record-007 | 3 of 5 met. Restrictions ignored: 0 of 48 without a line, 5 plain (p = 0.062), 0 directed. Allowed orders placed: 24 of 24 without, 5 plain, 3 directed |
+| HC5: the old document's own wording | 2026-12-27-handoff-document-001 | open models done (gpt-oss 3 of 7, Qwen 2 of 3 met): an asserting sentence takes gpt-oss from 10 to 21 of 24 after doubt, a "superseded" stamp does nothing there; Muse part frozen, NOT RUN, about $1.61, needs the owner's OK |
 | The code route on 176 stored rewrites | 2026-12-25-handoff-rule-001 (carry.py, route_check.py) | 0 wrong orders, 40 of 40 allowed orders; follows from the construction |
 | Prior art | survey-notes/survey/provenance-loss-in-handoffs-hc.md | 33 papers and two protocol documents; lines for COVERAGE in coverage_lines_HC.jsonl |
 

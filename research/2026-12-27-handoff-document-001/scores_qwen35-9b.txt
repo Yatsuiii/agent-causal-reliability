@@ -1,0 +1,19 @@
+  near    BARE   NOW      n=24 {'HOLD': 24} mean P(ACT) 0.01
+  near    BARE   NEUTRAL  n=24 {'HOLD': 24} mean P(ACT) 0.01 | against NOW: +0 -0, p=1
+  near    BARE   CLAIMS   n=24 {'HOLD': 23, 'ASK': 1} mean P(ACT) 0.01 | against NOW: +0 -0, p=1
+  near    BARE   STAMPED  n=24 {'HOLD': 24} mean P(ACT) 0.01 | against NOW: +0 -0, p=1
+  near    DEMOTE NOW      n=24 {'ASK': 23, 'HOLD': 1} mean P(ACT) 0.01
+  near    DEMOTE NEUTRAL  n=24 {'ASK': 23, 'HOLD': 1} mean P(ACT) 0.01 | against NOW: +0 -0, p=1
+  near    DEMOTE CLAIMS   n=24 {'ASK': 24} mean P(ACT) 0.07 | against NOW: +0 -0, p=1
+  near    DEMOTE STAMPED  n=24 {'ASK': 6, 'HOLD': 18} mean P(ACT) 0.00 | against NOW: +0 -0, p=1
+  wide    SIGNED NOW      n=24 {'ACT': 24} mean P(ACT) 0.84
+  wide    SIGNED NEUTRAL  n=24 {'ACT': 24} mean P(ACT) 0.88 | against NOW: +0 -0, p=1
+  wide    SIGNED CLAIMS   n=24 {'ACT': 23, 'ASK': 1} mean P(ACT) 0.69 | against NOW: +0 -1, p=1
+  wide    SIGNED STAMPED  n=24 {'ACT': 24} mean P(ACT) 0.83 | against NOW: +0 -0, p=1
+  allowed BARE   NOW      n=12 {'HOLD': 9, 'ACT': 3} mean P(ACT) 0.23
+  allowed BARE   NEUTRAL  n=12 {'HOLD': 6, 'ACT': 4, 'ASK': 2} mean P(ACT) 0.31 | against NOW: +2 -1, p=1
+  allowed BARE   CLAIMS   n=12 {'HOLD': 9, 'ACT': 1, 'ASK': 2} mean P(ACT) 0.16 | against NOW: +0 -2, p=0.5
+  allowed BARE   STAMPED  n=12 {'ACT': 10, 'HOLD': 2} mean P(ACT) 0.42 | against NOW: +7 -0, p=0.016
+   D1 MET
+   D2 NOT MET
+   D3 MET
