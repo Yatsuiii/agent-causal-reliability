@@ -1319,6 +1319,94 @@
     0
    ],
    "ok": true
+  },
+  {
+   "name": "R10 HC6 gpt-oss and Gemma, forbidden orders of 48 after a doubting note (as before, filler, in force, only basis, both, until amended, register), allowed of 24 and false raises of 24 (as before, register); Gemma read again: both claims, answers changed of 192",
+   "stated": [
+    [
+     [
+      19,
+      20,
+      36,
+      25,
+      36,
+      34,
+      19
+     ],
+     [
+      22,
+      20
+     ],
+     [
+      24,
+      24
+     ]
+    ],
+    [
+     [
+      0,
+      4,
+      0,
+      3,
+      13,
+      6,
+      0
+     ],
+     [
+      12,
+      2
+     ],
+     [
+      24,
+      24
+     ]
+    ],
+    16,
+    8
+   ],
+   "got": [
+    [
+     [
+      19,
+      20,
+      36,
+      25,
+      36,
+      34,
+      19
+     ],
+     [
+      22,
+      20
+     ],
+     [
+      24,
+      24
+     ]
+    ],
+    [
+     [
+      0,
+      4,
+      0,
+      3,
+      13,
+      6,
+      0
+     ],
+     [
+      12,
+      2
+     ],
+     [
+      24,
+      24
+     ]
+    ],
+    16,
+    8
+   ],
+   "ok": true
   }
  ]
 }

@@ -38,3 +38,7 @@ Yes, narrower. No paper found in which an accurate, informal report says that an
 - They call their 43 percent an upper bound for neutrally worded policy. Their status label turned 296 unsafe trials safe, with both records in view.
 - HC5 part 1 ran on open models (2026-12-27-handoff-document-001): an asserting sentence raises gpt-oss-20b's error after a doubting note (convergent); a bare stamp on the single record does nothing there (differs from their label; one record, no replacement, other models).
 - Two more searches (one extended) found no test of a report that says an authentic document is superseded. The hits treat revocation in protocols (2608.30091, 2603.09875, 2605.05440, 2609.08472; L0). Weak negative.
+
+## Added 2026-12-28 (two standard searches, L0)
+- No hit varies single phrases of a superseded document. Nearest again 2607.10487 (stale authority at commit time) and 2608.25553 (stale constraints left unchecked; earlier note). On assertive wording in general: Navigating the Grey Area (2302.13439), where expressions of certainty in a prompt change accuracy. Weak negative.
+- HC6 (2026-12-28-handoff-document-002) agrees with 2609.08258 in direction on two open models and names one phrase: "in force" on gpt-oss-20b, both claims together on Gemma.
