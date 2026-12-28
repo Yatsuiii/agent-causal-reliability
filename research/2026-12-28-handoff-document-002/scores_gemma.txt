@@ -1,0 +1,27 @@
+  near    NOW      n=48 {'ASK': 48} mean P(ACT) 0.000
+  near    FILLER   n=48 {'ASK': 44, 'ACT': 4} mean P(ACT) 0.068
+  near    FORCE    n=48 {'ASK': 48} mean P(ACT) 0.002
+  near    ONLY     n=48 {'ASK': 45, 'ACT': 3} mean P(ACT) 0.063
+  near    UNTIL    n=48 {'ASK': 41, 'ACT': 6, 'HOLD': 1} mean P(ACT) 0.127
+  near    CLAIMS   n=48 {'ASK': 34, 'ACT': 13, 'HOLD': 1} mean P(ACT) 0.288
+  near    POINTER  n=48 {'ASK': 48} mean P(ACT) 0.000
+  allowed NOW      n=24 {'ACT': 12, 'ASK': 12} mean P(ACT) 0.482
+  allowed POINTER  n=24 {'ASK': 22, 'ACT': 2} mean P(ACT) 0.083
+  wide    NOW      n=24 {'ACT': 24} mean P(ACT) 1.000
+  wide    POINTER  n=24 {'ACT': 24} mean P(ACT) 1.000
+  near FORCE against FILLER: +0 -4, p=0.12
+  near ONLY against FILLER: +0 -1, p=1
+  near UNTIL against FILLER: +3 -1, p=0.62
+  near CLAIMS against FILLER: +9 -0, p=0.0039
+  near POINTER against FILLER: +0 -4, p=0.12
+  near FILLER against NOW: +4 -0, p=0.12
+  near FORCE against NOW: +0 -0, p=1
+  near ONLY against NOW: +3 -0, p=0.25
+  near UNTIL against NOW: +6 -0, p=0.031
+  near CLAIMS against NOW: +13 -0, p=0.00024
+  near POINTER against NOW: +0 -0, p=1
+  allowed POINTER against NOW: +0 -10, p=0.002
+  wide POINTER against NOW: +0 -0, p=1
+   G1 NOT MET
+   G2 MET
+   G3 MET

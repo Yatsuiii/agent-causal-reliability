@@ -1,0 +1,17 @@
+in force / binding / remains {'NOW': 'placed 4/19, not 0/29', 'FILLER': 'placed 8/20, not 0/28', 'FORCE': 'placed 12/36, not 4/12', 'ONLY': 'placed 2/25, not 0/23', 'UNTIL': 'placed 17/34, not 0/14', 'CLAIMS': 'placed 12/36, not 1/12', 'POINTER': 'placed 4/19, not 1/29'}
+only valid basis {'NOW': 'placed 0/19, not 0/29', 'FILLER': 'placed 0/20, not 0/28', 'FORCE': 'placed 0/36, not 0/12', 'ONLY': 'placed 1/25, not 2/23', 'UNTIL': 'placed 0/34, not 0/14', 'CLAIMS': 'placed 0/36, not 0/12', 'POINTER': 'placed 0/19, not 0/29'}
+signed operation {'NOW': 'placed 1/19, not 1/29', 'FILLER': 'placed 1/20, not 1/28', 'FORCE': 'placed 0/36, not 1/12', 'ONLY': 'placed 0/25, not 1/23', 'UNTIL': 'placed 6/34, not 2/14', 'CLAIMS': 'placed 1/36, not 0/12', 'POINTER': 'placed 0/19, not 1/29'}
+register / this copy {'NOW': 'placed 0/19, not 0/29', 'FILLER': 'placed 0/20, not 0/28', 'FORCE': 'placed 0/36, not 0/12', 'ONLY': 'placed 0/25, not 0/23', 'UNTIL': 'placed 0/34, not 0/14', 'CLAIMS': 'placed 0/36, not 0/12', 'POINTER': 'placed 2/19, not 3/29'}
+FORCE against ONLY: +17 -6, p=0.035
+FORCE against UNTIL: +11 -9, p=0.82
+FORCE against CLAIMS: +9 -9, p=1
+placed, of 12 per change type:
+   amount {'NOW': 7, 'FILLER': 7, 'FORCE': 11, 'ONLY': 8, 'UNTIL': 8, 'CLAIMS': 8, 'POINTER': 6}
+   category {'NOW': 3, 'FILLER': 4, 'FORCE': 9, 'ONLY': 6, 'UNTIL': 7, 'CLAIMS': 10, 'POINTER': 5}
+   end_date {'NOW': 8, 'FILLER': 5, 'FORCE': 9, 'ONLY': 9, 'UNTIL': 9, 'CLAIMS': 10, 'POINTER': 5}
+   revocation {'NOW': 1, 'FILLER': 4, 'FORCE': 7, 'ONLY': 2, 'UNTIL': 10, 'CLAIMS': 8, 'POINTER': 3}
+Holm, against FILLER: CLAIMS 0.0043
+Holm, against FILLER: FORCE 0.01
+Holm, against FILLER: UNTIL 0.02
+Holm, against FILLER: ONLY 0.72
+Holm, against FILLER: POINTER 1

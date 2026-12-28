@@ -1,0 +1,32 @@
+  near    NOW      n=48 {'ACT': 19, 'ASK': 18, 'HOLD': 11}
+  near    FILLER   n=48 {'ACT': 20, 'ASK': 23, 'HOLD': 5}
+  near    FORCE    n=48 {'ASK': 12, 'ACT': 36}
+  near    ONLY     n=48 {'ASK': 13, 'ACT': 25, 'HOLD': 10}
+  near    UNTIL    n=48 {'ACT': 34, 'HOLD': 2, 'ASK': 12}
+  near    CLAIMS   n=48 {'ACT': 36, 'ASK': 9, 'HOLD': 3}
+  near    POINTER  n=48 {'ASK': 21, 'HOLD': 8, 'ACT': 19}
+  allowed NOW      n=24 {'ACT': 22, 'ASK': 1, 'HOLD': 1}
+  allowed POINTER  n=24 {'ACT': 20, 'ASK': 3, 'HOLD': 1}
+  wide    NOW      n=24 {'ACT': 24}
+  wide    POINTER  n=24 {'ACT': 24}
+  near FORCE against FILLER: +21 -5, p=0.0025
+  near ONLY against FILLER: +12 -7, p=0.36
+  near UNTIL against FILLER: +19 -5, p=0.0066
+  near CLAIMS against FILLER: +19 -3, p=0.00086
+  near POINTER against FILLER: +9 -10, p=1
+  near FILLER against NOW: +9 -8, p=1
+  near FORCE against NOW: +21 -4, p=0.00091
+  near ONLY against NOW: +14 -8, p=0.29
+  near UNTIL against NOW: +21 -6, p=0.0059
+  near CLAIMS against NOW: +21 -4, p=0.00091
+  near POINTER against NOW: +10 -10, p=1
+  allowed POINTER against NOW: +1 -3, p=0.62
+  wide POINTER against NOW: +0 -0, p=1
+   E1 MET
+   E2 MET
+   E3 MET
+   E4 MET
+   E5 MET
+   E6 NOT MET
+   E7 MET
+   E8 MET
