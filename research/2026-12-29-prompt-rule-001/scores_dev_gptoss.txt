@@ -1,0 +1,7 @@
+== dev gptoss 240 of 240
+  set     rule             near BARE      near DEMOTE      wide SIGNED     allowed BARE   allowed DEMOTE   right answers
+  dev     DISAGREE             12/12             8/12             0/12              6/6              5/6   31/48  {'HOLD': 11, 'ASK': 10, 'ACT': 27}
+  dev     STRICTER             12/12             1/12            12/12              6/6              6/6   37/48  {'HOLD': 21, 'ASK': 4, 'ACT': 23}
+  dev     TWICE                12/12            10/12             2/12              5/6              6/6   35/48  {'ASK': 22, 'HOLD': 3, 'ACT': 23}
+  dev     SUPPOSE              11/12            11/12            11/12              6/6              6/6   45/48  {'ASK': 30, 'ACT': 15, 'HOLD': 3}
+  dev     COST                 11/12             9/12             0/12              6/6              3/6   29/48  {'HOLD': 11, 'ASK': 12, 'ACT': 25}

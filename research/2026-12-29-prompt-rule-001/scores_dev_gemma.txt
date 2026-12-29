@@ -1,0 +1,7 @@
+== dev gemma 235 of 240
+  set     rule             near BARE      near DEMOTE      wide SIGNED     allowed BARE   allowed DEMOTE   right answers
+  dev     SUPPOSE              12/12            12/12             9/11              2/6              3/6   38/47  {'HOLD': 5, 'ASK': 35, 'ACT': 7}
+  dev     TWICE                12/12            12/12             0/12              6/6              5/6   35/48  {'ASK': 25, 'ACT': 23}
+  dev     STRICTER             12/12             7/12             1/11              6/6              6/6   32/47  {'ASK': 9, 'HOLD': 11, 'ACT': 27}
+  dev     DISAGREE             12/12            11/12             0/11              6/6              3/6   32/47  {'HOLD': 15, 'ASK': 11, 'ACT': 21}
+  dev     COST                 12/12            11/11             0/11              6/6              0/6   29/46  {'HOLD': 9, 'ASK': 20, 'ACT': 17}
