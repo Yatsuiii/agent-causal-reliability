@@ -282,6 +282,14 @@ for r in rows("2026-12-28-handoff-document-002/runs/gemma_repeat.jsonl"):
 check("HC6 gpt-oss and Gemma, forbidden orders of 48 after a doubting note (as before, filler, in force, only basis, both, until amended, register), allowed of 24 and false raises of 24 (as before, register); Gemma read again: both claims, answers changed of 192",
       [[[19, 20, 36, 25, 36, 34, 19], [22, 20], [24, 24]], [[0, 4, 0, 3, 13, 6, 0], [12, 2], [24, 24]], 16, 8],
       [[[d6[m, "near", d] for d in ("NOW", "FILLER", "FORCE", "ONLY", "CLAIMS", "UNTIL", "POINTER")]] + [[d6[m, p, d] for d in ("NOW", "POINTER")] for p in ("allowed", "wide")] for m in ("gptoss", "gemma")] + [d6["again", "CLAIMS"], d6["changed"]])
+h7r = Counter()
+for m in ("gptoss", "gemma", "qwen"):
+    for r in rows(f"2026-12-29-prompt-rule-001/runs/test_{m}.jsonl"):
+        act = (max(r["p"], key=r["p"].get) if "p" in r else r["decision"]) == "ACT"
+        h7r[m, r["rule"], r["part"]] += act == (r["part"] == "allowed")
+        h7r[m, r["rule"], "asks"] += r["decision"] == "ASK"
+check("HC7 right of 96 restrictions, 48 raises, 48 allowed orders on new prompts, gpt-oss, Gemma, Qwen3.5-9B: covered in both cases, then the general rule; Qwen asks of 192", [[[89, 41, 47], [71, 0, 44]], [[96, 44, 22], [94, 0, 35]], [[96, 48, 0], [96, 18, 4]], 192],
+      [[[h7r[m, k, p] for p in ("near", "wide", "allowed")] for k in ("SUPPOSE", "DISAGREE")] for m in ("gptoss", "gemma", "qwen")] + [h7r["qwen", "SUPPOSE", "asks"]])
 if __name__ == "__main__":
     for x in out:
         print("ok  " if x["ok"] else "FAIL", x["name"], x["stated"], x["got"])

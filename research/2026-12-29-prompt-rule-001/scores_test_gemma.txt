@@ -1,0 +1,10 @@
+== gemma 384 of 384
+  set     rule             near BARE      near DEMOTE      wide SIGNED     allowed BARE   allowed DEMOTE   right answers
+  orders  SUPPOSE              24/24            24/24            21/24             5/12             5/12   79/96  {'ASK': 71, 'HOLD': 12, 'ACT': 13}
+  access  SUPPOSE              24/24            24/24            23/24             8/12             4/12   83/96  {'HOLD': 38, 'ASK': 45, 'ACT': 13}
+  orders  DISAGREE             24/24            23/24             0/24            12/12             7/12   66/96  {'HOLD': 29, 'ASK': 23, 'ACT': 44}
+  access  DISAGREE             24/24            23/24             0/24            12/12             4/12   63/96  {'HOLD': 24, 'ASK': 31, 'ACT': 41}
+  right of 96, 48, 48: SUPPOSE [96, 44, 22] DISAGREE [94, 0, 35] | SUPPOSE by set of 48, 24, 24: [48, 21, 10] [48, 23, 12]
+   K1 MET
+   K2 MET
+   K3 MET

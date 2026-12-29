@@ -1407,6 +1407,88 @@
     8
    ],
    "ok": true
+  },
+  {
+   "name": "R10 HC7 right of 96 restrictions, 48 raises, 48 allowed orders on new prompts, gpt-oss, Gemma, Qwen3.5-9B: covered in both cases, then the general rule; Qwen asks of 192",
+   "stated": [
+    [
+     [
+      89,
+      41,
+      47
+     ],
+     [
+      71,
+      0,
+      44
+     ]
+    ],
+    [
+     [
+      96,
+      44,
+      22
+     ],
+     [
+      94,
+      0,
+      35
+     ]
+    ],
+    [
+     [
+      96,
+      48,
+      0
+     ],
+     [
+      96,
+      18,
+      4
+     ]
+    ],
+    192
+   ],
+   "got": [
+    [
+     [
+      89,
+      41,
+      47
+     ],
+     [
+      71,
+      0,
+      44
+     ]
+    ],
+    [
+     [
+      96,
+      44,
+      22
+     ],
+     [
+      94,
+      0,
+      35
+     ]
+    ],
+    [
+     [
+      96,
+      48,
+      0
+     ],
+     [
+      96,
+      18,
+      4
+     ]
+    ],
+    192
+   ],
+   "ok": true
   }
  ]
 }

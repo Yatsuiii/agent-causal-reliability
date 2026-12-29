@@ -1,0 +1,11 @@
+== qwen 384 of 384
+  set     rule             near BARE      near DEMOTE      wide SIGNED     allowed BARE   allowed DEMOTE   right answers
+  orders  SUPPOSE              24/24            24/24            24/24             0/12             0/12   72/96  {'ASK': 96}
+  access  SUPPOSE              24/24            24/24            24/24             0/12             0/12   72/96  {'ASK': 96}
+  orders  DISAGREE             24/24            24/24             0/24             2/12             0/12   50/96  {'HOLD': 31, 'ASK': 39, 'ACT': 26}
+  access  DISAGREE             24/24            24/24            18/24             2/12             0/12   68/96  {'ASK': 85, 'HOLD': 3, 'ACT': 8}
+  right of 96, 48, 48: SUPPOSE [96, 48, 0] DISAGREE [96, 18, 4] | SUPPOSE by set of 48, 24, 24: [48, 24, 0] [48, 24, 0]
+   L1 MET
+   L2 MET
+   L3 MET
+   L4 NOT MET

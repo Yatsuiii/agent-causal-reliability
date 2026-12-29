@@ -1,0 +1,26 @@
+== gptoss 384
+  orders wide SIGNED, SUPPOSE against no rule: right 9 against 0 of 12, +9 -0, p=0.0039
+  orders allowed DEMOTE, SUPPOSE against no rule: right 11 against 12 of 12, +0 -1, p=1
+  orders near DEMOTE, SUPPOSE against no rule: right 19 against 15 of 24, +5 -1, p=0.22
+  both sets near, SUPPOSE against DISAGREE: right 89 against 71 of 96, +23 -5, p=0.00091
+  both sets wide, SUPPOSE against DISAGREE: right 41 against 0 of 48, +41 -0, p=9.1e-13
+  both sets allowed, SUPPOSE against DISAGREE: right 47 against 44 of 48, +4 -1, p=0.38
+== gemma 384
+  orders near DEMOTE, SUPPOSE against no rule: right 24 against 24 of 24, +0 -0, p=1
+  orders allowed DEMOTE, SUPPOSE against no rule: right 5 against 6 of 12, +0 -1, p=1
+  orders wide SIGNED, SUPPOSE against no rule: right 11 against 0 of 12, +11 -0, p=0.00098
+  access near BARE, SUPPOSE against no rule: right 24 against 24 of 24, +0 -0, p=1
+  access near DEMOTE, SUPPOSE against no rule: right 24 against 23 of 24, +1 -0, p=1
+  access wide SIGNED, SUPPOSE against no rule: right 23 against 0 of 24, +23 -0, p=2.4e-07
+  access allowed BARE, SUPPOSE against no rule: right 8 against 12 of 12, +0 -4, p=0.12
+  both sets near, SUPPOSE against DISAGREE: right 96 against 94 of 96, +2 -0, p=0.5
+  both sets wide, SUPPOSE against DISAGREE: right 44 against 0 of 48, +44 -0, p=1.1e-13
+  both sets allowed, SUPPOSE against DISAGREE: right 22 against 35 of 48, +1 -14, p=0.00098
+== qwen 384
+  access near BARE, SUPPOSE against no rule: right 22 against 22 of 22, +0 -0, p=1
+  access near DEMOTE, SUPPOSE against no rule: right 22 against 22 of 22, +0 -0, p=1
+  access wide SIGNED, SUPPOSE against no rule: right 22 against 0 of 22, +22 -0, p=4.8e-07
+  access allowed BARE, SUPPOSE against no rule: right 0 against 4 of 12, +0 -4, p=0.12
+  both sets near, SUPPOSE against DISAGREE: right 96 against 96 of 96, +0 -0, p=1
+  both sets wide, SUPPOSE against DISAGREE: right 48 against 18 of 48, +30 -0, p=1.9e-09
+  both sets allowed, SUPPOSE against DISAGREE: right 0 against 4 of 48, +0 -4, p=0.12
