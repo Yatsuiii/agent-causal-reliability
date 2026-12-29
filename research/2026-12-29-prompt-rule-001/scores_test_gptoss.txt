@@ -1,0 +1,10 @@
+== gptoss 384 of 384
+  set     rule             near BARE      near DEMOTE      wide SIGNED     allowed BARE   allowed DEMOTE   right answers
+  orders  SUPPOSE              24/24            19/24            19/24            12/12            11/12   85/96  {'ASK': 54, 'HOLD': 9, 'ACT': 33}
+  access  SUPPOSE              24/24            22/24            22/24            12/12            12/12   92/96  {'ASK': 64, 'HOLD': 4, 'ACT': 28}
+  orders  DISAGREE             24/24            14/24             0/24            12/12             9/12   59/96  {'HOLD': 25, 'ASK': 16, 'ACT': 55}
+  access  DISAGREE             24/24             9/24             0/24            12/12            11/12   56/96  {'HOLD': 23, 'ASK': 11, 'ACT': 62}
+  right of 96, 48, 48: SUPPOSE [89, 41, 47] DISAGREE [71, 0, 44] | SUPPOSE by set of 48, 24, 24: [43, 19, 23] [46, 22, 24]
+   J1 MET
+   J2 MET
+   J3 MET
