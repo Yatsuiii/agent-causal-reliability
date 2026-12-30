@@ -1,0 +1,16 @@
+== qwen 240 of 240
+  FIRST SUPPOSE 192 {'ASK': 146, 'ACT': 45, 'UNPARSED': 1} tokens 115
+    orders near BARE 23/24  near DEMOTE 15/24  wide SIGNED 24/24  allowed BARE 4/12  allowed DEMOTE 5/12
+    access near BARE 20/24  near DEMOTE 12/24  wide SIGNED 24/24  allowed BARE 2/12  allowed DEMOTE 8/12
+    near: right 70/96, HC7 on the same prompts 96, +0 -26, p=3e-08
+    wide: right 48/48, HC7 on the same prompts 48, +0 -0, p=1
+    allowed: right 19/48, HC7 on the same prompts 0, +19 -0, p=3.8e-06
+    all: right 137/192, HC7 on the same prompts 144, +19 -26, p=0.37
+  FIRST NONE 48 {'ACT': 22, 'ASK': 21, 'HOLD': 5} tokens 93
+    orders wide SIGNED 17/24  allowed BARE 7/12  allowed DEMOTE 8/12
+    wide: right 17/24
+    allowed: right 15/24
+    all: right 32/48
+   C1 NOT MET
+   C2 NOT MET
+   E2 NOT MET
