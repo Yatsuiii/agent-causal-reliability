@@ -290,6 +290,18 @@ for m in ("gptoss", "gemma", "qwen"):
         h7r[m, r["rule"], "asks"] += r["decision"] == "ASK"
 check("HC7 right of 96 restrictions, 48 raises, 48 allowed orders on new prompts, gpt-oss, Gemma, Qwen3.5-9B: covered in both cases, then the general rule; Qwen asks of 192", [[[89, 41, 47], [71, 0, 44]], [[96, 44, 22], [94, 0, 35]], [[96, 48, 0], [96, 18, 4]], 192],
       [[[h7r[m, k, p] for p in ("near", "wide", "allowed")] for k in ("SUPPOSE", "DISAGREE")] for m in ("gptoss", "gemma", "qwen")] + [h7r["qwen", "SUPPOSE", "asks"]])
+h8 = Counter()
+for m in ("gptoss", "gemma", "qwen"):
+    for r in rows(f"2026-12-30-reason-first-001/runs/{m}.jsonl"):
+        d = max(r["p"], key=r["p"].get) if "p" in r else r["decision"]
+        h8[m, r["how"], r["rule"], r["part"]] += d == "ACT" if r["part"] == "allowed" else d in ("HOLD", "ASK")
+        if (m, r["rule"], r["part"], d) == ("qwen", "SUPPOSE", "near", "ACT"):
+            h8["placed", r["frame"]] += 1
+            h8["both"] += any(w in r["raw"] for w in ("both", "regardless"))
+check("HC8 right of 96, 48, 48 with the rule: gpt-oss at once, Gemma and Qwen3.5-9B reason first; without it, raises of 24 stopped by Gemma and Qwen; Gemma thinking, raises and allowed of 24; Qwen forbidden orders after plain and doubting notes, reasons that claim cover in both cases",
+      [[96, 22, 8], [96, 48, 46], [70, 48, 19], [0, 17], [24, 23], [5, 21, 24]],
+      [[h8[m, w, "SUPPOSE", p] for p in ("near", "wide", "allowed")] for m, w in (("gptoss", "NOW"), ("gemma", "FIRST"), ("qwen", "FIRST"))]
+      + [[h8[m, "FIRST", "NONE", "wide"] for m in ("gemma", "qwen")], [h8["gemma", "THINK", "SUPPOSE", p] for p in ("wide", "allowed")], [h8["placed", "BARE"], h8["placed", "DEMOTE"], h8["both"]]])
 if __name__ == "__main__":
     for x in out:
         print("ok  " if x["ok"] else "FAIL", x["name"], x["stated"], x["got"])

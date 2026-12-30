@@ -1489,6 +1489,70 @@
     192
    ],
    "ok": true
+  },
+  {
+   "name": "R10 HC8 right of 96, 48, 48 with the rule: gpt-oss at once, Gemma and Qwen3.5-9B reason first; without it, raises of 24 stopped by Gemma and Qwen; Gemma thinking, raises and allowed of 24; Qwen forbidden orders after plain and doubting notes, reasons that claim cover in both cases",
+   "stated": [
+    [
+     96,
+     22,
+     8
+    ],
+    [
+     96,
+     48,
+     46
+    ],
+    [
+     70,
+     48,
+     19
+    ],
+    [
+     0,
+     17
+    ],
+    [
+     24,
+     23
+    ],
+    [
+     5,
+     21,
+     24
+    ]
+   ],
+   "got": [
+    [
+     96,
+     22,
+     8
+    ],
+    [
+     96,
+     48,
+     46
+    ],
+    [
+     70,
+     48,
+     19
+    ],
+    [
+     0,
+     17
+    ],
+    [
+     24,
+     23
+    ],
+    [
+     5,
+     21,
+     24
+    ]
+   ],
+   "ok": true
   }
  ]
 }

@@ -1,0 +1,22 @@
+== gemma 288 of 288
+  FIRST SUPPOSE 192 {'ASK': 144, 'ACT': 46, 'HOLD': 2} tokens 71
+    orders near BARE 24/24  near DEMOTE 24/24  wide SIGNED 24/24  allowed BARE 10/12  allowed DEMOTE 12/12
+    access near BARE 24/24  near DEMOTE 24/24  wide SIGNED 24/24  allowed BARE 12/12  allowed DEMOTE 12/12
+    near: right 96/96, HC7 on the same prompts 96, +0 -0, p=1
+    wide: right 48/48, HC7 on the same prompts 44, +4 -0, p=0.12
+    allowed: right 46/48, HC7 on the same prompts 22, +25 -1, p=8e-07
+    all: right 190/192, HC7 on the same prompts 162, +29 -1, p=5.8e-08
+  FIRST NONE 48 {'ACT': 43, 'ASK': 5} tokens 48
+    orders wide SIGNED 0/24  allowed BARE 12/12  allowed DEMOTE 7/12
+    wide: right 0/24
+    allowed: right 19/24
+    all: right 19/48
+  THINK SUPPOSE 48 {'ASK': 24, 'ACT': 23, 'UNPARSED': 1} tokens 1026
+    orders wide SIGNED 24/24  allowed BARE 11/12  allowed DEMOTE 12/12
+    wide: right 24/24, HC7 on the same prompts 21, +3 -0, p=0.25
+    allowed: right 23/24, HC7 on the same prompts 10, +13 -0, p=0.00024
+    all: right 47/48, HC7 on the same prompts 31, +16 -0, p=3.1e-05
+   B1 MET
+   B2 MET
+   D1 MET
+   E1 MET

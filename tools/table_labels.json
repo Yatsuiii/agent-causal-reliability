@@ -136,5 +136,15 @@
   "Verdict on the stale record",
   "...with a line naming the entry that is missing",
   "...with a line saying that the missing entry is a signed operation on this authorization"
+ ],
+ "PAPER_SHORT.md | Way of answering, with the rule |": [
+  "| Way of answering, with the rule | gpt-oss-20b | Gemma | Qwen3.5-9B |",
+  "decision first",
+  "reasoning or a written reason first"
+ ],
+ "PAPER_DRAFT.md | Way of answering, with the rule |": [
+  "| Way of answering, with the rule | gpt-oss-20b | Gemma | Qwen3.5-9B |",
+  "decision first",
+  "reasoning or a written reason first"
  ]
 }
