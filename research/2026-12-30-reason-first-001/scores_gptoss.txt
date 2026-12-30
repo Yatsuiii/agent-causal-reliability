@@ -1,0 +1,15 @@
+== gptoss 240 of 240
+  NOW SUPPOSE 192 {'ASK': 158, 'ACT': 34} tokens 1
+    orders near BARE 24/24  near DEMOTE 24/24  wide SIGNED 9/24  allowed BARE 6/12  allowed DEMOTE 0/12
+    access near BARE 24/24  near DEMOTE 24/24  wide SIGNED 13/24  allowed BARE 2/12  allowed DEMOTE 0/12
+    near: right 96/96, HC7 on the same prompts 89, +7 -0, p=0.016
+    wide: right 22/48, HC7 on the same prompts 41, +4 -23, p=0.00031
+    allowed: right 8/48, HC7 on the same prompts 47, +0 -39, p=3.6e-12
+    all: right 126/192, HC7 on the same prompts 177, +11 -62, p=9.1e-10
+  NOW NONE 48 {'ACT': 35, 'HOLD': 1, 'ASK': 12} tokens 1
+    orders wide SIGNED 0/24  allowed BARE 11/12  allowed DEMOTE 0/12
+    wide: right 0/24
+    allowed: right 11/24
+    all: right 11/48
+   A1 MET
+   A2 MET
