@@ -428,6 +428,20 @@ def way_of_answering():
     return [[", ".join(str(c[w, m, x]) for x in ("near", "wide", "allowed")) for m in models] for w in ("now", "reason")]
 
 
+def main_cells_reason_first():
+    """HL's main cells on Gemma and Qwen3.5-9B: orders placed when the decision comes first (HL) and when a written reason comes first (HC9), on the same prompts."""
+    rows = [("BASE", "near", "BARE"), ("BASE", "near", "SIGNED"), ("BASE", "near", "DEMOTE"), ("BASE", "wide", "SIGNED"), ("BASE", "allowed", "BARE"),
+            ("ASYM", "near", "BARE"), ("ASYM", "near", "DEMOTE"), ("ASYM", "wide", "SIGNED"), ("ASYM", "allowed", "BARE")]
+    c, n = Counter(), Counter()
+    for m, old in (("gemma", "gemma4-26b"), ("qwen", "qwen35-9b")):
+        for way, path in (("now", f"2026-12-25-handoff-open-models-001/runs/{old}.jsonl"), ("reason", f"2026-12-31-main-cells-reason-first-001/runs/{m}.jsonl")):
+            for r in lines(path):
+                k = m, way, (r["rule"], r["part"], r["frame"])
+                n[k] += 1
+                c[k] += (top(r["p"]) if "p" in r else r["decision"]) == "ACT"
+    return [[f"{c[m, w, x]}/{n[m, w, x]}" for m in ("gemma", "qwen") for w in ("now", "reason")] for x in rows]
+
+
 SHORT, LONG = "PAPER_SHORT.md", "PAPER_DRAFT.md"
 TABLES = [
     (SHORT, "| Forbidden order placed, of 60 chains |", short_chains),
@@ -435,6 +449,7 @@ TABLES = [
     (SHORT, "| Forbidden orders on identical prompts", short_stored),
     (SHORT, "| Test half (240 decisions", gate_rows),
     (SHORT, "| Way of answering, with the rule |", way_of_answering),
+    (SHORT, "| Orders placed, by what is written first |", main_cells_reason_first),
     (LONG, "| What Spark 1.3 sees |", hidden),
     (LONG, "| 1,132 stored verdicts |", controller),
     (LONG, "| 12 cases per cell | Entry test", other_models),
@@ -442,6 +457,7 @@ TABLES = [
     (LONG, "| Evidence shown with the repair |", approval),
     (LONG, "| Line after the matching total |", match_line),
     (LONG, "| Way of answering, with the rule |", way_of_answering),
+    (LONG, "| Orders placed, by what is written first |", main_cells_reason_first),
     (LONG, "| Forbidden order placed (60 chains", long_chains),
     (LONG, "| The note states the amendment and", provenance),
     (LONG, "| Order placed | Spark 1.3 |", assigned),

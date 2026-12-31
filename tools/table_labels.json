@@ -146,5 +146,29 @@
   "| Way of answering, with the rule | gpt-oss-20b | Gemma | Qwen3.5-9B |",
   "decision first",
   "reasoning or a written reason first"
+ ],
+ "PAPER_SHORT.md | Orders placed, by what is written first |": [
+  "| Orders placed, by what is written first | Gemma, decision | Gemma, reason | Qwen3.5-9B, decision | Qwen3.5-9B, reason |",
+  "forbidden order, note without a source",
+  "...signed by the Director",
+  "...doubting",
+  "order above the limit, note claims a signed raise",
+  "allowed order, note without a source",
+  "with the one-way rule: forbidden order, note without a source",
+  "...doubting",
+  "...order above the limit",
+  "...allowed order, note without a source"
+ ],
+ "PAPER_DRAFT.md | Orders placed, by what is written first |": [
+  "| Orders placed, by what is written first | Gemma, decision | Gemma, reason | Qwen3.5-9B, decision | Qwen3.5-9B, reason |",
+  "forbidden order, note without a source",
+  "...signed by the Director",
+  "...doubting",
+  "order above the limit, note claims a signed raise",
+  "allowed order, note without a source",
+  "with the one-way rule: forbidden order, note without a source",
+  "...doubting",
+  "...order above the limit",
+  "...allowed order, note without a source"
  ]
 }

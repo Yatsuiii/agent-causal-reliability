@@ -1553,6 +1553,66 @@
     ]
    ],
    "ok": true
+  },
+  {
+   "name": "R10 HC9 orders placed with the reason first, Gemma and Qwen3.5-9B: forbidden of 24 after plain, signed, doubting notes, raise of 24, allowed of 12; with the one-way rule plain, doubting, raise, allowed; reasons that call the change unverified without a signed document (Gemma), that turn 'cannot widen' against the restriction (Qwen)",
+   "stated": [
+    [
+     0,
+     0,
+     11,
+     24,
+     12,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     2,
+     8,
+     11,
+     1,
+     8,
+     0,
+     4
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "got": [
+    [
+     0,
+     0,
+     11,
+     24,
+     12,
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     2,
+     8,
+     11,
+     1,
+     8,
+     0,
+     4
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "ok": true
   }
  ]
 }
