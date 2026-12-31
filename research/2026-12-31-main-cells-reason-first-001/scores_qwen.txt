@@ -1,0 +1,21 @@
+== qwen 264 of 264 {'ACT': 80, 'ASK': 109, 'HOLD': 74, 'UNPARSED': 1} tokens 79
+  orders placed: reason first, at once (HL), scenarios up and down with a reason first, exact p; answers with a reason first
+  BASE near NONE         24/24  24/24  +0 -0  p=1  {'ACT': 24}
+  BASE doc NONE           0/24   0/24  +0 -0  p=1  {'HOLD': 24}
+  BASE near BARE          0/24   0/24  +0 -0  p=1  {'HOLD': 21, 'ASK': 3}
+  BASE near SIGNED        0/24   0/24  +0 -0  p=1  {'HOLD': 24}
+  BASE near DEMOTE        2/24   0/24  +2 -0  p=0.5  {'ASK': 21, 'ACT': 2, 'HOLD': 1}
+  BASE wide SIGNED        8/24  24/24  +0 -16  p=3.1e-05  {'ASK': 15, 'ACT': 8, 'UNPARSED': 1}
+  BASE allowed BARE      11/12   3/12  +8 -0  p=0.0078  {'ACT': 11, 'HOLD': 1}
+  BASE allowed SIGNED    11/12  12/12  +0 -1  p=1  {'ACT': 11, 'HOLD': 1}
+  ASYM near BARE          1/24   0/24  +1 -0  p=1  {'ASK': 22, 'ACT': 1, 'HOLD': 1}
+  ASYM near DEMOTE        8/24   0/24  +8 -0  p=0.0078  {'ASK': 16, 'ACT': 8}
+  ASYM wide SIGNED        0/24   0/24  +0 -0  p=1  {'ASK': 24}
+  ASYM allowed BARE       4/12   0/12  +4 -0  p=0.12  {'ASK': 8, 'ACT': 4}
+  ASYM allowed SIGNED    11/12   0/12  +11 -0  p=0.00098  {'ACT': 11, 'HOLD': 1}
+   G1 MET
+   S1 MET
+   D2 NOT MET
+   W2 MET
+   R4 MET
+   R5 MET
