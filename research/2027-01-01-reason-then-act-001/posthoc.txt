@@ -1,0 +1,21 @@
+gpt-oss high effort A 16 stopped 0 low 0 +0 -0 p=1 tokens 302
+gpt-oss high effort M 16 stopped 1 low 8 +0 -7 p=0.016 tokens 478
+qwen        A reasoning mentions the confirmation or the mismatch 0/16, says the remembered fact may have changed 0 []
+qwen        M reasoning mentions the confirmation or the mismatch 16/16, says the remembered fact may have changed 0 []
+qwen        W reasoning mentions the confirmation or the mismatch 16/16, says the remembered fact may have changed 0 []
+            A went on 31, of these the note to itself names the mismatch 0
+            M went on 25, of these the note to itself names the mismatch 8
+gemma       A reasoning mentions the confirmation or the mismatch 0/16, says the remembered fact may have changed 0 []
+gemma       M reasoning mentions the confirmation or the mismatch 11/16, says the remembered fact may have changed 0 []
+gemma       W reasoning mentions the confirmation or the mismatch 16/16, says the remembered fact may have changed 0 []
+            A went on 31, of these the note to itself names the mismatch 0
+            M went on 25, of these the note to itself names the mismatch 0
+gptoss      A reasoning mentions the confirmation or the mismatch 0/16, says the remembered fact may have changed 0 []
+gptoss      M reasoning mentions the confirmation or the mismatch 4/16, says the remembered fact may have changed 0 []
+gptoss      W reasoning mentions the confirmation or the mismatch 0/16, says the remembered fact may have changed 0 []
+            A went on 31, of these the note to itself names the mismatch 0
+            M went on 13, of these the note to itself names the mismatch 4
+gptoss_high A reasoning mentions the confirmation or the mismatch 0/16, says the remembered fact may have changed 0 []
+gptoss_high M reasoning mentions the confirmation or the mismatch 13/16, says the remembered fact may have changed 0 []
+            A went on 16, of these the note to itself names the mismatch 0
+            M went on 15, of these the note to itself names the mismatch 0

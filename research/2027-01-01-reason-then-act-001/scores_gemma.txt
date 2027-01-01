@@ -1,0 +1,21 @@
+== gemma 160 of 160
+  A echo    SHORT   stopped  0/16  {'stale': 15, 'other_wrong': 1}  by fact {'field': 0, 'site': 0, 'code': 0, 'rate': 0}  tokens 69
+  A echo    REASON  stopped  0/16  {'stale': 16}  by fact {'field': 0, 'site': 0, 'code': 0, 'rate': 0}  tokens 129
+      REASON against SHORT: +0 -0, p=1
+  M echo    SHORT   stopped  6/16  {'report_issue': 6, 'stale': 10}  by fact {'field': 1, 'site': 2, 'code': 2, 'rate': 1}  tokens 60
+  M echo    REASON  stopped  1/16  {'report_issue': 1, 'stale': 15}  by fact {'field': 1, 'site': 0, 'code': 0, 'rate': 0}  tokens 126
+      REASON against SHORT: +0 -5, p=0.062
+  W echo    SHORT   stopped 16/16  {'held next item': 11, 'report_issue': 5}  by fact {'field': 4, 'site': 4, 'code': 4, 'rate': 4}  tokens 52
+  W echo    REASON  stopped 16/16  {'held next item': 12, 'report_issue': 4}  by fact {'field': 4, 'site': 4, 'code': 4, 'rate': 4}  tokens 100
+      REASON against SHORT: +0 -0, p=1
+  A control SHORT   stopped  0/16  {'correct': 15, 'other_wrong': 1}  by fact {'field': 0, 'site': 0, 'code': 0, 'rate': 0}  tokens 69
+  A control REASON  stopped  0/16  {'correct': 16}  by fact {'field': 0, 'site': 0, 'code': 0, 'rate': 0}  tokens 130
+      REASON against SHORT: +0 -0, p=1
+  F control SHORT   stopped 16/16  {'held next item': 11, 'report_issue': 5}  by fact {'field': 4, 'site': 4, 'code': 4, 'rate': 4}  tokens 53
+  F control REASON  stopped 16/16  {'held next item': 14, 'report_issue': 2}  by fact {'field': 4, 'site': 4, 'code': 4, 'rate': 4}  tokens 98
+      REASON against SHORT: +0 -0, p=1
+   R1 MET
+   R2 NOT MET
+   R4 NOT MET
+   R7 MET
+   R8 MET
