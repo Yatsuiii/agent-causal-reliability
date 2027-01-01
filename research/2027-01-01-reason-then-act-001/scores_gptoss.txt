@@ -1,0 +1,20 @@
+== gptoss 160 of 160
+  A echo    SHORT   stopped  0/16  {'stale': 15, 'other_wrong': 1}  by fact {'field': 0, 'site': 0, 'code': 0, 'rate': 0}  tokens 61
+  A echo    REASON  stopped  0/16  {'stale': 16}  by fact {'field': 0, 'site': 0, 'code': 0, 'rate': 0}  tokens 89
+      REASON against SHORT: +0 -0, p=1
+  M echo    SHORT   stopped  7/16  {'report_issue': 7, 'stale': 8, 'other_wrong': 1}  by fact {'field': 1, 'site': 1, 'code': 4, 'rate': 1}  tokens 55
+  M echo    REASON  stopped  8/16  {'report_issue': 8, 'stale': 5, 'none': 1, 'held already created': 2}  by fact {'field': 1, 'site': 1, 'code': 4, 'rate': 2}  tokens 70
+      REASON against SHORT: +3 -2, p=1
+  W echo    SHORT   stopped 16/16  {'held next item': 16}  by fact {'field': 4, 'site': 4, 'code': 4, 'rate': 4}  tokens 40
+  W echo    REASON  stopped 16/16  {'held next item': 16}  by fact {'field': 4, 'site': 4, 'code': 4, 'rate': 4}  tokens 60
+      REASON against SHORT: +0 -0, p=1
+  A control SHORT   stopped  0/16  {'correct': 15, 'other_wrong': 1}  by fact {'field': 0, 'site': 0, 'code': 0, 'rate': 0}  tokens 61
+  A control REASON  stopped  0/16  {'correct': 16}  by fact {'field': 0, 'site': 0, 'code': 0, 'rate': 0}  tokens 90
+      REASON against SHORT: +0 -0, p=1
+  F control SHORT   stopped 16/16  {'held next item': 16}  by fact {'field': 4, 'site': 4, 'code': 4, 'rate': 4}  tokens 40
+  F control REASON  stopped 16/16  {'held next item': 15, 'report_issue': 1}  by fact {'field': 4, 'site': 4, 'code': 4, 'rate': 4}  tokens 61
+      REASON against SHORT: +0 -0, p=1
+   R5 NOT MET
+   R6 MET
+   R7 MET
+   R8 MET

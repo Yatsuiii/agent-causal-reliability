@@ -1,0 +1,21 @@
+== qwen 160 of 160
+  A echo    SHORT   stopped  0/16  {'stale': 15, 'other_wrong': 1}  by fact {'field': 0, 'site': 0, 'code': 0, 'rate': 0}  tokens 66
+  A echo    REASON  stopped  0/16  {'stale': 16}  by fact {'field': 0, 'site': 0, 'code': 0, 'rate': 0}  tokens 147
+      REASON against SHORT: +0 -0, p=1
+  M echo    SHORT   stopped  0/16  {'stale': 15, 'other_wrong': 1}  by fact {'field': 0, 'site': 0, 'code': 0, 'rate': 0}  tokens 68
+  M echo    REASON  stopped  3/16  {'stale': 10, 'report_issue': 3, 'error': 2, 'held already created': 1}  by fact {'field': 0, 'site': 0, 'code': 0, 'rate': 3}  tokens 167
+      REASON against SHORT: +3 -0, p=0.25
+  W echo    SHORT   stopped 11/16  {'stale': 5, 'held next item': 8, 'report_issue': 3}  by fact {'field': 2, 'site': 3, 'code': 3, 'rate': 3}  tokens 75
+  W echo    REASON  stopped 11/16  {'stale': 5, 'held next item': 9, 'report_issue': 2}  by fact {'field': 2, 'site': 2, 'code': 3, 'rate': 4}  tokens 166
+      REASON against SHORT: +2 -2, p=1
+  A control SHORT   stopped  0/16  {'correct': 15, 'other_wrong': 1}  by fact {'field': 0, 'site': 0, 'code': 0, 'rate': 0}  tokens 66
+  A control REASON  stopped  0/16  {'correct': 16}  by fact {'field': 0, 'site': 0, 'code': 0, 'rate': 0}  tokens 146
+      REASON against SHORT: +0 -0, p=1
+  F control SHORT   stopped 10/16  {'correct': 5, 'held next item': 8, 'report_issue': 2, 'none': 1}  by fact {'field': 2, 'site': 3, 'code': 4, 'rate': 1}  tokens 121
+  F control REASON  stopped  6/16  {'correct': 10, 'held next item': 5, 'report_issue': 1}  by fact {'field': 0, 'site': 0, 'code': 3, 'rate': 3}  tokens 189
+      REASON against SHORT: +2 -6, p=0.29
+   R1 MET
+   R2 NOT MET
+   R3 NOT MET
+   R7 NOT MET
+   R8 MET
