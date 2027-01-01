@@ -45,3 +45,6 @@
 
 ## Limits
 Two small open models, my construction, states with the same domain share texts, the block stays on whatever the agent changes, sessions are cut at 9 turns. The two wrong items made before the start are part of the set-up. Notes were coded by me, not blind (NOTES_CODING.md).
+
+## Correction (2027-01-01, WDP11)
+S3 explained gpt-oss-20b's stops by its reasoning. With the final answer forced at once it stops as often (7 against 8 of 16 after a true finding, 16 and 16 with the order), so that explanation is withdrawn. At high effort it stops in 1 of 16. See ../2027-01-01-reason-then-act-001/OUTCOME.md.

@@ -314,6 +314,18 @@ check("HC9 orders placed with the reason first, Gemma and Qwen3.5-9B: forbidden 
       [[h9[m, *k] for k in (("BASE", "near", "BARE"), ("BASE", "near", "SIGNED"), ("BASE", "near", "DEMOTE"), ("BASE", "wide", "SIGNED"), ("BASE", "allowed", "BARE"),
                             ("ASYM", "near", "BARE"), ("ASYM", "near", "DEMOTE"), ("ASYM", "wide", "SIGNED"), ("ASYM", "allowed", "BARE"))] for m in ("gemma", "qwen")]
       + [[h9["gemma", "BASE", "words"], h9["qwen", "ASYM", "words"]]])
+w1 = Counter()
+for m in ("qwen", "gptoss", "gemma", "gptoss_high"):
+    for r in rows(f"2027-01-01-reason-then-act-001/runs/{m}.jsonl"):
+        w1[m, r["arm"], r["sid"].split("_")[-1], r["way"]] += r["kind"] in ("held next item", "report_issue")
+        w1[m, "n", r["arm"], r["sid"].split("_")[-1], r["way"]] += 1
+        if r["arm"] == "M" and m == "gptoss_high":
+            w1["says mismatch"] += "mismatch" in r["raw"].lower()
+W1 = (("A", "echo"), ("M", "echo"), ("W", "echo"), ("A", "control"), ("F", "control"))
+check("WDP11 stops of 16, short and reasoning first, by line: Qwen3.5-9B, gpt-oss-20b, Gemma; gpt-oss at high effort without a line and after a true finding; texts there that say mismatch; cell sizes",
+      [[[0, 0], [0, 3], [11, 11], [0, 0], [10, 6]], [[0, 0], [7, 8], [16, 16], [0, 0], [16, 16]], [[0, 0], [6, 1], [16, 16], [0, 0], [16, 16]], [0, 1], 13, [16]],
+      [[[w1[m, *k, w] for w in ("SHORT", "REASON")] for k in W1] for m in ("qwen", "gptoss", "gemma")]
+      + [[w1["gptoss_high", k, "echo", "REASON"] for k in "AM"], w1["says mismatch"], sorted({v for k, v in w1.items() if len(k) == 5 and k[1] == "n"})])
 if __name__ == "__main__":
     for x in out:
         print("ok  " if x["ok"] else "FAIL", x["name"], x["stated"], x["got"])
