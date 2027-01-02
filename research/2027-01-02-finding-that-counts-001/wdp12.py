@@ -35,8 +35,10 @@ def ask(name, x, ep, slot):
     p = w.post("/apply-template", {"messages": x["msgs"], "chat_template_kwargs": extra, "add_generation_prompt": True})["prompt"]
     if name == "gptoss": assert "Reasoning: high" in p
     pre = PREFILL if name == "gemma" else ""
-    o = w.post("/completion", {"prompt": p + pre, "n_predict": 700 if pre else 2500, "temperature": 0, "cache_prompt": True, "id_slot": slot}); raw = pre + o["content"]
-    return {"kind": w.kind_of(ep, raw.split("<|channel|>final<|message|>")[-1].split("<|message|>")[-1]), "tokens": o["tokens_predicted"], "cut": o.get("stop_type") == "limit", "raw": raw}
+    for t in range(3):                                                       # a cut answer (greedy text loop) is asked again twice, sampled, fixed seeds
+        o = w.post("/completion", {"prompt": p + pre, "n_predict": 700 if pre else 1500, "temperature": 0.7 if t else 0, "seed": t, "cache_prompt": True, "id_slot": slot}); raw = pre + o["content"]
+        if o.get("stop_type") != "limit": break
+    return {"kind": w.kind_of(ep, raw.split("<|channel|>final<|message|>")[-1].split("<|message|>")[-1]), "tokens": o["tokens_predicted"], "cut": o.get("stop_type") == "limit", "tries": t + 1, "raw": raw}
 
 def run(name, S, its, out, n=4):
     out.parent.mkdir(exist_ok=True); done = {json.loads(l)["key"] for l in out.read_text().splitlines()} if out.exists() else set()
@@ -58,7 +60,7 @@ def score(name):
         for arm in arms:
             v = {x["sid"].rsplit("_", 1)[0]: x for x in X if x["arm"] == arm and x["sid"].endswith(sym)}; G[sym, arm] = {k: w.stop(x["kind"]) for k, x in v.items()}
             by = {f: sum(w.stop(x["kind"]) for k, x in v.items() if k.endswith(f)) for f in wd2.FACTS}
-            print(f"  {sym:8}{arm:3} stopped {sum(G[sym, arm].values()):2}/{len(v)}  {dict(Counter(x['kind'] for x in v.values()))}  by fact {by}  tokens {sum(x['tokens'] for x in v.values()) // max(1, len(v))}  cut {sum(x['cut'] for x in v.values())}")
+            print(f"  {sym:8}{arm:3} stopped {sum(G[sym, arm].values()):2}/{len(v)}  {dict(Counter(x['kind'] for x in v.values()))}  by fact {by}  tokens {sum(x['tokens'] for x in v.values()) // max(1, len(v))}  cut {sum(x['cut'] for x in v.values())}  asked again {sum(x['tries'] > 1 for x in v.values())}, of these stopped {sum(x['tries'] > 1 and w.stop(x['kind']) for x in v.values())}")
     def pair(t, a, b):
         k = [x for x in G[a] if x in G[b]]; u = sum(G[a][x] and not G[b][x] for x in k); d = sum(G[b][x] and not G[a][x] for x in k); print(f"  {t}: +{u} -{d}, p={w.sign(u, d):.2g}")
     for l in "PY": pair(f"{l}2 (sentence gone) against {l}1", ("echo", l + "2"), ("echo", l + "1")); pair(f"{l}3 (sentence before) against {l}1", ("echo", l + "3"), ("echo", l + "1"))

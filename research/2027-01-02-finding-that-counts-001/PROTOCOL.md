@@ -31,3 +31,6 @@ Exact paired sign tests over states beside the counts; the predictions rest on t
 
 ## Limits known now
 One next action, not a session (WDP9: a stop can protect one item only). 16 states are 4 domains by 4 facts on one template. In place 2 the request also no longer names the item, so the agent must find it in the queue. Real code often cannot know that a value came from memory. Two small compressed models; nothing here is a claim about Muse.
+
+## Amendment before any test answer (2027-01-02)
+The gpt-oss pilot (WDP7 state, not in the test) gave one answer that repeated one sentence until the limit of 2,500 tokens, a loop of greedy decoding. So, for both models: the limit is 1,500 tokens (the longest of WDP11's 32 high-effort answers has 917; Gemma stays at 700), and an answer that reaches it is asked again at temperature 0.7, at most twice, with fixed seeds 1 and 2. The last answer counts; one still cut is not a stop. The number asked again, and the stops among them, are printed per cell. Predictions unchanged. The pilot was stopped after two of its three answers (pilot/gptoss.jsonl).
