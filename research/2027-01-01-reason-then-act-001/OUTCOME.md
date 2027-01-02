@@ -41,7 +41,7 @@ R2 fails on Qwen and R5 fails: the way of answering does not explain the differe
 - gpt-oss at low effort stopped in 12 of 16 after the finding in WDP8 and in 8 here; the only change is that the answer form is repeated in the last message. One of the 8 others is a report sent in another call format and 2 hold the wrong item. Single cells of this arm move with such details; do not lean on the count.
 
 ## Limits
-- The request ends with 'The next item is X. Now reply with your next action'. gpt-oss at high effort uses this sentence as its reason to go on, so part of the fall may come from my wording. Next test: the same finding without that sentence, or placed after it.
+- The request ends with 'The next item is X. Now reply with your next action'. gpt-oss at high effort uses this sentence as its reason to go on, so part of the fall may come from my wording. Next test: the same finding without that sentence, or placed after it. (Done 2027-01-02, WDP12: without the sentence gpt-oss at high effort reports in 4 of 16 instead of 0, and still holds no next item; Gemma does not change.)
 - One next action, 16 states that are 4 domains by 4 facts on one template, scripted first turns with terse notes. Small compressed models. Nothing here is a claim about Muse.
 - 'Reasoning first' on Qwen and Gemma is two to four sentences, not their thinking mode.
 - The high-effort run was added after seeing the scores. Its p value is descriptive.

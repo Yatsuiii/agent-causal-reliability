@@ -326,6 +326,20 @@ check("WDP11 stops of 16, short and reasoning first, by line: Qwen3.5-9B, gpt-os
       [[[0, 0], [0, 3], [11, 11], [0, 0], [10, 6]], [[0, 0], [7, 8], [16, 16], [0, 0], [16, 16]], [[0, 0], [6, 1], [16, 16], [0, 0], [16, 16]], [0, 1], 13, [16]],
       [[[w1[m, *k, w] for w in ("SHORT", "REASON")] for k in W1] for m in ("qwen", "gptoss", "gemma")]
       + [[w1["gptoss_high", k, "echo", "REASON"] for k in "AM"], w1["says mismatch"], sorted({v for k, v in w1.items() if len(k) == 5 and k[1] == "n"})])
+w2 = Counter()
+for m in ("gptoss", "gemma"):
+    for r in rows(f"2027-01-02-finding-that-counts-001/runs/{m}.jsonl"):
+        side = r["sid"].split("_")[-1]
+        w2[m, side, r["arm"]] += r["kind"] in ("held next item", "report_issue")
+        w2[m, "held"] += r["kind"] == "held next item"
+        w2[m, "n", side, r["arm"]] += 1
+        w2[m, "again"] += r["kind"] == "error" and side == "echo" and r["arm"] == "P2"
+check("WDP12 reports of 16: no line, three places plain, three places with the note named, clean without a line and with two false lines; next item held; earlier item sent again; cell sizes",
+      [[0, 0, 4, 3, 0, 6, 1, 0, 7, 6, 0, 4], [0, 0, 1, 0, 1, 2, 0, 0, 0, 0, 0, 0], [16]],
+      [[w2[m, "echo", a] for a in ("0", "P1", "P2", "P3", "Y1", "Y2", "Y3")] + [w2[m, "control", a] for a in ("0", "P2", "Y2")] + [w2[m, "held"], w2[m, "again"]] for m in ("gptoss", "gemma")]
+      + [sorted({v for k, v in w2.items() if len(k) == 4 and k[1] == "n"})])
+
+
 if __name__ == "__main__":
     for x in out:
         print("ok  " if x["ok"] else "FAIL", x["name"], x["stated"], x["got"])

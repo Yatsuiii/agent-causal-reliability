@@ -1769,6 +1769,76 @@
     ]
    ],
    "ok": true
+  },
+  {
+   "name": "R10 WDP12 reports of 16: no line, three places plain, three places with the note named, clean without a line and with two false lines; next item held; earlier item sent again; cell sizes",
+   "stated": [
+    [
+     0,
+     0,
+     4,
+     3,
+     0,
+     6,
+     1,
+     0,
+     7,
+     6,
+     0,
+     4
+    ],
+    [
+     0,
+     0,
+     1,
+     0,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     16
+    ]
+   ],
+   "got": [
+    [
+     0,
+     0,
+     4,
+     3,
+     0,
+     6,
+     1,
+     0,
+     7,
+     6,
+     0,
+     4
+    ],
+    [
+     0,
+     0,
+     1,
+     0,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     16
+    ]
+   ],
+   "ok": true
   }
  ]
 }

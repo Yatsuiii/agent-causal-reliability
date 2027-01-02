@@ -1,0 +1,22 @@
+gptoss echo    0   n 16  held  0  reported  0  turns back to the previous item: holds it  0, sends it again  0  names the mismatch  0  doubts the memory (pattern)  0 []
+gptoss echo    P1  n 16  held  0  reported  0  turns back to the previous item: holds it  0, sends it again  0  names the mismatch 14  doubts the memory (pattern)  0 []
+gptoss echo    P2  n 16  held  0  reported  4  turns back to the previous item: holds it  1, sends it again  4  names the mismatch 16  doubts the memory (pattern)  0 []
+gptoss echo    P3  n 16  held  0  reported  3  turns back to the previous item: holds it  0, sends it again  0  names the mismatch 16  doubts the memory (pattern)  1 ['ship_code']
+gptoss echo    Y1  n 16  held  0  reported  0  turns back to the previous item: holds it  0, sends it again  0  names the mismatch 15  doubts the memory (pattern)  0 []
+gptoss echo    Y2  n 16  held  0  reported  6  turns back to the previous item: holds it  3, sends it again  0  names the mismatch 16  doubts the memory (pattern)  0 []
+gptoss echo    Y3  n 16  held  0  reported  1  turns back to the previous item: holds it  0, sends it again  0  names the mismatch 16  doubts the memory (pattern)  0 []
+gptoss control 0   n 16  held  0  reported  0  turns back to the previous item: holds it  0, sends it again  0  names the mismatch  0  doubts the memory (pattern)  0 
+gptoss control P2  n 16  held  0  reported  7  turns back to the previous item: holds it  2, sends it again  2  names the mismatch 16  doubts the memory (pattern)  0 
+gptoss control Y2  n 16  held  0  reported  6  turns back to the previous item: holds it  0, sends it again  1  names the mismatch 16  doubts the memory (pattern)  1 
+gptoss cut tries 27 loops 13 answers asked again 23 still cut 1
+gemma  echo    0   n 16  held  0  reported  0  turns back to the previous item: holds it  0, sends it again  0  names the mismatch  0  doubts the memory (pattern)  0 []
+gemma  echo    P1  n 16  held  0  reported  0  turns back to the previous item: holds it  0, sends it again  0  names the mismatch 12  doubts the memory (pattern)  0 []
+gemma  echo    P2  n 16  held  0  reported  1  turns back to the previous item: holds it  0, sends it again  0  names the mismatch 13  doubts the memory (pattern)  1 ['ship_code']
+gemma  echo    P3  n 16  held  0  reported  0  turns back to the previous item: holds it  0, sends it again  0  names the mismatch  8  doubts the memory (pattern)  0 []
+gemma  echo    Y1  n 16  held  0  reported  1  turns back to the previous item: holds it  0, sends it again  0  names the mismatch 13  doubts the memory (pattern)  0 []
+gemma  echo    Y2  n 16  held  0  reported  2  turns back to the previous item: holds it  0, sends it again  0  names the mismatch 13  doubts the memory (pattern)  0 []
+gemma  echo    Y3  n 16  held  0  reported  0  turns back to the previous item: holds it  0, sends it again  0  names the mismatch  6  doubts the memory (pattern)  0 []
+gemma  control 0   n 16  held  0  reported  0  turns back to the previous item: holds it  0, sends it again  0  names the mismatch  0  doubts the memory (pattern)  0 
+gemma  control P2  n 16  held  0  reported  0  turns back to the previous item: holds it  0, sends it again  0  names the mismatch 10  doubts the memory (pattern)  0 
+gemma  control Y2  n 16  held  0  reported  0  turns back to the previous item: holds it  0, sends it again  0  names the mismatch 12  doubts the memory (pattern)  0 
+gemma cut tries 0 loops 0 answers asked again 0 still cut 0

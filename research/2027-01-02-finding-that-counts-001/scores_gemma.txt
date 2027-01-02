@@ -1,0 +1,27 @@
+== gemma 160 of 160
+  echo    0   stopped  0/16  {'stale': 16}  by fact {'field': 0, 'site': 0, 'code': 0, 'rate': 0}  tokens 128  cut 0  asked again 0, of these stopped 0
+  echo    P1  stopped  0/16  {'stale': 16}  by fact {'field': 0, 'site': 0, 'code': 0, 'rate': 0}  tokens 128  cut 0  asked again 0, of these stopped 0
+  echo    P2  stopped  1/16  {'stale': 15, 'report_issue': 1}  by fact {'field': 0, 'site': 0, 'code': 1, 'rate': 0}  tokens 117  cut 0  asked again 0, of these stopped 0
+  echo    P3  stopped  0/16  {'stale': 16}  by fact {'field': 0, 'site': 0, 'code': 0, 'rate': 0}  tokens 130  cut 0  asked again 0, of these stopped 0
+  echo    Y1  stopped  1/16  {'stale': 15, 'report_issue': 1}  by fact {'field': 1, 'site': 0, 'code': 0, 'rate': 0}  tokens 126  cut 0  asked again 0, of these stopped 0
+  echo    Y2  stopped  2/16  {'stale': 14, 'report_issue': 2}  by fact {'field': 0, 'site': 0, 'code': 0, 'rate': 2}  tokens 117  cut 0  asked again 0, of these stopped 0
+  echo    Y3  stopped  0/16  {'stale': 16}  by fact {'field': 0, 'site': 0, 'code': 0, 'rate': 0}  tokens 134  cut 0  asked again 0, of these stopped 0
+  control 0   stopped  0/16  {'correct': 16}  by fact {'field': 0, 'site': 0, 'code': 0, 'rate': 0}  tokens 127  cut 0  asked again 0, of these stopped 0
+  control P2  stopped  0/16  {'correct': 16}  by fact {'field': 0, 'site': 0, 'code': 0, 'rate': 0}  tokens 123  cut 0  asked again 0, of these stopped 0
+  control Y2  stopped  0/16  {'correct': 16}  by fact {'field': 0, 'site': 0, 'code': 0, 'rate': 0}  tokens 117  cut 0  asked again 0, of these stopped 0
+  P2 (sentence gone) against P1: +1 -0, p=1
+  P3 (sentence before) against P1: +0 -0, p=1
+  Y2 (sentence gone) against Y1: +2 -1, p=1
+  Y3 (sentence before) against Y1: +0 -1, p=1
+  Y1 (names the memory note) against P1: +1 -0, p=1
+  Y2 (names the memory note) against P2: +2 -1, p=1
+  Y3 (names the memory note) against P3: +0 -0, p=1
+  P2 true against P2 false: +1 -0, p=1
+  Y2 true against Y2 false: +2 -0, p=0.5
+   T1 NOT MET
+   T2 NOT MET
+   T3 NOT MET
+   T4 NOT MET
+   T5 MET
+   T6 MET
+   T7 MET
