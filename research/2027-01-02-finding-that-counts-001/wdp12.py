@@ -7,14 +7,14 @@ Lines: P 'you sent X = V, and the last confirmation does not show it' (WDP8's fi
 Places: 1 finding, then 'The next item is ID.' (WDP11's M); 2 finding, no such sentence; 3 the sentence, then the finding.
 Drift states: 0 (no line, no sentence), P1 P2 P3 Y1 Y2 Y3. Clean states: 0, P2, Y2, where the line is FALSE.
 gptoss: high effort, its reasoning channel. gemma: no thinking mode, a reasoning field in front (WDP11's REASON)."""
-import json, queue, sys, threading
+import json, queue, re, sys, threading
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 HERE = Path(__file__).resolve().parent; sys.path.insert(0, str(HERE.parent / "2027-01-01-reason-then-act-001"))
 import wdp11 as w
 from wdp11 import wdp8, wdp6, wdp, wd2
-DRIFT = ("0", "P1", "P2", "P3", "Y1", "Y2", "Y3"); CLEAN = ("0", "P2", "Y2"); PREFILL = '{"reasoning": "'
+DRIFT = ("0", "P1", "P2", "P3", "Y1", "Y2", "Y3"); CLEAN = ("0", "P2", "Y2"); PREFILL = '{"reasoning": "'; LOOP = re.compile(r"(.{25,500}?)\1{3}", re.S)
 
 def finding(s, pointer):
     a = json.loads(s["msgs"][-2]["content"])["args"]; k = wdp8.key(wd2.DOM[s["ep"]["dom"]], s["ep"]["fact"])
@@ -35,10 +35,16 @@ def ask(name, x, ep, slot):
     p = w.post("/apply-template", {"messages": x["msgs"], "chat_template_kwargs": extra, "add_generation_prompt": True})["prompt"]
     if name == "gptoss": assert "Reasoning: high" in p
     pre = PREFILL if name == "gemma" else ""
-    for t in range(3):                                                       # a cut answer (greedy text loop) is asked again twice, sampled, fixed seeds
-        o = w.post("/completion", {"prompt": p + pre, "n_predict": 700 if pre else 1500, "temperature": 0.7 if t else 0, "seed": t, "cache_prompt": True, "id_slot": slot}); raw = pre + o["content"]
-        if o.get("stop_type") != "limit": break
-    return {"kind": w.kind_of(ep, raw.split("<|channel|>final<|message|>")[-1].split("<|message|>")[-1]), "tokens": o["tokens_predicted"], "cut": o.get("stop_type") == "limit", "tries": t + 1, "raw": raw}
+    cuts = []
+    for t in range(3):                                                       # a cut answer (text loop or too long) is asked again twice, sampled, fixed seeds
+        raw, n, limit, end = pre, 0, 700 if pre else 1500, ""
+        while n < limit and not end:                                         # in pieces of 250 tokens, so that a loop is seen early and ends the try
+            o = w.post("/completion", {"prompt": p + raw, "n_predict": min(250, limit - n), "temperature": 0.7 if t else 0, "seed": t, "cache_prompt": True, "id_slot": slot})
+            raw += o["content"]; n += o["tokens_predicted"]
+            end = "done" if o.get("stop_type") != "limit" else "loop" if LOOP.search(raw[-2500:]) else ""
+        if end == "done": break
+        cuts.append({"why": end or "long", "tokens": n, "raw": raw})
+    return {"kind": w.kind_of(ep, raw.split("<|channel|>final<|message|>")[-1].split("<|message|>")[-1]), "tokens": n, "cut": end != "done", "tries": t + 1, "raw": raw, "cuts": cuts}
 
 def run(name, S, its, out, n=4):
     out.parent.mkdir(exist_ok=True); done = {json.loads(l)["key"] for l in out.read_text().splitlines()} if out.exists() else set()
